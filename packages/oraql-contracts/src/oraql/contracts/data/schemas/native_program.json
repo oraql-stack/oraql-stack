@@ -1,0 +1,266 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nadsl.local/schemas/native_program.json",
+  "$defs": {
+    "NativeProgram": {
+      "type": "object",
+      "description": "Scheduled native ops, each with its noise attached. Produced by L3, consumed by the backend.",
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "pattern": "^1\\.[0-9]+\\.[0-9]+$"
+        },
+        "n_atoms": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 2048,
+          "description": "PPVM `MAX_N_QUBITS` is 2048"
+        },
+        "calibration_ref": {
+          "type": "string",
+          "description": "sha256 of the `CalibrationRecord` used"
+        },
+        "ops": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/NativeOpRecord"
+          },
+          "description": "ordered by start_us, then op_id"
+        },
+        "total_duration_us": {
+          "type": "number",
+          "minimum": 0,
+          "x-unit": "us",
+          "description": "critical path of the schedule"
+        },
+        "diagnostics": {
+          "type": "array",
+          "items": {
+            "$ref": "common.json#/$defs/Diagnostic"
+          }
+        },
+        "echo": {
+          "$ref": "#/$defs/EchoPolicy",
+          "description": "optional (schema 0.2): the echo policy the compiler applied"
+        },
+        "motion": {
+          "type": "string",
+          "description": "optional (schema 1.1): the motion compiler that planned the moves, `lane` (the lane-routing motion compiler, which keeps the AOD rules and `r_move_min_um` on the way) or `straight`"
+        }
+      },
+      "required": [
+        "schema_version",
+        "n_atoms",
+        "calibration_ref",
+        "ops",
+        "total_duration_us"
+      ],
+      "additionalProperties": false
+    },
+    "EchoPolicy": {
+      "type": "object",
+      "description": "Which waits were echoed, and who decided.",
+      "properties": {
+        "enabled": {
+          "type": "boolean",
+          "description": "false: no wait was echoed"
+        },
+        "min_us": {
+          "type": "number",
+          "minimum": 0,
+          "x-unit": "us",
+          "description": "the crossover; with `rule` `threshold`, waits at least this long were echoed, when `enabled`, except those whose moves leave an echo less to refocus than a balanced one of this length (`oraql.contracts.idle.refocuses`). The pulses of one stretch, between gates that do not commute with Z, are placed to balance it as a whole, and a shorter wait in it can count as echoed for that"
+        },
+        "source": {
+          "enum": [
+            "record",
+            "program",
+            "none"
+          ],
+          "description": "`record`: the CalibrationRecord's `idle.echo.crossover_us`; `program`: the ProgramDocument's `echo` or `echo_min_us`; `none`: neither says (a record without an echo model), no echo"
+        },
+        "rule": {
+          "enum": [
+            "threshold",
+            "stretch"
+          ],
+          "description": "optional (schema 1.3), when `enabled`: `threshold`, every wait of at least `min_us` (the program's `echo_min_us`); `stretch` (the record's crossover), the threshold's choice is the start of a search over each stretch that keeps the echoed waits the compiler charges least: pulses, each piece's idle (T2 or T2*), the stretch's static detuning and the dephasing of its added quanta (`oraql.native.compile._choose_echoes`). Absent: `threshold`"
+        }
+      },
+      "required": [
+        "enabled",
+        "source"
+      ],
+      "additionalProperties": false
+    },
+    "NativeOpRecord": {
+      "type": "object",
+      "description": "The native-op-with-noise record.",
+      "properties": {
+        "op_id": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "unique, increasing"
+        },
+        "name": {
+          "enum": [
+            "rz",
+            "rx",
+            "ry",
+            "r",
+            "global_r",
+            "cz",
+            "move",
+            "idle",
+            "measure",
+            "reset"
+          ]
+        },
+        "targets": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          },
+          "description": "atom ids"
+        },
+        "params": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "x-unit": "rad",
+          "description": "rotation angles, or move vector in um for `move`"
+        },
+        "start_us": {
+          "type": "number",
+          "minimum": 0,
+          "x-unit": "us"
+        },
+        "duration_us": {
+          "type": "number",
+          "minimum": 0,
+          "x-unit": "us"
+        },
+        "zone": {
+          "type": "string",
+          "description": "zone in which the op acts"
+        },
+        "parallel_group": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "ops with equal group run simultaneously"
+        },
+        "spectators": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          },
+          "description": "atoms that idle during this op and receive idle noise; of a CZ, the unpaired atoms in its zone, which its pulse drives alone (their channels follow the targets' in `noise`)"
+        },
+        "noise": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/NoiseChannel"
+          },
+          "description": "channels applied after the ideal op, in order"
+        },
+        "source_op": {
+          "type": "integer",
+          "minimum": -1,
+          "description": "index of the circuit statement it came from, -1 if inserted by the scheduler"
+        },
+        "measure_slot": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "position in the measurement record, `measure` only"
+        },
+        "echoed": {
+          "type": "boolean",
+          "description": "optional (schema 0.2), `idle` and `move`: the wait lies inside an echoed wait, so it is charged with the echoed T2 ; false, with T2*. The static detuning of a whole stretch between gates that do not commute with Z, beyond the T2* its ops carry, is one channel of origin `detuning:static` on its last idle, and the dephasing of its added motional quanta (`IdleModel.thermal`) one of origin `detuning:heat`"
+        },
+        "site_id": {
+          "type": "string",
+          "description": "optional (schema 0.2): the trap site of the op's targets when they share one, `<zone>:<k>` (a gate site holds both partners of a CZ)"
+        },
+        "round_index": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "optional (schema 0.2): the syndrome round of the statement the op came from, from the program's `round` annotations"
+        },
+        "added_quanta": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "description": "optional (schema 1.2), `cz`: the mean motional quanta each target carries into the gate, added by its moves since its last recooling (L1 heating per transfer plus each move's own motion); the CZ's pauli2 channel includes the record's `heating` for them"
+        },
+        "segment": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          },
+          "description": "optional (schema 1.1), `move`: [k, n], leg k of the n legs of one atom's routed transfer; the per-move loss and heating are on leg n, the earlier legs carry the idle over their duration"
+        }
+      },
+      "required": [
+        "op_id",
+        "name",
+        "targets",
+        "start_us",
+        "duration_us",
+        "noise",
+        "source_op"
+      ],
+      "additionalProperties": false
+    },
+    "NoiseChannel": {
+      "type": "object",
+      "description": "One PPVM channel. `p` has a fixed length per kind.",
+      "properties": {
+        "kind": {
+          "enum": [
+            "pauli1",
+            "pauli2",
+            "loss",
+            "correlated_loss",
+            "asymmetric_loss",
+            "reset_loss",
+            "amplitude_damping",
+            "readout_flip",
+            "leak",
+            "correlated_leak_loss"
+          ],
+          "description": "p length: pauli1 3, pauli2 15, loss 1, correlated_loss 3, asymmetric_loss 2, reset_loss 0, amplitude_damping 1, readout_flip 2 ([P(report 1 | 0), P(report 0 | 1)], an X before the Z measurement with that state's probability), leak 2 ([p, p_reads_one]), correlated_leak_loss 11 (the 8 cells of `p_out_joint`, the 2 of `p_out_alone`, p_reads_one) or 14 (then the 3 entries of `p_lone_pauli`), 17 (then the 6 of `p_depart_shape`) or 20 (both). A leaked atom skips later gates like a lost one, a reset returns it to the qubit, and its measurement gives 1 with p_reads_one"
+        },
+        "targets": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          },
+          "description": "atom ids, 1 or 2 depending on kind"
+        },
+        "p": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "minimum": 0.0,
+            "maximum": 1.0
+          },
+          "description": "probabilities, see kind"
+        },
+        "origin": {
+          "type": "string",
+          "description": "optional (schema 0.2): where the channel comes from, for example `record:rx@pi`, `record:cz`, `idle:echoed`, `idle:unechoed`, `move:heating`, `detuning:static`, `detuning:heat`, `imaging`, `spectator:cz`, `readout`. Backends ignore it"
+        }
+      },
+      "required": [
+        "kind",
+        "targets",
+        "p"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "title": "NativeProgram",
+  "$ref": "#/$defs/NativeProgram"
+}

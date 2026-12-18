@@ -1,0 +1,155 @@
+{
+ "note": "scripts/heat_shape.py: the Gaussian heat charge against the exact thermal (Bose-Einstein) shape, per program, two rounds, X",
+ "rounds": 2,
+ "programs": {
+  "cs133_radnaev2024": {
+   "surface d3": {
+    "gaussian_z": 0.02995202257261452,
+    "exact_z": 0.029192471279727072,
+    "ratio": 1.026018739064922,
+    "worst_stretch_excess": 0.04744032233509632,
+    "max_phase_rad": 0.16469116982142626,
+    "charged_z": 0.029952022572614524
+   },
+   "unrotated surface d3": {
+    "gaussian_z": 0.07375753572696103,
+    "exact_z": 0.07086341565939902,
+    "ratio": 1.0408408209035878,
+    "worst_stretch_excess": 0.08409642139200191,
+    "max_phase_rad": 0.2073450577668796,
+    "charged_z": 0.073757535726961
+   },
+   "[[4,2,2]]": {
+    "gaussian_z": 0.0013758589017775391,
+    "exact_z": 0.0013745302372150103,
+    "ratio": 1.0009666317455634,
+    "worst_stretch_excess": 0.0017929589978165072,
+    "max_phase_rad": 0.043551923458170744,
+    "charged_z": 0.0013758589017775391
+   },
+   "[[5,1,3]]": {
+    "gaussian_z": 0.008930386389071055,
+    "exact_z": 0.008729730050120954,
+    "ratio": 1.0229854002126126,
+    "worst_stretch_excess": 0.05519838699775259,
+    "max_phase_rad": 0.14719883452171,
+    "charged_z": 0.008930386389071041
+   },
+   "Bacon-Shor": {
+    "gaussian_z": 0.04984709808747721,
+    "exact_z": 0.04871220495522438,
+    "ratio": 1.023297921604986,
+    "worst_stretch_excess": 0.09636574247243446,
+    "max_phase_rad": 0.3034289353667277,
+    "charged_z": 0.04984709808747722
+   }
+  },
+  "rb87_bluvstein2024": {
+   "surface d3": {
+    "gaussian_z": 0.0421556637563156,
+    "exact_z": 0.04112740317661662,
+    "ratio": 1.025001835765882,
+    "worst_stretch_excess": 0.05853994514278038,
+    "max_phase_rad": 0.19895777167083983,
+    "charged_z": 0.04215566375631559
+   },
+   "unrotated surface d3": {
+    "gaussian_z": 0.08706627414842918,
+    "exact_z": 0.0842814273196833,
+    "ratio": 1.0330422361997127,
+    "worst_stretch_excess": 0.0941362549512057,
+    "max_phase_rad": 0.24430011346011568,
+    "charged_z": 0.08706627414842918
+   },
+   "[[4,2,2]]": {
+    "gaussian_z": 0.014674113403535832,
+    "exact_z": 0.01439542143376693,
+    "ratio": 1.019359764564807,
+    "worst_stretch_excess": 0.03316124108551355,
+    "max_phase_rad": 0.17087915313943672,
+    "charged_z": 0.014674113403535829
+   },
+   "[[5,1,3]]": {
+    "gaussian_z": 0.021016046339189645,
+    "exact_z": 0.020763933403093293,
+    "ratio": 1.0121418678822576,
+    "worst_stretch_excess": 0.038426931915281015,
+    "max_phase_rad": 0.10296087771664998,
+    "charged_z": 0.021016046339189624
+   },
+   "Bacon-Shor": {
+    "gaussian_z": 0.1516000361372067,
+    "exact_z": 0.1448860043598203,
+    "ratio": 1.046340098942285,
+    "worst_stretch_excess": 0.10700012898965361,
+    "max_phase_rad": 0.31875562708128335,
+    "charged_z": 0.15160003613720682
+   }
+  },
+  "rb87_evered2023": {
+   "surface d3": {
+    "gaussian_z": 0.035774883247561506,
+    "exact_z": 0.0348906706600739,
+    "ratio": 1.0253423786576688,
+    "worst_stretch_excess": 0.06202583600995193,
+    "max_phase_rad": 0.2049642457401063,
+    "charged_z": 0.035774883247561506
+   },
+   "unrotated surface d3": {
+    "gaussian_z": 0.058366353098967,
+    "exact_z": 0.05679422135827844,
+    "ratio": 1.0276811919080813,
+    "worst_stretch_excess": 0.09986182510882857,
+    "max_phase_rad": 0.23976984294894585,
+    "charged_z": 0.058366353098967004
+   },
+   "[[4,2,2]]": {
+    "gaussian_z": 0.010125996942058844,
+    "exact_z": 0.010039631923921877,
+    "ratio": 1.0086024088125365,
+    "worst_stretch_excess": 0.012152908648892513,
+    "max_phase_rad": 0.1039883643314506,
+    "charged_z": 0.010125996942058839
+   },
+   "[[5,1,3]]": {
+    "gaussian_z": 0.01618874507407898,
+    "exact_z": 0.01591872041627912,
+    "ratio": 1.0169627112442858,
+    "worst_stretch_excess": 0.04087119052949695,
+    "max_phase_rad": 0.10606923501760086,
+    "charged_z": 0.016188745074078977
+   },
+   "Bacon-Shor": {
+    "gaussian_z": 0.09607821570610821,
+    "exact_z": 0.09278228748591233,
+    "ratio": 1.0355232481274652,
+    "worst_stretch_excess": 0.08031001914692282,
+    "max_phase_rad": 0.27596987799437506,
+    "charged_z": 0.09607821570610818
+   }
+  }
+ },
+ "provenance": {
+  "oraql_version": "0.2.0",
+  "schema_versions": {
+   "physical_parameters.json": "0.9.0",
+   "calibration_update.json": "0.1.0",
+   "calibration_record.json": "0.8.0",
+   "native_program.json": "1.3.0",
+   "circuit_lowering.json": "0.1.0",
+   "logical_lowering.json": "0.1.0",
+   "backend_request.json": "0.1.0",
+   "backend_result.json": "0.1.0",
+   "gate_response.json": "0.1.0",
+   "result_document.json": "0.2.0",
+   "program_document.json": "0.2.0"
+  },
+  "record": {
+   "calibration_ref": "a744c6efe8d7c891",
+   "physical_ref": "3531aa60eebb7ace",
+   "cz_protocol": "time_optimal_two_pulse",
+   "generated_at": "2026-12-04T12:00:00Z"
+  },
+  "seeds": "none (no sampling)"
+ }
+}

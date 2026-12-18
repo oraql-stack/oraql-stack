@@ -1,0 +1,48 @@
+[project]
+name = "oraql-lab"
+version = "0.2.0"     # one version for every oraql package (docs/releasing.md)
+description = "Research runner for the oraql neutral-atom stack: bring your own CZ pulses and codes, sweep them with sinter, sample with PPVM"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+requires-python = ">=3.12"
+authors = [{ name = "Jacob M. Taylor" }]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+# The one package that joins the others (docs/research.md). PPVM is not declared: it is built from source (docs/ppvm.md).
+dependencies = [
+    "oraql-contracts==0.2.0",
+    "oraql-atoms==0.2.0",
+    "oraql-native==0.2.0",
+    "oraql-qec==0.2.0",
+    "oraql-ppvm==0.2.0",
+    "numpy>=2.2",
+    "stim>=1.16,<2",
+    "sinter>=1.16,<2",
+    "matplotlib>=3.11",      # plots (oraql.lab.analysis)
+    "scipy>=1.18",           # chi-square test (oraql.lab.data)
+]
+
+[project.optional-dependencies]
+pulser = ["pulser-core>=1.9"]
+viz = ["altair>=6", "vl-convert-python>=1.9", "jsonschema>=4.23"]   # result documents and their figures (oraql.lab.views)
+mcp = ["mcp>=2.2,<3", "oraql-lab[viz]==0.2.0"]
+validate = ["cirq-core>=1.7", "qutip>=5.3"]     # exact density-matrix check (oraql.lab.full_dm, validate_model) and the independent models of oraql.lab.operations
+
+[project.scripts]
+oraql-mcp = "oraql.lab.mcp_server:main"
+
+[project.urls]
+Repository = "https://github.com/oraql-stack/oraql-stack"
+Documentation = "https://github.com/oraql-stack/oraql-stack/blob/main/docs/research.md"
+
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/oraql"]       # PEP 420 namespace: no oraql/__init__.py

@@ -1,0 +1,64 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    # everything but the tests, which run in the shards below
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7; no submodules: PPVM tests run locally only
+      - uses: astral-sh/setup-uv@c18668ad3cf93ea998bef934396af7bb5c839dc7  # v10.2.0
+      - run: uv sync --locked
+      - run: uv run ruff check src packages scripts tests
+      - run: uv run lint-imports
+      - name: Visualizer data is up to date
+        run: uv run python -m scripts.export_viz_data --check
+      - name: Each package installs and imports on its own
+        run: uv run python -m scripts.check_wheels
+
+  test:
+    # The fast tests, split into the shards of tests/shards.toml (by file, or by test for the heaviest files; balanced by
+    # measured time). tests/test_shards.py checks that the shards hold every test exactly once and that this matrix runs
+    # them all. One process per checkout, never pytest-xdist: several tests rewrite the same tracked files under design/.
+    name: test (shard ${{ matrix.shard }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7; no submodules: PPVM tests run locally only
+      - uses: astral-sh/setup-uv@c18668ad3cf93ea998bef934396af7bb5c839dc7  # v10.2.0
+      - run: uv sync --locked
+      # fast tests; they also rebuild the generated docs. The durations are what tests/shards.toml is balanced by
+      - run: uv run pytest --shard ${{ matrix.shard }} --durations=0 --durations-min=5
+      - name: Generated files are up to date
+        # each shard checks the files its own tests rebuilt
+        # PNG rasterisation differs between macOS and Linux; the SVG and JSON outputs carry the same content
+        run: git diff --exit-code -- design/ packages/ ':(exclude)*.png'
+
+  visualizer:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: oraql-visualizer
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38  # v6
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: oraql-visualizer/package-lock.json
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build
+      - name: Browser tests (every route and result, exports, 3D)
+        run: npx playwright install --with-deps chromium && npm run e2e

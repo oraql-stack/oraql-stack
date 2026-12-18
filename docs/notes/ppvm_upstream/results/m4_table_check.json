@@ -1,0 +1,203 @@
+{
+ "directional_primitive": [
+  {
+   "scale": 1.0,
+   "max_abs_diff_all_nine_inputs": 1.1102230246251565e-16,
+   "helper_qubits_per_cz": 10,
+   "instructions_per_cz": 34
+  },
+  {
+   "scale": 30.0,
+   "max_abs_diff_all_nine_inputs": 2.220446049250313e-16,
+   "helper_qubits_per_cz": 10,
+   "instructions_per_cz": 34
+  }
+ ],
+ "table_check": [
+  {
+   "scale": 1.0,
+   "max_abs_diff_qq_table": 1.1102230246251565e-16,
+   "max_abs_diff_all_nine_inputs": 1.1102230246251565e-16,
+   "worst_input": "qq",
+   "per_input_max_diff": {
+    "qq": 1.1102230246251565e-16,
+    "qk": 0.0,
+    "ql": 0.0,
+    "kq": 0.0,
+    "kk": 0.0,
+    "kl": 0.0,
+    "lq": 0.0,
+    "lk": 0.0,
+    "ll": 0.0
+   },
+   "qq_cells": [
+    {
+     "cell": "qq",
+     "table": 0.99763632,
+     "encoded": 0.9976363199999999,
+     "abs_diff": 1.1102230246251565e-16
+    },
+    {
+     "cell": "qk",
+     "table": 0.000367,
+     "encoded": 0.000367,
+     "abs_diff": 0.0
+    },
+    {
+     "cell": "ql",
+     "table": 0.000735,
+     "encoded": 0.000735,
+     "abs_diff": 0.0
+    },
+    {
+     "cell": "kq",
+     "table": 0.000367,
+     "encoded": 0.000367,
+     "abs_diff": 0.0
+    },
+    {
+     "cell": "kk",
+     "table": 1.8e-07,
+     "encoded": 1.8e-07,
+     "abs_diff": 0.0
+    },
+    {
+     "cell": "kl",
+     "table": 7.97e-05,
+     "encoded": 7.97e-05,
+     "abs_diff": 0.0
+    },
+    {
+     "cell": "lq",
+     "table": 0.000735,
+     "encoded": 0.000735,
+     "abs_diff": 0.0
+    },
+    {
+     "cell": "lk",
+     "table": 7.97e-05,
+     "encoded": 7.97e-05,
+     "abs_diff": 0.0
+    },
+    {
+     "cell": "ll",
+     "table": 1e-07,
+     "encoded": 1e-07,
+     "abs_diff": 0.0
+    }
+   ],
+   "helper_qubits_per_cz": 22,
+   "loss_instructions_per_cz": 46,
+   "total_qubits_per_cz": 26
+  },
+  {
+   "scale": 30.0,
+   "max_abs_diff_qq_table": 2.220446049250313e-16,
+   "max_abs_diff_all_nine_inputs": 2.220446049250313e-16,
+   "worst_input": "qq",
+   "per_input_max_diff": {
+    "qq": 2.220446049250313e-16,
+    "qk": 0.0,
+    "ql": 0.0,
+    "kq": 0.0,
+    "kk": 0.0,
+    "kl": 0.0,
+    "lq": 0.0,
+    "lk": 0.0,
+    "ll": 0.0
+   },
+   "qq_cells": [
+    {
+     "cell": "qq",
+     "table": 0.9290896,
+     "encoded": 0.9290896000000002,
+     "abs_diff": 2.220446049250313e-16
+    },
+    {
+     "cell": "qk",
+     "table": 0.011009999999999999,
+     "encoded": 0.011009999999999999,
+     "abs_diff": 0.0
+    },
+    {
+     "cell": "ql",
+     "table": 0.02205,
+     "encoded": 0.02205,
+     "abs_diff": 0.0
+    },
+    {
+     "cell": "kq",
+     "table": 0.011009999999999999,
+     "encoded": 0.011009999999999999,
+     "abs_diff": 0.0
+    },
+    {
+     "cell": "kk",
+     "table": 5.4e-06,
+     "encoded": 5.4e-06,
+     "abs_diff": 0.0
+    },
+    {
+     "cell": "kl",
+     "table": 0.002391,
+     "encoded": 0.0023910000000000003,
+     "abs_diff": 4.336808689942018e-19
+    },
+    {
+     "cell": "lq",
+     "table": 0.02205,
+     "encoded": 0.02205,
+     "abs_diff": 0.0
+    },
+    {
+     "cell": "lk",
+     "table": 0.002391,
+     "encoded": 0.0023910000000000003,
+     "abs_diff": 4.336808689942018e-19
+    },
+    {
+     "cell": "ll",
+     "table": 3e-06,
+     "encoded": 3.000000000000001e-06,
+     "abs_diff": 8.470329472543003e-22
+    }
+   ],
+   "helper_qubits_per_cz": 22,
+   "loss_instructions_per_cz": 46,
+   "total_qubits_per_cz": 26
+  }
+ ],
+ "stepwise": {
+  "sequences_checked": 16731,
+  "max_abs_diff": 3.3306690738754696e-16,
+  "op_alphabet": [
+   "leak0",
+   "leak1",
+   "loss0",
+   "loss1",
+   "rloss0",
+   "rloss1",
+   "reset0",
+   "reset1",
+   "czNone"
+  ],
+  "max_length": 4,
+  "scale": 30.0
+ },
+ "pair_only": {
+  "analytic": {
+   "P_gone_qq": 0.00126168,
+   "P_l_qq": 0.0008148,
+   "P_l_alone": 0.000907,
+   "X_upper_from_qq": 0.0008158293155308189,
+   "contradiction": true,
+   "min_error_from_bound": 4.558534223459055e-05
+  },
+  "search_structures": 200,
+  "lengths": "4-8 channels",
+  "best_max_abs_error": 0.00011890161610937362,
+  "median_best_error": 0.00030923809102908676,
+  "note": "max |encoded - spec| over the nine inputs, L-BFGS from random starts; 0 would mean an exact pair-only program exists"
+ },
+ "seconds": 209.34741616249084
+}

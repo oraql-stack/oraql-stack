@@ -1,0 +1,139 @@
+{
+ "entry": "bbr_ejection",
+ "quick": false,
+ "profile": "rb87_evered2023",
+ "configurations": [
+  {
+   "key": "lumped",
+   "name": "black-body transfer counted as leakage: everything to |L>",
+   "overrides": {
+    "rydberg_branch_bbr_fraction": 0.0
+   },
+   "rydberg_ejection_us": 0.0,
+   "rydberg_branch_bbr_fraction": 0.0,
+   "fate_qkl": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "p_leak": 0.0008153008023710696,
+   "p_loss_pure": 0.0005540650194854503,
+   "total": 0.00136936582185652,
+   "pauli_sum": 0.0017096971947916863
+  },
+  {
+   "key": "tau_ej_0",
+   "name": "black-body split off as R', ejected at once (default)",
+   "overrides": {
+    "rydberg_ejection_us": 0.0
+   },
+   "rydberg_ejection_us": 0.0,
+   "rydberg_branch_bbr_fraction": 0.6381,
+   "fate_qkl": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "p_leak": 0.00044671196293894833,
+   "p_loss_pure": 0.0008511488128585914,
+   "total": 0.0012978607757975398,
+   "pauli_sum": 0.0017096971947916863
+  },
+  {
+   "key": "tau_ej_4",
+   "name": "ejection in 4 us",
+   "overrides": {
+    "rydberg_ejection_us": 4.0
+   },
+   "rydberg_ejection_us": 4.0,
+   "rydberg_branch_bbr_fraction": 0.6381,
+   "fate_qkl": [
+    0.004725910857568866,
+    0.01442466587342104,
+    0.98084942326901
+   ],
+   "p_leak": 0.0004589895001729672,
+   "p_loss_pure": 0.0008348488222085903,
+   "total": 0.0012938383223815575,
+   "pauli_sum": 0.0017151661838922816
+  },
+  {
+   "key": "tau_ej_15",
+   "name": "ejection in 15 us",
+   "overrides": {
+    "rydberg_ejection_us": 15.0
+   },
+   "rydberg_ejection_us": 15.0,
+   "rydberg_branch_bbr_fraction": 0.6381,
+   "fate_qkl": [
+    0.016835537519906563,
+    0.05138628527771738,
+    0.9317781772023761
+   ],
+   "p_leak": 0.0004904493386502002,
+   "p_loss_pure": 0.0007930818893734411,
+   "total": 0.0012835312280236413,
+   "pauli_sum": 0.0017291795019474417
+  },
+  {
+   "key": "tau_ej_inf",
+   "name": "never ejected (1e9 us stands for infinity)",
+   "overrides": {
+    "rydberg_ejection_us": 1000000000.0
+   },
+   "rydberg_ejection_us": 1000000000.0,
+   "rydberg_branch_bbr_fraction": 0.6381,
+   "fate_qkl": [
+    0.2467763741923987,
+    0.7532234209366491,
+    2.0487095220289575e-07
+   ],
+   "p_leak": 0.0010878171834851436,
+   "p_loss_pure": 1.743773647613217e-10,
+   "total": 0.0010878173578625083,
+   "pauli_sum": 0.001995168572704149
+  }
+ ],
+ "note": "per atom per CZ, from the CZ entry of the CalibrationRecord rebuilt with each configuration's L1 overrides (the default protocol, averaged over the pair distance): total = p_loss (every departure from the qubit), p_leak the trapped part, p_loss_pure = total - p_leak. Each configuration has its own total.",
+ "provenance": {
+  "oraql_version": "0.2.0",
+  "schema_versions": {
+   "physical_parameters.json": "0.9.0",
+   "calibration_update.json": "0.1.0",
+   "calibration_record.json": "0.8.0",
+   "native_program.json": "1.3.0",
+   "circuit_lowering.json": "0.1.0",
+   "logical_lowering.json": "0.1.0",
+   "backend_request.json": "0.1.0",
+   "backend_result.json": "0.1.0",
+   "gate_response.json": "0.1.0",
+   "result_document.json": "0.2.0",
+   "program_document.json": "0.2.0"
+  },
+  "record": {
+   "calibration_ref": "a744c6efe8d7c891",
+   "physical_ref": "3531aa60eebb7ace",
+   "cz_protocol": "time_optimal_two_pulse",
+   "generated_at": "2026-12-04T12:00:00Z"
+  },
+  "options": {
+   "overrides": {
+    "lumped": {
+     "rydberg_branch_bbr_fraction": 0.0
+    },
+    "tau_ej_0": {
+     "rydberg_ejection_us": 0.0
+    },
+    "tau_ej_4": {
+     "rydberg_ejection_us": 4.0
+    },
+    "tau_ej_15": {
+     "rydberg_ejection_us": 15.0
+    },
+    "tau_ej_inf": {
+     "rydberg_ejection_us": 1000000000.0
+    }
+   }
+  }
+ }
+}

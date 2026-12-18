@@ -1,0 +1,26 @@
+{
+ "rows": [
+  {
+   "program": "422_r2",
+   "shots": 20000,
+   "columns": 24,
+   "lost_max_z": 1.4373144022790942,
+   "one_max_z": 1.9554405426221557,
+   "decode_z": {
+    "acceptance": 0.36763233017068997,
+    "logical_error": 0.9947355778771505
+   }
+  },
+  {
+   "program": "bacon_shor_r1",
+   "shots": 20000,
+   "columns": 40,
+   "lost_max_z": 2.346310075510836,
+   "one_max_z": 2.0601488820386304,
+   "decode_z": {
+    "logical_error": -0.6974113061412318
+   }
+  }
+ ],
+ "failures": []
+}

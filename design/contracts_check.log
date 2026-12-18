@@ -1,0 +1,73 @@
+PASS 10 schema files are valid JSON Schema 2020-12
+PASS markdown documents all 30 schema records (missing: set(), extra: set())
+PASS PhysicalParameters: 4 table fields == schema properties
+PASS Site: 5 table fields == schema properties
+PASS ParameterEntry: 8 table fields == schema properties
+PASS CalibrationUpdate: 7 table fields == schema properties
+PASS FitResult: 5 table fields == schema properties
+PASS ParameterUpdate: 5 table fields == schema properties
+PASS CalibrationRecord: 8 table fields == schema properties
+PASS PrimitiveChannel: 8 table fields == schema properties
+PASS IdleModel: 3 table fields == schema properties
+PASS ReadoutModel: 4 table fields == schema properties
+PASS CircuitLowering: 9 table fields == schema properties
+PASS QubitPlacement: 2 table fields == schema properties
+PASS LoweredOp: 6 table fields == schema properties
+PASS ProgramDocument: 5 table fields == schema properties
+PASS Statement: 7 table fields == schema properties
+PASS LogicalLowering: 6 table fields == schema properties
+PASS CodeBlock: 7 table fields == schema properties
+PASS Detector: 3 table fields == schema properties
+PASS LogicalObservable: 2 table fields == schema properties
+PASS NativeProgram: 6 table fields == schema properties
+PASS NativeOpRecord: 12 table fields == schema properties
+PASS NoiseChannel: 3 table fields == schema properties
+PASS BackendRequest: 8 table fields == schema properties
+PASS Truncation: 4 table fields == schema properties
+PASS BackendResult: 10 table fields == schema properties
+PASS TruncationReport: 3 table fields == schema properties
+PASS Diagnostic: 7 table fields == schema properties
+PASS Pauli1Probs: 3 table fields == schema properties
+PASS Pauli2Probs: 1 table fields == schema properties
+PASS ApproximationNote: 3 table fields == schema properties
+PASS pair L1-L2 has a contract
+PASS pair L2-L3 has a contract
+PASS pair L3-L4 has a contract
+PASS pair L4-L5 has a contract
+PASS pair L3-B has a contract
+PASS PhysicalParameters: section and 3 invariants in markdown
+PASS CalibrationUpdate: section and 3 invariants in markdown
+PASS CalibrationRecord: section and 6 invariants in markdown
+PASS NativeProgram: section and 6 invariants in markdown
+PASS CircuitLowering: section and 5 invariants in markdown
+PASS LogicalLowering: section and 5 invariants in markdown
+PASS ProgramDocument: section and 4 invariants in markdown
+PASS BackendRequest: section and 4 invariants in markdown
+PASS BackendResult: section and 4 invariants in markdown
+PASS example PhysicalParameters validates
+PASS example CalibrationUpdate validates
+PASS example CalibrationRecord validates
+PASS example NativeProgram validates
+PASS example CircuitLowering validates
+PASS example LogicalLowering validates
+PASS example ProgramDocument validates
+PASS example BackendRequest validates
+PASS example BackendResult validates
+PASS rz: px+py+pz <= 1
+PASS rz: len(p_loss) == arity
+PASS cz: sum of 15 probabilities <= 1
+PASS cz: len(p_loss) == arity
+PASS cz: p0 + 2 p1 <= 1
+PASS NativeProgram example: channel lengths and sums are valid
+PASS NativeProgram example: no overlapping ops on one atom
+PASS total_duration_us equals the critical path
+PASS diagram has all 15 layers and contracts
+PASS no orphan nodes in the diagram ([])
+PASS every contract named in the text is a diagram node
+PASS layer L1 in diagram
+PASS layer L2 in diagram
+PASS layer L3 in diagram
+PASS layer L4 in diagram
+PASS layer L5 in diagram
+PASS layer B in diagram
+ALL CHECKS PASSED

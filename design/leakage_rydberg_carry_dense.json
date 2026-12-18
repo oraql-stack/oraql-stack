@@ -1,0 +1,93 @@
+{
+ "p_left_in_manifold": 0.0008873514675336812,
+ "extra_error_if_present": 0.4533420967049607,
+ "rydberg_lifetime_us": 88.0,
+ "cz_pauli_error": 0.0018632040425359407,
+ "dense_gap_us": 5.0,
+ "codes": {
+  "repetition": {
+   "rounds": 3,
+   "cz": 12,
+   "min_gap_us": 5.0,
+   "instant": {
+    "extra_faults_per_shot": 0.0,
+    "relative": 0.0
+   },
+   "4 us": {
+    "extra_faults_per_shot": 0.0020688613987746773,
+    "relative": 0.0925315277493183
+   },
+   "15 us": {
+    "extra_faults_per_shot": 0.005174098254916591,
+    "relative": 0.23141580027355768
+   },
+   "never": {
+    "extra_faults_per_shot": 0.007221035813177848,
+    "relative": 0.322966766223018
+   }
+  },
+  "css_4_2_2": {
+   "rounds": 2,
+   "cz": 36,
+   "min_gap_us": 5.0,
+   "instant": {
+    "extra_faults_per_shot": 0.0,
+    "relative": 0.0
+   },
+   "4 us": {
+    "extra_faults_per_shot": 0.006859908848568667,
+    "relative": 0.10227168856503603
+   },
+   "15 us": {
+    "extra_faults_per_shot": 0.017156220529460278,
+    "relative": 0.25577535819709013
+   },
+   "never": {
+    "extra_faults_per_shot": 0.02394343453843181,
+    "relative": 0.3569632679307041
+   }
+  },
+  "bacon_shor": {
+   "rounds": 2,
+   "cz": 96,
+   "min_gap_us": 5.0,
+   "instant": {
+    "extra_faults_per_shot": 0.0,
+    "relative": 0.0
+   },
+   "4 us": {
+    "extra_faults_per_shot": 0.017857540494686686,
+    "relative": 0.09983664836110658
+   },
+   "15 us": {
+    "extra_faults_per_shot": 0.044660637568753735,
+    "relative": 0.249685468716207
+   },
+   "never": {
+    "extra_faults_per_shot": 0.062328940703219315,
+    "relative": 0.34846414250378255
+   }
+  },
+  "five_qubit": {
+   "rounds": 2,
+   "cz": 76,
+   "min_gap_us": 5.0,
+   "instant": {
+    "extra_faults_per_shot": 0.0,
+    "relative": 0.0
+   },
+   "4 us": {
+    "extra_faults_per_shot": 0.015788679095912007,
+    "relative": 0.1114992093378212
+   },
+   "15 us": {
+    "extra_faults_per_shot": 0.03948653931383714,
+    "relative": 0.27885283412464706
+   },
+   "never": {
+    "extra_faults_per_shot": 0.05510790489004147,
+    "relative": 0.38917048007482785
+   }
+  }
+ }
+}

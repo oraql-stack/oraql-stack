@@ -1,0 +1,8 @@
+PASS rb87_evered2023: CZ [time_optimal_two_pulse] model 1-F = 0.313% (leak-aware 0.361%, noiseless 6.4e-03%), measured 0.520%, V/Omega = 97.8, loss/atom 1.26e-03, T = 0.2970 us
+     rx 7.76e-05 (+loss 1.5e-04), global_r 7.55e-05, move 3.01e-04 (+loss 1.0e-03), idle loss 1.00e-04/ms, counts {'citation': 35, 'computed': 0, 'assumed': 27, 'calibrated': 0, 'entries': 62}
+PASS rb87_bluvstein2024: CZ [time_optimal_two_pulse] model 1-F = 0.313% (leak-aware 0.361%, noiseless 6.4e-03%), measured 0.500%, V/Omega = 97.8, loss/atom 1.26e-03, T = 0.2970 us
+     rx 3.57e-04 (+loss 3.5e-04), global_r 3.55e-04, move 2.67e-04 (+loss 1.0e-03), idle loss 1.00e-04/ms, counts {'citation': 36, 'computed': 0, 'assumed': 26, 'calibrated': 0, 'entries': 62}
+PASS cs133_radnaev2024: CZ [sinusoid_v3p43] model 1-F = 0.369% (leak-aware 0.437%, noiseless -6.7e-14%), measured 0.650%, V/Omega = 3.4, loss/atom 1.80e-03, T = 0.4189 us
+     rx 2.00e-04 (+loss 0.0e+00), global_r 2.00e-04, move 3.65e-05 (+loss 0.0e+00), idle loss 3.85e-05/ms, counts {'citation': 25, 'computed': 3, 'assumed': 34, 'calibrated': 0, 'entries': 62}
+bloqade-circuit 0.15.3 defaults: rx 1.23e-03, global_r 1.95e-04, cz 4.49e-03, move 4.07e-03
+ALL OK

@@ -1,0 +1,23 @@
+== GeneralizedTableau ==
+[PASS] tableau gates+noise run num_coefficients=8
+[PASS] tableau loss flags [True, True, True, True]
+[PASS] lost qubits measure LOST [2, 2, 2, 2]
+[PASS] reset_loss_channel restores qubit 
+[PASS] sample_stim shape (20000, 3)
+tableau <ZZ> = 0.9442 +- 0.0023
+[PASS] GeneralizedTableauSum.measure {<MeasurementResult.ZERO: 0>: 0.7681980515339464, <MeasurementResult.ONE: 1>: 0.13180194846605364, <MeasurementResult.LOST: 2>: 0.1}
+== PauliSum ==
+PauliSum <ZZ> = 0.9467  (exact)
+[PASS] PauliSum vs tableau <ZZ> within 4 SE 
+[PASS] PauliSum gate/noise suite terms=38 max_weight=3
+[PASS] amplitude_damping Z -> 0.9 Z + 0.1 I [('Z', 0.9), ('I', 0.1)]
+[PASS] max_pauli_weight truncates max_weight=0
+== LossyPauliSum ==
+[PASS] loss_channel scales <ZZ> by 1-p 0.900000
+[PASS] correlated_loss_channel survival 1-2p1-p0 0.920000 vs 0.9199999999999999
+reset+loss+H overlap = 0.200000
+[PASS] LossyPauliSum noise+loss+gate 0.968880
+dict helper IY -> [0.0, 0.0, 0.0] (0.1 expected at index 1 if correct)
+[PASS] helper bug recorded (IY silently dropped) 
+ALL PASS
+exit code: 0

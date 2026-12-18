@@ -1,0 +1,1197 @@
+{
+ "profile": "cs133_radnaev2024",
+ "circuits": {
+  "ghz3": {
+   "circuit": "ghz3",
+   "title": "GHZ-3 chain, Z0Z1 and Z1Z2",
+   "profile": "cs133_radnaev2024",
+   "ledger": {
+    "atoms": 3,
+    "ops": 35,
+    "duration_us": 7539.0,
+    "channels": 77,
+    "covered": true,
+    "uncovered_us": 0.0,
+    "unsourced": 0,
+    "budget": {
+     "readout": 0.033,
+     "record:reset": 0.015,
+     "record:cz": 0.009834,
+     "record:move": 0.008,
+     "record:ry": 0.005902,
+     "detuning:static": 0.005123,
+     "echo:record:rx@pi": 0.004722,
+     "idle:unechoed": 0.001729,
+     "move:unechoed": 0.001459,
+     "record:rz": 0.00098,
+     "move:echoed": 0.0001551,
+     "detuning:heat": 0.0001214,
+     "idle:echoed": 0.0001148,
+     "idle:trap_loss": 7.995e-05
+    },
+    "budget_total": 0.08622
+   },
+   "diagnostics": [],
+   "trajectory": {
+    "motion": "lane",
+    "passes": 5,
+    "moves": 8,
+    "r_move_min_um": 2.0,
+    "partner_dip_frac": 0.05,
+    "closest_um": 5.821,
+    "violations": []
+   },
+   "exact": {
+    "twirled": {
+     "acceptance": 0.9587,
+     "logical_error": [
+      0.0145,
+      0.01127
+     ]
+    },
+    "lindblad": {
+     "acceptance": 0.9587,
+     "logical_error": [
+      0.01449,
+      0.01126
+     ]
+    },
+    "lindblad_crosstalk": {
+     "acceptance": 0.9587,
+     "logical_error": [
+      0.01449,
+      0.01126
+     ]
+    }
+   },
+   "shifts": {
+    "lindblad_vs_twirled_acceptance": 5.165e-06,
+    "lindblad_vs_twirled_logical": [
+     0.0005107,
+     0.001054
+    ],
+    "crosstalk_abs": 0.0
+   },
+   "sampling": {
+    "shots": 400000,
+    "acceptance": 0.959,
+    "logical_error": [
+     0.0145,
+     0.01088
+    ],
+    "z": [
+     0.9568,
+     0.01785,
+     -2.338
+    ],
+    "max_abs_z": 2.338,
+    "control_z": [
+     26.75,
+     -14.79,
+     -15.66
+    ],
+    "control_max_abs_z": 26.75,
+    "ok": true,
+    "control_ok": true,
+    "structural": {
+     "zi_iz_swap": {
+      "channel_change": 2.359e-06,
+      "shift": 2.31e-06,
+      "z": [
+       0.9568,
+       0.01786,
+       -2.352
+      ],
+      "max_abs_z": 2.352,
+      "expected_max_abs_z": 0.01379
+     },
+     "kl_independent": {
+      "channel_change": 0.0002251,
+      "shift": 0.0004331,
+      "z": [
+       2.338,
+       0.01785,
+       -2.338
+      ],
+      "max_abs_z": 2.338,
+      "expected_max_abs_z": 1.381
+     },
+     "xz_swap": {
+      "channel_change": 0.005,
+      "shift": 0.002687,
+      "z": [
+       0.9568,
+       -0.7886,
+       -18.38
+      ],
+      "max_abs_z": 18.38,
+      "expected_max_abs_z": 16.04
+     }
+    }
+   },
+   "flags": {
+    "reset_recools_motion": {
+     "value": 0.0,
+     "declared": false,
+     "changed": false
+    },
+    "transport_available": {
+     "value": 0.0,
+     "declared": true,
+     "changed": true,
+     "refused": "ValueError: L3-NO-TRANSPORT: layer 2: CZ in E1 needs atoms [0, 1] moved, but the PhysicalParameters document says transport_available = 0 (a static array). This compiler never invents transport; a lay"
+    },
+    "readout_scope_local": {
+     "value": 1.0,
+     "declared": false,
+     "changed": false
+    }
+   },
+   "verdict": {
+    "ledger": {
+     "word": "right",
+     "note": "77 channels over 7539 us, all sourced; largest class readout (0.033 of 0.086)"
+    },
+    "trajectory": {
+     "word": "right",
+     "note": "5 move passes, 8 moves; atoms that are not partners stay at least 5.82 um apart"
+    },
+    "exact": {
+     "word": "right",
+     "note": "untwirled Lindblad against twirled: logical error and acceptance differ by at most 0.0011 (relative); crosstalk moves an observable by 0",
+     "size": 0.001054
+    },
+    "sampling": {
+     "word": "right",
+     "note": "max |z| 2.34 over acceptance and observables; x1.2 control max |z| 26.75; structural controls: zi_iz_swap below what the shots resolve (|z| presampled 2.4); kl_independent below what the shots resolve (|z| presampled 2.3); xz_swap caught (|z| presampled 18.4)"
+    }
+   },
+   "expectations": [
+    {
+     "name": "every atom's timeline is covered by ops",
+     "passed": true,
+     "value": 0.0
+    },
+    {
+     "name": "every channel names its source",
+     "passed": true,
+     "value": 0
+    },
+    {
+     "name": "atoms never pass closer than r_move_min_um (or than they start or end, less move_partner_dip_frac for partners) on the way, and the AOD rules hold",
+     "passed": true,
+     "value": 0
+    },
+    {
+     "name": "PPVM agrees with the exact twirled run, |z| < 4.5",
+     "passed": true,
+     "value": 2.338
+    },
+    {
+     "name": "PPVM rejects the x1.2 negative control, |z| >= 4.5",
+     "passed": true,
+     "value": 26.75
+    },
+    {
+     "name": "level 4, the zi_iz_swap control (the two-qubit Pauli with its atoms exchanged (IZ for ZI, IX for XI, XZ for ZX, ...: the wrong side of the mirrored order)): below what the shots resolve (expected |z| below 9 on every sampler), not asserted",
+     "passed": true,
+     "value": {
+      "shift": 2.31e-06,
+      "expected_z": {
+       "presampled": 0.01379
+      },
+      "z": {
+       "presampled": 2.352
+      }
+     }
+    },
+    {
+     "name": "level 4, the kl_independent control (the joint table of the CZ's departures (stays, leaks, lost per atom) replaced by the product of its marginals): below what the shots resolve (expected |z| below 9 on every sampler), not asserted",
+     "passed": true,
+     "value": {
+      "shift": 0.0004331,
+      "expected_z": {
+       "presampled": 1.381
+      },
+      "z": {
+       "presampled": 2.338
+      }
+     }
+    },
+    {
+     "name": "level 4, the xz_swap control (X and Z exchanged in every single-qubit Pauli (the wrong axis)): caught, |z| >= 4.5 where its expected |z| is at least 9",
+     "passed": true,
+     "value": {
+      "shift": 0.002687,
+      "expected_z": {
+       "presampled": 16.04
+      },
+      "z": {
+       "presampled": 18.38
+      }
+     }
+    },
+    {
+     "name": "each L1 flag toggled changes the compiled circuit exactly where the circuit reads it",
+     "passed": true,
+     "value": [
+      "transport_available"
+     ]
+    }
+   ],
+   "passed": true
+  },
+  "zz_check": {
+   "circuit": "zz_check",
+   "title": "ZZ check of a Bell pair, X0X1 read",
+   "profile": "cs133_radnaev2024",
+   "ledger": {
+    "atoms": 3,
+    "ops": 40,
+    "duration_us": 8298.0,
+    "channels": 95,
+    "covered": true,
+    "uncovered_us": 0.0,
+    "unsourced": 0,
+    "budget": {
+     "readout": 0.033,
+     "record:reset": 0.015,
+     "record:cz": 0.01475,
+     "record:ry": 0.01062,
+     "detuning:static": 0.009077,
+     "record:move": 0.009,
+     "idle:unechoed": 0.007099,
+     "record:rz": 0.00294,
+     "move:unechoed": 0.002188,
+     "detuning:heat": 0.000351,
+     "idle:trap_loss": 0.0001629,
+     "imaging": 0.0
+    },
+    "budget_total": 0.1042
+   },
+   "diagnostics": [
+    "L3-GLOBAL-READOUT"
+   ],
+   "trajectory": {
+    "motion": "lane",
+    "passes": 8,
+    "moves": 9,
+    "r_move_min_um": 2.0,
+    "partner_dip_frac": 0.05,
+    "closest_um": 4.8,
+    "violations": []
+   },
+   "exact": {
+    "twirled": {
+     "acceptance": 0.9363,
+     "logical_error": [
+      0.02258
+     ]
+    },
+    "lindblad": {
+     "acceptance": 0.9363,
+     "logical_error": [
+      0.02259
+     ]
+    },
+    "lindblad_crosstalk": {
+     "acceptance": 0.9363,
+     "logical_error": [
+      0.02259
+     ]
+    }
+   },
+   "shifts": {
+    "lindblad_vs_twirled_acceptance": 1.082e-05,
+    "lindblad_vs_twirled_logical": [
+     0.0002264
+    ],
+    "crosstalk_abs": 0.0
+   },
+   "sampling": {
+    "shots": 400000,
+    "acceptance": 0.9359,
+    "logical_error": [
+     0.02287
+    ],
+    "z": [
+     -1.171,
+     1.178
+    ],
+    "max_abs_z": 1.178,
+    "control_z": [
+     30.43,
+     -16.88
+    ],
+    "control_max_abs_z": 30.43,
+    "ok": true,
+    "control_ok": true,
+    "structural": {
+     "zi_iz_swap": {
+      "channel_change": 4.739e-06,
+      "shift": 4.534e-06,
+      "z": [
+       -1.16,
+       1.196
+      ],
+      "max_abs_z": 1.196,
+      "expected_max_abs_z": 0.01856
+     },
+     "kl_independent": {
+      "channel_change": 0.0002251,
+      "shift": 0.0006345,
+      "z": [
+       0.4665,
+       1.178
+      ],
+      "max_abs_z": 1.178,
+      "expected_max_abs_z": 1.638
+     },
+     "xz_swap": {
+      "channel_change": 0.005,
+      "shift": 0.003303,
+      "z": [
+       -5.821,
+       14.7
+      ],
+      "max_abs_z": 14.7,
+      "expected_max_abs_z": 13.52
+     }
+    }
+   },
+   "flags": {
+    "reset_recools_motion": {
+     "value": 0.0,
+     "declared": false,
+     "changed": false
+    },
+    "transport_available": {
+     "value": 0.0,
+     "declared": true,
+     "changed": true,
+     "refused": "ValueError: L3-NO-TRANSPORT: layer 2: CZ in E1 needs atoms [0, 1] moved, but the PhysicalParameters document says transport_available = 0 (a static array). This compiler never invents transport; a lay"
+    },
+    "readout_scope_local": {
+     "value": 1.0,
+     "declared": true,
+     "changed": true
+    }
+   },
+   "verdict": {
+    "ledger": {
+     "word": "right",
+     "note": "95 channels over 8298 us, all sourced; largest class readout (0.033 of 0.1)"
+    },
+    "trajectory": {
+     "word": "right",
+     "note": "8 move passes, 9 moves; atoms that are not partners stay at least 4.8 um apart"
+    },
+    "exact": {
+     "word": "right",
+     "note": "untwirled Lindblad against twirled: logical error and acceptance differ by at most 0.00023 (relative); crosstalk moves an observable by 0",
+     "size": 0.0002264
+    },
+    "sampling": {
+     "word": "right",
+     "note": "max |z| 1.18 over acceptance and observables; x1.2 control max |z| 30.43; structural controls: zi_iz_swap below what the shots resolve (|z| presampled 1.2); kl_independent below what the shots resolve (|z| presampled 1.2); xz_swap caught (|z| presampled 14.7)"
+    }
+   },
+   "expectations": [
+    {
+     "name": "every atom's timeline is covered by ops",
+     "passed": true,
+     "value": 0.0
+    },
+    {
+     "name": "every channel names its source",
+     "passed": true,
+     "value": 0
+    },
+    {
+     "name": "atoms never pass closer than r_move_min_um (or than they start or end, less move_partner_dip_frac for partners) on the way, and the AOD rules hold",
+     "passed": true,
+     "value": 0
+    },
+    {
+     "name": "PPVM agrees with the exact twirled run, |z| < 4.5",
+     "passed": true,
+     "value": 1.178
+    },
+    {
+     "name": "PPVM rejects the x1.2 negative control, |z| >= 4.5",
+     "passed": true,
+     "value": 30.43
+    },
+    {
+     "name": "level 4, the zi_iz_swap control (the two-qubit Pauli with its atoms exchanged (IZ for ZI, IX for XI, XZ for ZX, ...: the wrong side of the mirrored order)): below what the shots resolve (expected |z| below 9 on every sampler), not asserted",
+     "passed": true,
+     "value": {
+      "shift": 4.534e-06,
+      "expected_z": {
+       "presampled": 0.01856
+      },
+      "z": {
+       "presampled": 1.196
+      }
+     }
+    },
+    {
+     "name": "level 4, the kl_independent control (the joint table of the CZ's departures (stays, leaks, lost per atom) replaced by the product of its marginals): below what the shots resolve (expected |z| below 9 on every sampler), not asserted",
+     "passed": true,
+     "value": {
+      "shift": 0.0006345,
+      "expected_z": {
+       "presampled": 1.638
+      },
+      "z": {
+       "presampled": 1.178
+      }
+     }
+    },
+    {
+     "name": "level 4, the xz_swap control (X and Z exchanged in every single-qubit Pauli (the wrong axis)): caught, |z| >= 4.5 where its expected |z| is at least 9",
+     "passed": true,
+     "value": {
+      "shift": 0.003303,
+      "expected_z": {
+       "presampled": 13.52
+      },
+      "z": {
+       "presampled": 14.7
+      }
+     }
+    },
+    {
+     "name": "each L1 flag toggled changes the compiled circuit exactly where the circuit reads it",
+     "passed": true,
+     "value": [
+      "readout_scope_local",
+      "transport_available"
+     ]
+    }
+   ],
+   "passed": true
+  },
+  "spectator_graph": {
+   "circuit": "spectator_graph",
+   "title": "spectator graph (scripts/full_dm.py)",
+   "profile": "cs133_radnaev2024",
+   "ledger": {
+    "atoms": 3,
+    "ops": 27,
+    "duration_us": 7548.0,
+    "channels": 58,
+    "covered": true,
+    "uncovered_us": 0.0,
+    "unsourced": 0,
+    "budget": {
+     "readout": 0.033,
+     "record:reset": 0.015,
+     "record:cz": 0.009821,
+     "idle:unechoed": 0.007981,
+     "record:ry": 0.005902,
+     "detuning:static": 0.005252,
+     "spectator:cz": 0.004984,
+     "record:rz": 0.0049,
+     "record:move": 0.003,
+     "move:unechoed": 0.001369,
+     "move:unechoed:leg": 0.000285,
+     "idle:trap_loss": 0.0001148,
+     "detuning:heat": 5.639e-05
+    },
+    "budget_total": 0.09167
+   },
+   "diagnostics": [
+    "L3-ZONE-SPECTATOR"
+   ],
+   "trajectory": {
+    "motion": "lane",
+    "passes": 5,
+    "moves": 5,
+    "r_move_min_um": 2.0,
+    "partner_dip_frac": 0.05,
+    "closest_um": 5.602,
+    "violations": []
+   },
+   "exact": {
+    "twirled": {
+     "acceptance": 0.96,
+     "logical_error": [
+      0.01342,
+      0.01624
+     ]
+    },
+    "lindblad": {
+     "acceptance": 0.96,
+     "logical_error": [
+      0.01341,
+      0.01624
+     ]
+    },
+    "lindblad_crosstalk": {
+     "acceptance": 0.96,
+     "logical_error": [
+      0.01341,
+      0.01625
+     ]
+    }
+   },
+   "shifts": {
+    "lindblad_vs_twirled_acceptance": 8.544e-06,
+    "lindblad_vs_twirled_logical": [
+     0.0006609,
+     0.0003767
+    ],
+    "crosstalk_abs": 1.337e-05
+   },
+   "sampling": {
+    "shots": 400000,
+    "acceptance": 0.9602,
+    "logical_error": [
+     0.01335,
+     0.01593
+    ],
+    "z": [
+     0.6886,
+     -0.3827,
+     -1.566
+    ],
+    "max_abs_z": 1.566,
+    "control_z": [
+     26.04,
+     -14.69,
+     -17.38
+    ],
+    "control_max_abs_z": 26.04,
+    "ok": true,
+    "control_ok": true,
+    "structural": {
+     "zi_iz_swap": {
+      "channel_change": 4.812e-06,
+      "shift": 4.664e-06,
+      "z": [
+       0.6886,
+       -0.3951,
+       -1.589
+      ],
+      "max_abs_z": 1.589,
+      "expected_max_abs_z": 0.02309
+     },
+     "kl_independent": {
+      "channel_change": 0.0002251,
+      "shift": 0.0004337,
+      "z": [
+       2.092,
+       -0.3827,
+       -1.566
+      ],
+      "max_abs_z": 2.092,
+      "expected_max_abs_z": 1.404
+     },
+     "xz_swap": {
+      "channel_change": 0.005252,
+      "shift": 0.004608,
+      "z": [
+       0.6886,
+       -25.27,
+       7.667
+      ],
+      "max_abs_z": 25.27,
+      "expected_max_abs_z": 24.88
+     }
+    }
+   },
+   "flags": {
+    "reset_recools_motion": {
+     "value": 0.0,
+     "declared": false,
+     "changed": false
+    },
+    "transport_available": {
+     "value": 0.0,
+     "declared": true,
+     "changed": true,
+     "refused": "ValueError: L3-NO-TRANSPORT: layer 2: CZ in E2 needs atoms [2] moved, but the PhysicalParameters document says transport_available = 0 (a static array). This compiler never invents transport; a layout"
+    },
+    "readout_scope_local": {
+     "value": 1.0,
+     "declared": false,
+     "changed": false
+    }
+   },
+   "verdict": {
+    "ledger": {
+     "word": "right",
+     "note": "58 channels over 7548 us, all sourced; largest class readout (0.033 of 0.092)"
+    },
+    "trajectory": {
+     "word": "right",
+     "note": "5 move passes, 5 moves; atoms that are not partners stay at least 5.6 um apart"
+    },
+    "exact": {
+     "word": "right",
+     "note": "untwirled Lindblad against twirled: logical error and acceptance differ by at most 0.00066 (relative); crosstalk moves an observable by 1.3e-05",
+     "size": 0.0006609
+    },
+    "sampling": {
+     "word": "right",
+     "note": "max |z| 1.57 over acceptance and observables; x1.2 control max |z| 26.04; structural controls: zi_iz_swap below what the shots resolve (|z| presampled 1.6); kl_independent below what the shots resolve (|z| presampled 2.1); xz_swap caught (|z| presampled 25.3)"
+    }
+   },
+   "expectations": [
+    {
+     "name": "every atom's timeline is covered by ops",
+     "passed": true,
+     "value": 0.0
+    },
+    {
+     "name": "every channel names its source",
+     "passed": true,
+     "value": 0
+    },
+    {
+     "name": "atoms never pass closer than r_move_min_um (or than they start or end, less move_partner_dip_frac for partners) on the way, and the AOD rules hold",
+     "passed": true,
+     "value": 0
+    },
+    {
+     "name": "PPVM agrees with the exact twirled run, |z| < 4.5",
+     "passed": true,
+     "value": 1.566
+    },
+    {
+     "name": "PPVM rejects the x1.2 negative control, |z| >= 4.5",
+     "passed": true,
+     "value": 26.04
+    },
+    {
+     "name": "level 4, the zi_iz_swap control (the two-qubit Pauli with its atoms exchanged (IZ for ZI, IX for XI, XZ for ZX, ...: the wrong side of the mirrored order)): below what the shots resolve (expected |z| below 9 on every sampler), not asserted",
+     "passed": true,
+     "value": {
+      "shift": 4.664e-06,
+      "expected_z": {
+       "presampled": 0.02309
+      },
+      "z": {
+       "presampled": 1.589
+      }
+     }
+    },
+    {
+     "name": "level 4, the kl_independent control (the joint table of the CZ's departures (stays, leaks, lost per atom) replaced by the product of its marginals): below what the shots resolve (expected |z| below 9 on every sampler), not asserted",
+     "passed": true,
+     "value": {
+      "shift": 0.0004337,
+      "expected_z": {
+       "presampled": 1.404
+      },
+      "z": {
+       "presampled": 2.092
+      }
+     }
+    },
+    {
+     "name": "level 4, the xz_swap control (X and Z exchanged in every single-qubit Pauli (the wrong axis)): caught, |z| >= 4.5 where its expected |z| is at least 9",
+     "passed": true,
+     "value": {
+      "shift": 0.004608,
+      "expected_z": {
+       "presampled": 24.88
+      },
+      "z": {
+       "presampled": 25.27
+      }
+     }
+    },
+    {
+     "name": "each L1 flag toggled changes the compiled circuit exactly where the circuit reads it",
+     "passed": true,
+     "value": [
+      "transport_available"
+     ]
+    }
+   ],
+   "passed": true
+  },
+  "css_4_2_2_r1": {
+   "circuit": "css_4_2_2_r1",
+   "title": "[[4,2,2]] with the verifier, one syndrome round, Z basis",
+   "profile": "cs133_radnaev2024",
+   "ledger": {
+    "atoms": 9,
+    "ops": 258,
+    "duration_us": 21750.0,
+    "channels": 546,
+    "covered": true,
+    "uncovered_us": 1.819e-12,
+    "unsourced": 0,
+    "budget": {
+     "readout": 0.154,
+     "echo:record:rx@pi": 0.08971,
+     "record:cz": 0.08856,
+     "record:reset": 0.07,
+     "record:ry": 0.04486,
+     "record:move": 0.04,
+     "idle:unechoed": 0.0173,
+     "idle:echoed": 0.01586,
+     "detuning:static": 0.01101,
+     "record:rz": 0.0098,
+     "idle:trap_loss": 0.003644,
+     "move:unechoed": 0.00361,
+     "move:echoed": 0.002013,
+     "move:unechoed:leg": 0.0008716,
+     "detuning:heat": 0.0007174,
+     "move:echoed:leg": 9.187e-05,
+     "imaging": 0.0
+    },
+    "budget_total": 0.5521
+   },
+   "diagnostics": [
+    "L3-GLOBAL-READOUT"
+   ],
+   "trajectory": {
+    "motion": "lane",
+    "passes": 30,
+    "moves": 46,
+    "r_move_min_um": 2.0,
+    "partner_dip_frac": 0.05,
+    "closest_um": 2.914,
+    "violations": []
+   },
+   "exact": {
+    "twirled": {
+     "acceptance": 0.6466,
+     "logical_error": [
+      0.001462,
+      0.001339
+     ]
+    },
+    "lindblad": {
+     "acceptance": 0.6517,
+     "logical_error": [
+      0.001443,
+      0.00132
+     ]
+    },
+    "lindblad_crosstalk": {
+     "acceptance": 0.6516,
+     "logical_error": [
+      0.001445,
+      0.001326
+     ]
+    }
+   },
+   "shifts": {
+    "lindblad_vs_twirled_acceptance": 0.007898,
+    "lindblad_vs_twirled_logical": [
+     0.01312,
+     0.01431
+    ],
+    "crosstalk_abs": 5.535e-06
+   },
+   "sampling": {
+    "shots": 400000,
+    "acceptance": 0.6457,
+    "logical_error": [
+     0.001421,
+     0.001223
+    ],
+    "z": [
+     -1.197,
+     -0.5508,
+     -1.685
+    ],
+    "max_abs_z": 1.685,
+    "control_z": [
+     69.54,
+     -9.45,
+     -10.5
+    ],
+    "control_max_abs_z": 69.54,
+    "ok": true,
+    "control_ok": true,
+    "structural": {
+     "zi_iz_swap": {
+      "channel_change": 9.412e-06,
+      "shift": 4.092e-06,
+      "z": [
+       -1.192,
+       -0.5653,
+       -1.701
+      ],
+      "max_abs_z": 1.701,
+      "expected_max_abs_z": 0.01534
+     },
+     "kl_independent": {
+      "channel_change": 0.0002251,
+      "shift": 0.002624,
+      "z": [
+       2.273,
+       -0.5508,
+       -1.685
+      ],
+      "max_abs_z": 2.273,
+      "expected_max_abs_z": 3.47
+     },
+     "xz_swap": {
+      "channel_change": 0.006203,
+      "shift": 0.03468,
+      "z": [
+       -47.05,
+       5.227,
+       3.645
+      ],
+      "max_abs_z": 47.05,
+      "expected_max_abs_z": 45.86
+     }
+    }
+   },
+   "flags": {
+    "reset_recools_motion": {
+     "value": 0.0,
+     "declared": true,
+     "changed": true
+    },
+    "transport_available": {
+     "value": 0.0,
+     "declared": true,
+     "changed": true,
+     "refused": "ValueError: L3-NO-TRANSPORT: layer 3: CZ in E1 needs atoms [4, 5] moved, but the PhysicalParameters document says transport_available = 0 (a static array). This compiler never invents transport; a lay"
+    },
+    "readout_scope_local": {
+     "value": 1.0,
+     "declared": true,
+     "changed": true
+    }
+   },
+   "verdict": {
+    "ledger": {
+     "word": "right",
+     "note": "546 channels over 2.175e+04 us, all sourced; largest class readout (0.15 of 0.55)"
+    },
+    "trajectory": {
+     "word": "right",
+     "note": "30 move passes, 46 moves; atoms that are not partners stay at least 2.91 um apart"
+    },
+    "exact": {
+     "word": "right",
+     "note": "untwirled Lindblad against twirled: logical error and acceptance differ by at most 0.014 (relative); crosstalk moves an observable by 5.5e-06",
+     "size": 0.01431
+    },
+    "sampling": {
+     "word": "right",
+     "note": "max |z| 1.69 over acceptance and observables; x1.2 control max |z| 69.54; structural controls: zi_iz_swap below what the shots resolve (|z| presampled 1.7); kl_independent below what the shots resolve (|z| presampled 2.3); xz_swap caught (|z| presampled 47.0)"
+    }
+   },
+   "expectations": [
+    {
+     "name": "every atom's timeline is covered by ops",
+     "passed": true,
+     "value": 1.819e-12
+    },
+    {
+     "name": "every channel names its source",
+     "passed": true,
+     "value": 0
+    },
+    {
+     "name": "atoms never pass closer than r_move_min_um (or than they start or end, less move_partner_dip_frac for partners) on the way, and the AOD rules hold",
+     "passed": true,
+     "value": 0
+    },
+    {
+     "name": "PPVM agrees with the exact twirled run, |z| < 4.5",
+     "passed": true,
+     "value": 1.685
+    },
+    {
+     "name": "PPVM rejects the x1.2 negative control, |z| >= 4.5",
+     "passed": true,
+     "value": 69.54
+    },
+    {
+     "name": "level 4, the zi_iz_swap control (the two-qubit Pauli with its atoms exchanged (IZ for ZI, IX for XI, XZ for ZX, ...: the wrong side of the mirrored order)): below what the shots resolve (expected |z| below 9 on every sampler), not asserted",
+     "passed": true,
+     "value": {
+      "shift": 4.092e-06,
+      "expected_z": {
+       "presampled": 0.01534
+      },
+      "z": {
+       "presampled": 1.701
+      }
+     }
+    },
+    {
+     "name": "level 4, the kl_independent control (the joint table of the CZ's departures (stays, leaks, lost per atom) replaced by the product of its marginals): below what the shots resolve (expected |z| below 9 on every sampler), not asserted",
+     "passed": true,
+     "value": {
+      "shift": 0.002624,
+      "expected_z": {
+       "presampled": 3.47
+      },
+      "z": {
+       "presampled": 2.273
+      }
+     }
+    },
+    {
+     "name": "level 4, the xz_swap control (X and Z exchanged in every single-qubit Pauli (the wrong axis)): caught, |z| >= 4.5 where its expected |z| is at least 9",
+     "passed": true,
+     "value": {
+      "shift": 0.03468,
+      "expected_z": {
+       "presampled": 45.86
+      },
+      "z": {
+       "presampled": 47.05
+      }
+     }
+    },
+    {
+     "name": "each L1 flag toggled changes the compiled circuit exactly where the circuit reads it",
+     "passed": true,
+     "value": [
+      "readout_scope_local",
+      "reset_recools_motion",
+      "transport_available"
+     ]
+    }
+   ],
+   "passed": true
+  },
+  "repetition_r1": {
+   "circuit": "repetition_r1",
+   "title": "repetition code, 3 data atoms, one syndrome round, Z basis",
+   "profile": "cs133_radnaev2024",
+   "ledger": {
+    "atoms": 5,
+    "ops": 62,
+    "duration_us": 8451.0,
+    "channels": 133,
+    "covered": true,
+    "uncovered_us": 0.0,
+    "unsourced": 0,
+    "budget": {
+     "readout": 0.055,
+     "record:reset": 0.025,
+     "echo:record:rx@pi": 0.02361,
+     "record:cz": 0.01966,
+     "record:move": 0.012,
+     "record:ry": 0.004722,
+     "idle:echoed": 0.001314,
+     "idle:unechoed": 0.0007188,
+     "move:echoed": 0.0006679,
+     "idle:trap_loss": 0.0003028,
+     "detuning:static": 0.0002313,
+     "detuning:heat": 9.421e-05,
+     "move:echoed:leg": 7.668e-05,
+     "imaging": 0.0
+    },
+    "budget_total": 0.1434
+   },
+   "diagnostics": [
+    "L3-GLOBAL-READOUT"
+   ],
+   "trajectory": {
+    "motion": "lane",
+    "passes": 9,
+    "moves": 14,
+    "r_move_min_um": 2.0,
+    "partner_dip_frac": 0.05,
+    "closest_um": 2.977,
+    "violations": []
+   },
+   "exact": {
+    "twirled": {
+     "acceptance": 0.8814,
+     "logical_error": [
+      2.559e-07
+     ]
+    },
+    "lindblad": {
+     "acceptance": 0.8882,
+     "logical_error": [
+      2.39e-07
+     ]
+    },
+    "lindblad_crosstalk": {
+     "acceptance": 0.8882,
+     "logical_error": [
+      2.39e-07
+     ]
+    }
+   },
+   "shifts": {
+    "lindblad_vs_twirled_acceptance": 0.007746,
+    "lindblad_vs_twirled_logical": [
+     0.06602
+    ],
+    "crosstalk_abs": 1.274e-11
+   },
+   "sampling": {
+    "shots": 400000,
+    "acceptance": 0.8807,
+    "logical_error": [
+     0.0
+    ],
+    "z": [
+     -1.348,
+     -0.09016
+    ],
+    "max_abs_z": 1.348,
+    "control_z": [
+     41.58,
+     -0.1569
+    ],
+    "control_max_abs_z": 41.58,
+    "ok": true,
+    "control_ok": true,
+    "structural": {
+     "zi_iz_swap": {
+      "channel_change": 2.456e-06,
+      "shift": 2.143e-06,
+      "z": [
+       -1.344,
+       -0.09016
+      ],
+      "max_abs_z": 1.344,
+      "expected_max_abs_z": 0.004181
+     },
+     "kl_independent": {
+      "channel_change": 0.0002251,
+      "shift": 0.0007962,
+      "z": [
+       0.2059,
+       -0.09016
+      ],
+      "max_abs_z": 0.2059,
+      "expected_max_abs_z": 1.554
+     },
+     "xz_swap": {
+      "channel_change": 0.005,
+      "shift": 0.02155,
+      "z": [
+       -43.4,
+       -0.005661
+      ],
+      "max_abs_z": 43.4,
+      "expected_max_abs_z": 42.05
+     }
+    }
+   },
+   "flags": {
+    "reset_recools_motion": {
+     "value": 0.0,
+     "declared": false,
+     "changed": false
+    },
+    "transport_available": {
+     "value": 0.0,
+     "declared": true,
+     "changed": true,
+     "refused": "ValueError: L3-NO-TRANSPORT: layer 2: CZ in E1 needs atoms [0, 1, 3, 4] moved, but the PhysicalParameters document says transport_available = 0 (a static array). This compiler never invents transport;"
+    },
+    "readout_scope_local": {
+     "value": 1.0,
+     "declared": true,
+     "changed": true
+    }
+   },
+   "verdict": {
+    "ledger": {
+     "word": "right",
+     "note": "133 channels over 8451 us, all sourced; largest class readout (0.055 of 0.14)"
+    },
+    "trajectory": {
+     "word": "right",
+     "note": "9 move passes, 14 moves; atoms that are not partners stay at least 2.98 um apart"
+    },
+    "exact": {
+     "word": "right",
+     "note": "untwirled Lindblad against twirled: logical error and acceptance differ by at most 0.066 (relative); crosstalk moves an observable by 1.3e-11",
+     "size": 0.06602
+    },
+    "sampling": {
+     "word": "right",
+     "note": "max |z| 1.35 over acceptance and observables; x1.2 control max |z| 41.58; structural controls: zi_iz_swap below what the shots resolve (|z| presampled 1.3); kl_independent below what the shots resolve (|z| presampled 0.2); xz_swap caught (|z| presampled 43.4)"
+    }
+   },
+   "expectations": [
+    {
+     "name": "every atom's timeline is covered by ops",
+     "passed": true,
+     "value": 0.0
+    },
+    {
+     "name": "every channel names its source",
+     "passed": true,
+     "value": 0
+    },
+    {
+     "name": "atoms never pass closer than r_move_min_um (or than they start or end, less move_partner_dip_frac for partners) on the way, and the AOD rules hold",
+     "passed": true,
+     "value": 0
+    },
+    {
+     "name": "PPVM agrees with the exact twirled run, |z| < 4.5",
+     "passed": true,
+     "value": 1.348
+    },
+    {
+     "name": "PPVM rejects the x1.2 negative control, |z| >= 4.5",
+     "passed": true,
+     "value": 41.58
+    },
+    {
+     "name": "level 4, the zi_iz_swap control (the two-qubit Pauli with its atoms exchanged (IZ for ZI, IX for XI, XZ for ZX, ...: the wrong side of the mirrored order)): below what the shots resolve (expected |z| below 9 on every sampler), not asserted",
+     "passed": true,
+     "value": {
+      "shift": 2.143e-06,
+      "expected_z": {
+       "presampled": 0.004181
+      },
+      "z": {
+       "presampled": 1.344
+      }
+     }
+    },
+    {
+     "name": "level 4, the kl_independent control (the joint table of the CZ's departures (stays, leaks, lost per atom) replaced by the product of its marginals): below what the shots resolve (expected |z| below 9 on every sampler), not asserted",
+     "passed": true,
+     "value": {
+      "shift": 0.0007962,
+      "expected_z": {
+       "presampled": 1.554
+      },
+      "z": {
+       "presampled": 0.2059
+      }
+     }
+    },
+    {
+     "name": "level 4, the xz_swap control (X and Z exchanged in every single-qubit Pauli (the wrong axis)): caught, |z| >= 4.5 where its expected |z| is at least 9",
+     "passed": true,
+     "value": {
+      "shift": 0.02155,
+      "expected_z": {
+       "presampled": 42.05
+      },
+      "z": {
+       "presampled": 43.4
+      }
+     }
+    },
+    {
+     "name": "each L1 flag toggled changes the compiled circuit exactly where the circuit reads it",
+     "passed": true,
+     "value": [
+      "readout_scope_local",
+      "transport_available"
+     ]
+    }
+   ],
+   "passed": true
+  }
+ }
+}

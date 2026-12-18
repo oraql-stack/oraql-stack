@@ -1,0 +1,32 @@
+{
+  "screen": {
+    "background": "white",
+    "font": "Helvetica, Arial, sans-serif",
+    "view": {"continuousWidth": 420, "continuousHeight": 260, "stroke": null},
+    "range": {"category": ["#0072B2", "#E69F00", "#009E73", "#D55E00", "#CC79A7", "#56B4E9", "#000000", "#F0E442"]},
+    "axis": {"labelFontSize": 11, "titleFontSize": 12, "titleFontWeight": "normal", "gridColor": "#e8e8e8",
+             "domainColor": "#888888", "tickColor": "#888888", "labelColor": "#333333", "titleColor": "#333333"},
+    "legend": {"labelFontSize": 11, "titleFontSize": 11, "titleFontWeight": "normal", "labelLimit": 260},
+    "header": {"labelFontSize": 11, "titleFontSize": 12, "titleFontWeight": "normal"},
+    "title": {"fontSize": 13, "fontWeight": "normal", "anchor": "start"},
+    "line": {"strokeWidth": 1.8},
+    "point": {"size": 36, "filled": true},
+    "bar": {"discreteBandSize": {"band": 0.8}},
+    "rule": {"strokeWidth": 1.2}
+  },
+  "paper": {
+    "background": "white",
+    "font": "Helvetica, Arial, sans-serif",
+    "view": {"continuousWidth": 220, "continuousHeight": 150, "stroke": null},
+    "range": {"category": ["#0072B2", "#E69F00", "#009E73", "#D55E00", "#CC79A7", "#56B4E9", "#000000", "#F0E442"]},
+    "axis": {"labelFontSize": 8, "titleFontSize": 9, "titleFontWeight": "normal", "grid": false, "domainColor": "#000000",
+             "tickColor": "#000000", "labelColor": "#000000", "titleColor": "#000000", "tickSize": 3},
+    "legend": {"labelFontSize": 8, "titleFontSize": 8, "titleFontWeight": "normal", "symbolSize": 40, "labelLimit": 200},
+    "header": {"labelFontSize": 8, "titleFontSize": 9, "titleFontWeight": "normal"},
+    "title": {"fontSize": 9, "fontWeight": "normal", "anchor": "start"},
+    "line": {"strokeWidth": 1.1},
+    "point": {"size": 14, "filled": true},
+    "bar": {"discreteBandSize": {"band": 0.8}},
+    "rule": {"strokeWidth": 0.8}
+  }
+}

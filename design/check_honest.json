@@ -1,0 +1,3052 @@
+{
+ "rb87_evered2023": {
+  "averaged": {
+   "ok": true,
+   "gates": {
+    "rx": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0001657512391227,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.00020094550957960134,
+     "haar_mean_D_record": 0.00022108074208874128,
+     "haar_mean_ratio": 1.1002024506607035,
+     "accuracy_ratio": 265.97790443413805,
+     "accuracy_ratio_of_means": 118.81220353450787,
+     "mean_infidelity_to_actual": 1.6955648143643366e-06,
+     "max_violation": -6.6620009508966405e-09,
+     "diamond_record_actual": 4.934429884476483e-05,
+     "diamond_record_ideal": 0.00024897047760261853,
+     "diamond_actual_ideal": 0.00022755532761085413,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -3.987965688119994e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00023518246701239722,
+      "margin": 1e-08
+     }
+    },
+    "ry": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0006055610230729,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.0002006894897722733,
+     "haar_mean_D_record": 0.00022045108272932467,
+     "haar_mean_ratio": 1.0984684996681953,
+     "accuracy_ratio": 237.3185442698944,
+     "accuracy_ratio_of_means": 113.80365769602274,
+     "mean_infidelity_to_actual": 1.7629337601682283e-06,
+     "max_violation": -6.634215288237044e-09,
+     "diamond_record_actual": 4.930705105179401e-05,
+     "diamond_record_ideal": 0.00024777267004053114,
+     "diamond_actual_ideal": 0.00022755532761084026,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -4.152122359567798e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00022831844009886943,
+      "margin": 1e-08
+     }
+    },
+    "r": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0001611157115802,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.00019958726582539453,
+     "haar_mean_D_record": 0.00021931356399497814,
+     "haar_mean_ratio": 1.0988354546969987,
+     "accuracy_ratio": 271.10270464685794,
+     "accuracy_ratio_of_means": 121.63208508475644,
+     "mean_infidelity_to_actual": 1.6449824403125257e-06,
+     "max_violation": -6.6373363472038704e-09,
+     "diamond_record_actual": 4.8089846518959476e-05,
+     "diamond_record_ideal": 0.00024642219678231483,
+     "diamond_actual_ideal": 0.00022548923734419984,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -3.8551817977400255e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00023045840134518507,
+      "margin": 1e-08
+     }
+    },
+    "global_r": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0001611157115802,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.00019958726582539453,
+     "haar_mean_D_record": 0.00021931356399497814,
+     "haar_mean_ratio": 1.0988354546969987,
+     "accuracy_ratio": 271.10270464685794,
+     "accuracy_ratio_of_means": 121.63208508475644,
+     "mean_infidelity_to_actual": 1.6449824403125257e-06,
+     "max_violation": -6.6373363472038704e-09,
+     "diamond_record_actual": 4.8089846518959476e-05,
+     "diamond_record_ideal": 0.00024642219678231483,
+     "diamond_actual_ideal": 0.00022548923734419984,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -3.8551817977400255e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00023045840134518507,
+      "margin": 1e-08
+     }
+    },
+    "cz pair": {
+     "dishonest": 0,
+     "inputs": 540,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 40,
+     "worst_ratio": 1.0003183091658854,
+     "worst_input": "stabilizer/Bell #7",
+     "haar_mean_D_actual": 0.0038117493359414592,
+     "haar_mean_D_record": 0.004297107007623473,
+     "haar_mean_ratio": 1.1273320013741501,
+     "accuracy_ratio": 4.138644589044675,
+     "accuracy_ratio_of_means": 3.611646458679631,
+     "mean_infidelity_to_actual": 0.001055451287665758,
+     "max_violation": -7.900060383647656e-09,
+     "diamond_record_actual": 0.012062015357904483,
+     "diamond_record_ideal": 0.004648770307921969,
+     "diamond_actual_ideal": 0.012129205785629564,
+     "sym2_certificate": {
+      "sym2_dim": 10,
+      "actual_maps": 1,
+      "sym2_min_eig": -0.00047445364793891146,
+      "certified": false,
+      "lipschitz_bound": 0.016362543949805672,
+      "margin": 1e-08
+     }
+    },
+    "cz lone": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0000030828547517,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.0026245346963760844,
+     "haar_mean_D_record": 0.0035515937358499643,
+     "haar_mean_ratio": 1.3532279610377977,
+     "accuracy_ratio": 95.11752772381158,
+     "accuracy_ratio_of_means": 8.915897028991077,
+     "mean_infidelity_to_actual": 0.00029931398291470845,
+     "max_violation": -6.561193144349886e-09,
+     "diamond_record_actual": 0.0031694059270418796,
+     "diamond_record_ideal": 0.004394092772153065,
+     "diamond_actual_ideal": 0.0035943699147022385,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 2,
+      "sym2_min_eig": -0.00042256932412965435,
+      "certified": false,
+      "lipschitz_bound": 0.012677635635746346,
+      "margin": 1e-08
+     }
+    }
+   },
+   "structure_unchanged": true,
+   "circuits": {
+    "honest": {
+     "under": {
+      "preserved": 15,
+      "bias": 11
+     },
+     "n": 48,
+     "logical": {
+      "|00>": 2.5385246253927227,
+      "|11>": 1.3700353580646631
+     }
+    },
+    "plain": {
+     "under": {
+      "preserved": 19,
+      "bias": 12
+     },
+     "n": 48,
+     "logical": {
+      "|00>": 1.9047327615942444,
+      "|11>": 0.9654524803763378
+     }
+    }
+   },
+   "pair_lam": 1.1913051206451324,
+   "lone_lam": 1.3104264564321437
+  },
+  "sd_lone": {
+   "ok": true,
+   "gates": {
+    "rx": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0001657512391227,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.00020094550957960134,
+     "haar_mean_D_record": 0.00022108074208874128,
+     "haar_mean_ratio": 1.1002024506607035,
+     "accuracy_ratio": 265.97790443413805,
+     "accuracy_ratio_of_means": 118.81220353450787,
+     "mean_infidelity_to_actual": 1.6955648143643366e-06,
+     "max_violation": -6.6620009508966405e-09,
+     "diamond_record_actual": 4.934429884476483e-05,
+     "diamond_record_ideal": 0.00024897047760261853,
+     "diamond_actual_ideal": 0.00022755532761085413,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -3.987965688119994e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00023518246701239722,
+      "margin": 1e-08
+     }
+    },
+    "ry": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0006055610230729,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.0002006894897722733,
+     "haar_mean_D_record": 0.00022045108272932467,
+     "haar_mean_ratio": 1.0984684996681953,
+     "accuracy_ratio": 237.3185442698944,
+     "accuracy_ratio_of_means": 113.80365769602274,
+     "mean_infidelity_to_actual": 1.7629337601682283e-06,
+     "max_violation": -6.634215288237044e-09,
+     "diamond_record_actual": 4.930705105179401e-05,
+     "diamond_record_ideal": 0.00024777267004053114,
+     "diamond_actual_ideal": 0.00022755532761084026,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -4.152122359567798e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00022831844009886943,
+      "margin": 1e-08
+     }
+    },
+    "r": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0001611157115802,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.00019958726582539453,
+     "haar_mean_D_record": 0.00021931356399497814,
+     "haar_mean_ratio": 1.0988354546969987,
+     "accuracy_ratio": 271.10270464685794,
+     "accuracy_ratio_of_means": 121.63208508475644,
+     "mean_infidelity_to_actual": 1.6449824403125257e-06,
+     "max_violation": -6.6373363472038704e-09,
+     "diamond_record_actual": 4.8089846518959476e-05,
+     "diamond_record_ideal": 0.00024642219678231483,
+     "diamond_actual_ideal": 0.00022548923734419984,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -3.8551817977400255e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00023045840134518507,
+      "margin": 1e-08
+     }
+    },
+    "global_r": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0001611157115802,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.00019958726582539453,
+     "haar_mean_D_record": 0.00021931356399497814,
+     "haar_mean_ratio": 1.0988354546969987,
+     "accuracy_ratio": 271.10270464685794,
+     "accuracy_ratio_of_means": 121.63208508475644,
+     "mean_infidelity_to_actual": 1.6449824403125257e-06,
+     "max_violation": -6.6373363472038704e-09,
+     "diamond_record_actual": 4.8089846518959476e-05,
+     "diamond_record_ideal": 0.00024642219678231483,
+     "diamond_actual_ideal": 0.00022548923734419984,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -3.8551817977400255e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00023045840134518507,
+      "margin": 1e-08
+     }
+    },
+    "cz pair": {
+     "dishonest": 0,
+     "inputs": 540,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 40,
+     "worst_ratio": 1.0050920151449518,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.0038117493359414592,
+     "haar_mean_D_record": 0.004522887840221274,
+     "haar_mean_ratio": 1.186564866050976,
+     "accuracy_ratio": 4.73249167392055,
+     "accuracy_ratio_of_means": 3.5483372376332203,
+     "mean_infidelity_to_actual": 0.001074282586496621,
+     "max_violation": -7.922773659352345e-09,
+     "diamond_record_actual": 0.011761499798008349,
+     "diamond_record_ideal": 0.006017500224279038,
+     "diamond_actual_ideal": 0.012129205785629564,
+     "sym2_certificate": {
+      "sym2_dim": 10,
+      "actual_maps": 1,
+      "sym2_min_eig": -0.0002673157892737434,
+      "certified": false,
+      "lipschitz_bound": 0.010627957067528502,
+      "margin": 1e-08
+     }
+    },
+    "cz lone": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.000002131875574,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.0026245346963760844,
+     "haar_mean_D_record": 0.0026642465884242706,
+     "haar_mean_ratio": 1.0151310219304854,
+     "accuracy_ratio": 3380.7842046474652,
+     "accuracy_ratio_of_means": 1088.9159612992157,
+     "mean_infidelity_to_actual": 2.450742523620181e-06,
+     "max_violation": -6.573877331383926e-09,
+     "diamond_record_actual": 0.0003481882501402976,
+     "diamond_record_ideal": 0.003597645381804829,
+     "diamond_actual_ideal": 0.0035943699147022385,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 2,
+      "sym2_min_eig": -1.878589051165782e-09,
+      "certified": false,
+      "lipschitz_bound": 0.00047862477071087883,
+      "margin": 1e-08
+     }
+    }
+   },
+   "structure_unchanged": true,
+   "circuits": {
+    "honest": {
+     "under": {
+      "preserved": 4,
+      "bias": 0
+     },
+     "n": 48,
+     "logical": {
+      "|00>": 1.2666130574534555,
+      "|11>": 1.2915752531342026
+     }
+    },
+    "plain": {
+     "under": {
+      "preserved": 32,
+      "bias": 3
+     },
+     "n": 48,
+     "logical": {
+      "|00>": 1.0423876248887292,
+      "|11>": 1.0829227121330083
+     }
+    }
+   },
+   "pair_lam": 1.1059397376517262,
+   "lone_lam": 1.0304851008012474
+  }
+ },
+ "rb87_bluvstein2024": {
+  "averaged": {
+   "ok": true,
+   "gates": {
+    "rx": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0000384582411048,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.0005862687935759081,
+     "haar_mean_D_record": 0.0006256616045865098,
+     "haar_mean_ratio": 1.0671924063539657,
+     "accuracy_ratio": 759.6225743864244,
+     "accuracy_ratio_of_means": 300.00338173334757,
+     "mean_infidelity_to_actual": 1.9580790721263064e-06,
+     "max_violation": -6.655232365204711e-09,
+     "diamond_record_actual": 0.00011274255885538658,
+     "diamond_record_ideal": 0.0007523433122766533,
+     "diamond_actual_ideal": 0.0007070194770051762,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -0.00011147071349074565,
+      "certified": false,
+      "lipschitz_bound": 0.000456004372792427,
+      "margin": 1e-08
+     }
+    },
+    "ry": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0000102977395473,
+     "worst_input": "stabilizer/Bell #4",
+     "haar_mean_D_actual": 0.0005856837190645021,
+     "haar_mean_D_record": 0.0006251483898318832,
+     "haar_mean_ratio": 1.0673822226617755,
+     "accuracy_ratio": 641.335602356302,
+     "accuracy_ratio_of_means": 286.6221707637683,
+     "mean_infidelity_to_actual": 2.042912135815922e-06,
+     "max_violation": -6.578609657026391e-09,
+     "diamond_record_actual": 0.00011267357448893254,
+     "diamond_record_ideal": 0.0007505562980492053,
+     "diamond_actual_ideal": 0.0007070194770051552,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -0.00011266033370532772,
+      "certified": false,
+      "lipschitz_bound": 0.0004506946344106915,
+      "margin": 1e-08
+     }
+    },
+    "r": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0000407164231915,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.0005850039895827435,
+     "haar_mean_D_record": 0.0006240390722301461,
+     "haar_mean_ratio": 1.0667261819449205,
+     "accuracy_ratio": 768.7356705684278,
+     "accuracy_ratio_of_means": 304.28731761023494,
+     "mean_infidelity_to_actual": 1.9263169558991766e-06,
+     "max_violation": -6.662766338649817e-09,
+     "diamond_record_actual": 0.00011160696128731903,
+     "diamond_record_ideal": 0.0007499900601918985,
+     "diamond_actual_ideal": 0.0007050961809121266,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -0.00011022493958278013,
+      "certified": false,
+      "lipschitz_bound": 0.00045190262766913716,
+      "margin": 1e-08
+     }
+    },
+    "global_r": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0000407164231915,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.0005850039895827435,
+     "haar_mean_D_record": 0.0006240390722301461,
+     "haar_mean_ratio": 1.0667261819449205,
+     "accuracy_ratio": 768.7356705684278,
+     "accuracy_ratio_of_means": 304.28731761023494,
+     "mean_infidelity_to_actual": 1.9263169558991766e-06,
+     "max_violation": -6.662766338649817e-09,
+     "diamond_record_actual": 0.00011160696128731903,
+     "diamond_record_ideal": 0.0007499900601918985,
+     "diamond_actual_ideal": 0.0007050961809121266,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -0.00011022493958278013,
+      "certified": false,
+      "lipschitz_bound": 0.00045190262766913716,
+      "margin": 1e-08
+     }
+    },
+    "cz pair": {
+     "dishonest": 0,
+     "inputs": 540,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 40,
+     "worst_ratio": 1.0003189927542253,
+     "worst_input": "stabilizer/Bell #7",
+     "haar_mean_D_actual": 0.0038116882453598003,
+     "haar_mean_D_record": 0.004296718716829443,
+     "haar_mean_ratio": 1.1272482008622031,
+     "accuracy_ratio": 4.138082818564004,
+     "accuracy_ratio_of_means": 3.611451962380744,
+     "mean_infidelity_to_actual": 0.0010554912563333963,
+     "max_violation": -7.905095134042028e-09,
+     "diamond_record_actual": 0.012062552161157345,
+     "diamond_record_ideal": 0.0046486042730333275,
+     "diamond_actual_ideal": 0.012129176704410556,
+     "sym2_certificate": {
+      "sym2_dim": 10,
+      "actual_maps": 1,
+      "sym2_min_eig": -0.00047451949449593553,
+      "certified": false,
+      "lipschitz_bound": 0.016362428704059736,
+      "margin": 1e-08
+     }
+    },
+    "cz lone": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.000003081410104,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.002624512841445294,
+     "haar_mean_D_record": 0.0035515698886013263,
+     "haar_mean_ratio": 1.3532301433303375,
+     "accuracy_ratio": 95.11689812706763,
+     "accuracy_ratio_of_means": 8.915832235679,
+     "mean_infidelity_to_actual": 0.00029931366402634373,
+     "max_violation": -6.560301302194205e-09,
+     "diamond_record_actual": 0.003169397282443513,
+     "diamond_record_ideal": 0.0043940573738983375,
+     "diamond_actual_ideal": 0.003594342617012017,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 2,
+      "sym2_min_eig": -0.0004225658418402522,
+      "certified": false,
+      "lipschitz_bound": 0.012677601058153114,
+      "margin": 1e-08
+     }
+    }
+   },
+   "structure_unchanged": true,
+   "circuits": {
+    "honest": {
+     "under": {
+      "preserved": 15,
+      "bias": 11
+     },
+     "n": 48,
+     "logical": {
+      "|00>": 2.308314324387055,
+      "|11>": 1.3237444866934083
+     }
+    },
+    "plain": {
+     "under": {
+      "preserved": 18,
+      "bias": 12
+     },
+     "n": 48,
+     "logical": {
+      "|00>": 1.768863136153113,
+      "|11>": 0.969496594094882
+     }
+    }
+   },
+   "pair_lam": 1.190769242318424,
+   "lone_lam": 1.3104284813464668
+  },
+  "sd_lone": {
+   "ok": true,
+   "gates": {
+    "rx": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0000384582411048,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.0005862687935759081,
+     "haar_mean_D_record": 0.0006256616045865098,
+     "haar_mean_ratio": 1.0671924063539657,
+     "accuracy_ratio": 759.6225743864244,
+     "accuracy_ratio_of_means": 300.00338173334757,
+     "mean_infidelity_to_actual": 1.9580790721263064e-06,
+     "max_violation": -6.655232365204711e-09,
+     "diamond_record_actual": 0.00011274255885538658,
+     "diamond_record_ideal": 0.0007523433122766533,
+     "diamond_actual_ideal": 0.0007070194770051762,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -0.00011147071349074565,
+      "certified": false,
+      "lipschitz_bound": 0.000456004372792427,
+      "margin": 1e-08
+     }
+    },
+    "ry": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0000102977395473,
+     "worst_input": "stabilizer/Bell #4",
+     "haar_mean_D_actual": 0.0005856837190645021,
+     "haar_mean_D_record": 0.0006251483898318832,
+     "haar_mean_ratio": 1.0673822226617755,
+     "accuracy_ratio": 641.335602356302,
+     "accuracy_ratio_of_means": 286.6221707637683,
+     "mean_infidelity_to_actual": 2.042912135815922e-06,
+     "max_violation": -6.578609657026391e-09,
+     "diamond_record_actual": 0.00011267357448893254,
+     "diamond_record_ideal": 0.0007505562980492053,
+     "diamond_actual_ideal": 0.0007070194770051552,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -0.00011266033370532772,
+      "certified": false,
+      "lipschitz_bound": 0.0004506946344106915,
+      "margin": 1e-08
+     }
+    },
+    "r": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0000407164231915,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.0005850039895827435,
+     "haar_mean_D_record": 0.0006240390722301461,
+     "haar_mean_ratio": 1.0667261819449205,
+     "accuracy_ratio": 768.7356705684278,
+     "accuracy_ratio_of_means": 304.28731761023494,
+     "mean_infidelity_to_actual": 1.9263169558991766e-06,
+     "max_violation": -6.662766338649817e-09,
+     "diamond_record_actual": 0.00011160696128731903,
+     "diamond_record_ideal": 0.0007499900601918985,
+     "diamond_actual_ideal": 0.0007050961809121266,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -0.00011022493958278013,
+      "certified": false,
+      "lipschitz_bound": 0.00045190262766913716,
+      "margin": 1e-08
+     }
+    },
+    "global_r": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0000407164231915,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.0005850039895827435,
+     "haar_mean_D_record": 0.0006240390722301461,
+     "haar_mean_ratio": 1.0667261819449205,
+     "accuracy_ratio": 768.7356705684278,
+     "accuracy_ratio_of_means": 304.28731761023494,
+     "mean_infidelity_to_actual": 1.9263169558991766e-06,
+     "max_violation": -6.662766338649817e-09,
+     "diamond_record_actual": 0.00011160696128731903,
+     "diamond_record_ideal": 0.0007499900601918985,
+     "diamond_actual_ideal": 0.0007050961809121266,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -0.00011022493958278013,
+      "certified": false,
+      "lipschitz_bound": 0.00045190262766913716,
+      "margin": 1e-08
+     }
+    },
+    "cz pair": {
+     "dishonest": 0,
+     "inputs": 540,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 40,
+     "worst_ratio": 1.0046817704900308,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.0038116882453598003,
+     "haar_mean_D_record": 0.004527662561580986,
+     "haar_mean_ratio": 1.1878365359739964,
+     "accuracy_ratio": 4.752299580023748,
+     "accuracy_ratio_of_means": 3.5486619083888122,
+     "mean_infidelity_to_actual": 0.0010741671276009628,
+     "max_violation": -7.963161796631368e-09,
+     "diamond_record_actual": 0.011767573114044213,
+     "diamond_record_ideal": 0.006029068137320387,
+     "diamond_actual_ideal": 0.012129176704410556,
+     "sym2_certificate": {
+      "sym2_dim": 10,
+      "actual_maps": 1,
+      "sym2_min_eig": -0.00026984548679898784,
+      "certified": false,
+      "lipschitz_bound": 0.010669838592276625,
+      "margin": 1e-08
+     }
+    },
+    "cz lone": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.000002131881121,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.002624512841445294,
+     "haar_mean_D_record": 0.002664224723484701,
+     "haar_mean_ratio": 1.0151311441164594,
+     "accuracy_ratio": 3380.729685587728,
+     "accuracy_ratio_of_means": 1088.8963743346253,
+     "mean_infidelity_to_actual": 2.450766186025688e-06,
+     "max_violation": -6.57390364366961e-09,
+     "diamond_record_actual": 0.0003481882577222272,
+     "diamond_record_ideal": 0.003597617758584438,
+     "diamond_actual_ideal": 0.003594342617012017,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 2,
+      "sym2_min_eig": -1.8786436718622657e-09,
+      "certified": false,
+      "lipschitz_bound": 0.0004786246376448671,
+      "margin": 1e-08
+     }
+    }
+   },
+   "structure_unchanged": true,
+   "circuits": {
+    "honest": {
+     "under": {
+      "preserved": 4,
+      "bias": 0
+     },
+     "n": 48,
+     "logical": {
+      "|00>": 1.2260095143255763,
+      "|11>": 1.2543009961851983
+     }
+    },
+    "plain": {
+     "under": {
+      "preserved": 32,
+      "bias": 3
+     },
+     "n": 48,
+     "logical": {
+      "|00>": 1.036106371354647,
+      "|11>": 1.072226550849688
+     }
+    }
+   },
+   "pair_lam": 1.11171356653287,
+   "lone_lam": 1.0304851945116875
+  }
+ },
+ "cs133_radnaev2024": {
+  "averaged": {
+   "ok": true,
+   "gates": {
+    "rx": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0000084126912774,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.0007869617528282134,
+     "haar_mean_D_record": 0.0007870544780022058,
+     "haar_mean_ratio": 1.0001178267859387,
+     "accuracy_ratio": 62890377209.39132,
+     "accuracy_ratio_of_means": 178363536.83486107,
+     "mean_infidelity_to_actual": 4.4121367670513226e-12,
+     "max_violation": -6.60929577733782e-09,
+     "diamond_record_actual": 2.560284032222014e-07,
+     "diamond_record_ideal": 0.0011805829894585558,
+     "diamond_actual_ideal": 0.0011804483409551118,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -2.427597997799878e-07,
+      "certified": false,
+      "lipschitz_bound": 1.0243175631512883e-06,
+      "margin": 1e-08
+     }
+    },
+    "ry": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.000008448301324,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.0007869604603839248,
+     "haar_mean_D_record": 0.0007870542420930804,
+     "haar_mean_ratio": 1.0001191695312237,
+     "accuracy_ratio": 37840264141.771164,
+     "accuracy_ratio_of_means": 170098429.65403855,
+     "mean_infidelity_to_actual": 4.626498628645947e-12,
+     "max_violation": -6.6472269910633486e-09,
+     "diamond_record_actual": 2.55528264613972e-07,
+     "diamond_record_ideal": 0.0011805827585259841,
+     "diamond_actual_ideal": 0.001180448340955146,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -2.4222138773527464e-07,
+      "certified": false,
+      "lipschitz_bound": 1.0221639154180419e-06,
+      "margin": 1e-08
+     }
+    },
+    "r": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.00004978092083,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.00013359668913222734,
+     "haar_mean_D_record": 0.00013368020639115152,
+     "haar_mean_ratio": 1.0006251446758647,
+     "accuracy_ratio": 7804745223.44124,
+     "accuracy_ratio_of_means": 6404692.468358089,
+     "mean_infidelity_to_actual": 2.0859546312479437e-11,
+     "max_violation": -6.6483482052959175e-09,
+     "diamond_record_actual": 2.2880921684724784e-07,
+     "diamond_record_ideal": 0.00020052119317903738,
+     "diamond_actual_ideal": 0.0002004001312358033,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -2.154945472136561e-07,
+      "certified": false,
+      "lipschitz_bound": 9.153088249204273e-07,
+      "margin": 1e-08
+     }
+    },
+    "global_r": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.00004978092083,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.00013359668913222734,
+     "haar_mean_D_record": 0.00013368020639115152,
+     "haar_mean_ratio": 1.0006251446758647,
+     "accuracy_ratio": 7804745223.44124,
+     "accuracy_ratio_of_means": 6404692.468358089,
+     "mean_infidelity_to_actual": 2.0859546312479437e-11,
+     "max_violation": -6.6483482052959175e-09,
+     "diamond_record_actual": 2.2880921684724784e-07,
+     "diamond_record_ideal": 0.00020052119317903738,
+     "diamond_actual_ideal": 0.0002004001312358033,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -2.154945472136561e-07,
+      "certified": false,
+      "lipschitz_bound": 9.153088249204273e-07,
+      "margin": 1e-08
+     }
+    },
+    "cz pair": {
+     "dishonest": 0,
+     "inputs": 540,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 40,
+     "worst_ratio": 1.0000137907030309,
+     "worst_input": "stabilizer/Bell #7",
+     "haar_mean_D_actual": 0.004474772030075883,
+     "haar_mean_D_record": 0.006698831500415132,
+     "haar_mean_ratio": 1.4970218494687277,
+     "accuracy_ratio": 4.545963197624993,
+     "accuracy_ratio_of_means": 3.267951113412883,
+     "mean_infidelity_to_actual": 0.0013732519755031095,
+     "max_violation": -7.864219830899799e-09,
+     "diamond_record_actual": 0.007153892343313677,
+     "diamond_record_ideal": 0.007153895306542802,
+     "diamond_actual_ideal": 0.007153793867766519,
+     "sym2_certificate": {
+      "sym2_dim": 10,
+      "actual_maps": 1,
+      "sym2_min_eig": -1.83242762993496e-05,
+      "certified": false,
+      "lipschitz_bound": 0.02861698412755621,
+      "margin": 1e-08
+     }
+    },
+    "cz lone": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0000017979678226,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.002283711093763568,
+     "haar_mean_D_record": 0.003515705510966089,
+     "haar_mean_ratio": 1.5394703474388205,
+     "accuracy_ratio": 53.01738980652199,
+     "accuracy_ratio_of_means": 5.420755025961191,
+     "mean_infidelity_to_actual": 0.00042819188956766646,
+     "max_violation": -6.596889035037634e-09,
+     "diamond_record_actual": 0.003946600402382523,
+     "diamond_record_ideal": 0.003946606833081404,
+     "diamond_actual_ideal": 0.003933878870229075,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 2,
+      "sym2_min_eig": -0.0002240310022829263,
+      "certified": false,
+      "lipschitz_bound": 0.015786414033824456,
+      "margin": 1e-08
+     }
+    }
+   },
+   "structure_unchanged": true,
+   "circuits": {
+    "honest": {
+     "under": {
+      "preserved": 0,
+      "bias": 16
+     },
+     "n": 49,
+     "logical": {
+      "|00>": 3.0074994645171693,
+      "|11>": 1.108475158869652
+     }
+    },
+    "plain": {
+     "under": {
+      "preserved": 6,
+      "bias": 16
+     },
+     "n": 49,
+     "logical": {
+      "|00>": 2.0082461594728334,
+      "|11>": 0.8519091789126653
+     }
+    }
+   },
+   "pair_lam": 1.4159482097571876,
+   "lone_lam": 1.4600565098089937
+  },
+  "sd_lone": {
+   "ok": true,
+   "gates": {
+    "rx": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0000084126912774,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.0007869617528282134,
+     "haar_mean_D_record": 0.0007870544780022058,
+     "haar_mean_ratio": 1.0001178267859387,
+     "accuracy_ratio": 62890377209.39132,
+     "accuracy_ratio_of_means": 178363536.83486107,
+     "mean_infidelity_to_actual": 4.4121367670513226e-12,
+     "max_violation": -6.60929577733782e-09,
+     "diamond_record_actual": 2.560284032222014e-07,
+     "diamond_record_ideal": 0.0011805829894585558,
+     "diamond_actual_ideal": 0.0011804483409551118,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -2.427597997799878e-07,
+      "certified": false,
+      "lipschitz_bound": 1.0243175631512883e-06,
+      "margin": 1e-08
+     }
+    },
+    "ry": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.000008448301324,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.0007869604603839248,
+     "haar_mean_D_record": 0.0007870542420930804,
+     "haar_mean_ratio": 1.0001191695312237,
+     "accuracy_ratio": 37840264141.771164,
+     "accuracy_ratio_of_means": 170098429.65403855,
+     "mean_infidelity_to_actual": 4.626498628645947e-12,
+     "max_violation": -6.6472269910633486e-09,
+     "diamond_record_actual": 2.55528264613972e-07,
+     "diamond_record_ideal": 0.0011805827585259841,
+     "diamond_actual_ideal": 0.001180448340955146,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -2.4222138773527464e-07,
+      "certified": false,
+      "lipschitz_bound": 1.0221639154180419e-06,
+      "margin": 1e-08
+     }
+    },
+    "r": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.00004978092083,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.00013359668913222734,
+     "haar_mean_D_record": 0.00013368020639115152,
+     "haar_mean_ratio": 1.0006251446758647,
+     "accuracy_ratio": 7804745223.44124,
+     "accuracy_ratio_of_means": 6404692.468358089,
+     "mean_infidelity_to_actual": 2.0859546312479437e-11,
+     "max_violation": -6.6483482052959175e-09,
+     "diamond_record_actual": 2.2880921684724784e-07,
+     "diamond_record_ideal": 0.00020052119317903738,
+     "diamond_actual_ideal": 0.0002004001312358033,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -2.154945472136561e-07,
+      "certified": false,
+      "lipschitz_bound": 9.153088249204273e-07,
+      "margin": 1e-08
+     }
+    },
+    "global_r": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.00004978092083,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.00013359668913222734,
+     "haar_mean_D_record": 0.00013368020639115152,
+     "haar_mean_ratio": 1.0006251446758647,
+     "accuracy_ratio": 7804745223.44124,
+     "accuracy_ratio_of_means": 6404692.468358089,
+     "mean_infidelity_to_actual": 2.0859546312479437e-11,
+     "max_violation": -6.6483482052959175e-09,
+     "diamond_record_actual": 2.2880921684724784e-07,
+     "diamond_record_ideal": 0.00020052119317903738,
+     "diamond_actual_ideal": 0.0002004001312358033,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -2.154945472136561e-07,
+      "certified": false,
+      "lipschitz_bound": 9.153088249204273e-07,
+      "margin": 1e-08
+     }
+    },
+    "cz pair": {
+     "dishonest": 0,
+     "inputs": 540,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 40,
+     "worst_ratio": 1.0000438028276322,
+     "worst_input": "stabilizer/Bell #1",
+     "haar_mean_D_actual": 0.004474772030075883,
+     "haar_mean_D_record": 0.0047111972632271045,
+     "haar_mean_ratio": 1.0528351459162966,
+     "accuracy_ratio": 5.343386966764757,
+     "accuracy_ratio_of_means": 4.511099377527598,
+     "mean_infidelity_to_actual": 0.0009948174373408322,
+     "max_violation": -7.960206827029026e-09,
+     "diamond_record_actual": 0.002440148284773354,
+     "diamond_record_ideal": 0.007979952201186519,
+     "diamond_actual_ideal": 0.007153793867766519,
+     "sym2_certificate": {
+      "sym2_dim": 10,
+      "actual_maps": 1,
+      "sym2_min_eig": -1.162973441266211e-05,
+      "certified": false,
+      "lipschitz_bound": 0.003305121734079893,
+      "margin": 1e-08
+     }
+    },
+    "cz lone": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0000016881254807,
+     "worst_input": "stabilizer/Bell #1",
+     "haar_mean_D_actual": 0.002283711093763568,
+     "haar_mean_D_record": 0.002364325596752593,
+     "haar_mean_ratio": 1.0352997816620368,
+     "accuracy_ratio": 660.0618984748985,
+     "accuracy_ratio_of_means": 214.85549774380047,
+     "mean_infidelity_to_actual": 1.080318335729774e-05,
+     "max_violation": -6.640880845232289e-09,
+     "diamond_record_actual": 0.0003061029712604701,
+     "diamond_record_ideal": 0.003933885484643287,
+     "diamond_actual_ideal": 0.003933878870229075,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 2,
+      "sym2_min_eig": 8.183782122061078e-11,
+      "certified": true,
+      "lipschitz_bound": 0.0006743164260149814,
+      "margin": 1e-08
+     }
+    }
+   },
+   "structure_unchanged": true,
+   "circuits": {
+    "honest": {
+     "under": {
+      "preserved": 4,
+      "bias": 16
+     },
+     "n": 49,
+     "logical": {
+      "|00>": 1.1711647269969856,
+      "|11>": 0.9864121069313382
+     }
+    },
+    "plain": {
+     "under": {
+      "preserved": 8,
+      "bias": 16
+     },
+     "n": 49,
+     "logical": {
+      "|00>": 1.0597396178950886,
+      "|11>": 0.9435928141902551
+     }
+    }
+   },
+   "pair_lam": 0.9755310957869171,
+   "lone_lam": 1.0524416380224126
+  }
+ },
+ "rb87_evered2023, T2* = 1.5 us": {
+  "averaged": {
+   "ok": true,
+   "gates": {
+    "rx": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0001657512391227,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.00020094550957960134,
+     "haar_mean_D_record": 0.00022108074208874128,
+     "haar_mean_ratio": 1.1002024506607035,
+     "accuracy_ratio": 265.97790443413805,
+     "accuracy_ratio_of_means": 118.81220353450787,
+     "mean_infidelity_to_actual": 1.6955648143643366e-06,
+     "max_violation": -6.6620009508966405e-09,
+     "diamond_record_actual": 4.934429884476483e-05,
+     "diamond_record_ideal": 0.00024897047760261853,
+     "diamond_actual_ideal": 0.00022755532761085413,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -3.987965688119994e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00023518246701239722,
+      "margin": 1e-08
+     }
+    },
+    "ry": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0006055610230729,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.0002006894897722733,
+     "haar_mean_D_record": 0.00022045108272932467,
+     "haar_mean_ratio": 1.0984684996681953,
+     "accuracy_ratio": 237.3185442698944,
+     "accuracy_ratio_of_means": 113.80365769602274,
+     "mean_infidelity_to_actual": 1.7629337601682283e-06,
+     "max_violation": -6.634215288237044e-09,
+     "diamond_record_actual": 4.930705105179401e-05,
+     "diamond_record_ideal": 0.00024777267004053114,
+     "diamond_actual_ideal": 0.00022755532761084026,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -4.152122359567798e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00022831844009886943,
+      "margin": 1e-08
+     }
+    },
+    "r": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0001611157115802,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.00019958726582539453,
+     "haar_mean_D_record": 0.00021931356399497814,
+     "haar_mean_ratio": 1.0988354546969987,
+     "accuracy_ratio": 271.10270464685794,
+     "accuracy_ratio_of_means": 121.63208508475644,
+     "mean_infidelity_to_actual": 1.6449824403125257e-06,
+     "max_violation": -6.6373363472038704e-09,
+     "diamond_record_actual": 4.8089846518959476e-05,
+     "diamond_record_ideal": 0.00024642219678231483,
+     "diamond_actual_ideal": 0.00022548923734419984,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -3.8551817977400255e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00023045840134518507,
+      "margin": 1e-08
+     }
+    },
+    "global_r": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0001611157115802,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.00019958726582539453,
+     "haar_mean_D_record": 0.00021931356399497814,
+     "haar_mean_ratio": 1.0988354546969987,
+     "accuracy_ratio": 271.10270464685794,
+     "accuracy_ratio_of_means": 121.63208508475644,
+     "mean_infidelity_to_actual": 1.6449824403125257e-06,
+     "max_violation": -6.6373363472038704e-09,
+     "diamond_record_actual": 4.8089846518959476e-05,
+     "diamond_record_ideal": 0.00024642219678231483,
+     "diamond_actual_ideal": 0.00022548923734419984,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -3.8551817977400255e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00023045840134518507,
+      "margin": 1e-08
+     }
+    },
+    "cz pair": {
+     "dishonest": 0,
+     "inputs": 540,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 40,
+     "worst_ratio": 1.0142178473190464,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.006197601092043573,
+     "haar_mean_D_record": 0.007844301716864188,
+     "haar_mean_ratio": 1.265699679660673,
+     "accuracy_ratio": 2.633559009039234,
+     "accuracy_ratio_of_means": 2.5903014543108713,
+     "mean_infidelity_to_actual": 0.0023873491818671277,
+     "max_violation": -7.868980245184787e-09,
+     "diamond_record_actual": 0.013327796632161567,
+     "diamond_record_ideal": 0.008856808860647412,
+     "diamond_actual_ideal": 0.013772481371227486,
+     "sym2_certificate": {
+      "sym2_dim": 10,
+      "actual_maps": 1,
+      "sym2_min_eig": -0.0029246654500422035,
+      "certified": false,
+      "lipschitz_bound": 0.02232038668736737,
+      "margin": 1e-08
+     }
+    },
+    "cz lone": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0000022662892498,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.005317180749136222,
+     "haar_mean_D_record": 0.00626843735713641,
+     "haar_mean_ratio": 1.1789024396348986,
+     "accuracy_ratio": 162.21531870746773,
+     "accuracy_ratio_of_means": 20.87517110803886,
+     "mean_infidelity_to_actual": 0.00025911428270622774,
+     "max_violation": -6.5728467113501665e-09,
+     "diamond_record_actual": 0.0032287267011584762,
+     "diamond_record_ideal": 0.00871692073052503,
+     "diamond_actual_ideal": 0.007520636289711073,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 2,
+      "sym2_min_eig": -0.0004011386192574243,
+      "certified": false,
+      "lipschitz_bound": 0.012914906902952179,
+      "margin": 1e-08
+     }
+    }
+   },
+   "structure_unchanged": true,
+   "circuits": {
+    "honest": {
+     "under": {
+      "preserved": 6,
+      "bias": 16
+     },
+     "n": 48,
+     "logical": {
+      "|00>": 2.8566900027340294,
+      "|11>": 1.4279202105778996
+     }
+    },
+    "plain": {
+     "under": {
+      "preserved": 21,
+      "bias": 16
+     },
+     "n": 48,
+     "logical": {
+      "|00>": 1.9032095845669885,
+      "|11>": 0.9653926084134481
+     }
+    }
+   },
+   "pair_lam": 1.5413461000366597,
+   "lone_lam": 1.120946239852735
+  },
+  "sd_lone": {
+   "ok": true,
+   "gates": {
+    "rx": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0001657512391227,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.00020094550957960134,
+     "haar_mean_D_record": 0.00022108074208874128,
+     "haar_mean_ratio": 1.1002024506607035,
+     "accuracy_ratio": 265.97790443413805,
+     "accuracy_ratio_of_means": 118.81220353450787,
+     "mean_infidelity_to_actual": 1.6955648143643366e-06,
+     "max_violation": -6.6620009508966405e-09,
+     "diamond_record_actual": 4.934429884476483e-05,
+     "diamond_record_ideal": 0.00024897047760261853,
+     "diamond_actual_ideal": 0.00022755532761085413,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -3.987965688119994e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00023518246701239722,
+      "margin": 1e-08
+     }
+    },
+    "ry": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0006055610230729,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.0002006894897722733,
+     "haar_mean_D_record": 0.00022045108272932467,
+     "haar_mean_ratio": 1.0984684996681953,
+     "accuracy_ratio": 237.3185442698944,
+     "accuracy_ratio_of_means": 113.80365769602274,
+     "mean_infidelity_to_actual": 1.7629337601682283e-06,
+     "max_violation": -6.634215288237044e-09,
+     "diamond_record_actual": 4.930705105179401e-05,
+     "diamond_record_ideal": 0.00024777267004053114,
+     "diamond_actual_ideal": 0.00022755532761084026,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -4.152122359567798e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00022831844009886943,
+      "margin": 1e-08
+     }
+    },
+    "r": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0001611157115802,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.00019958726582539453,
+     "haar_mean_D_record": 0.00021931356399497814,
+     "haar_mean_ratio": 1.0988354546969987,
+     "accuracy_ratio": 271.10270464685794,
+     "accuracy_ratio_of_means": 121.63208508475644,
+     "mean_infidelity_to_actual": 1.6449824403125257e-06,
+     "max_violation": -6.6373363472038704e-09,
+     "diamond_record_actual": 4.8089846518959476e-05,
+     "diamond_record_ideal": 0.00024642219678231483,
+     "diamond_actual_ideal": 0.00022548923734419984,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -3.8551817977400255e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00023045840134518507,
+      "margin": 1e-08
+     }
+    },
+    "global_r": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0001611157115802,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.00019958726582539453,
+     "haar_mean_D_record": 0.00021931356399497814,
+     "haar_mean_ratio": 1.0988354546969987,
+     "accuracy_ratio": 271.10270464685794,
+     "accuracy_ratio_of_means": 121.63208508475644,
+     "mean_infidelity_to_actual": 1.6449824403125257e-06,
+     "max_violation": -6.6373363472038704e-09,
+     "diamond_record_actual": 4.8089846518959476e-05,
+     "diamond_record_ideal": 0.00024642219678231483,
+     "diamond_actual_ideal": 0.00022548923734419984,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -3.8551817977400255e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00023045840134518507,
+      "margin": 1e-08
+     }
+    },
+    "cz pair": {
+     "dishonest": 0,
+     "inputs": 540,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 40,
+     "worst_ratio": 1.000334966152107,
+     "worst_input": "stabilizer/Bell #12",
+     "haar_mean_D_actual": 0.006197601092043573,
+     "haar_mean_D_record": 0.008826792259836945,
+     "haar_mean_ratio": 1.4242272338516115,
+     "accuracy_ratio": 2.5379049794263606,
+     "accuracy_ratio_of_means": 2.2593141422124967,
+     "mean_infidelity_to_actual": 0.002737093502049467,
+     "max_violation": -7.870751717042879e-09,
+     "diamond_record_actual": 0.013953127997257866,
+     "diamond_record_ideal": 0.01110883144926373,
+     "diamond_actual_ideal": 0.013772481371227486,
+     "sym2_certificate": {
+      "sym2_dim": 10,
+      "actual_maps": 1,
+      "sym2_min_eig": -0.0025696973110808804,
+      "certified": false,
+      "lipschitz_bound": 0.03848207432322034,
+      "margin": 1e-08
+     }
+    },
+    "cz lone": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0000015951635348,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.005317180749136222,
+     "haar_mean_D_record": 0.005360644627702871,
+     "haar_mean_ratio": 1.0081742337936714,
+     "accuracy_ratio": 6223.640111192699,
+     "accuracy_ratio_of_means": 3691.1742997990273,
+     "mean_infidelity_to_actual": 1.4654022131449507e-06,
+     "max_violation": -6.5358519707459095e-09,
+     "diamond_record_actual": 0.0008330586333477296,
+     "diamond_record_ideal": 0.007516886826158213,
+     "diamond_actual_ideal": 0.007520636289711073,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 2,
+      "sym2_min_eig": -7.664267531962698e-06,
+      "certified": false,
+      "lipschitz_bound": 0.0005560751956044108,
+      "margin": 1e-08
+     }
+    }
+   },
+   "structure_unchanged": true,
+   "circuits": {
+    "honest": {
+     "under": {
+      "preserved": 1,
+      "bias": 9
+     },
+     "n": 48,
+     "logical": {
+      "|00>": 2.018448207535166,
+      "|11>": 1.9594716812894433
+     }
+    },
+    "plain": {
+     "under": {
+      "preserved": 32,
+      "bias": 12
+     },
+     "n": 48,
+     "logical": {
+      "|00>": 1.0428226629323711,
+      "|11>": 1.0839666864862971
+     }
+    }
+   },
+   "pair_lam": 1.3229744459678185,
+   "lone_lam": 1.0234107789658278
+  }
+ },
+ "rb87_evered2023, T2* = 6 us": {
+  "averaged": {
+   "ok": true,
+   "gates": {
+    "rx": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0001657512391227,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.00020094550957960134,
+     "haar_mean_D_record": 0.00022108074208874128,
+     "haar_mean_ratio": 1.1002024506607035,
+     "accuracy_ratio": 265.97790443413805,
+     "accuracy_ratio_of_means": 118.81220353450787,
+     "mean_infidelity_to_actual": 1.6955648143643366e-06,
+     "max_violation": -6.6620009508966405e-09,
+     "diamond_record_actual": 4.934429884476483e-05,
+     "diamond_record_ideal": 0.00024897047760261853,
+     "diamond_actual_ideal": 0.00022755532761085413,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -3.987965688119994e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00023518246701239722,
+      "margin": 1e-08
+     }
+    },
+    "ry": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0006055610230729,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.0002006894897722733,
+     "haar_mean_D_record": 0.00022045108272932467,
+     "haar_mean_ratio": 1.0984684996681953,
+     "accuracy_ratio": 237.3185442698944,
+     "accuracy_ratio_of_means": 113.80365769602274,
+     "mean_infidelity_to_actual": 1.7629337601682283e-06,
+     "max_violation": -6.634215288237044e-09,
+     "diamond_record_actual": 4.930705105179401e-05,
+     "diamond_record_ideal": 0.00024777267004053114,
+     "diamond_actual_ideal": 0.00022755532761084026,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -4.152122359567798e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00022831844009886943,
+      "margin": 1e-08
+     }
+    },
+    "r": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0001611157115802,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.00019958726582539453,
+     "haar_mean_D_record": 0.00021931356399497814,
+     "haar_mean_ratio": 1.0988354546969987,
+     "accuracy_ratio": 271.10270464685794,
+     "accuracy_ratio_of_means": 121.63208508475644,
+     "mean_infidelity_to_actual": 1.6449824403125257e-06,
+     "max_violation": -6.6373363472038704e-09,
+     "diamond_record_actual": 4.8089846518959476e-05,
+     "diamond_record_ideal": 0.00024642219678231483,
+     "diamond_actual_ideal": 0.00022548923734419984,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -3.8551817977400255e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00023045840134518507,
+      "margin": 1e-08
+     }
+    },
+    "global_r": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0001611157115802,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.00019958726582539453,
+     "haar_mean_D_record": 0.00021931356399497814,
+     "haar_mean_ratio": 1.0988354546969987,
+     "accuracy_ratio": 271.10270464685794,
+     "accuracy_ratio_of_means": 121.63208508475644,
+     "mean_infidelity_to_actual": 1.6449824403125257e-06,
+     "max_violation": -6.6373363472038704e-09,
+     "diamond_record_actual": 4.8089846518959476e-05,
+     "diamond_record_ideal": 0.00024642219678231483,
+     "diamond_actual_ideal": 0.00022548923734419984,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -3.8551817977400255e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00023045840134518507,
+      "margin": 1e-08
+     }
+    },
+    "cz pair": {
+     "dishonest": 0,
+     "inputs": 540,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 40,
+     "worst_ratio": 1.0024765727722487,
+     "worst_input": "stabilizer/Bell #7",
+     "haar_mean_D_actual": 0.0032124634324379774,
+     "haar_mean_D_record": 0.004208121485646915,
+     "haar_mean_ratio": 1.3099359958950008,
+     "accuracy_ratio": 4.211748372627825,
+     "accuracy_ratio_of_means": 3.5082788671129617,
+     "mean_infidelity_to_actual": 0.0009167179882476192,
+     "max_violation": -7.915738953201412e-09,
+     "diamond_record_actual": 0.011787593478112722,
+     "diamond_record_ideal": 0.004451806751349853,
+     "diamond_actual_ideal": 0.012060083190654488,
+     "sym2_certificate": {
+      "sym2_dim": 10,
+      "actual_maps": 1,
+      "sym2_min_eig": -0.0003728974633448871,
+      "certified": false,
+      "lipschitz_bound": 0.016273668020239277,
+      "margin": 1e-08
+     }
+    },
+    "cz lone": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0000042622812917,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.0019474032789352775,
+     "haar_mean_D_record": 0.002874560952491714,
+     "haar_mean_ratio": 1.4760994723513818,
+     "accuracy_ratio": 86.50917436268719,
+     "accuracy_ratio_of_means": 6.04263912934991,
+     "mean_infidelity_to_actual": 0.0003275902960681158,
+     "max_violation": -6.5728527065544995e-09,
+     "diamond_record_actual": 0.0031475728066394084,
+     "diamond_record_ideal": 0.0032659641936507956,
+     "diamond_actual_ideal": 0.0030987805793698726,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 2,
+      "sym2_min_eig": -0.0003918570069463773,
+      "certified": false,
+      "lipschitz_bound": 0.0125902935784028,
+      "margin": 1e-08
+     }
+    }
+   },
+   "structure_unchanged": true,
+   "circuits": {
+    "honest": {
+     "under": {
+      "preserved": 6,
+      "bias": 16
+     },
+     "n": 48,
+     "logical": {
+      "|00>": 2.514282362424139,
+      "|11>": 1.264110366558397
+     }
+    },
+    "plain": {
+     "under": {
+      "preserved": 17,
+      "bias": 16
+     },
+     "n": 48,
+     "logical": {
+      "|00>": 1.9051189775900232,
+      "|11>": 0.9654684763270573
+     }
+    }
+   },
+   "pair_lam": 1.3386734663093032,
+   "lone_lam": 1.428875206648713
+  },
+  "sd_lone": {
+   "ok": true,
+   "gates": {
+    "rx": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0001657512391227,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.00020094550957960134,
+     "haar_mean_D_record": 0.00022108074208874128,
+     "haar_mean_ratio": 1.1002024506607035,
+     "accuracy_ratio": 265.97790443413805,
+     "accuracy_ratio_of_means": 118.81220353450787,
+     "mean_infidelity_to_actual": 1.6955648143643366e-06,
+     "max_violation": -6.6620009508966405e-09,
+     "diamond_record_actual": 4.934429884476483e-05,
+     "diamond_record_ideal": 0.00024897047760261853,
+     "diamond_actual_ideal": 0.00022755532761085413,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -3.987965688119994e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00023518246701239722,
+      "margin": 1e-08
+     }
+    },
+    "ry": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0006055610230729,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.0002006894897722733,
+     "haar_mean_D_record": 0.00022045108272932467,
+     "haar_mean_ratio": 1.0984684996681953,
+     "accuracy_ratio": 237.3185442698944,
+     "accuracy_ratio_of_means": 113.80365769602274,
+     "mean_infidelity_to_actual": 1.7629337601682283e-06,
+     "max_violation": -6.634215288237044e-09,
+     "diamond_record_actual": 4.930705105179401e-05,
+     "diamond_record_ideal": 0.00024777267004053114,
+     "diamond_actual_ideal": 0.00022755532761084026,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -4.152122359567798e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00022831844009886943,
+      "margin": 1e-08
+     }
+    },
+    "r": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0001611157115802,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.00019958726582539453,
+     "haar_mean_D_record": 0.00021931356399497814,
+     "haar_mean_ratio": 1.0988354546969987,
+     "accuracy_ratio": 271.10270464685794,
+     "accuracy_ratio_of_means": 121.63208508475644,
+     "mean_infidelity_to_actual": 1.6449824403125257e-06,
+     "max_violation": -6.6373363472038704e-09,
+     "diamond_record_actual": 4.8089846518959476e-05,
+     "diamond_record_ideal": 0.00024642219678231483,
+     "diamond_actual_ideal": 0.00022548923734419984,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -3.8551817977400255e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00023045840134518507,
+      "margin": 1e-08
+     }
+    },
+    "global_r": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0001611157115802,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.00019958726582539453,
+     "haar_mean_D_record": 0.00021931356399497814,
+     "haar_mean_ratio": 1.0988354546969987,
+     "accuracy_ratio": 271.10270464685794,
+     "accuracy_ratio_of_means": 121.63208508475644,
+     "mean_infidelity_to_actual": 1.6449824403125257e-06,
+     "max_violation": -6.6373363472038704e-09,
+     "diamond_record_actual": 4.8089846518959476e-05,
+     "diamond_record_ideal": 0.00024642219678231483,
+     "diamond_actual_ideal": 0.00022548923734419984,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -3.8551817977400255e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00023045840134518507,
+      "margin": 1e-08
+     }
+    },
+    "cz pair": {
+     "dishonest": 0,
+     "inputs": 540,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 40,
+     "worst_ratio": 1.0010941574601924,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.0032124634324379774,
+     "haar_mean_D_record": 0.0036730420925799212,
+     "haar_mean_ratio": 1.1433724211429872,
+     "accuracy_ratio": 5.669006147185642,
+     "accuracy_ratio_of_means": 3.8886717397878843,
+     "mean_infidelity_to_actual": 0.0008270439266871263,
+     "max_violation": -7.989408579156532e-09,
+     "diamond_record_actual": 0.011480513187504194,
+     "diamond_record_ideal": 0.0052696939006164015,
+     "diamond_actual_ideal": 0.012060083190654488,
+     "sym2_certificate": {
+      "sym2_dim": 10,
+      "actual_maps": 1,
+      "sym2_min_eig": -6.66367230293326e-05,
+      "certified": false,
+      "lipschitz_bound": 0.006099907000495628,
+      "margin": 1e-08
+     }
+    },
+    "cz lone": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0000021449300933,
+     "worst_input": "stabilizer/Bell #1",
+     "haar_mean_D_actual": 0.0019474032789352775,
+     "haar_mean_D_record": 0.00199373117442227,
+     "haar_mean_ratio": 1.0237895745519756,
+     "accuracy_ratio": 1539.885951028301,
+     "accuracy_ratio_of_means": 459.3586983357097,
+     "mean_infidelity_to_actual": 4.309290209564831e-06,
+     "max_violation": -6.646667882748147e-09,
+     "diamond_record_actual": 0.0002286022693838013,
+     "diamond_record_ideal": 0.0030987868258288264,
+     "diamond_actual_ideal": 0.0030987805793698726,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 2,
+      "sym2_min_eig": 6.266159199618954e-09,
+      "certified": true,
+      "lipschitz_bound": 0.0004090059692163482,
+      "margin": 1e-08
+     }
+    }
+   },
+   "structure_unchanged": true,
+   "circuits": {
+    "honest": {
+     "under": {
+      "preserved": 6,
+      "bias": 0
+     },
+     "n": 48,
+     "logical": {
+      "|00>": 1.1028673312561634,
+      "|11>": 1.158345159149704
+     }
+    },
+    "plain": {
+     "under": {
+      "preserved": 31,
+      "bias": 9
+     },
+     "n": 48,
+     "logical": {
+      "|00>": 1.0422788663064202,
+      "|11>": 1.082657924960943
+     }
+    }
+   },
+   "pair_lam": 1.110999759705762,
+   "lone_lam": 1.036646713457059
+  }
+ },
+ "rb87_evered2023, spacing 2.5 um": {
+  "averaged": {
+   "ok": true,
+   "gates": {
+    "rx": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0001657512391227,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.00020094550957960134,
+     "haar_mean_D_record": 0.00022108074208874128,
+     "haar_mean_ratio": 1.1002024506607035,
+     "accuracy_ratio": 265.97790443413805,
+     "accuracy_ratio_of_means": 118.81220353450787,
+     "mean_infidelity_to_actual": 1.6955648143643366e-06,
+     "max_violation": -6.6620009508966405e-09,
+     "diamond_record_actual": 4.934429884476483e-05,
+     "diamond_record_ideal": 0.00024897047760261853,
+     "diamond_actual_ideal": 0.00022755532761085413,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -3.987965688119994e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00023518246701239722,
+      "margin": 1e-08
+     }
+    },
+    "ry": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0006055610230729,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.0002006894897722733,
+     "haar_mean_D_record": 0.00022045108272932467,
+     "haar_mean_ratio": 1.0984684996681953,
+     "accuracy_ratio": 237.3185442698944,
+     "accuracy_ratio_of_means": 113.80365769602274,
+     "mean_infidelity_to_actual": 1.7629337601682283e-06,
+     "max_violation": -6.634215288237044e-09,
+     "diamond_record_actual": 4.930705105179401e-05,
+     "diamond_record_ideal": 0.00024777267004053114,
+     "diamond_actual_ideal": 0.00022755532761084026,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -4.152122359567798e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00022831844009886943,
+      "margin": 1e-08
+     }
+    },
+    "r": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0001611157115802,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.00019958726582539453,
+     "haar_mean_D_record": 0.00021931356399497814,
+     "haar_mean_ratio": 1.0988354546969987,
+     "accuracy_ratio": 271.10270464685794,
+     "accuracy_ratio_of_means": 121.63208508475644,
+     "mean_infidelity_to_actual": 1.6449824403125257e-06,
+     "max_violation": -6.6373363472038704e-09,
+     "diamond_record_actual": 4.8089846518959476e-05,
+     "diamond_record_ideal": 0.00024642219678231483,
+     "diamond_actual_ideal": 0.00022548923734419984,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -3.8551817977400255e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00023045840134518507,
+      "margin": 1e-08
+     }
+    },
+    "global_r": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0001611157115802,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.00019958726582539453,
+     "haar_mean_D_record": 0.00021931356399497814,
+     "haar_mean_ratio": 1.0988354546969987,
+     "accuracy_ratio": 271.10270464685794,
+     "accuracy_ratio_of_means": 121.63208508475644,
+     "mean_infidelity_to_actual": 1.6449824403125257e-06,
+     "max_violation": -6.6373363472038704e-09,
+     "diamond_record_actual": 4.8089846518959476e-05,
+     "diamond_record_ideal": 0.00024642219678231483,
+     "diamond_actual_ideal": 0.00022548923734419984,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -3.8551817977400255e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00023045840134518507,
+      "margin": 1e-08
+     }
+    },
+    "cz pair": {
+     "dishonest": 0,
+     "inputs": 540,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 40,
+     "worst_ratio": 1.000372252487158,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.0046260320881124336,
+     "haar_mean_D_record": 0.0056199613360164635,
+     "haar_mean_ratio": 1.2148556752250252,
+     "accuracy_ratio": 2.2847359554059254,
+     "accuracy_ratio_of_means": 2.247179475547058,
+     "mean_infidelity_to_actual": 0.0020589620702104305,
+     "max_violation": -7.860317174923637e-09,
+     "diamond_record_actual": 0.04001632806377615,
+     "diamond_record_ideal": 0.006084753232945895,
+     "diamond_actual_ideal": 0.040102798845124354,
+     "sym2_certificate": {
+      "sym2_dim": 10,
+      "actual_maps": 1,
+      "sym2_min_eig": -0.001015726447997925,
+      "certified": false,
+      "lipschitz_bound": 0.01781479580676715,
+      "margin": 1e-08
+     }
+    },
+    "cz lone": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0000030830767104,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.0026245346963758216,
+     "haar_mean_D_record": 0.0035515936713906133,
+     "haar_mean_ratio": 1.3532279364776365,
+     "accuracy_ratio": 95.11759959706518,
+     "accuracy_ratio_of_means": 8.915897015233769,
+     "mean_infidelity_to_actual": 0.0002993139833765446,
+     "max_violation": -6.5611327482173465e-09,
+     "diamond_record_actual": 0.003169406042338895,
+     "diamond_record_ideal": 0.004394092665962478,
+     "diamond_actual_ideal": 0.0035943699146591835,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 2,
+      "sym2_min_eig": -0.0004225697665450687,
+      "certified": false,
+      "lipschitz_bound": 0.0126776360989758,
+      "margin": 1e-08
+     }
+    }
+   },
+   "structure_unchanged": true,
+   "circuits": {
+    "honest": {
+     "under": {
+      "preserved": 16,
+      "bias": 16
+     },
+     "n": 48,
+     "logical": {
+      "|00>": 2.7082464113691125,
+      "|11>": 1.2916707289134621
+     }
+    },
+    "plain": {
+     "under": {
+      "preserved": 17,
+      "bias": 16
+     },
+     "n": 48,
+     "logical": {
+      "|00>": 1.909331499704379,
+      "|11>": 0.9680084526442385
+     }
+    }
+   },
+   "pair_lam": 1.5471318930342295,
+   "lone_lam": 1.3104264575191795
+  },
+  "sd_lone": {
+   "ok": true,
+   "gates": {
+    "rx": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0001657512391227,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.00020094550957960134,
+     "haar_mean_D_record": 0.00022108074208874128,
+     "haar_mean_ratio": 1.1002024506607035,
+     "accuracy_ratio": 265.97790443413805,
+     "accuracy_ratio_of_means": 118.81220353450787,
+     "mean_infidelity_to_actual": 1.6955648143643366e-06,
+     "max_violation": -6.6620009508966405e-09,
+     "diamond_record_actual": 4.934429884476483e-05,
+     "diamond_record_ideal": 0.00024897047760261853,
+     "diamond_actual_ideal": 0.00022755532761085413,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -3.987965688119994e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00023518246701239722,
+      "margin": 1e-08
+     }
+    },
+    "ry": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0006055610230729,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.0002006894897722733,
+     "haar_mean_D_record": 0.00022045108272932467,
+     "haar_mean_ratio": 1.0984684996681953,
+     "accuracy_ratio": 237.3185442698944,
+     "accuracy_ratio_of_means": 113.80365769602274,
+     "mean_infidelity_to_actual": 1.7629337601682283e-06,
+     "max_violation": -6.634215288237044e-09,
+     "diamond_record_actual": 4.930705105179401e-05,
+     "diamond_record_ideal": 0.00024777267004053114,
+     "diamond_actual_ideal": 0.00022755532761084026,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -4.152122359567798e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00022831844009886943,
+      "margin": 1e-08
+     }
+    },
+    "r": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0001611157115802,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.00019958726582539453,
+     "haar_mean_D_record": 0.00021931356399497814,
+     "haar_mean_ratio": 1.0988354546969987,
+     "accuracy_ratio": 271.10270464685794,
+     "accuracy_ratio_of_means": 121.63208508475644,
+     "mean_infidelity_to_actual": 1.6449824403125257e-06,
+     "max_violation": -6.6373363472038704e-09,
+     "diamond_record_actual": 4.8089846518959476e-05,
+     "diamond_record_ideal": 0.00024642219678231483,
+     "diamond_actual_ideal": 0.00022548923734419984,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -3.8551817977400255e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00023045840134518507,
+      "margin": 1e-08
+     }
+    },
+    "global_r": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0001611157115802,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.00019958726582539453,
+     "haar_mean_D_record": 0.00021931356399497814,
+     "haar_mean_ratio": 1.0988354546969987,
+     "accuracy_ratio": 271.10270464685794,
+     "accuracy_ratio_of_means": 121.63208508475644,
+     "mean_infidelity_to_actual": 1.6449824403125257e-06,
+     "max_violation": -6.6373363472038704e-09,
+     "diamond_record_actual": 4.8089846518959476e-05,
+     "diamond_record_ideal": 0.00024642219678231483,
+     "diamond_actual_ideal": 0.00022548923734419984,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -3.8551817977400255e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00023045840134518507,
+      "margin": 1e-08
+     }
+    },
+    "cz pair": {
+     "dishonest": 0,
+     "inputs": 540,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 40,
+     "worst_ratio": 1.002005754583066,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.0046260320881124336,
+     "haar_mean_D_record": 0.0050095010617985485,
+     "haar_mean_ratio": 1.0828937124477627,
+     "accuracy_ratio": 3.451729374512204,
+     "accuracy_ratio_of_means": 2.372647582300709,
+     "mean_infidelity_to_actual": 0.0019500819842027228,
+     "max_violation": -7.770034837761841e-09,
+     "diamond_record_actual": 0.03981056031533851,
+     "diamond_record_ideal": 0.006391796891315244,
+     "diamond_actual_ideal": 0.040102798845124354,
+     "sym2_certificate": {
+      "sym2_dim": 10,
+      "actual_maps": 1,
+      "sym2_min_eig": -0.0005754845850742894,
+      "certified": false,
+      "lipschitz_bound": 0.00919372098345509,
+      "margin": 1e-08
+     }
+    },
+    "cz lone": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0000021318627461,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.0026245346963758216,
+     "haar_mean_D_record": 0.002664246399871332,
+     "haar_mean_ratio": 1.0151309500881616,
+     "accuracy_ratio": 3380.7821177089877,
+     "accuracy_ratio_of_means": 1088.9156949934575,
+     "mean_infidelity_to_actual": 2.4507431229749134e-06,
+     "max_violation": -6.573876110138599e-09,
+     "diamond_record_actual": 0.00034818823784723505,
+     "diamond_record_ideal": 0.003597645152598432,
+     "diamond_actual_ideal": 0.0035943699146591835,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 2,
+      "sym2_min_eig": -1.868760962316441e-09,
+      "certified": false,
+      "lipschitz_bound": 0.0004786247422742681,
+      "margin": 1e-08
+     }
+    }
+   },
+   "structure_unchanged": true,
+   "circuits": {
+    "honest": {
+     "under": {
+      "preserved": 18,
+      "bias": 7
+     },
+     "n": 48,
+     "logical": {
+      "|00>": 1.144937893004705,
+      "|11>": 1.2119575153894686
+     }
+    },
+    "plain": {
+     "under": {
+      "preserved": 30,
+      "bias": 16
+     },
+     "n": 48,
+     "logical": {
+      "|00>": 1.0423965065146985,
+      "|11>": 1.086576634755341
+     }
+    }
+   },
+   "pair_lam": 1.1625837127937197,
+   "lone_lam": 1.0304850998677333
+  }
+ },
+ "rb87_evered2023, Rabi 3.5 MHz": {
+  "averaged": {
+   "ok": true,
+   "gates": {
+    "rx": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0001657512391227,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.00020094550957960134,
+     "haar_mean_D_record": 0.00022108074208874128,
+     "haar_mean_ratio": 1.1002024506607035,
+     "accuracy_ratio": 265.97790443413805,
+     "accuracy_ratio_of_means": 118.81220353450787,
+     "mean_infidelity_to_actual": 1.6955648143643366e-06,
+     "max_violation": -6.6620009508966405e-09,
+     "diamond_record_actual": 4.934429884476483e-05,
+     "diamond_record_ideal": 0.00024897047760261853,
+     "diamond_actual_ideal": 0.00022755532761085413,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -3.987965688119994e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00023518246701239722,
+      "margin": 1e-08
+     }
+    },
+    "ry": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0006055610230729,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.0002006894897722733,
+     "haar_mean_D_record": 0.00022045108272932467,
+     "haar_mean_ratio": 1.0984684996681953,
+     "accuracy_ratio": 237.3185442698944,
+     "accuracy_ratio_of_means": 113.80365769602274,
+     "mean_infidelity_to_actual": 1.7629337601682283e-06,
+     "max_violation": -6.634215288237044e-09,
+     "diamond_record_actual": 4.930705105179401e-05,
+     "diamond_record_ideal": 0.00024777267004053114,
+     "diamond_actual_ideal": 0.00022755532761084026,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -4.152122359567798e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00022831844009886943,
+      "margin": 1e-08
+     }
+    },
+    "r": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0001611157115802,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.00019958726582539453,
+     "haar_mean_D_record": 0.00021931356399497814,
+     "haar_mean_ratio": 1.0988354546969987,
+     "accuracy_ratio": 271.10270464685794,
+     "accuracy_ratio_of_means": 121.63208508475644,
+     "mean_infidelity_to_actual": 1.6449824403125257e-06,
+     "max_violation": -6.6373363472038704e-09,
+     "diamond_record_actual": 4.8089846518959476e-05,
+     "diamond_record_ideal": 0.00024642219678231483,
+     "diamond_actual_ideal": 0.00022548923734419984,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -3.8551817977400255e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00023045840134518507,
+      "margin": 1e-08
+     }
+    },
+    "global_r": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0001611157115802,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.00019958726582539453,
+     "haar_mean_D_record": 0.00021931356399497814,
+     "haar_mean_ratio": 1.0988354546969987,
+     "accuracy_ratio": 271.10270464685794,
+     "accuracy_ratio_of_means": 121.63208508475644,
+     "mean_infidelity_to_actual": 1.6449824403125257e-06,
+     "max_violation": -6.6373363472038704e-09,
+     "diamond_record_actual": 4.8089846518959476e-05,
+     "diamond_record_ideal": 0.00024642219678231483,
+     "diamond_actual_ideal": 0.00022548923734419984,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -3.8551817977400255e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00023045840134518507,
+      "margin": 1e-08
+     }
+    },
+    "cz pair": {
+     "dishonest": 0,
+     "inputs": 540,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 40,
+     "worst_ratio": 1.0001488144100785,
+     "worst_input": "stabilizer/Bell #7",
+     "haar_mean_D_actual": 0.005277285606543467,
+     "haar_mean_D_record": 0.005769322051876289,
+     "haar_mean_ratio": 1.093236652706977,
+     "accuracy_ratio": 4.230325486370516,
+     "accuracy_ratio_of_means": 3.71564801878751,
+     "mean_infidelity_to_actual": 0.0014198607097528038,
+     "max_violation": -7.883657948681844e-09,
+     "diamond_record_actual": 0.010598212310898514,
+     "diamond_record_ideal": 0.00630255567196199,
+     "diamond_actual_ideal": 0.010835106350823359,
+     "sym2_certificate": {
+      "sym2_dim": 10,
+      "actual_maps": 1,
+      "sym2_min_eig": -0.0016856106976751441,
+      "certified": false,
+      "lipschitz_bound": 0.021499568065983805,
+      "margin": 1e-08
+     }
+    },
+    "cz lone": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0000022700542235,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.0037576250983244377,
+     "haar_mean_D_record": 0.004951176130866659,
+     "haar_mean_ratio": 1.3176344103818227,
+     "accuracy_ratio": 99.25839582589293,
+     "accuracy_ratio_of_means": 10.210132377872213,
+     "mean_infidelity_to_actual": 0.0003742506164129901,
+     "max_violation": -6.565974652872342e-09,
+     "diamond_record_actual": 0.004080013803224459,
+     "diamond_record_ideal": 0.006279717210382512,
+     "diamond_actual_ideal": 0.005116731868387198,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 2,
+      "sym2_min_eig": -0.0005433790723311337,
+      "certified": false,
+      "lipschitz_bound": 0.016320067754091568,
+      "margin": 1e-08
+     }
+    }
+   },
+   "structure_unchanged": true,
+   "circuits": {
+    "honest": {
+     "under": {
+      "preserved": 15,
+      "bias": 14
+     },
+     "n": 47,
+     "logical": {
+      "|00>": 3.0313170516653396,
+      "|11>": 1.4884338470739693
+     }
+    },
+    "plain": {
+     "under": {
+      "preserved": 20,
+      "bias": 14
+     },
+     "n": 47,
+     "logical": {
+      "|00>": 2.188244105277762,
+      "|11>": 0.9565089806447884
+     }
+    }
+   },
+   "pair_lam": 1.160731700269756,
+   "lone_lam": 1.2736483253472224
+  },
+  "sd_lone": {
+   "ok": true,
+   "gates": {
+    "rx": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0001657512391227,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.00020094550957960134,
+     "haar_mean_D_record": 0.00022108074208874128,
+     "haar_mean_ratio": 1.1002024506607035,
+     "accuracy_ratio": 265.97790443413805,
+     "accuracy_ratio_of_means": 118.81220353450787,
+     "mean_infidelity_to_actual": 1.6955648143643366e-06,
+     "max_violation": -6.6620009508966405e-09,
+     "diamond_record_actual": 4.934429884476483e-05,
+     "diamond_record_ideal": 0.00024897047760261853,
+     "diamond_actual_ideal": 0.00022755532761085413,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -3.987965688119994e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00023518246701239722,
+      "margin": 1e-08
+     }
+    },
+    "ry": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0006055610230729,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.0002006894897722733,
+     "haar_mean_D_record": 0.00022045108272932467,
+     "haar_mean_ratio": 1.0984684996681953,
+     "accuracy_ratio": 237.3185442698944,
+     "accuracy_ratio_of_means": 113.80365769602274,
+     "mean_infidelity_to_actual": 1.7629337601682283e-06,
+     "max_violation": -6.634215288237044e-09,
+     "diamond_record_actual": 4.930705105179401e-05,
+     "diamond_record_ideal": 0.00024777267004053114,
+     "diamond_actual_ideal": 0.00022755532761084026,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -4.152122359567798e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00022831844009886943,
+      "margin": 1e-08
+     }
+    },
+    "r": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0001611157115802,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.00019958726582539453,
+     "haar_mean_D_record": 0.00021931356399497814,
+     "haar_mean_ratio": 1.0988354546969987,
+     "accuracy_ratio": 271.10270464685794,
+     "accuracy_ratio_of_means": 121.63208508475644,
+     "mean_infidelity_to_actual": 1.6449824403125257e-06,
+     "max_violation": -6.6373363472038704e-09,
+     "diamond_record_actual": 4.8089846518959476e-05,
+     "diamond_record_ideal": 0.00024642219678231483,
+     "diamond_actual_ideal": 0.00022548923734419984,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -3.8551817977400255e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00023045840134518507,
+      "margin": 1e-08
+     }
+    },
+    "global_r": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0001611157115802,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.00019958726582539453,
+     "haar_mean_D_record": 0.00021931356399497814,
+     "haar_mean_ratio": 1.0988354546969987,
+     "accuracy_ratio": 271.10270464685794,
+     "accuracy_ratio_of_means": 121.63208508475644,
+     "mean_infidelity_to_actual": 1.6449824403125257e-06,
+     "max_violation": -6.6373363472038704e-09,
+     "diamond_record_actual": 4.8089846518959476e-05,
+     "diamond_record_ideal": 0.00024642219678231483,
+     "diamond_actual_ideal": 0.00022548923734419984,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -3.8551817977400255e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00023045840134518507,
+      "margin": 1e-08
+     }
+    },
+    "cz pair": {
+     "dishonest": 0,
+     "inputs": 540,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 40,
+     "worst_ratio": 1.0032236214012527,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.005277285606543467,
+     "haar_mean_D_record": 0.0064463159089615946,
+     "haar_mean_ratio": 1.2215211359735034,
+     "accuracy_ratio": 4.750190407013405,
+     "accuracy_ratio_of_means": 3.5962664829878546,
+     "mean_infidelity_to_actual": 0.001466994355981114,
+     "max_violation": -7.940555546426253e-09,
+     "diamond_record_actual": 0.010222797615533179,
+     "diamond_record_ideal": 0.008468079191666408,
+     "diamond_actual_ideal": 0.010835106350823359,
+     "sym2_certificate": {
+      "sym2_dim": 10,
+      "actual_maps": 1,
+      "sym2_min_eig": -0.00046874458386949826,
+      "certified": false,
+      "lipschitz_bound": 0.01816894833198887,
+      "margin": 1e-08
+     }
+    },
+    "cz lone": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0000016371075213,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.0037576250983244377,
+     "haar_mean_D_record": 0.0038102289510964626,
+     "haar_mean_ratio": 1.013999228607314,
+     "accuracy_ratio": 3853.566690277399,
+     "accuracy_ratio_of_means": 1339.4943182479517,
+     "mean_infidelity_to_actual": 2.852679764312055e-06,
+     "max_violation": -6.59011978321189e-09,
+     "diamond_record_actual": 0.000491527824776603,
+     "diamond_record_ideal": 0.00512529302710988,
+     "diamond_actual_ideal": 0.005116731868387198,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 2,
+      "sym2_min_eig": -3.0473286635059187e-06,
+      "certified": false,
+      "lipschitz_bound": 0.0006505111303115256,
+      "margin": 1e-08
+     }
+    }
+   },
+   "structure_unchanged": true,
+   "circuits": {
+    "honest": {
+     "under": {
+      "preserved": 3,
+      "bias": 0
+     },
+     "n": 47,
+     "logical": {
+      "|00>": 1.377725001412187,
+      "|11>": 1.3871184800529481
+     }
+    },
+    "plain": {
+     "under": {
+      "preserved": 32,
+      "bias": 3
+     },
+     "n": 47,
+     "logical": {
+      "|00>": 1.055884586995713,
+      "|11>": 1.102923220405822
+     }
+    }
+   },
+   "pair_lam": 1.122276897799781,
+   "lone_lam": 1.0297466536557194
+  }
+ },
+ "rb87_evered2023, recalibrated": {
+  "averaged": {
+   "ok": true,
+   "gates": {
+    "rx": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0001657512391227,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.00020094550957960134,
+     "haar_mean_D_record": 0.00022108074208874128,
+     "haar_mean_ratio": 1.1002024506607035,
+     "accuracy_ratio": 265.97790443413805,
+     "accuracy_ratio_of_means": 118.81220353450787,
+     "mean_infidelity_to_actual": 1.6955648143643366e-06,
+     "max_violation": -6.6620009508966405e-09,
+     "diamond_record_actual": 4.934429884476483e-05,
+     "diamond_record_ideal": 0.00024897047760261853,
+     "diamond_actual_ideal": 0.00022755532761085413,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -3.987965688119994e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00023518246701239722,
+      "margin": 1e-08
+     }
+    },
+    "ry": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0006055610230729,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.0002006894897722733,
+     "haar_mean_D_record": 0.00022045108272932467,
+     "haar_mean_ratio": 1.0984684996681953,
+     "accuracy_ratio": 237.3185442698944,
+     "accuracy_ratio_of_means": 113.80365769602274,
+     "mean_infidelity_to_actual": 1.7629337601682283e-06,
+     "max_violation": -6.634215288237044e-09,
+     "diamond_record_actual": 4.930705105179401e-05,
+     "diamond_record_ideal": 0.00024777267004053114,
+     "diamond_actual_ideal": 0.00022755532761084026,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -4.152122359567798e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00022831844009886943,
+      "margin": 1e-08
+     }
+    },
+    "r": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0001611157115802,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.00019958726582539453,
+     "haar_mean_D_record": 0.00021931356399497814,
+     "haar_mean_ratio": 1.0988354546969987,
+     "accuracy_ratio": 271.10270464685794,
+     "accuracy_ratio_of_means": 121.63208508475644,
+     "mean_infidelity_to_actual": 1.6449824403125257e-06,
+     "max_violation": -6.6373363472038704e-09,
+     "diamond_record_actual": 4.8089846518959476e-05,
+     "diamond_record_ideal": 0.00024642219678231483,
+     "diamond_actual_ideal": 0.00022548923734419984,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -3.8551817977400255e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00023045840134518507,
+      "margin": 1e-08
+     }
+    },
+    "global_r": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0001611157115802,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.00019958726582539453,
+     "haar_mean_D_record": 0.00021931356399497814,
+     "haar_mean_ratio": 1.0988354546969987,
+     "accuracy_ratio": 271.10270464685794,
+     "accuracy_ratio_of_means": 121.63208508475644,
+     "mean_infidelity_to_actual": 1.6449824403125257e-06,
+     "max_violation": -6.6373363472038704e-09,
+     "diamond_record_actual": 4.8089846518959476e-05,
+     "diamond_record_ideal": 0.00024642219678231483,
+     "diamond_actual_ideal": 0.00022548923734419984,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -3.8551817977400255e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00023045840134518507,
+      "margin": 1e-08
+     }
+    },
+    "cz pair": {
+     "dishonest": 0,
+     "inputs": 540,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 40,
+     "worst_ratio": 1.0001230166946464,
+     "worst_input": "stabilizer/Bell #7",
+     "haar_mean_D_actual": 0.0038047967328277295,
+     "haar_mean_D_record": 0.0042442384377762675,
+     "haar_mean_ratio": 1.1154967625884036,
+     "accuracy_ratio": 4.520611071847285,
+     "accuracy_ratio_of_means": 3.8042682533017054,
+     "mean_infidelity_to_actual": 0.0010000718835982828,
+     "max_violation": -7.891661102377157e-09,
+     "diamond_record_actual": 0.004072106870111016,
+     "diamond_record_ideal": 0.004590053640346899,
+     "diamond_actual_ideal": 0.004217789548980513,
+     "sym2_certificate": {
+      "sym2_dim": 10,
+      "actual_maps": 1,
+      "sym2_min_eig": -0.0006765632353033531,
+      "certified": false,
+      "lipschitz_bound": 0.016298410357199516,
+      "margin": 1e-08
+     }
+    },
+    "cz lone": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0000027828418903,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.0026809622162564297,
+     "haar_mean_D_record": 0.0036373899164435855,
+     "haar_mean_ratio": 1.356747922215281,
+     "accuracy_ratio": 95.18856140707503,
+     "accuracy_ratio_of_means": 8.788713413428296,
+     "mean_infidelity_to_actual": 0.0003101709562473558,
+     "max_violation": -6.589557788316824e-09,
+     "diamond_record_actual": 0.003269428551669026,
+     "diamond_record_ideal": 0.004487186078830579,
+     "diamond_actual_ideal": 0.003662752408625428,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 2,
+      "sym2_min_eig": -0.0004354186612870591,
+      "certified": false,
+      "lipschitz_bound": 0.013077724991340745,
+      "margin": 1e-08
+     }
+    }
+   },
+   "structure_unchanged": true,
+   "circuits": {
+    "honest": {
+     "under": {
+      "preserved": 13,
+      "bias": 14
+     },
+     "n": 47,
+     "logical": {
+      "|00>": 2.5103204619027033,
+      "|11>": 1.362912373223566
+     }
+    },
+    "plain": {
+     "under": {
+      "preserved": 18,
+      "bias": 14
+     },
+     "n": 47,
+     "logical": {
+      "|00>": 1.9059945445865618,
+      "|11>": 0.9639784898808106
+     }
+    }
+   },
+   "pair_lam": 1.1588487845200073,
+   "lone_lam": 1.314227516739562
+  },
+  "sd_lone": {
+   "ok": true,
+   "gates": {
+    "rx": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0001657512391227,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.00020094550957960134,
+     "haar_mean_D_record": 0.00022108074208874128,
+     "haar_mean_ratio": 1.1002024506607035,
+     "accuracy_ratio": 265.97790443413805,
+     "accuracy_ratio_of_means": 118.81220353450787,
+     "mean_infidelity_to_actual": 1.6955648143643366e-06,
+     "max_violation": -6.6620009508966405e-09,
+     "diamond_record_actual": 4.934429884476483e-05,
+     "diamond_record_ideal": 0.00024897047760261853,
+     "diamond_actual_ideal": 0.00022755532761085413,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -3.987965688119994e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00023518246701239722,
+      "margin": 1e-08
+     }
+    },
+    "ry": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0006055610230729,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.0002006894897722733,
+     "haar_mean_D_record": 0.00022045108272932467,
+     "haar_mean_ratio": 1.0984684996681953,
+     "accuracy_ratio": 237.3185442698944,
+     "accuracy_ratio_of_means": 113.80365769602274,
+     "mean_infidelity_to_actual": 1.7629337601682283e-06,
+     "max_violation": -6.634215288237044e-09,
+     "diamond_record_actual": 4.930705105179401e-05,
+     "diamond_record_ideal": 0.00024777267004053114,
+     "diamond_actual_ideal": 0.00022755532761084026,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -4.152122359567798e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00022831844009886943,
+      "margin": 1e-08
+     }
+    },
+    "r": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0001611157115802,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.00019958726582539453,
+     "haar_mean_D_record": 0.00021931356399497814,
+     "haar_mean_ratio": 1.0988354546969987,
+     "accuracy_ratio": 271.10270464685794,
+     "accuracy_ratio_of_means": 121.63208508475644,
+     "mean_infidelity_to_actual": 1.6449824403125257e-06,
+     "max_violation": -6.6373363472038704e-09,
+     "diamond_record_actual": 4.8089846518959476e-05,
+     "diamond_record_ideal": 0.00024642219678231483,
+     "diamond_actual_ideal": 0.00022548923734419984,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -3.8551817977400255e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00023045840134518507,
+      "margin": 1e-08
+     }
+    },
+    "global_r": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0001611157115802,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.00019958726582539453,
+     "haar_mean_D_record": 0.00021931356399497814,
+     "haar_mean_ratio": 1.0988354546969987,
+     "accuracy_ratio": 271.10270464685794,
+     "accuracy_ratio_of_means": 121.63208508475644,
+     "mean_infidelity_to_actual": 1.6449824403125257e-06,
+     "max_violation": -6.6373363472038704e-09,
+     "diamond_record_actual": 4.8089846518959476e-05,
+     "diamond_record_ideal": 0.00024642219678231483,
+     "diamond_actual_ideal": 0.00022548923734419984,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 1,
+      "sym2_min_eig": -3.8551817977400255e-05,
+      "certified": false,
+      "lipschitz_bound": 0.00023045840134518507,
+      "margin": 1e-08
+     }
+    },
+    "cz pair": {
+     "dishonest": 0,
+     "inputs": 540,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 40,
+     "worst_ratio": 1.0051527698925649,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.0038047967328277295,
+     "haar_mean_D_record": 0.00457540899656804,
+     "haar_mean_ratio": 1.2025370388624128,
+     "accuracy_ratio": 4.961130306967252,
+     "accuracy_ratio_of_means": 3.7099112486871766,
+     "mean_infidelity_to_actual": 0.0010255074751825655,
+     "max_violation": -7.98121568834631e-09,
+     "diamond_record_actual": 0.0033640854394585123,
+     "diamond_record_ideal": 0.00604864000353815,
+     "diamond_actual_ideal": 0.004217789548980513,
+     "sym2_certificate": {
+      "sym2_dim": 10,
+      "actual_maps": 1,
+      "sym2_min_eig": -0.0002657185874541153,
+      "certified": false,
+      "lipschitz_bound": 0.011443883453760602,
+      "margin": 1e-08
+     }
+    },
+    "cz lone": {
+     "dishonest": 0,
+     "inputs": 506,
+     "dishonest_stabilizer": 0,
+     "stabilizer_inputs": 6,
+     "worst_ratio": 1.0000022638792332,
+     "worst_input": "Haar",
+     "haar_mean_D_actual": 0.0026809622162564297,
+     "haar_mean_D_record": 0.0027208238349069828,
+     "haar_mean_ratio": 1.0148684000128185,
+     "accuracy_ratio": 4056.6466373340136,
+     "accuracy_ratio_of_means": 1140.9616068893151,
+     "mean_infidelity_to_actual": 2.3892159273081195e-06,
+     "max_violation": -6.5541144733671786e-09,
+     "diamond_record_actual": 0.00012030892882497607,
+     "diamond_record_ideal": 0.0036775195312323313,
+     "diamond_actual_ideal": 0.003662752408625428,
+     "sym2_certificate": {
+      "sym2_dim": 3,
+      "actual_maps": 2,
+      "sym2_min_eig": -1.232498019821965e-09,
+      "certified": false,
+      "lipschitz_bound": 0.0004814357461123666,
+      "margin": 1e-08
+     }
+    }
+   },
+   "structure_unchanged": true,
+   "circuits": {
+    "honest": {
+     "under": {
+      "preserved": 0,
+      "bias": 0
+     },
+     "n": 47,
+     "logical": {
+      "|00>": 1.2661759262584271,
+      "|11>": 1.2889567120500194
+     }
+    },
+    "plain": {
+     "under": {
+      "preserved": 28,
+      "bias": 3
+     },
+     "n": 47,
+     "logical": {
+      "|00>": 1.04262576839753,
+      "|11>": 1.0810891388665225
+     }
+    }
+   },
+   "pair_lam": 1.1061255600161293,
+   "lone_lam": 1.0294337371513491
+  }
+ },
+ "provenance": {
+  "oraql_version": "0.2.0",
+  "schema_versions": {
+   "physical_parameters.json": "0.9.0",
+   "calibration_update.json": "0.1.0",
+   "calibration_record.json": "0.8.0",
+   "native_program.json": "1.3.0",
+   "circuit_lowering.json": "0.1.0",
+   "logical_lowering.json": "0.1.0",
+   "backend_request.json": "0.1.0",
+   "backend_result.json": "0.1.0",
+   "gate_response.json": "0.1.0",
+   "result_document.json": "0.2.0",
+   "program_document.json": "0.2.0"
+  },
+  "record": {
+   "calibration_ref": "a744c6efe8d7c891",
+   "physical_ref": "3531aa60eebb7ace",
+   "cz_protocol": "time_optimal_two_pulse",
+   "generated_at": "2026-12-04T12:00:00Z"
+  },
+  "options": {
+   "assess_haar_inputs": 500
+  },
+  "seeds": "fixed in oraql.pulse.honest (fit: seeds 0 and 1; assess: 7)"
+ }
+}

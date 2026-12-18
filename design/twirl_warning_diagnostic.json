@@ -1,0 +1,946 @@
+{
+ "description": "Bounded diagnostic of the NumPy matmul RuntimeWarnings once seen in oraql.pulse.twirl (round 5: NQ-07, ACT-39, G4-T13).",
+ "source": "scripts/diagnose_twirl_warnings.py",
+ "round4_excerpt": "oraql_feedback/round5 evidence/warning_excerpt.json: divide by zero, overflow, invalid in matmul",
+ "provenance": {
+  "git": {
+   "commit": "8b957a3235cc45d2b6736802c9e9eadb9b0bd2b9",
+   "dirty": false
+  },
+  "runtime": {
+   "python": "3.12.11",
+   "implementation": "CPython",
+   "system": "Darwin",
+   "release": "27.0.0",
+   "machine": "arm64",
+   "numpy": "2.2.6",
+   "scipy": "1.18.1",
+   "blas": {
+    "blas": {
+     "name": "accelerate",
+     "found": true,
+     "version": "unknown",
+     "detection method": "system",
+     "include directory": "unknown",
+     "lib directory": "unknown",
+     "openblas configuration": "unknown",
+     "pc file directory": "unknown"
+    },
+    "lapack": {
+     "name": "accelerate",
+     "found": true,
+     "version": "unknown",
+     "detection method": "system",
+     "include directory": "unknown",
+     "lib directory": "unknown",
+     "openblas configuration": "unknown",
+     "pc file directory": "unknown"
+    }
+   },
+   "thread_env": {
+    "OMP_NUM_THREADS": null,
+    "OPENBLAS_NUM_THREADS": null,
+    "MKL_NUM_THREADS": null,
+    "VECLIB_MAXIMUM_THREADS": null,
+    "RAYON_NUM_THREADS": null
+   }
+  },
+  "versions": {
+   "oraql-contracts": "0.2.0",
+   "oraql-atoms": "0.2.0",
+   "oraql-native": "0.2.0",
+   "oraql-qec": "0.2.0",
+   "oraql-ppvm": "0.2.0",
+   "oraql-lab": "0.2.0",
+   "stim": "1.16.0",
+   "sinter": "1.16.0",
+   "numpy": "2.2.6",
+   "scipy": "1.18.1",
+   "bloqade-circuit": "0.15.3",
+   "pydantic": "2.14.1"
+  }
+ },
+ "drivers": [
+  {
+   "driver": "cs133_radnaev2024: build_record",
+   "flags": 0,
+   "site_executions": 174040
+  },
+  {
+   "driver": "cs133_radnaev2024: build_record state_dependent",
+   "flags": 0,
+   "site_executions": 174040
+  },
+  {
+   "driver": "cs133_radnaev2024: build_record honest",
+   "flags": 0,
+   "site_executions": 217544
+  },
+  {
+   "driver": "cs133_radnaev2024: build_record recalibrate",
+   "flags": 0,
+   "site_executions": 303752
+  },
+  {
+   "driver": "cs133_radnaev2024: cz_spread_record",
+   "flags": 0,
+   "site_executions": 130512
+  },
+  {
+   "driver": "cs133_radnaev2024: cz_partner_channel(2)",
+   "flags": 0,
+   "site_executions": 32666
+  },
+  {
+   "driver": "cs133_radnaev2024: cz_partner_channel(3)",
+   "flags": 0,
+   "site_executions": 32666
+  },
+  {
+   "driver": "rb87_bluvstein2024: build_record",
+   "flags": 0,
+   "site_executions": 1728
+  },
+  {
+   "driver": "rb87_bluvstein2024: build_record state_dependent",
+   "flags": 0,
+   "site_executions": 1728
+  },
+  {
+   "driver": "rb87_bluvstein2024: build_record honest",
+   "flags": 0,
+   "site_executions": 2154
+  },
+  {
+   "driver": "rb87_bluvstein2024: build_record recalibrate",
+   "flags": 0,
+   "site_executions": 2624
+  },
+  {
+   "driver": "rb87_bluvstein2024: cz_spread_record",
+   "flags": 0,
+   "site_executions": 1278
+  },
+  {
+   "driver": "rb87_bluvstein2024: cz_partner_channel(2)",
+   "flags": 0,
+   "site_executions": 298
+  },
+  {
+   "driver": "rb87_bluvstein2024: cz_partner_channel(3)",
+   "flags": 0,
+   "site_executions": 298
+  },
+  {
+   "driver": "rb87_evered2023: build_record",
+   "flags": 0,
+   "site_executions": 1728
+  },
+  {
+   "driver": "rb87_evered2023: build_record state_dependent",
+   "flags": 0,
+   "site_executions": 1728
+  },
+  {
+   "driver": "rb87_evered2023: build_record honest",
+   "flags": 0,
+   "site_executions": 2154
+  },
+  {
+   "driver": "rb87_evered2023: build_record recalibrate",
+   "flags": 0,
+   "site_executions": 2624
+  },
+  {
+   "driver": "rb87_evered2023: cz_spread_record",
+   "flags": 0,
+   "site_executions": 1278
+  },
+  {
+   "driver": "rb87_evered2023: cz_partner_channel(2)",
+   "flags": 0,
+   "site_executions": 298
+  },
+  {
+   "driver": "rb87_evered2023: cz_partner_channel(3)",
+   "flags": 0,
+   "site_executions": 298
+  }
+ ],
+ "driver_errors": [],
+ "sites": {
+  "57": {
+   "round4_line": 57,
+   "operands": [
+    "c.conj().T",
+    "c"
+   ],
+   "executions": 2544,
+   "compared_with_einsum": 25,
+   "flags": {},
+   "max_abs_diff": 0.0,
+   "max_rel_diff": 0.0,
+   "samples": [
+    {
+     "left": {
+      "shape": [
+       25,
+       25
+      ],
+      "dtype": "complex128",
+      "max_abs": 0.04747687654610985,
+      "min_nonzero_abs": 0.04747687654610985,
+      "zeros": 620,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "right": {
+      "shape": [
+       25,
+       25
+      ],
+      "dtype": "complex128",
+      "max_abs": 0.04747687654610985,
+      "min_nonzero_abs": 0.04747687654610985,
+      "zeros": 620,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "result": {
+      "shape": [
+       25,
+       25
+      ],
+      "dtype": "complex128",
+      "max_abs": 0.0022540538065745556,
+      "min_nonzero_abs": 0.0022540538065745556,
+      "zeros": 620,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "max_abs_diff_vs_einsum": 0.0
+    },
+    {
+     "left": {
+      "shape": [
+       25,
+       25
+      ],
+      "dtype": "complex128",
+      "max_abs": 0.06632493928051528,
+      "min_nonzero_abs": 0.06632493928051528,
+      "zeros": 620,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "right": {
+      "shape": [
+       25,
+       25
+      ],
+      "dtype": "complex128",
+      "max_abs": 0.06632493928051528,
+      "min_nonzero_abs": 0.06632493928051528,
+      "zeros": 620,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "result": {
+      "shape": [
+       25,
+       25
+      ],
+      "dtype": "complex128",
+      "max_abs": 0.004398997570564039,
+      "min_nonzero_abs": 0.004398997570564039,
+      "zeros": 620,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "max_abs_diff_vs_einsum": 0.0
+    },
+    {
+     "left": {
+      "shape": [
+       25,
+       25
+      ],
+      "dtype": "complex128",
+      "max_abs": 0.01986001691336249,
+      "min_nonzero_abs": 0.01986001691336249,
+      "zeros": 620,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "right": {
+      "shape": [
+       25,
+       25
+      ],
+      "dtype": "complex128",
+      "max_abs": 0.01986001691336249,
+      "min_nonzero_abs": 0.01986001691336249,
+      "zeros": 620,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "result": {
+      "shape": [
+       25,
+       25
+      ],
+      "dtype": "complex128",
+      "max_abs": 0.0003944202717990442,
+      "min_nonzero_abs": 0.0003944202717990442,
+      "zeros": 620,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "max_abs_diff_vs_einsum": 0.0
+    }
+   ]
+  },
+  "398": {
+   "round4_line": 398,
+   "operands": [
+    "(d[:, None] * cache[key] * np.conj(d)[None, :])",
+    "S"
+   ],
+   "executions": 1080868,
+   "compared_with_einsum": 2181,
+   "flags": {},
+   "max_abs_diff": 8.88178583061607e-16,
+   "max_rel_diff": 8.88178583061607e-16,
+   "samples": [
+    {
+     "left": {
+      "shape": [
+       121,
+       121
+      ],
+      "dtype": "complex128",
+      "max_abs": 1.0,
+      "min_nonzero_abs": 7.314468057137568e-08,
+      "zeros": 13912,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "right": {
+      "shape": [
+       121,
+       121
+      ],
+      "dtype": "complex128",
+      "max_abs": 1.0,
+      "min_nonzero_abs": 1.0,
+      "zeros": 14520,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "result": {
+      "shape": [
+       121,
+       121
+      ],
+      "dtype": "complex128",
+      "max_abs": 1.0,
+      "min_nonzero_abs": 7.314468057137568e-08,
+      "zeros": 13912,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "max_abs_diff_vs_einsum": 0.0
+    },
+    {
+     "left": {
+      "shape": [
+       121,
+       121
+      ],
+      "dtype": "complex128",
+      "max_abs": 1.0,
+      "min_nonzero_abs": 7.31446805713757e-08,
+      "zeros": 13912,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "right": {
+      "shape": [
+       121,
+       121
+      ],
+      "dtype": "complex128",
+      "max_abs": 1.0,
+      "min_nonzero_abs": 7.314468057137568e-08,
+      "zeros": 13912,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "result": {
+      "shape": [
+       121,
+       121
+      ],
+      "dtype": "complex128",
+      "max_abs": 1.0,
+      "min_nonzero_abs": 1.1629362727104252e-06,
+      "zeros": 13912,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "max_abs_diff_vs_einsum": 3.3306691179917683e-16
+    },
+    {
+     "left": {
+      "shape": [
+       121,
+       121
+      ],
+      "dtype": "complex128",
+      "max_abs": 1.0,
+      "min_nonzero_abs": 7.31446805713757e-08,
+      "zeros": 13912,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "right": {
+      "shape": [
+       121,
+       121
+      ],
+      "dtype": "complex128",
+      "max_abs": 1.0,
+      "min_nonzero_abs": 1.1629362727104252e-06,
+      "zeros": 13912,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "result": {
+      "shape": [
+       121,
+       121
+      ],
+      "dtype": "complex128",
+      "max_abs": 1.0,
+      "min_nonzero_abs": 5.825922087587122e-06,
+      "zeros": 13912,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "max_abs_diff_vs_einsum": 2.482534153247273e-16
+    }
+   ]
+  },
+  "438": {
+   "round4_line": 438,
+   "operands": [
+    "S",
+    "vec(X0)"
+   ],
+   "executions": 1152,
+   "compared_with_einsum": 22,
+   "flags": {},
+   "max_abs_diff": 2.220446049250313e-16,
+   "max_rel_diff": 2.220446049250313e-16,
+   "samples": [
+    {
+     "left": {
+      "shape": [
+       25,
+       25
+      ],
+      "dtype": "complex128",
+      "max_abs": 1.0,
+      "min_nonzero_abs": 0.4999994454858371,
+      "zeros": 576,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "right": {
+      "shape": [
+       25
+      ],
+      "dtype": "complex128",
+      "max_abs": 1.0000000000000002,
+      "min_nonzero_abs": 1.1102230246251565e-16,
+      "zeros": 21,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "result": {
+      "shape": [
+       25
+      ],
+      "dtype": "complex128",
+      "max_abs": 1.0000000000000002,
+      "min_nonzero_abs": 2.2204452526864587e-16,
+      "zeros": 21,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "max_abs_diff_vs_einsum": 1.1102230246251565e-16
+    },
+    {
+     "left": {
+      "shape": [
+       25,
+       25
+      ],
+      "dtype": "complex128",
+      "max_abs": 1.0,
+      "min_nonzero_abs": 0.4999994454858371,
+      "zeros": 576,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "right": {
+      "shape": [
+       25
+      ],
+      "dtype": "complex128",
+      "max_abs": 1.0,
+      "min_nonzero_abs": 1.0,
+      "zeros": 23,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "result": {
+      "shape": [
+       25
+      ],
+      "dtype": "complex128",
+      "max_abs": 0.9999991402384649,
+      "min_nonzero_abs": 5.551115123125783e-17,
+      "zeros": 21,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "max_abs_diff_vs_einsum": 0.0
+    },
+    {
+     "left": {
+      "shape": [
+       25,
+       25
+      ],
+      "dtype": "complex128",
+      "max_abs": 1.0,
+      "min_nonzero_abs": 0.4999994454858371,
+      "zeros": 576,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "right": {
+      "shape": [
+       25
+      ],
+      "dtype": "complex128",
+      "max_abs": 1.0000000000000002,
+      "min_nonzero_abs": 1.1102230246251565e-16,
+      "zeros": 21,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "result": {
+      "shape": [
+       25
+      ],
+      "dtype": "complex128",
+      "max_abs": 0.999999531785855,
+      "min_nonzero_abs": 2.4926688807491725e-07,
+      "zeros": 21,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "max_abs_diff_vs_einsum": 1.1102219658339725e-16
+    }
+   ]
+  },
+  "471": {
+   "round4_line": 471,
+   "operands": [
+    "S",
+    "vec(rho)"
+   ],
+   "executions": 456,
+   "compared_with_einsum": 20,
+   "flags": {},
+   "max_abs_diff": 0.0,
+   "max_rel_diff": 0.0,
+   "samples": [
+    {
+     "left": {
+      "shape": [
+       25,
+       25
+      ],
+      "dtype": "complex128",
+      "max_abs": 1.0,
+      "min_nonzero_abs": 0.4999994454858371,
+      "zeros": 576,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "right": {
+      "shape": [
+       25
+      ],
+      "dtype": "complex128",
+      "max_abs": 1.0,
+      "min_nonzero_abs": 1.0,
+      "zeros": 24,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "result": {
+      "shape": [
+       25
+      ],
+      "dtype": "complex128",
+      "max_abs": 0.5000001246334442,
+      "min_nonzero_abs": 0.4999997658929274,
+      "zeros": 21,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "max_abs_diff_vs_einsum": 0.0
+    },
+    {
+     "left": {
+      "shape": [
+       25,
+       25
+      ],
+      "dtype": "complex128",
+      "max_abs": 1.0,
+      "min_nonzero_abs": 0.4999994454858371,
+      "zeros": 576,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "right": {
+      "shape": [
+       25
+      ],
+      "dtype": "complex128",
+      "max_abs": 1.0,
+      "min_nonzero_abs": 1.0,
+      "zeros": 24,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "result": {
+      "shape": [
+       25
+      ],
+      "dtype": "complex128",
+      "max_abs": 0.500000124633444,
+      "min_nonzero_abs": 0.4999997658929275,
+      "zeros": 21,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "max_abs_diff_vs_einsum": 0.0
+    },
+    {
+     "left": {
+      "shape": [
+       25,
+       25
+      ],
+      "dtype": "complex128",
+      "max_abs": 1.0,
+      "min_nonzero_abs": 0.4999994454858371,
+      "zeros": 576,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "right": {
+      "shape": [
+       25
+      ],
+      "dtype": "complex128",
+      "max_abs": 1.0,
+      "min_nonzero_abs": 1.0,
+      "zeros": 24,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "result": {
+      "shape": [
+       25
+      ],
+      "dtype": "complex128",
+      "max_abs": 0.5000001246334442,
+      "min_nonzero_abs": 0.4999997658929274,
+      "zeros": 21,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "max_abs_diff_vs_einsum": 0.0
+    }
+   ]
+  },
+  "524": {
+   "round4_line": 524,
+   "operands": [
+    "S_noiseless",
+    "vec(rho)"
+   ],
+   "executions": 176,
+   "compared_with_einsum": 20,
+   "flags": {},
+   "max_abs_diff": 0.0,
+   "max_rel_diff": 0.0,
+   "samples": [
+    {
+     "left": {
+      "shape": [
+       625,
+       625
+      ],
+      "dtype": "complex128",
+      "max_abs": 1.0000000000000087,
+      "min_nonzero_abs": 1.16573415452498e-16,
+      "zeros": 389896,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "right": {
+      "shape": [
+       625
+      ],
+      "dtype": "complex128",
+      "max_abs": 1.0,
+      "min_nonzero_abs": 1.0,
+      "zeros": 624,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "result": {
+      "shape": [
+       625
+      ],
+      "dtype": "complex128",
+      "max_abs": 1.0000000000000053,
+      "min_nonzero_abs": 2.837930649722843e-08,
+      "zeros": 623,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "max_abs_diff_vs_einsum": 0.0
+    },
+    {
+     "left": {
+      "shape": [
+       625,
+       625
+      ],
+      "dtype": "complex128",
+      "max_abs": 1.0000000000000087,
+      "min_nonzero_abs": 1.16573415452498e-16,
+      "zeros": 389896,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "right": {
+      "shape": [
+       625
+      ],
+      "dtype": "complex128",
+      "max_abs": 1.0,
+      "min_nonzero_abs": 1.0,
+      "zeros": 624,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "result": {
+      "shape": [
+       625
+      ],
+      "dtype": "complex128",
+      "max_abs": 0.999999999999998,
+      "min_nonzero_abs": 8.670698106828636e-09,
+      "zeros": 621,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "max_abs_diff_vs_einsum": 0.0
+    },
+    {
+     "left": {
+      "shape": [
+       625,
+       625
+      ],
+      "dtype": "complex128",
+      "max_abs": 1.0000000000000087,
+      "min_nonzero_abs": 1.16573415452498e-16,
+      "zeros": 389896,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "right": {
+      "shape": [
+       625
+      ],
+      "dtype": "complex128",
+      "max_abs": 1.0,
+      "min_nonzero_abs": 1.0,
+      "zeros": 624,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "result": {
+      "shape": [
+       625
+      ],
+      "dtype": "complex128",
+      "max_abs": 1.0000000000000053,
+      "min_nonzero_abs": 2.837930649722843e-08,
+      "zeros": 623,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "max_abs_diff_vs_einsum": 0.0
+    }
+   ]
+  },
+  "733": {
+   "round4_line": 729,
+   "operands": [
+    "S2",
+    "vec(np.kron(rho_a, embed_comp(U.conj().T @ Pj @ U, 1)))"
+   ],
+   "executions": 240,
+   "compared_with_einsum": 20,
+   "flags": {},
+   "max_abs_diff": 3.3068166260807885e-18,
+   "max_rel_diff": 3.316813627120596e-18,
+   "samples": [
+    {
+     "left": {
+      "shape": [
+       625,
+       625
+      ],
+      "dtype": "complex128",
+      "max_abs": 1.0000000000000004,
+      "min_nonzero_abs": 4.167370411509577e-11,
+      "zeros": 389104,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "right": {
+      "shape": [
+       625
+      ],
+      "dtype": "complex128",
+      "max_abs": 1.0,
+      "min_nonzero_abs": 1.0,
+      "zeros": 623,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "result": {
+      "shape": [
+       625
+      ],
+      "dtype": "complex128",
+      "max_abs": 1.0003555827800192,
+      "min_nonzero_abs": 0.00032191991307395227,
+      "zeros": 618,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "max_abs_diff_vs_einsum": 0.0
+    },
+    {
+     "left": {
+      "shape": [
+       625,
+       625
+      ],
+      "dtype": "complex128",
+      "max_abs": 1.0000000000000004,
+      "min_nonzero_abs": 4.167370411509577e-11,
+      "zeros": 389104,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "right": {
+      "shape": [
+       625
+      ],
+      "dtype": "complex128",
+      "max_abs": 1.0,
+      "min_nonzero_abs": 1.0,
+      "zeros": 623,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "result": {
+      "shape": [
+       625
+      ],
+      "dtype": "complex128",
+      "max_abs": 0.9969859623814858,
+      "min_nonzero_abs": 0.0006504861334199568,
+      "zeros": 621,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "max_abs_diff_vs_einsum": 1.6263032587282567e-19
+    },
+    {
+     "left": {
+      "shape": [
+       625,
+       625
+      ],
+      "dtype": "complex128",
+      "max_abs": 1.0000000000000004,
+      "min_nonzero_abs": 4.167370411509577e-11,
+      "zeros": 389104,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "right": {
+      "shape": [
+       625
+      ],
+      "dtype": "complex128",
+      "max_abs": 1.0,
+      "min_nonzero_abs": 1.0,
+      "zeros": 623,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "result": {
+      "shape": [
+       625
+      ],
+      "dtype": "complex128",
+      "max_abs": 0.9969859623814858,
+      "min_nonzero_abs": 0.0006504861334199568,
+      "zeros": 621,
+      "subnormal_parts": 0,
+      "non_finite": 0
+     },
+     "max_abs_diff_vs_einsum": 1.6263032587282567e-19
+    }
+   ]
+  }
+ },
+ "flags_elsewhere": {},
+ "errstate_raise": {
+  "floating_point_errors": []
+ },
+ "summary": {
+  "executions": 1085436,
+  "flags": 0,
+  "raised_under_errstate_raise": 0,
+  "max_abs_diff_vs_einsum": 8.88178583061607e-16,
+  "max_rel_diff_vs_einsum": 8.88178583061607e-16
+ }
+}

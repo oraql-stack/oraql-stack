@@ -1,0 +1,747 @@
+{
+ "description": "Write design/extra_codes_distance_v020.json: circuit distance to weight 2, durations and motional heating of the three codes\nadded for Paper 2 v6, at r = 3 in the Z and X bases (round 5: OQ-04, G4-T09, G5-Q01, G5-Q07).",
+ "source": "scripts/extra_codes_distance.py",
+ "circuits_from": "paper2_v6/scripts/run_extra_codes_v6.py (copied unchanged; checked by the one-round durations)",
+ "checked_against": {
+  "G5-Q01_one_round_us": {
+   "steane_7_1_3": 21613.834,
+   "rotated_surface_d3": 21870.22
+  },
+  "extra_codes_v6_json": true
+ },
+ "compile_options": {
+  "corr_loss": true,
+  "aod_split": true,
+  "imaging_dephasing": true
+ },
+ "profile": "rb87_evered2023",
+ "physical_ref": "3531aa60eebb7ace",
+ "calibration_ref": [
+  "a744c6efe8d7c891"
+ ],
+ "provenance": {
+  "git": {
+   "commit": "8b957a3235cc45d2b6736802c9e9eadb9b0bd2b9",
+   "dirty": false
+  },
+  "identity_ref": "ccd7297d8ac2b697",
+  "ppvm": {
+   "commit": "57c9b135ae94a572d53d0f3902242aad7242db0f",
+   "dirty": false,
+   "patches": [
+    {
+     "name": "0001-feat-stim-I_ERROR-leak_loss_joint-joint-leak-loss-channel.patch",
+     "sha256": "de552f1035b907827b84f1e61ccd26b4f8bc28d28ca9033b1a9cd2dd8d81bfb0"
+    }
+   ]
+  },
+  "ppvm_binary": {
+   "sha256": "ffaec1acc91601675e439c64950889dd42f57cb9c19eb5f2d9ed9961b8911112",
+   "size": 25573184
+  },
+  "runtime": {
+   "python": "3.12.11",
+   "implementation": "CPython",
+   "system": "Darwin",
+   "release": "27.0.0",
+   "machine": "arm64",
+   "numpy": "2.2.6",
+   "scipy": "1.18.1",
+   "blas": {
+    "blas": {
+     "name": "accelerate",
+     "found": true,
+     "version": "unknown",
+     "detection method": "system",
+     "include directory": "unknown",
+     "lib directory": "unknown",
+     "openblas configuration": "unknown",
+     "pc file directory": "unknown"
+    },
+    "lapack": {
+     "name": "accelerate",
+     "found": true,
+     "version": "unknown",
+     "detection method": "system",
+     "include directory": "unknown",
+     "lib directory": "unknown",
+     "openblas configuration": "unknown",
+     "pc file directory": "unknown"
+    }
+   },
+   "thread_env": {
+    "OMP_NUM_THREADS": null,
+    "OPENBLAS_NUM_THREADS": null,
+    "MKL_NUM_THREADS": null,
+    "VECLIB_MAXIMUM_THREADS": null,
+    "RAYON_NUM_THREADS": null
+   }
+  }
+ },
+ "codes": {
+  "steane_7_1_3": {
+   "n": 7,
+   "k": 1,
+   "code_distance": 3,
+   "bases": {
+    "z": {
+     "rounds": 3,
+     "basis": "z",
+     "uniform": {
+      "weight1": 0,
+      "weight2_pairs": 12,
+      "weight2_detector_sets": 12,
+      "dem_faults": 283,
+      "distance": 2,
+      "distance_exact": true,
+      "examples": [
+       {
+        "detectors": [
+         0
+        ],
+        "detector_coords": [
+         [
+          0,
+          0,
+          3
+         ]
+        ],
+        "observables": [],
+        "fault": "X9 from DEPOLARIZE2 (tick 3)",
+        "tick": 3,
+        "instruction": "DEPOLARIZE2(0.001) 9 4"
+       },
+       {
+        "detectors": [
+         0
+        ],
+        "detector_coords": [
+         [
+          0,
+          0,
+          3
+         ]
+        ],
+        "observables": [
+         0
+        ],
+        "fault": "X0 from X_ERROR (tick 0)",
+        "tick": 0,
+        "instruction": "X_ERROR(0.001) 0"
+       }
+      ],
+      "caveats": [
+       "Circuit distance under uniform circuit-level test noise (DEPOLARIZE1/2 after every gate, a flip after every reset and before every measurement), not under the hardware noise model; a fault is one term of the undecomposed detector error model.",
+       "Distance 2 is exact: no single fault is an undetected logical (every DEM term checked), and the two faults in `examples` fire the same detectors and differ on the observable."
+      ]
+     },
+     "nominal": {
+      "weight1": 0,
+      "weight2_pairs": 12,
+      "weight2_detector_sets": 12,
+      "dem_faults": 283,
+      "distance_le_2": 2,
+      "witness": [
+       {
+        "detectors": [
+         0
+        ],
+        "detector_coords": [
+         [
+          0,
+          0,
+          3
+         ]
+        ],
+        "observables": [],
+        "fault": "X9 from PAULI_CHANNEL_1 (tick 0)",
+        "tick": 0,
+        "instruction": "PAULI_CHANNEL_1(8.51173e-08,7.75357e-05,7.75357e-05) 9"
+       },
+       {
+        "detectors": [
+         0
+        ],
+        "detector_coords": [
+         [
+          0,
+          0,
+          3
+         ]
+        ],
+        "observables": [
+         0
+        ],
+        "fault": "Z0 from PAULI_CHANNEL_1 (tick 0)",
+        "tick": 0,
+        "instruction": "PAULI_CHANNEL_1(8.51173e-08,7.75357e-05,7.75357e-05) 0"
+       }
+      ]
+     },
+     "duration_r1_us": 21613.833957026978,
+     "duration_r3_us": 65504.812290341644,
+     "min_cz_gap_r3_us": 885.5740582773778,
+     "heating_r3": {
+      "warning": true,
+      "max_nbar": 2.5,
+      "message": "mean added quanta reach 2.50 > 1 between resets (reset_recools_motion = 1); the linear heating model is out of range"
+     },
+     "heating_r1": {
+      "warning": false,
+      "max_nbar": null,
+      "note": "L3-HEATING-RANGE did not fire: the peak is at most 1 quantum"
+     }
+    },
+    "x": {
+     "rounds": 3,
+     "basis": "x",
+     "uniform": {
+      "weight1": 0,
+      "weight2_pairs": 12,
+      "weight2_detector_sets": 12,
+      "dem_faults": 283,
+      "distance": 2,
+      "distance_exact": true,
+      "examples": [
+       {
+        "detectors": [
+         3
+        ],
+        "detector_coords": [
+         [
+          1,
+          0,
+          0
+         ]
+        ],
+        "observables": [],
+        "fault": "X9 from DEPOLARIZE2 (tick 11)",
+        "tick": 11,
+        "instruction": "DEPOLARIZE2(0.001) 9 4"
+       },
+       {
+        "detectors": [
+         3
+        ],
+        "detector_coords": [
+         [
+          1,
+          0,
+          0
+         ]
+        ],
+        "observables": [
+         0
+        ],
+        "fault": "Z0 from DEPOLARIZE2 (tick 2)",
+        "tick": 2,
+        "instruction": "DEPOLARIZE2(0.001) 7 0"
+       }
+      ],
+      "caveats": [
+       "Circuit distance under uniform circuit-level test noise (DEPOLARIZE1/2 after every gate, a flip after every reset and before every measurement), not under the hardware noise model; a fault is one term of the undecomposed detector error model.",
+       "Distance 2 is exact: no single fault is an undetected logical (every DEM term checked), and the two faults in `examples` fire the same detectors and differ on the observable."
+      ]
+     },
+     "nominal": {
+      "weight1": 0,
+      "weight2_pairs": 12,
+      "weight2_detector_sets": 12,
+      "dem_faults": 283,
+      "distance_le_2": 2,
+      "witness": [
+       {
+        "detectors": [
+         3
+        ],
+        "detector_coords": [
+         [
+          1,
+          0,
+          0
+         ]
+        ],
+        "observables": [],
+        "fault": "X9 from PAULI_CHANNEL_1 (tick 0)",
+        "tick": 0,
+        "instruction": "PAULI_CHANNEL_1(8.51173e-08,7.75357e-05,7.75357e-05) 9"
+       },
+       {
+        "detectors": [
+         3
+        ],
+        "detector_coords": [
+         [
+          1,
+          0,
+          0
+         ]
+        ],
+        "observables": [
+         0
+        ],
+        "fault": "Z0 from PAULI_CHANNEL_1 (tick 0)",
+        "tick": 0,
+        "instruction": "PAULI_CHANNEL_1(0,0,0.000368421) 0"
+       }
+      ]
+     },
+     "duration_r1_us": 21623.833957026978,
+     "duration_r3_us": 65514.812290341644,
+     "min_cz_gap_r3_us": 885.5740582773778,
+     "heating_r3": {
+      "warning": true,
+      "max_nbar": 2.5,
+      "message": "mean added quanta reach 2.50 > 1 between resets (reset_recools_motion = 1); the linear heating model is out of range"
+     },
+     "heating_r1": {
+      "warning": false,
+      "max_nbar": null,
+      "note": "L3-HEATING-RANGE did not fire: the peak is at most 1 quantum"
+     }
+    }
+   }
+  },
+  "rotated_surface_d3": {
+   "n": 9,
+   "k": 1,
+   "code_distance": 3,
+   "bases": {
+    "z": {
+     "rounds": 3,
+     "basis": "z",
+     "uniform": {
+      "weight1": 0,
+      "weight2_pairs": 0,
+      "weight2_detector_sets": 0,
+      "dem_faults": 229,
+      "distance": 3,
+      "distance_exact": true,
+      "examples": [
+       {
+        "detectors": [
+         0,
+         2,
+         5
+        ],
+        "detector_coords": [
+         [
+          0,
+          0,
+          4
+         ],
+         [
+          0,
+          0,
+          6
+         ],
+         [
+          1,
+          0,
+          1
+         ]
+        ],
+        "observables": [],
+        "fault": "Z11 Y3 from DEPOLARIZE2 (tick 9)",
+        "tick": 9,
+        "instruction": "DEPOLARIZE2(0.001) 11 3"
+       },
+       {
+        "detectors": [
+         0,
+         5
+        ],
+        "detector_coords": [
+         [
+          0,
+          0,
+          4
+         ],
+         [
+          1,
+          0,
+          1
+         ]
+        ],
+        "observables": [
+         0
+        ],
+        "fault": "Y9 Y0 from DEPOLARIZE2 (tick 11)",
+        "tick": 11,
+        "instruction": "DEPOLARIZE2(0.001) 9 0"
+       },
+       {
+        "detectors": [
+         2
+        ],
+        "detector_coords": [
+         [
+          0,
+          0,
+          6
+         ]
+        ],
+        "observables": [],
+        "fault": "Z11 X7 from DEPOLARIZE2 (tick 10)",
+        "tick": 10,
+        "instruction": "DEPOLARIZE2(0.001) 11 7"
+       }
+      ],
+      "caveats": [
+       "Circuit distance under uniform circuit-level test noise (DEPOLARIZE1/2 after every gate, a flip after every reset and before every measurement), not under the hardware noise model; a fault is one term of the undecomposed detector error model.",
+       "Distance at least 3 is proved: no undetected logical of one or two faults exists (every DEM term checked, grouped by the detectors it fires). It is exactly 3: Stim's search (search_for_undetectable_logical_errors) found the three-fault logical in `examples`."
+      ]
+     },
+     "nominal": {
+      "weight1": 0,
+      "weight2_pairs": 0,
+      "weight2_detector_sets": 0,
+      "dem_faults": 229,
+      "distance_le_2": null
+     },
+     "duration_r1_us": 21870.219593670627,
+     "duration_r3_us": 64382.2825921549,
+     "min_cz_gap_r3_us": 629.0335520936569,
+     "heating_r3": {
+      "warning": true,
+      "max_nbar": 2.1,
+      "message": "mean added quanta reach 2.10 > 1 between resets (reset_recools_motion = 1); the linear heating model is out of range"
+     },
+     "heating_r1": {
+      "warning": false,
+      "max_nbar": null,
+      "note": "L3-HEATING-RANGE did not fire: the peak is at most 1 quantum"
+     }
+    },
+    "x": {
+     "rounds": 3,
+     "basis": "x",
+     "uniform": {
+      "weight1": 0,
+      "weight2_pairs": 0,
+      "weight2_detector_sets": 0,
+      "dem_faults": 229,
+      "distance": 3,
+      "distance_exact": true,
+      "examples": [
+       {
+        "detectors": [
+         0
+        ],
+        "detector_coords": [
+         [
+          0,
+          0,
+          0
+         ]
+        ],
+        "observables": [],
+        "fault": "Y9 Y2 from DEPOLARIZE2 (tick 3)",
+        "tick": 3,
+        "instruction": "DEPOLARIZE2(0.001) 9 2"
+       },
+       {
+        "detectors": [
+         0,
+         1
+        ],
+        "detector_coords": [
+         [
+          0,
+          0,
+          0
+         ],
+         [
+          0,
+          0,
+          1
+         ]
+        ],
+        "observables": [],
+        "fault": "Y9 Y1 from DEPOLARIZE2 (tick 2)",
+        "tick": 2,
+        "instruction": "DEPOLARIZE2(0.001) 9 1"
+       },
+       {
+        "detectors": [
+         1
+        ],
+        "detector_coords": [
+         [
+          0,
+          0,
+          1
+         ]
+        ],
+        "observables": [
+         0
+        ],
+        "fault": "Y10 Y0 from DEPOLARIZE2 (tick 4)",
+        "tick": 4,
+        "instruction": "DEPOLARIZE2(0.001) 10 0"
+       }
+      ],
+      "caveats": [
+       "Circuit distance under uniform circuit-level test noise (DEPOLARIZE1/2 after every gate, a flip after every reset and before every measurement), not under the hardware noise model; a fault is one term of the undecomposed detector error model.",
+       "Distance at least 3 is proved: no undetected logical of one or two faults exists (every DEM term checked, grouped by the detectors it fires). It is exactly 3: Stim's search (search_for_undetectable_logical_errors) found the three-fault logical in `examples`."
+      ]
+     },
+     "nominal": {
+      "weight1": 0,
+      "weight2_pairs": 0,
+      "weight2_detector_sets": 0,
+      "dem_faults": 229,
+      "distance_le_2": null
+     },
+     "duration_r1_us": 21880.219593670627,
+     "duration_r3_us": 64392.2825921549,
+     "min_cz_gap_r3_us": 629.0335520936569,
+     "heating_r3": {
+      "warning": true,
+      "max_nbar": 2.1,
+      "message": "mean added quanta reach 2.10 > 1 between resets (reset_recools_motion = 1); the linear heating model is out of range"
+     },
+     "heating_r1": {
+      "warning": false,
+      "max_nbar": null,
+      "note": "L3-HEATING-RANGE did not fire: the peak is at most 1 quantum"
+     }
+    }
+   }
+  },
+  "hgp_27_4_3": {
+   "n": 27,
+   "k": 4,
+   "code_distance": null,
+   "bases": {
+    "z": {
+     "rounds": 3,
+     "basis": "z",
+     "uniform": {
+      "weight1": 0,
+      "weight2_pairs": 0,
+      "weight2_detector_sets": 0,
+      "dem_faults": 1324,
+      "distance": 3,
+      "distance_exact": true,
+      "examples": [
+       {
+        "detectors": [
+         0,
+         1,
+         4,
+         5
+        ],
+        "detector_coords": [
+         [
+          0,
+          0,
+          9
+         ],
+         [
+          0,
+          0,
+          10
+         ],
+         [
+          0,
+          0,
+          13
+         ],
+         [
+          0,
+          0,
+          14
+         ]
+        ],
+        "observables": [],
+        "fault": "X28 X13 from DEPOLARIZE2 (tick 4)",
+        "tick": 4,
+        "instruction": "DEPOLARIZE2(0.001) 28 13"
+       },
+       {
+        "detectors": [
+         0,
+         4
+        ],
+        "detector_coords": [
+         [
+          0,
+          0,
+          9
+         ],
+         [
+          0,
+          0,
+          13
+         ]
+        ],
+        "observables": [
+         1,
+         2
+        ],
+        "fault": "X27 X12 from DEPOLARIZE2 (tick 4)",
+        "tick": 4,
+        "instruction": "DEPOLARIZE2(0.001) 27 12"
+       },
+       {
+        "detectors": [
+         1,
+         5
+        ],
+        "detector_coords": [
+         [
+          0,
+          0,
+          10
+         ],
+         [
+          0,
+          0,
+          14
+         ]
+        ],
+        "observables": [],
+        "fault": "X29 X14 from DEPOLARIZE2 (tick 4)",
+        "tick": 4,
+        "instruction": "DEPOLARIZE2(0.001) 29 14"
+       }
+      ],
+      "caveats": [
+       "Circuit distance under uniform circuit-level test noise (DEPOLARIZE1/2 after every gate, a flip after every reset and before every measurement), not under the hardware noise model; a fault is one term of the undecomposed detector error model.",
+       "Distance at least 3 is proved: no undetected logical of one or two faults exists (every DEM term checked, grouped by the detectors it fires). It is exactly 3: Stim's search (search_for_undetectable_logical_errors) found the three-fault logical in `examples`."
+      ]
+     },
+     "nominal": {
+      "weight1": 0,
+      "weight2_pairs": 0,
+      "weight2_detector_sets": 0,
+      "dem_faults": 1324,
+      "distance_le_2": null
+     },
+     "duration_r1_us": 72791.4032332258,
+     "duration_r3_us": 236525.3796036222,
+     "min_cz_gap_r3_us": 785.3024990484628,
+     "heating_r3": {
+      "warning": true,
+      "max_nbar": 3.11,
+      "message": "mean added quanta reach 3.11 > 1 between resets (reset_recools_motion = 1); the linear heating model is out of range"
+     },
+     "heating_r1": {
+      "warning": true,
+      "max_nbar": 1.1,
+      "message": "mean added quanta reach 1.10 > 1 between resets (reset_recools_motion = 1); the linear heating model is out of range"
+     }
+    },
+    "x": {
+     "rounds": 3,
+     "basis": "x",
+     "uniform": {
+      "weight1": 0,
+      "weight2_pairs": 0,
+      "weight2_detector_sets": 0,
+      "dem_faults": 1287,
+      "distance": 3,
+      "distance_exact": true,
+      "examples": [
+       {
+        "detectors": [
+         0,
+         3,
+         6
+        ],
+        "detector_coords": [
+         [
+          0,
+          0,
+          0
+         ],
+         [
+          0,
+          0,
+          3
+         ],
+         [
+          0,
+          0,
+          6
+         ]
+        ],
+        "observables": [],
+        "fault": "Y27 Y18 from DEPOLARIZE2 (tick 5)",
+        "tick": 5,
+        "instruction": "DEPOLARIZE2(0.001) 27 18"
+       },
+       {
+        "detectors": [
+         0,
+         3
+        ],
+        "detector_coords": [
+         [
+          0,
+          0,
+          0
+         ],
+         [
+          0,
+          0,
+          3
+         ]
+        ],
+        "observables": [
+         2
+        ],
+        "fault": "Y27 Y6 from DEPOLARIZE2 (tick 3)",
+        "tick": 3,
+        "instruction": "DEPOLARIZE2(0.001) 27 6"
+       },
+       {
+        "detectors": [
+         6
+        ],
+        "detector_coords": [
+         [
+          0,
+          0,
+          6
+         ]
+        ],
+        "observables": [
+         3
+        ],
+        "fault": "Y33 Y9 from DEPOLARIZE2 (tick 2)",
+        "tick": 2,
+        "instruction": "DEPOLARIZE2(0.001) 33 9"
+       }
+      ],
+      "caveats": [
+       "Circuit distance under uniform circuit-level test noise (DEPOLARIZE1/2 after every gate, a flip after every reset and before every measurement), not under the hardware noise model; a fault is one term of the undecomposed detector error model.",
+       "Distance at least 3 is proved: no undetected logical of one or two faults exists (every DEM term checked, grouped by the detectors it fires). It is exactly 3: Stim's search (search_for_undetectable_logical_errors) found the three-fault logical in `examples`."
+      ]
+     },
+     "nominal": {
+      "weight1": 0,
+      "weight2_pairs": 0,
+      "weight2_detector_sets": 0,
+      "dem_faults": 1287,
+      "distance_le_2": null
+     },
+     "duration_r1_us": 72801.4032332258,
+     "duration_r3_us": 236535.3796036222,
+     "min_cz_gap_r3_us": 785.3024990484628,
+     "heating_r3": {
+      "warning": true,
+      "max_nbar": 3.11,
+      "message": "mean added quanta reach 3.11 > 1 between resets (reset_recools_motion = 1); the linear heating model is out of range"
+     },
+     "heating_r1": {
+      "warning": true,
+      "max_nbar": 1.1,
+      "message": "mean added quanta reach 1.10 > 1 between resets (reset_recools_motion = 1); the linear heating model is out of range"
+     }
+    }
+   }
+  }
+ }
+}

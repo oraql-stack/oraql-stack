@@ -1,0 +1,19 @@
+B10 0 cached, 16 to run, 3 workers
+B10 [1/16 3s] B10 r=1 z v=True loss=False x1 all : acc=0.9323 pL=1.491e-04
+B10 [2/16 4s] B10 r=2 z v=True loss=False x1 all : acc=0.8466 pL=1.772e-04
+B10 [3/16 7s] B10 r=3 z v=True loss=False x1 all : acc=0.7791 pL=2.002e-04
+B10 [4/16 53s] B10 r=1 z v=True loss=True x1 all : acc=0.8353 pL=1.856e-04
+B10 [5/16 59s] B10 r=4 z v=True loss=False x1 all : acc=0.7177 pL=2.215e-04
+B10 [6/16 101s] B10 r=2 z v=True loss=True x1 all : acc=0.6829 pL=1.830e-04
+B10 [7/16 102s] B10 r=1 z v=True loss=False x1 all {'imaging_dephasing': True}: acc=0.9320 pL=1.534e-04
+B10 [8/16 151s] B10 r=3 z v=True loss=True x1 all : acc=0.5664 pL=1.765e-04
+B10 [9/16 154s] B10 r=2 z v=True loss=False x1 all {'imaging_dephasing': True}: acc=0.8436 pL=1.754e-04
+B10 [10/16 159s] B10 r=1 z v=True loss=True x1 all {'imaging_dephasing': True}: acc=0.8349 pL=1.737e-04
+B10 [11/16 163s] B10 r=3 z v=True loss=False x1 all {'imaging_dephasing': True}: acc=0.7762 pL=1.920e-04
+B10 [12/16 234s] B10 r=4 z v=True loss=True x1 all : acc=0.4663 pL=2.681e-04
+B10 [13/16 240s] B10 r=4 z v=True loss=False x1 all {'imaging_dephasing': True}: acc=0.7137 pL=2.676e-04
+B10 [14/16 243s] B10 r=2 z v=True loss=True x1 all {'imaging_dephasing': True}: acc=0.6814 pL=1.908e-04
+B10 [15/16 293s] B10 r=3 z v=True loss=True x1 all {'imaging_dephasing': True}: acc=0.5627 pL=2.133e-04
+B10 [16/16 396s] B10 r=4 z v=True loss=True x1 all {'imaging_dephasing': True}: acc=0.4652 pL=3.117e-04
+B10 done in 396 s: [{"logical_error_per_round": 2.4340421316220024e-05, "logical_error_per_round_se": 6.715318115476329e-06, "acceptance_per_round": 0.9168781688796441, "imaging_dephasing": false, "loss": false}, {"logical_error_per_round": 1.6825147087841638e-05, "logical_error_per_round_se": 1.8692616717335542e-05, "acceptance_per_round": 0.8239969042839677, "imaging_dephasing": false, "loss": true}, {"logical_error_per_round": 3.2659198813120765e-05, "logical_error_per_round_se": 7.041438189394762e-06, "acceptance_per_round": 0.9153936152318783, "imaging_dephasing": true, "loss": false}, {"logical_error_per_r
+exit 0

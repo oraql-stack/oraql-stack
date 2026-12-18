@@ -1,0 +1,12 @@
+pitch 15 um twirled_no_spectator: acc=0.986828 pL per observable 6.5217e-03 6.1995e-03
+pitch 15 um              twirled: acc=0.983963 pL per observable 6.6244e-03 7.8941e-03  PPVM z -0.34 +1.68
+pitch 15 um             lindblad: acc=0.983957 pL per observable 6.6264e-03 7.8903e-03
+pitch 15 um       lindblad_xtalk: acc=0.983953 pL per observable 6.6259e-03 7.8952e-03
+pitch 10 um twirled_no_spectator: acc=0.986836 pL per observable 6.5101e-03 6.1794e-03
+pitch 10 um              twirled: acc=0.983971 pL per observable 6.6128e-03 7.8741e-03  PPVM z -0.47 +1.54
+pitch 10 um             lindblad: acc=0.983965 pL per observable 6.6147e-03 7.8703e-03
+pitch 10 um       lindblad_xtalk: acc=0.983952 pL per observable 6.6284e-03 7.9485e-03
+pitch 8 um twirled_no_spectator: acc=0.986839 pL per observable 6.5070e-03 6.1703e-03
+pitch 8 um              twirled: acc=0.983974 pL per observable 6.6097e-03 7.8650e-03  PPVM z -0.39 +1.54
+pitch 8 um             lindblad: acc=0.983969 pL per observable 6.6116e-03 7.8612e-03
+pitch 8 um       lindblad_xtalk: acc=0.983823 pL per observable 6.9113e-03 8.5003e-03

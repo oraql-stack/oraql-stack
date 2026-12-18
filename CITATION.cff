@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "oraql-stack: a layered software stack for neutral-atom quantum computers with a PPVM error-model target"
+type: software
+authors:
+  - family-names: "Taylor"
+    given-names: "Jacob M."
+license: Apache-2.0
+repository-code: "https://github.com/oraql-stack/oraql-stack"
+version: 0.2.0
+keywords:
+  - neutral atoms
+  - quantum error correction
+  - Pauli twirling
+  - PPVM
+  - Stim

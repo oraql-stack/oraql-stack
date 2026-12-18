@@ -1,0 +1,170 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nadsl.local/schemas/logical_lowering.json",
+  "$defs": {
+    "LogicalLowering": {
+      "type": "object",
+      "description": "Logical program expanded to a physical circuit. Produced by L5, consumed by L4.",
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "pattern": "^0\\.[0-9]+\\.[0-9]+$"
+        },
+        "blocks": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/CodeBlock"
+          }
+        },
+        "detectors": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Detector"
+          }
+        },
+        "observables": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/LogicalObservable"
+          }
+        },
+        "loss_policy": {
+          "enum": [
+            "erasure_decode",
+            "postselect",
+            "ignore"
+          ],
+          "description": "how LOST outcomes are used by the decoder"
+        },
+        "circuit_ref": {
+          "type": "string",
+          "description": "sha256 of the emitted physical `ProgramDocument`"
+        }
+      },
+      "required": [
+        "schema_version",
+        "blocks",
+        "detectors",
+        "observables",
+        "loss_policy",
+        "circuit_ref"
+      ],
+      "additionalProperties": false
+    },
+    "CodeBlock": {
+      "type": "object",
+      "description": "One code block.",
+      "properties": {
+        "block_id": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "code": {
+          "enum": [
+            "repetition",
+            "css_4_2_2",
+            "bacon_shor",
+            "five_qubit",
+            "rotated_surface",
+            "unrotated_surface",
+            "surface_patch",
+            "distillation_15to1",
+            "other"
+          ]
+        },
+        "distance": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "data_qubits": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          },
+          "description": "circuit qubit ids"
+        },
+        "ancilla_qubits": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          },
+          "description": "circuit qubit ids"
+        },
+        "rounds": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "syndrome rounds"
+        },
+        "stabilizers": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Pauli words over `data_qubits` positions, for example `ZZI`"
+        }
+      },
+      "required": [
+        "block_id",
+        "code",
+        "distance",
+        "data_qubits",
+        "ancilla_qubits",
+        "rounds",
+        "stabilizers"
+      ],
+      "additionalProperties": false
+    },
+    "Detector": {
+      "type": "object",
+      "description": "Parity of measurement records that is deterministic without noise (Stim `DETECTOR`).",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "meas_indices": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          },
+          "description": "absolute indices into the measurement record"
+        },
+        "coords": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "x-unit": "um or round index"
+        }
+      },
+      "required": [
+        "id",
+        "meas_indices"
+      ],
+      "additionalProperties": false
+    },
+    "LogicalObservable": {
+      "type": "object",
+      "description": "Logical observable (Stim `OBSERVABLE_INCLUDE`).",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "meas_indices": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "meas_indices"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "title": "LogicalLowering",
+  "$ref": "#/$defs/LogicalLowering"
+}

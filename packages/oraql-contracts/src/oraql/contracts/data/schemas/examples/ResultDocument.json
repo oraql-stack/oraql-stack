@@ -1,0 +1,70 @@
+{
+  "schema_version": "0.2.0",
+  "id": "example",
+  "title": "Example result",
+  "question": "How does the logical error grow with rounds?",
+  "provenance": {
+    "script": "python -m scripts.example",
+    "sources": [
+      {
+        "path": "design/example.json",
+        "ref": "25b10952daeb817c"
+      }
+    ]
+  },
+  "tables": [
+    {
+      "name": "points",
+      "rows": [
+        {
+          "rounds": 1,
+          "p_fail_any_observable": 0.0002,
+          "p_fail_any_observable_se": 1e-05
+        },
+        {
+          "rounds": 2,
+          "p_fail_any_observable": 0.0003,
+          "p_fail_any_observable_se": 1.2e-05
+        }
+      ],
+      "columns": [
+        {
+          "name": "rounds",
+          "unit": "1"
+        },
+        {
+          "name": "p_fail_any_observable",
+          "unit": "1",
+          "description": "probability that at least one logical observable is wrong, among accepted shots"
+        },
+        {
+          "name": "p_fail_any_observable_se",
+          "unit": "1"
+        }
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": "p_fail",
+      "title": "Logical error against rounds",
+      "table": "points",
+      "spec": {
+        "data": {
+          "name": "points"
+        },
+        "mark": "line",
+        "encoding": {
+          "x": {
+            "field": "rounds",
+            "type": "quantitative"
+          },
+          "y": {
+            "field": "p_fail_any_observable",
+            "type": "quantitative"
+          }
+        }
+      }
+    }
+  ]
+}

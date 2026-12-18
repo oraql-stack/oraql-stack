@@ -1,0 +1,8 @@
+{
+ "n_rows": 54,
+ "n_cases": 6,
+ "max_exact_diff": 6.661338147750939e-16,
+ "max_abs_n_sigma": 2.1232893458374904,
+ "all_exact_pass": true,
+ "all_sampled_pass": true
+}

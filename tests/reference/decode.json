@@ -1,0 +1,1007 @@
+{
+"422_r2_z_v1": {
+"plain": {
+"shots": 4000,
+"accepted": 1718,
+"acceptance": 0.4295,
+"logical_errors": 3,
+"erasures_recovered": 0,
+"acceptance_se": 0.007826713071270723,
+"rejected_lost": 1222,
+"rejected_verify": 372,
+"rejected_syndrome": 688,
+"logical_error": 0.0017462165308498253,
+"logical_error_se": 0.0010072979504824316,
+"logical_error_per_observable": [
+0.0011641443538998836,
+0.0011641443538998836
+]
+},
+"erasure": {
+"shots": 4000,
+"accepted": 1859,
+"acceptance": 0.46475,
+"logical_errors": 6,
+"erasures_recovered": 141,
+"acceptance_se": 0.007886023039213111,
+"rejected_lost": 1013,
+"rejected_verify": 399,
+"rejected_syndrome": 729,
+"logical_error": 0.0032275416890801506,
+"logical_error_se": 0.0013155102920629754,
+"logical_error_per_observable": [
+0.0026896180742334587,
+0.002151694459386767
+]
+},
+"pool": {
+"shots": 4000,
+"accepted": 1718,
+"acceptance": 0.4295,
+"logical_errors": 3,
+"acceptance_se": 0.007826713071270723,
+"logical_error": 0.0017462165308498253,
+"logical_error_se": 0.0010072979504824316,
+"rejected_lost": 1222,
+"rejected_verify": 372,
+"rejected_syndrome": 688,
+"erasures_recovered": 0
+}
+},
+"422_r2_x_v1": {
+"plain": {
+"shots": 4000,
+"accepted": 1722,
+"acceptance": 0.4305,
+"logical_errors": 2,
+"erasures_recovered": 0,
+"acceptance_se": 0.007828948684210416,
+"rejected_lost": 1222,
+"rejected_verify": 372,
+"rejected_syndrome": 684,
+"logical_error": 0.0011614401858304297,
+"logical_error_se": 0.0008207851693039675,
+"logical_error_per_observable": [
+0.0011614401858304297,
+0.0011614401858304297
+]
+},
+"erasure": {
+"shots": 4000,
+"accepted": 1859,
+"acceptance": 0.46475,
+"logical_errors": 5,
+"erasures_recovered": 137,
+"acceptance_se": 0.007886023039213111,
+"rejected_lost": 1013,
+"rejected_verify": 399,
+"rejected_syndrome": 729,
+"logical_error": 0.0026896180742334587,
+"logical_error_se": 0.0012012150986418148,
+"logical_error_per_observable": [
+0.0026896180742334587,
+0.0026896180742334587
+]
+},
+"pool": {
+"shots": 4000,
+"accepted": 1722,
+"acceptance": 0.4305,
+"logical_errors": 2,
+"acceptance_se": 0.007828948684210416,
+"logical_error": 0.0011614401858304297,
+"logical_error_se": 0.0008207851693039675,
+"rejected_lost": 1222,
+"rejected_verify": 372,
+"rejected_syndrome": 684,
+"erasures_recovered": 0
+}
+},
+"422_r1_z_v0": {
+"plain": {
+"shots": 4000,
+"accepted": 2419,
+"acceptance": 0.60475,
+"logical_errors": 20,
+"erasures_recovered": 0,
+"acceptance_se": 0.007730256100220742,
+"rejected_lost": 1222,
+"rejected_verify": 0,
+"rejected_syndrome": 359,
+"logical_error": 0.00826787928896238,
+"logical_error_se": 0.0018410955117404357,
+"logical_error_per_observable": [
+0.007027697395618024,
+0.0016535758577924762
+]
+},
+"erasure": {
+"shots": 4000,
+"accepted": 2810,
+"acceptance": 0.7025,
+"logical_errors": 47,
+"erasures_recovered": 391,
+"acceptance_se": 0.007228308066207472,
+"rejected_lost": 807,
+"rejected_verify": 0,
+"rejected_syndrome": 383,
+"logical_error": 0.016725978647686834,
+"logical_error_se": 0.0024192452196351213,
+"logical_error_per_observable": [
+0.013167259786476869,
+0.0056939501779359435
+]
+},
+"pool": {
+"shots": 4000,
+"accepted": 2419,
+"acceptance": 0.60475,
+"logical_errors": 20,
+"acceptance_se": 0.007730256100220742,
+"logical_error": 0.00826787928896238,
+"logical_error_se": 0.0018410955117404357,
+"rejected_lost": 1222,
+"rejected_verify": 0,
+"rejected_syndrome": 359,
+"erasures_recovered": 0
+}
+},
+"bs_r2_z": {
+"erasure": {
+"shots": 3000,
+"logical_errors": 30,
+"logical_error": 0.01,
+"logical_error_se": 0.0018165902124584951,
+"postselect_logical_errors": 0,
+"shots_with_loss": 918,
+"logical_error_given_loss": 0.013071895424836602,
+"logical_error_given_loss_se": 0.003748786437599012,
+"erasure_patterns": 64,
+"logical_error_loss_unaware": 0.013666666666666667,
+"logical_error_loss_unaware_se": 0.002119739676539621,
+"postselect_accepted": 758,
+"postselect_acceptance": 0.25266666666666665,
+"postselect_logical_error": 0.0,
+"postselect_logical_error_se": 0.0
+},
+"plain": {
+"shots": 3000,
+"logical_errors": 41,
+"logical_error": 0.013666666666666667,
+"logical_error_se": 0.002119739676539621,
+"postselect_logical_errors": 0,
+"shots_with_loss": 918,
+"logical_error_given_loss": 0.02505446623093682,
+"logical_error_given_loss_se": 0.005158357217765949,
+"erasure_patterns": 0,
+"logical_error_loss_unaware": 0.013666666666666667,
+"logical_error_loss_unaware_se": 0.002119739676539621,
+"postselect_accepted": 758,
+"postselect_acceptance": 0.25266666666666665,
+"postselect_logical_error": 0.0,
+"postselect_logical_error_se": 0.0
+},
+"pool": {
+"shots": 3000,
+"logical_errors": 38,
+"logical_error": 0.012666666666666666,
+"logical_error_se": 0.0020417494314290234,
+"postselect_accepted": 876,
+"postselect_acceptance": 0.292,
+"postselect_logical_errors": 0,
+"postselect_logical_error": 0.0,
+"postselect_logical_error_se": 0.0
+},
+"roles": [
+[
+"anc",
+16,
+0
+],
+[
+"anc",
+17,
+1
+],
+[
+"anc",
+18,
+2
+],
+[
+"anc",
+19,
+3
+],
+[
+"anc",
+20,
+4
+],
+[
+"anc",
+21,
+5
+],
+[
+"anc",
+22,
+6
+],
+[
+"anc",
+23,
+7
+],
+[
+"anc",
+24,
+8
+],
+[
+"anc",
+25,
+9
+],
+[
+"anc",
+26,
+10
+],
+[
+"anc",
+27,
+11
+],
+[
+"anc",
+16,
+12
+],
+[
+"anc",
+17,
+13
+],
+[
+"anc",
+18,
+14
+],
+[
+"anc",
+19,
+15
+],
+[
+"anc",
+20,
+16
+],
+[
+"anc",
+21,
+17
+],
+[
+"anc",
+22,
+18
+],
+[
+"anc",
+23,
+19
+],
+[
+"anc",
+24,
+20
+],
+[
+"anc",
+25,
+21
+],
+[
+"anc",
+26,
+22
+],
+[
+"anc",
+27,
+23
+],
+[
+"anc",
+16,
+0
+],
+[
+"anc",
+17,
+1
+],
+[
+"anc",
+18,
+2
+],
+[
+"anc",
+19,
+3
+],
+[
+"anc",
+20,
+4
+],
+[
+"anc",
+21,
+5
+],
+[
+"anc",
+22,
+6
+],
+[
+"anc",
+23,
+7
+],
+[
+"anc",
+24,
+8
+],
+[
+"anc",
+25,
+9
+],
+[
+"anc",
+26,
+10
+],
+[
+"anc",
+27,
+11
+],
+[
+"anc",
+16,
+12
+],
+[
+"anc",
+17,
+13
+],
+[
+"anc",
+18,
+14
+],
+[
+"anc",
+19,
+15
+],
+[
+"anc",
+20,
+16
+],
+[
+"anc",
+21,
+17
+],
+[
+"anc",
+22,
+18
+],
+[
+"anc",
+23,
+19
+],
+[
+"anc",
+24,
+20
+],
+[
+"anc",
+25,
+21
+],
+[
+"anc",
+26,
+22
+],
+[
+"anc",
+27,
+23
+],
+[
+"data",
+0,
+null
+],
+[
+"data",
+1,
+null
+],
+[
+"data",
+2,
+null
+],
+[
+"data",
+3,
+null
+],
+[
+"data",
+4,
+null
+],
+[
+"data",
+5,
+null
+],
+[
+"data",
+6,
+null
+],
+[
+"data",
+7,
+null
+],
+[
+"data",
+8,
+null
+],
+[
+"data",
+9,
+null
+],
+[
+"data",
+10,
+null
+],
+[
+"data",
+11,
+null
+],
+[
+"data",
+12,
+null
+],
+[
+"data",
+13,
+null
+],
+[
+"data",
+14,
+null
+],
+[
+"data",
+15,
+null
+]
+]
+},
+"bs_r3_x": {
+"erasure": {
+"shots": 3000,
+"logical_errors": 56,
+"logical_error": 0.018666666666666668,
+"logical_error_se": 0.00247104716144271,
+"postselect_logical_errors": 0,
+"shots_with_loss": 918,
+"logical_error_given_loss": 0.02287581699346405,
+"logical_error_given_loss_se": 0.004934485158588775,
+"erasure_patterns": 88,
+"logical_error_loss_unaware": 0.021666666666666667,
+"logical_error_loss_unaware_se": 0.0026581461097427922,
+"postselect_accepted": 469,
+"postselect_acceptance": 0.15633333333333332,
+"postselect_logical_error": 0.0,
+"postselect_logical_error_se": 0.0
+},
+"plain": {
+"shots": 3000,
+"logical_errors": 65,
+"logical_error": 0.021666666666666667,
+"logical_error_se": 0.0026581461097427922,
+"postselect_logical_errors": 0,
+"shots_with_loss": 918,
+"logical_error_given_loss": 0.032679738562091505,
+"logical_error_given_loss_se": 0.005868175427056251,
+"erasure_patterns": 0,
+"logical_error_loss_unaware": 0.021666666666666667,
+"logical_error_loss_unaware_se": 0.0026581461097427922,
+"postselect_accepted": 469,
+"postselect_acceptance": 0.15633333333333332,
+"postselect_logical_error": 0.0,
+"postselect_logical_error_se": 0.0
+},
+"pool": {
+"shots": 3000,
+"logical_errors": 60,
+"logical_error": 0.02,
+"logical_error_se": 0.002556038601690775,
+"postselect_accepted": 531,
+"postselect_acceptance": 0.177,
+"postselect_logical_errors": 0,
+"postselect_logical_error": 0.0,
+"postselect_logical_error_se": 0.0
+},
+"roles": [
+[
+"anc",
+16,
+0
+],
+[
+"anc",
+17,
+1
+],
+[
+"anc",
+18,
+2
+],
+[
+"anc",
+19,
+3
+],
+[
+"anc",
+20,
+4
+],
+[
+"anc",
+21,
+5
+],
+[
+"anc",
+22,
+6
+],
+[
+"anc",
+23,
+7
+],
+[
+"anc",
+24,
+8
+],
+[
+"anc",
+25,
+9
+],
+[
+"anc",
+26,
+10
+],
+[
+"anc",
+27,
+11
+],
+[
+"anc",
+16,
+12
+],
+[
+"anc",
+17,
+13
+],
+[
+"anc",
+18,
+14
+],
+[
+"anc",
+19,
+15
+],
+[
+"anc",
+20,
+16
+],
+[
+"anc",
+21,
+17
+],
+[
+"anc",
+22,
+18
+],
+[
+"anc",
+23,
+19
+],
+[
+"anc",
+24,
+20
+],
+[
+"anc",
+25,
+21
+],
+[
+"anc",
+26,
+22
+],
+[
+"anc",
+27,
+23
+],
+[
+"anc",
+16,
+0
+],
+[
+"anc",
+17,
+1
+],
+[
+"anc",
+18,
+2
+],
+[
+"anc",
+19,
+3
+],
+[
+"anc",
+20,
+4
+],
+[
+"anc",
+21,
+5
+],
+[
+"anc",
+22,
+6
+],
+[
+"anc",
+23,
+7
+],
+[
+"anc",
+24,
+8
+],
+[
+"anc",
+25,
+9
+],
+[
+"anc",
+26,
+10
+],
+[
+"anc",
+27,
+11
+],
+[
+"anc",
+16,
+12
+],
+[
+"anc",
+17,
+13
+],
+[
+"anc",
+18,
+14
+],
+[
+"anc",
+19,
+15
+],
+[
+"anc",
+20,
+16
+],
+[
+"anc",
+21,
+17
+],
+[
+"anc",
+22,
+18
+],
+[
+"anc",
+23,
+19
+],
+[
+"anc",
+24,
+20
+],
+[
+"anc",
+25,
+21
+],
+[
+"anc",
+26,
+22
+],
+[
+"anc",
+27,
+23
+],
+[
+"anc",
+16,
+0
+],
+[
+"anc",
+17,
+1
+],
+[
+"anc",
+18,
+2
+],
+[
+"anc",
+19,
+3
+],
+[
+"anc",
+20,
+4
+],
+[
+"anc",
+21,
+5
+],
+[
+"anc",
+22,
+6
+],
+[
+"anc",
+23,
+7
+],
+[
+"anc",
+24,
+8
+],
+[
+"anc",
+25,
+9
+],
+[
+"anc",
+26,
+10
+],
+[
+"anc",
+27,
+11
+],
+[
+"anc",
+16,
+12
+],
+[
+"anc",
+17,
+13
+],
+[
+"anc",
+18,
+14
+],
+[
+"anc",
+19,
+15
+],
+[
+"anc",
+20,
+16
+],
+[
+"anc",
+21,
+17
+],
+[
+"anc",
+22,
+18
+],
+[
+"anc",
+23,
+19
+],
+[
+"anc",
+24,
+20
+],
+[
+"anc",
+25,
+21
+],
+[
+"anc",
+26,
+22
+],
+[
+"anc",
+27,
+23
+],
+[
+"data",
+0,
+null
+],
+[
+"data",
+1,
+null
+],
+[
+"data",
+2,
+null
+],
+[
+"data",
+3,
+null
+],
+[
+"data",
+4,
+null
+],
+[
+"data",
+5,
+null
+],
+[
+"data",
+6,
+null
+],
+[
+"data",
+7,
+null
+],
+[
+"data",
+8,
+null
+],
+[
+"data",
+9,
+null
+],
+[
+"data",
+10,
+null
+],
+[
+"data",
+11,
+null
+],
+[
+"data",
+12,
+null
+],
+[
+"data",
+13,
+null
+],
+[
+"data",
+14,
+null
+],
+[
+"data",
+15,
+null
+]
+]
+}
+}

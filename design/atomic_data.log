@@ -1,0 +1,16 @@
+ARC 3.10.2
+| state | quantity | ARC | cited | ARC/cited | cited source |
+|---|---|---|---|---|---|
+| Rb87_53S | c6_ghz_um6 | 31.27 | 28.8 | 1.086 | arXiv:2304.05420 p.10, derived from V(2 um) = 450 MHz |
+| Rb87_53S | rydberg_lifetime_us | 72.59 | 88 | 0.825 | arXiv:2304.05420 Ext. Data Fig. 3a, measured T1 minus 1013 scattering |
+| Rb87_53S | rydberg_lifetime_rad_us | 155 | 170 | 0.912 | arXiv:2304.05420 Ext. Data Fig. 3a, rescaled to n=53 |
+| Rb87_53S | intermediate_lifetime_ns | 118.1 | 110 | 1.074 | arXiv:2304.05420 Ext. Data Fig. 3a, value used in simulation |
+| Cs133_69S | c6_ghz_um6 | 538 | 480.6 | 1.120 | arXiv:2408.08288 p.5, derived from V = 10.3 MHz at 6 um |
+| Cs133_69S | rydberg_lifetime_us | 134.4 | - | - | not cited |
+| Cs133_69S | rydberg_lifetime_rad_us | 328.6 | - | - | not cited |
+| Cs133_69S | intermediate_lifetime_ns | 154.4 | - | - | not cited |
+
+| Pulser device | Rb nS | C6 Pulser | C6 ARC | ARC/Pulser | min distance (um) |
+|---|---|---|---|---|---|
+| pulser-core 1.9.1 AnalogDevice | 60 | 137.8 | 138.9 | 1.008 | 5 |
+| pulser-core 1.9.1 DigitalAnalogDevice | 70 | 862.6 | 862.7 | 1.000 | 4 |

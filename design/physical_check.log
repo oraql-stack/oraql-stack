@@ -1,0 +1,16 @@
+== rb87_evered2023: Rb-87 Gemini-type array, 53S CZ (Evered 2023)
+C6/2pi = 28.8 GHz um^6, R_b = 4.2931 um, V(R_b)/2pi = 4.6000 MHz
+V(2 um)/2pi = 450.00 MHz, V/Omega = 97.8
+{'gamma_r': 0.01136, 'gamma_phi_r': 0.33333, 'gamma_sc_1': 0.0021, 'gamma_sc_r': 0.00343, 'gamma_phi_g': 0.0, 'gamma_1_g': 0.0, 'gamma_laser': 0.00628, 'omega_rad_us': 28.90265, 'V_rad_us': 2827.43339}
+counts {'citation': 32, 'computed': 0, 'assumed': 10, 'calibrated': 0, 'entries': 42} sha a0be65e06357
+== rb87_bluvstein2024: Rb-87 zoned logical processor (Bluvstein 2024)
+C6/2pi = 28.8 GHz um^6, R_b = 4.2931 um, V(R_b)/2pi = 4.6000 MHz
+V(2 um)/2pi = 450.00 MHz, V/Omega = 97.8
+{'gamma_r': 0.01136, 'gamma_phi_r': 0.33333, 'gamma_sc_1': 0.0021, 'gamma_sc_r': 0.00343, 'gamma_phi_g': 0.0, 'gamma_1_g': 0.0, 'gamma_laser': 0.00628, 'omega_rad_us': 28.90265, 'V_rad_us': 2827.43339}
+counts {'citation': 33, 'computed': 0, 'assumed': 9, 'calibrated': 0, 'entries': 42} sha f214198166d1
+== cs133_radnaev2024: Cs-133 individually addressed array, 69S CZ (Radnaev 2024)
+C6/2pi = 480.6 GHz um^6, R_b = 7.3695 um, V(R_b)/2pi = 3.0000 MHz
+V(6 um)/2pi = 10.30 MHz, V/Omega = 3.4
+{'gamma_r': 0.00744, 'gamma_phi_r': 0.06667, 'gamma_sc_1': 0.00617, 'gamma_sc_r': 0.00347, 'gamma_phi_g': 0.0, 'gamma_1_g': 0.0, 'gamma_laser': 0.00628, 'omega_rad_us': 18.84956, 'V_rad_us': 64.71681}
+counts {'citation': 22, 'computed': 2, 'assumed': 18, 'calibrated': 0, 'entries': 42} sha cc620f4bc7c4
+ALL OK

@@ -1,0 +1,28 @@
+PASS a certain hook fault is caught, and one retry removes it (both bases)
+PASS k=1 runner against run_gt_api: z acceptance +0.88, P_L +0.62
+r=1 k=1 loss=False: acceptance 0.9296 P_L 1.94e-04 ± 5e-05  mean retries 0.000
+r=1 k=2 loss=False: acceptance 0.9544 P_L 1.68e-04 ± 4e-05  mean retries 0.026
+r=1 k=3 loss=False: acceptance 0.9552 P_L 2.30e-04 ± 5e-05  mean retries 0.026
+r=2 k=1 loss=False: acceptance 0.8411 P_L 2.50e-04 ± 5e-05  mean retries 0.000
+r=2 k=2 loss=False: acceptance 0.8846 P_L 1.58e-04 ± 4e-05  mean retries 0.051
+r=2 k=3 loss=False: acceptance 0.8852 P_L 1.58e-04 ± 4e-05  mean retries 0.053
+r=3 k=1 loss=False: acceptance 0.7710 P_L 2.72e-04 ± 6e-05  mean retries 0.000
+r=3 k=2 loss=False: acceptance 0.8299 P_L 2.53e-04 ± 6e-05  mean retries 0.077
+r=3 k=3 loss=False: acceptance 0.8335 P_L 2.16e-04 ± 5e-05  mean retries 0.080
+r=4 k=1 loss=False: acceptance 0.7075 P_L 2.69e-04 ± 6e-05  mean retries 0.000
+r=4 k=2 loss=False: acceptance 0.7833 P_L 2.81e-04 ± 6e-05  mean retries 0.104
+r=4 k=3 loss=False: acceptance 0.7845 P_L 2.80e-04 ± 6e-05  mean retries 0.105
+r=1 k=1 loss=True : acceptance 0.8330 P_L 1.44e-04 ± 4e-05  mean retries 0.000
+r=1 k=2 loss=True : acceptance 0.8540 P_L 8.20e-05 ± 3e-05  mean retries 0.045
+r=1 k=3 loss=True : acceptance 0.8533 P_L 1.17e-04 ± 4e-05  mean retries 0.054
+r=2 k=1 loss=True : acceptance 0.6764 P_L 1.63e-04 ± 5e-05  mean retries 0.000
+r=2 k=2 loss=True : acceptance 0.7099 P_L 2.82e-04 ± 6e-05  mean retries 0.129
+r=2 k=3 loss=True : acceptance 0.7099 P_L 2.25e-04 ± 6e-05  mean retries 0.162
+r=3 k=1 loss=True : acceptance 0.5558 P_L 1.98e-04 ± 6e-05  mean retries 0.000
+r=3 k=2 loss=True : acceptance 0.6011 P_L 2.50e-04 ± 6e-05  mean retries 0.243
+r=3 k=3 loss=True : acceptance 0.6007 P_L 3.00e-04 ± 7e-05  mean retries 0.326
+r=4 k=1 loss=True : acceptance 0.4599 P_L 2.83e-04 ± 8e-05  mean retries 0.000
+r=4 k=2 loss=True : acceptance 0.5090 P_L 2.75e-04 ± 7e-05  mean retries 0.383
+r=4 k=3 loss=True : acceptance 0.5079 P_L 2.17e-04 ± 7e-05  mean retries 0.516
+ALL OK (241 s)
+exit 0

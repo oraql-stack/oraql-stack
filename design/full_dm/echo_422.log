@@ -1,0 +1,8 @@
+      ground_0.3 r=2 z v=True echo=False: dAcc +2.77e-01  dPL -4.34e-01 (x0.025)
+        ground_1 r=2 z v=True echo=False: dAcc +1.79e-02  dPL -1.81e-01 (x0.592)
+      ground_0.3 r=2 x v=True echo=False: dAcc +2.82e-01  dPL -3.30e-01 (x0.022)
+        ground_1 r=2 x v=True echo=False: dAcc +1.68e-02  dPL -1.15e-01 (x0.659)
+      ground_0.3 r=2 z v=True echo=True: dAcc -8.68e-03  dPL +4.92e-06 (x1.011)
+        ground_1 r=2 z v=True echo=True: dAcc -1.02e-02  dPL +5.33e-06 (x1.011)
+      ground_0.3 r=2 x v=True echo=True: dAcc -9.89e-03  dPL +9.10e-06 (x1.018)
+        ground_1 r=2 x v=True echo=True: dAcc -1.13e-02  dPL +9.73e-06 (x1.019)

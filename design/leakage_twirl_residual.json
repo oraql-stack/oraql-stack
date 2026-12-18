@@ -1,0 +1,140 @@
+{
+ "circuits": {
+  "GHZ-3 chain": {
+   "averaged": {
+    "largest_normalised": {
+     "observable": "0",
+     "value": 0.0020980649928829084
+    },
+    "survival_diff": -4.1653274940323115e-08
+   },
+   "state_dependent": {
+    "largest_normalised": {
+     "observable": "2",
+     "value": -0.0020209891507098933
+    },
+    "survival_diff": -7.19044849635253e-05
+   },
+   "sd_lone": {
+    "largest_normalised": {
+     "observable": "2",
+     "value": -0.002018196541992197
+    },
+    "survival_diff": -7.190407454549241e-05
+   }
+  },
+  "GHZ-3 with a reset and reuse": {
+   "averaged": {
+    "largest_normalised": {
+     "observable": "0",
+     "value": 0.004191107864219565
+    },
+    "survival_diff": 4.599188772491658e-06
+   },
+   "state_dependent": {
+    "largest_normalised": {
+     "observable": "02",
+     "value": -0.004605944311312559
+    },
+    "survival_diff": -0.00014296874065089504
+   },
+   "sd_lone": {
+    "largest_normalised": {
+     "observable": "02",
+     "value": -0.004601328358921612
+    },
+    "survival_diff": -0.00014296691765824932
+   }
+  },
+  "ancilla-reuse X memory, 2 rounds": {
+   "averaged": {
+    "largest_normalised": {
+     "observable": "X1",
+     "value": 0.0023887413936163338
+    },
+    "survival_diff": 0.003161096075218306
+   },
+   "state_dependent": {
+    "largest_normalised": {
+     "observable": "X1",
+     "value": 0.0023319752782674508
+    },
+    "survival_diff": -0.00017022743472527857
+   },
+   "sd_lone": {
+    "largest_normalised": {
+     "observable": "X1",
+     "value": 0.0023277656557189053
+    },
+    "survival_diff": -0.00017022704997282645
+   }
+  },
+  "ancilla-reuse X memory, 4 rounds": {
+   "averaged": {
+    "largest_normalised": {
+     "observable": "X0X2",
+     "value": 0.0030866764090247134
+    },
+    "survival_diff": 0.00628413758302071
+   },
+   "state_dependent": {
+    "largest_normalised": {
+     "observable": "X1",
+     "value": 0.0017717683273726914
+    },
+    "survival_diff": -0.00033823612171379747
+   },
+   "sd_lone": {
+    "largest_normalised": {
+     "observable": "X1",
+     "value": 0.0017632099345228358
+    },
+    "survival_diff": -0.0003382348867009277
+   }
+  }
+ },
+ "logical": {
+  "|00>": {
+   "untwirled": {
+    "acceptance": 0.9684077638368238,
+    "p_fail_any_observable": 0.0016985549999999996
+   },
+   "averaged": {
+    "acceptance": 0.9678987707444986,
+    "p_fail_any_observable": 0.0032361808876248143,
+    "relative_to_untwirled": 0.9052552832406457
+   },
+   "state_dependent": {
+    "acceptance": 0.9726189110249799,
+    "p_fail_any_observable": 0.001770517504680985,
+    "relative_to_untwirled": 0.042366896968885584
+   },
+   "sd_lone": {
+    "acceptance": 0.9726188423659448,
+    "p_fail_any_observable": 0.0017705527121928749,
+    "relative_to_untwirled": 0.042387624888729124
+   }
+  },
+  "|11>": {
+   "untwirled": {
+    "acceptance": 0.9625859224394524,
+    "p_fail_any_observable": 0.0020886644998902647
+   },
+   "averaged": {
+    "acceptance": 0.9657498480324925,
+    "p_fail_any_observable": 0.0020163443060525785,
+    "relative_to_untwirled": -0.034625088826609446
+   },
+   "state_dependent": {
+    "acceptance": 0.9600555022380262,
+    "p_fail_any_observable": 0.0022609895883199805,
+    "relative_to_untwirled": 0.0825049156716024
+   },
+   "sd_lone": {
+    "acceptance": 0.9600578764506265,
+    "p_fail_any_observable": 0.002261862224957099,
+    "relative_to_untwirled": 0.08292271213300832
+   }
+  }
+ }
+}

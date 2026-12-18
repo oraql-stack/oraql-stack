@@ -1,0 +1,396 @@
+{
+ "study": "css_4_2_2",
+ "code": {
+  "stabilizers": [
+   "XXXX",
+   "ZZZZ"
+  ],
+  "logical_z": [
+   "ZZII",
+   "ZIZI"
+  ],
+  "logical_x": [
+   "XIXI",
+   "XXII"
+  ],
+  "checks": [
+   "XXXX",
+   "ZZZZ"
+  ],
+  "distance": 2
+ },
+ "determinism": [
+  {
+   "rounds": 1,
+   "basis": "z",
+   "verify": true,
+   "ok": true,
+   "qubits": 9,
+   "detectors": 4,
+   "measurements": 14
+  },
+  {
+   "rounds": 1,
+   "basis": "z",
+   "verify": false,
+   "ok": true,
+   "qubits": 8,
+   "detectors": 2,
+   "measurements": 12
+  },
+  {
+   "rounds": 1,
+   "basis": "x",
+   "verify": true,
+   "ok": true,
+   "qubits": 9,
+   "detectors": 4,
+   "measurements": 14
+  },
+  {
+   "rounds": 1,
+   "basis": "x",
+   "verify": false,
+   "ok": true,
+   "qubits": 8,
+   "detectors": 2,
+   "measurements": 12
+  },
+  {
+   "rounds": 2,
+   "basis": "z",
+   "verify": true,
+   "ok": true,
+   "qubits": 9,
+   "detectors": 8,
+   "measurements": 24
+  },
+  {
+   "rounds": 2,
+   "basis": "z",
+   "verify": false,
+   "ok": true,
+   "qubits": 8,
+   "detectors": 4,
+   "measurements": 20
+  },
+  {
+   "rounds": 2,
+   "basis": "x",
+   "verify": true,
+   "ok": true,
+   "qubits": 9,
+   "detectors": 8,
+   "measurements": 24
+  },
+  {
+   "rounds": 2,
+   "basis": "x",
+   "verify": false,
+   "ok": true,
+   "qubits": 8,
+   "detectors": 4,
+   "measurements": 20
+  },
+  {
+   "rounds": 3,
+   "basis": "z",
+   "verify": true,
+   "ok": true,
+   "qubits": 9,
+   "detectors": 12,
+   "measurements": 34
+  },
+  {
+   "rounds": 3,
+   "basis": "z",
+   "verify": false,
+   "ok": true,
+   "qubits": 8,
+   "detectors": 6,
+   "measurements": 28
+  },
+  {
+   "rounds": 3,
+   "basis": "x",
+   "verify": true,
+   "ok": true,
+   "qubits": 9,
+   "detectors": 12,
+   "measurements": 34
+  },
+  {
+   "rounds": 3,
+   "basis": "x",
+   "verify": false,
+   "ok": true,
+   "qubits": 8,
+   "detectors": 6,
+   "measurements": 28
+  }
+ ],
+ "distance": [
+  {
+   "basis": "z",
+   "verify": true,
+   "rounds": 2,
+   "expected": 2,
+   "round_structure": {
+    "rounds": 2,
+    "readout": "transversal"
+   },
+   "distance": 2,
+   "distance_exact": true,
+   "d_le_2_exhaustive": true,
+   "undetectable_single_faults": 0,
+   "weight2_syndromes": 13,
+   "search_bound": null,
+   "dem_faults": 46,
+   "dem_terms": 73,
+   "examples": [
+    {
+     "detectors": [
+      1
+     ],
+     "detector_coords": [
+      [
+       0,
+       0
+      ]
+     ],
+     "observables": [],
+     "fault": "X3 from X_ERROR (tick 0)",
+     "tick": 0,
+     "instruction": "X_ERROR(0.001) 3"
+    },
+    {
+     "detectors": [
+      1
+     ],
+     "detector_coords": [
+      [
+       0,
+       0
+      ]
+     ],
+     "observables": [
+      0
+     ],
+     "fault": "X1 from X_ERROR (tick 0)",
+     "tick": 0,
+     "instruction": "X_ERROR(0.001) 1"
+    }
+   ],
+   "caveats": [
+    "Circuit distance under uniform circuit-level test noise (DEPOLARIZE1/2 after every gate, a flip after every reset and before every measurement), not under the hardware noise model; a fault is one term of the undecomposed detector error model.",
+    "Distance 2 is exact: no single fault is an undetected logical (every DEM term checked), and the two faults in `examples` fire the same detectors and differ on the observable.",
+    "Counted for 2 syndrome rounds with a transversal readout; other lengths can differ."
+   ]
+  },
+  {
+   "basis": "z",
+   "verify": false,
+   "rounds": 2,
+   "expected": 1,
+   "round_structure": {
+    "rounds": 2,
+    "readout": "transversal"
+   },
+   "distance": 1,
+   "distance_exact": true,
+   "d_le_2_exhaustive": true,
+   "undetectable_single_faults": 1,
+   "weight2_syndromes": 6,
+   "search_bound": null,
+   "dem_faults": 26,
+   "dem_terms": 42,
+   "examples": [
+    {
+     "detectors": [],
+     "detector_coords": [],
+     "observables": [
+      0
+     ],
+     "fault": "X5 from X_ERROR (tick 7)",
+     "tick": 7,
+     "instruction": "X_ERROR(0.001) 5"
+    }
+   ],
+   "caveats": [
+    "Circuit distance under uniform circuit-level test noise (DEPOLARIZE1/2 after every gate, a flip after every reset and before every measurement), not under the hardware noise model; a fault is one term of the undecomposed detector error model.",
+    "Distance 1 is exact: the fault in `examples` flips the observable and fires no detector.",
+    "Counted for 2 syndrome rounds with a transversal readout; other lengths can differ."
+   ]
+  },
+  {
+   "basis": "x",
+   "verify": true,
+   "rounds": 2,
+   "expected": 2,
+   "round_structure": {
+    "rounds": 2,
+    "readout": "transversal"
+   },
+   "distance": 2,
+   "distance_exact": true,
+   "d_le_2_exhaustive": true,
+   "undetectable_single_faults": 0,
+   "weight2_syndromes": 13,
+   "search_bound": null,
+   "dem_faults": 46,
+   "dem_terms": 73,
+   "examples": [
+    {
+     "detectors": [
+      0
+     ],
+     "detector_coords": [
+      [
+       0,
+       2
+      ]
+     ],
+     "observables": [],
+     "fault": "X8 from X_ERROR (tick 1)",
+     "tick": 1,
+     "instruction": "X_ERROR(0.001) 8"
+    },
+    {
+     "detectors": [
+      0
+     ],
+     "detector_coords": [
+      [
+       0,
+       2
+      ]
+     ],
+     "observables": [
+      1
+     ],
+     "fault": "X5 from X_ERROR (tick 1)",
+     "tick": 1,
+     "instruction": "X_ERROR(0.001) 5"
+    }
+   ],
+   "caveats": [
+    "Circuit distance under uniform circuit-level test noise (DEPOLARIZE1/2 after every gate, a flip after every reset and before every measurement), not under the hardware noise model; a fault is one term of the undecomposed detector error model.",
+    "Distance 2 is exact: no single fault is an undetected logical (every DEM term checked), and the two faults in `examples` fire the same detectors and differ on the observable.",
+    "Counted for 2 syndrome rounds with a transversal readout; other lengths can differ."
+   ]
+  },
+  {
+   "basis": "x",
+   "verify": false,
+   "rounds": 2,
+   "expected": 1,
+   "round_structure": {
+    "rounds": 2,
+    "readout": "transversal"
+   },
+   "distance": 1,
+   "distance_exact": true,
+   "d_le_2_exhaustive": true,
+   "undetectable_single_faults": 1,
+   "weight2_syndromes": 6,
+   "search_bound": null,
+   "dem_faults": 26,
+   "dem_terms": 42,
+   "examples": [
+    {
+     "detectors": [],
+     "detector_coords": [],
+     "observables": [
+      1
+     ],
+     "fault": "X5 from X_ERROR (tick 1)",
+     "tick": 1,
+     "instruction": "X_ERROR(0.001) 5"
+    }
+   ],
+   "caveats": [
+    "Circuit distance under uniform circuit-level test noise (DEPOLARIZE1/2 after every gate, a flip after every reset and before every measurement), not under the hardware noise model; a fault is one term of the undecomposed detector error model.",
+    "Distance 1 is exact: the fault in `examples` flips the observable and fires no detector.",
+    "Counted for 2 syndrome rounds with a transversal readout; other lengths can differ."
+   ]
+  }
+ ],
+ "compile": [
+  {
+   "rounds": 1,
+   "verify": true,
+   "total_duration_us": 12303.138733139042,
+   "n_ops": 299,
+   "n_cz": 18,
+   "n_move": 54,
+   "n_move_passes": 38,
+   "move_passes": 38,
+   "n_measure": 14,
+   "diagnostics": []
+  },
+  {
+   "rounds": 1,
+   "verify": false,
+   "total_duration_us": 7102.73360102795,
+   "n_ops": 224,
+   "n_cz": 14,
+   "n_move": 42,
+   "n_move_passes": 20,
+   "move_passes": 20,
+   "n_measure": 12,
+   "diagnostics": []
+  },
+  {
+   "rounds": 2,
+   "verify": true,
+   "total_duration_us": 25280.676398600568,
+   "n_ops": 589,
+   "n_cz": 36,
+   "n_move": 110,
+   "n_move_passes": 78,
+   "move_passes": 78,
+   "n_measure": 24,
+   "diagnostics": []
+  },
+  {
+   "rounds": 2,
+   "verify": false,
+   "total_duration_us": 14435.742701112642,
+   "n_ops": 436,
+   "n_cz": 28,
+   "n_move": 84,
+   "n_move_passes": 40,
+   "move_passes": 40,
+   "n_measure": 20,
+   "diagnostics": []
+  },
+  {
+   "rounds": 4,
+   "verify": true,
+   "total_duration_us": 51235.75172952361,
+   "n_ops": 1169,
+   "n_cz": 72,
+   "n_move": 222,
+   "n_move_passes": 158,
+   "move_passes": 158,
+   "n_measure": 44,
+   "diagnostics": []
+  },
+  {
+   "rounds": 4,
+   "verify": false,
+   "total_duration_us": 29101.760901282018,
+   "n_ops": 860,
+   "n_cz": 56,
+   "n_move": 168,
+   "n_move_passes": 80,
+   "move_passes": 80,
+   "n_measure": 36,
+   "diagnostics": []
+  }
+ ],
+ "round_time_us": {
+  "True": 12977.537665461523,
+  "False": 7333.009100084689
+ }
+}

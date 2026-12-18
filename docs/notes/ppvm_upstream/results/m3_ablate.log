@@ -1,0 +1,10 @@
+1.0 baseline {'fails': 4252, 'accepted': 96359858, 'shots': 100000000, 'seconds': 184.7671914100647}
+1.0 readout_data_uniform {'fails': 3659, 'accepted': 96359858, 'shots': 100000000, 'seconds': 185.15556955337524}
+1.0 readout_anc_uniform {'fails': 4205, 'accepted': 96359858, 'shots': 100000000, 'seconds': 185.0333251953125}
+1.0 readout_all_uniform {'fails': 3620, 'accepted': 96359858, 'shots': 100000000, 'seconds': 186.21182370185852}
+1.0 no_alone_rule {'fails': 4311, 'accepted': 96361686, 'shots': 100000000, 'seconds': 185.87855076789856}
+0.25 baseline {'fails': 1085, 'accepted': 396310446, 'shots': 400000000, 'seconds': 183.63358807563782}
+0.25 readout_data_uniform {'fails': 939, 'accepted': 396310446, 'shots': 400000000, 'seconds': 185.70851874351501}
+0.25 readout_anc_uniform {'fails': 1066, 'accepted': 396310446, 'shots': 400000000, 'seconds': 185.94113492965698}
+0.25 readout_all_uniform {'fails': 921, 'accepted': 396310446, 'shots': 400000000, 'seconds': 186.76509976387024}
+0.25 no_alone_rule {'fails': 1067, 'accepted': 396310107, 'shots': 400000000, 'seconds': 183.75181436538696}

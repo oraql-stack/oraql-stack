@@ -1,0 +1,15 @@
+ghz4 joint: max|z| =    1.21 over 15 Z-products
+ghz4 indep: max|z| =   59.15 over 15 Z-products
+ghz6 joint: max|z| =    1.85 over 63 Z-products
+ghz6 indep: max|z| =   71.37 over 63 Z-products
+reset3 joint: max|z| =    1.10 over 7 Z-products
+reset3 indep: max|z| =  273.86 over 7 Z-products
+{'case': 'ghz4', 'atoms': 4, 'lossfree': '1.33e+07', 'indep': '1.3e+07', 'joint': '1.33e+07', 'joint_over_indep': '1.03', 'joint_over_lossfree': '1'}
+{'case': 'ghz6', 'atoms': 6, 'lossfree': '1.02e+07', 'indep': '8.96e+06', 'joint': '9.1e+06', 'joint_over_indep': '1.02', 'joint_over_lossfree': '0.891'}
+{'case': 'reset3', 'atoms': 3, 'lossfree': '1.38e+07', 'indep': '1.24e+07', 'joint': '1.24e+07', 'joint_over_indep': '0.997', 'joint_over_lossfree': '0.895'}
+{'case': 'ghz10', 'atoms': 10, 'lossfree': '5.54e+06', 'indep': '4.91e+06', 'joint': '4.97e+06', 'joint_over_indep': '1.01', 'joint_over_lossfree': '0.896'}
+{'case': 'ghz20', 'atoms': 20, 'lossfree': '1.83e+06', 'indep': '1.66e+06', 'joint': '1.68e+06', 'joint_over_indep': '1.01', 'joint_over_lossfree': '0.918'}
+
+real	1m9.739s
+user	6m17.740s
+sys	0m10.950s

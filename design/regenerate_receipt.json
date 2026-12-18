@@ -1,0 +1,536 @@
+{
+ "identities": {
+  "83b819585f5bf80b": {
+   "ppvm": {
+    "commit": "57c9b135ae94a572d53d0f3902242aad7242db0f",
+    "dirty": false,
+    "patches": [
+     {
+      "name": "0001-feat-stim-I_ERROR-leak_loss_joint-joint-leak-loss-channel.patch",
+      "sha256": "de552f1035b907827b84f1e61ccd26b4f8bc28d28ca9033b1a9cd2dd8d81bfb0"
+     }
+    ]
+   },
+   "versions": {
+    "oraql-contracts": "0.1.1",
+    "oraql-atoms": "0.1.1",
+    "oraql-native": "0.1.1",
+    "oraql-qec": "0.1.1",
+    "oraql-ppvm": "0.1.1",
+    "oraql-lab": "0.1.1",
+    "stim": "1.16.0",
+    "sinter": "1.16.0",
+    "numpy": "2.2.6",
+    "scipy": "1.18.1",
+    "bloqade-circuit": "0.15.3",
+    "pydantic": "2.14.1"
+   },
+   "pydantic_override": {
+    "pydantic": "2.14.1",
+    "required_by_bloqade_circuit": "<2.11.0,>=1.3.0"
+   },
+   "uv_lock": "e03f0216b0b59077",
+   "source": "4167f140d822b3de"
+  },
+  "df972240a0f5174e": {
+   "ppvm": {
+    "commit": "57c9b135ae94a572d53d0f3902242aad7242db0f",
+    "dirty": false,
+    "patches": [
+     {
+      "name": "0001-feat-stim-I_ERROR-leak_loss_joint-joint-leak-loss-channel.patch",
+      "sha256": "de552f1035b907827b84f1e61ccd26b4f8bc28d28ca9033b1a9cd2dd8d81bfb0"
+     }
+    ]
+   },
+   "versions": {
+    "oraql-contracts": "0.1.1",
+    "oraql-atoms": "0.1.1",
+    "oraql-native": "0.1.1",
+    "oraql-qec": "0.1.1",
+    "oraql-ppvm": "0.1.1",
+    "oraql-lab": "0.1.1",
+    "stim": "1.16.0",
+    "sinter": "1.16.0",
+    "numpy": "2.2.6",
+    "scipy": "1.18.1",
+    "bloqade-circuit": "0.15.3",
+    "pydantic": "2.14.1"
+   },
+   "pydantic_override": {
+    "pydantic": "2.14.1",
+    "required_by_bloqade_circuit": "<2.11.0,>=1.3.0"
+   },
+   "uv_lock": "e03f0216b0b59077",
+   "source": "2566d7d20fe8d9ff"
+  },
+  "cc7b423b3351df06": {
+   "ppvm": {
+    "commit": "57c9b135ae94a572d53d0f3902242aad7242db0f",
+    "dirty": false,
+    "patches": [
+     {
+      "name": "0001-feat-stim-I_ERROR-leak_loss_joint-joint-leak-loss-channel.patch",
+      "sha256": "de552f1035b907827b84f1e61ccd26b4f8bc28d28ca9033b1a9cd2dd8d81bfb0"
+     }
+    ]
+   },
+   "versions": {
+    "oraql-contracts": "0.2.0",
+    "oraql-atoms": "0.2.0",
+    "oraql-native": "0.2.0",
+    "oraql-qec": "0.2.0",
+    "oraql-ppvm": "0.2.0",
+    "oraql-lab": "0.2.0",
+    "stim": "1.16.0",
+    "sinter": "1.16.0",
+    "numpy": "2.2.6",
+    "scipy": "1.18.1",
+    "bloqade-circuit": "0.15.3",
+    "pydantic": "2.14.1"
+   },
+   "pydantic_override": {
+    "pydantic": "2.14.1",
+    "required_by_bloqade_circuit": "<2.11.0,>=1.3.0"
+   },
+   "uv_lock": "36fa6fe25959a645",
+   "source": "141a9e525baa5c9a"
+  }
+ },
+ "jobs": {
+  "build_architecture": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "check_contracts": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "physical": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "build_calibration": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "build_gate_response": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "transport_sizing": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "check_feasibility": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "check_memory css_4_2_2": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "check_memory bacon_shor": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "check_memory five_qubit": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "ppvm_smoke": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "check_ppvm_lowering": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "ghz_prototype": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "leakage_logical repetition 3 1 fast 20000000 z": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "leakage_logical repetition 3 5 fast 2000000 z": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "check_ghz_compiled": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "check_dem": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "leakage_logical repetition 3 5 python 200000 z": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "check_presampled": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "leakage_logical css_4_2_2 2 2 fast 2000000 z": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "check_correlated_loss": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "check_pauli_order": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "check_random_circuits": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "check_422_backend": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "memory css_4_2_2": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06",
+   "files": {
+    "design/memory_422.json": "153aec0fc5712874",
+    "design/examples/memory_422_noisy.stim": "68c596278f0424b9"
+   }
+  },
+  "leakage_logical css_4_2_2 2 2 python 600000 z": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "leakage_logical bacon_shor 2 1 fast 400000 z": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "memory bacon_shor": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06",
+   "files": {
+    "design/memory_bs.json": "284d813eef261c6c"
+   }
+  },
+  "leakage_logical bacon_shor 2 1 python 60000 z": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "leakage_logical repetition 3 5 python 400000 z tracked,tracked_sd": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "memory five_qubit": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06",
+   "files": {
+    "design/memory_513.json": "ece002d983425296"
+   }
+  },
+  "full_dm echo_422": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "check_twirl": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "check_profiles": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "laser_noise_sweep": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "hardware_rabi": {
+   "commit": "2a86ac12333c546ffb0181179d29d16e98aaf5e3",
+   "dirty": true,
+   "identity": "83b819585f5bf80b"
+  },
+  "check_calibration": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "leakage_logical css_4_2_2 2 2 python 600000 z tracked,tracked_sd": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "paired_loss_unaware": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "leakage_logical bacon_shor 2 1 python 150000 z tracked,tracked_sd": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "leakage_logical repetition 3 5 python 400000 z tracked,tracked_lone,tracked_lone_uncorrected": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "leakage_logical css_4_2_2 2 2 python 600000 z tracked,tracked_lone,tracked_lone_uncorrected": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "full_dm memory_422": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "leakage_logical bacon_shor 2 1 python 150000 z tracked,tracked_lone,tracked_lone_uncorrected": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "leakage_rydberg_carry": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "heat_shape": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "check_honest": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "honest_twirl": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "echo_balance": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "kappa_removal": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "leakage_lone_atom_phase": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "leakage_state_dependent": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "leakage_twirl_residual": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "honest_records": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "check_operations": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "honest_twirl_clusters": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "hot_atom_sizing": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "check_circuits": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "build_phys_pulse_docs": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "native_schedule": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "native_demo": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "check_transpile_rules": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "build_lowering_doc": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "logical_counts": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "build_code_doc bacon_shor": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "build_code_doc five_qubit": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "build_memory_doc": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "build_inspector": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "build_showcase": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "build_test_report": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "export_viz_data": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06"
+  },
+  "paper2_supplements duty_cycle": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06",
+   "files": {
+    "design/paper2/duty_cycle.json": "cbcf28ddf0277246"
+   }
+  },
+  "paper2_supplements error_budget": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06",
+   "files": {
+    "design/paper2/error_budget.json": "bd4f6f335690b682"
+   }
+  },
+  "memory five_qubit_flags": {
+   "commit": "42f143e5252bda05df8e2a2950f4cd7d7b31ccea",
+   "dirty": false,
+   "identity": "cc7b423b3351df06",
+   "files": {
+    "design/memory_513_flags.json": "6d7ed33a6832ecf4"
+   }
+  },
+  "paper2_supplements cz_measured_scaling": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06",
+   "files": {
+    "design/paper2/cz_measured_scaling.json": "c4aa940e1242df46"
+   }
+  },
+  "paper2_supplements species": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06",
+   "files": {
+    "design/paper2/species.json": "42cd57f7ee7d8967"
+   }
+  },
+  "paper2_supplements bbr_ejection": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06",
+   "files": {
+    "design/paper2/bbr_ejection.json": "efb2dff567786d23"
+   }
+  },
+  "paper2_supplements state_dependent": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06",
+   "files": {
+    "design/paper2/state_dependent.json": "90205ea845295629"
+   }
+  },
+  "paper2_supplements timings": {
+   "commit": "db4823a9e184be39d072dba5531bcbbca920ae36",
+   "dirty": false,
+   "identity": "df972240a0f5174e"
+  },
+  "paper2_supplements assumed_sensitivity": {
+   "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+   "dirty": true,
+   "identity": "cc7b423b3351df06",
+   "files": {
+    "design/paper2/assumed_sensitivity.json": "05d7b8210bc2d001"
+   }
+  }
+ }
+}

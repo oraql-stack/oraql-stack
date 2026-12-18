@@ -1,0 +1,11 @@
+{
+  "schema_version": "0.1.0",
+  "native_program_ref": "0e354d94580c185a",
+  "backend": "GT",
+  "emit_mode": "python_api",
+  "shots": 100000,
+  "seed": 1,
+  "truncation": {
+    "min_abs_coeff": 1e-10
+  }
+}

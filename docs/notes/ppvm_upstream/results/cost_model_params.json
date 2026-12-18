@@ -1,0 +1,13 @@
+{
+ "python_a_us": 36.16798299932118,
+ "python_b_us_per_step": 1.3435825000177224,
+ "flags_c_us_per_ntab2": 0.00013565855001178463,
+ "native_a_us": -0.03029037383263737,
+ "native_k_us_per_line": 0.0033719205277722925,
+ "stim_k_us_per_target": 0.0005893603911933541,
+ "stim_t0_us": 0.06359950010927544,
+ "fit_points": [
+  "ghz4",
+  "ghz20"
+ ]
+}

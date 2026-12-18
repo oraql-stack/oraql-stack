@@ -1,0 +1,4346 @@
+{
+ "shots": 100000,
+ "kind": "flags",
+ "rounds": 4,
+ "decoder": "bposd",
+ "target_rel_se": 0.05,
+ "arms": [
+  "flagged",
+  "unflagged",
+  "unflagged_padded"
+ ],
+ "rows": [
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.05,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 2199589,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 411
+     },
+     "shots": 2200000,
+     "logical_errors": 411,
+     "logical_error": 0.00018681818181818182,
+     "logical_error_se": 9.214200522344054e-06,
+     "postselect_accepted": 1896671,
+     "postselect_acceptance": 0.8621231818181818,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "flagged"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "flags",
+     true
+    ],
+    [
+     "t2_us",
+     3000000.0
+    ]
+   ],
+   "key": "fea806db10f873c6",
+   "program_ref": "45dd1a8f359808fc",
+   "total_duration_us": 138901.74200986157,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 4,
+    "shots": 2200000,
+    "stopped": "target"
+   },
+   "noise_scale": 0.05,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.05,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 2400554,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 416
+     },
+     "shots": 2400970,
+     "logical_errors": 416,
+     "logical_error": 0.00017326330608045915,
+     "logical_error_se": 8.494196525516935e-06,
+     "postselect_accepted": 2197590,
+     "postselect_acceptance": 0.9152925692532602,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "unflagged"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "flags",
+     false
+    ],
+    [
+     "t2_us",
+     3000000.0
+    ]
+   ],
+   "key": "6b45fa02a05614a9",
+   "program_ref": "ad18bbafb2732fa4",
+   "total_duration_us": 90523.58602597371,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 5,
+    "shots": 2400970,
+    "stopped": "target"
+   },
+   "noise_scale": 0.05,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.05,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 1378242,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 428
+     },
+     "shots": 1378670,
+     "logical_errors": 428,
+     "logical_error": 0.0003104441236844205,
+     "logical_error_se": 1.5003553683857711e-05,
+     "postselect_accepted": 1220378,
+     "postselect_acceptance": 0.8851849971349199,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "unflagged_padded"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "durations",
+     [
+      [
+       "reset",
+       2396.845691
+      ]
+     ]
+    ],
+    [
+     "flags",
+     false
+    ],
+    [
+     "t2_us",
+     3000000.0
+    ]
+   ],
+   "key": "c892d407730f5e81",
+   "program_ref": "d26780b591b2af41",
+   "total_duration_us": 138901.74201012176,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 4,
+    "shots": 1378670,
+    "stopped": "target"
+   },
+   "noise_scale": 0.05,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.05,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 2846635,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 423
+     },
+     "shots": 2847058,
+     "logical_errors": 423,
+     "logical_error": 0.00014857442314136207,
+     "logical_error_se": 7.223398990135547e-06,
+     "postselect_accepted": 2578092,
+     "postselect_acceptance": 0.905528443747897,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "flagged"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "flags",
+     true
+    ],
+    [
+     "t2_us",
+     5000000.0
+    ]
+   ],
+   "key": "826a26822c895ae6",
+   "program_ref": "f57b842271342a60",
+   "total_duration_us": 138901.74200986157,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 4,
+    "shots": 2847058,
+    "stopped": "target"
+   },
+   "noise_scale": 0.05,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.05,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 3144171,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 411
+     },
+     "shots": 3144582,
+     "logical_errors": 411,
+     "logical_error": 0.00013070099618963665,
+     "logical_error_se": 6.446583371002745e-06,
+     "postselect_accepted": 2959521,
+     "postselect_acceptance": 0.9411492529054736,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "unflagged"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "flags",
+     false
+    ],
+    [
+     "t2_us",
+     5000000.0
+    ]
+   ],
+   "key": "29ffdab4628eebf6",
+   "program_ref": "d3ef21eb40f5e953",
+   "total_duration_us": 90523.58602597371,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 6,
+    "shots": 3144582,
+    "stopped": "target"
+   },
+   "noise_scale": 0.05,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.05,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 2321413,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 410
+     },
+     "shots": 2321823,
+     "logical_errors": 410,
+     "logical_error": 0.00017658538140073556,
+     "logical_error_se": 8.720160348854264e-06,
+     "postselect_accepted": 2141454,
+     "postselect_acceptance": 0.9223157837612944,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "unflagged_padded"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "durations",
+     [
+      [
+       "reset",
+       2396.845691
+      ]
+     ]
+    ],
+    [
+     "flags",
+     false
+    ],
+    [
+     "t2_us",
+     5000000.0
+    ]
+   ],
+   "key": "3053a22bf549f19b",
+   "program_ref": "b1178d6da145560c",
+   "total_duration_us": 138901.74201012176,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 5,
+    "shots": 2321823,
+    "stopped": "target"
+   },
+   "noise_scale": 0.05,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.05,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 5160918,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 411
+     },
+     "shots": 5161329,
+     "logical_errors": 411,
+     "logical_error": 7.963065326779207e-05,
+     "logical_error_se": 3.927734065228997e-06,
+     "postselect_accepted": 4850806,
+     "postselect_acceptance": 0.9398366195993318,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "flagged"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "flags",
+     true
+    ],
+    [
+     "t2_us",
+     10000000.0
+    ]
+   ],
+   "key": "d47a7e5064d7d416",
+   "program_ref": "df7cdc22c5b21247",
+   "total_duration_us": 138901.74200986157,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 7,
+    "shots": 5161329,
+    "stopped": "target"
+   },
+   "noise_scale": 0.05,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.05,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 4504690,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 405
+     },
+     "shots": 4505095,
+     "logical_errors": 405,
+     "logical_error": 8.98982152429638e-05,
+     "logical_error_se": 4.466877434066443e-06,
+     "postselect_accepted": 4335206,
+     "postselect_acceptance": 0.9622895854582423,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "unflagged"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "flags",
+     false
+    ],
+    [
+     "t2_us",
+     10000000.0
+    ]
+   ],
+   "key": "599148479e28b5a2",
+   "program_ref": "aa2457049b1fb847",
+   "total_duration_us": 90523.58602597371,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 6,
+    "shots": 4505095,
+    "stopped": "target"
+   },
+   "noise_scale": 0.05,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.05,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 3577429,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 400
+     },
+     "shots": 3577829,
+     "logical_errors": 400,
+     "logical_error": 0.00011179964162624877,
+     "logical_error_se": 5.589669593581497e-06,
+     "postselect_accepted": 3407658,
+     "postselect_acceptance": 0.9524373579620491,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "unflagged_padded"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "durations",
+     [
+      [
+       "reset",
+       2396.845691
+      ]
+     ]
+    ],
+    [
+     "flags",
+     false
+    ],
+    [
+     "t2_us",
+     10000000.0
+    ]
+   ],
+   "key": "c090371fa113991a",
+   "program_ref": "84e48f5652fa133c",
+   "total_duration_us": 138901.74201012176,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 6,
+    "shots": 3577829,
+    "stopped": "target"
+   },
+   "noise_scale": 0.05,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.05,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 9917457,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 400
+     },
+     "shots": 9917857,
+     "logical_errors": 400,
+     "logical_error": 4.033129334290664e-05,
+     "logical_error_se": 2.0165240014047346e-06,
+     "postselect_accepted": 9495020,
+     "postselect_acceptance": 0.9573660922919135,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "flagged"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "flags",
+     true
+    ],
+    [
+     "t2_us",
+     20000000.0
+    ]
+   ],
+   "key": "540d0f476a1f8f89",
+   "program_ref": "e3d39dfa9a1d588a",
+   "total_duration_us": 138901.74200986157,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 11,
+    "shots": 9917857,
+    "stopped": "target"
+   },
+   "noise_scale": 0.05,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.05,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 5468363,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 406
+     },
+     "shots": 5468769,
+     "logical_errors": 406,
+     "logical_error": 7.423974206992469e-05,
+     "logical_error_se": 3.6843197657555094e-06,
+     "postselect_accepted": 5321701,
+     "postselect_acceptance": 0.9731076591459613,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "unflagged"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "flags",
+     false
+    ],
+    [
+     "t2_us",
+     20000000.0
+    ]
+   ],
+   "key": "d0dda441abe9c1ba",
+   "program_ref": "36cbc1ed8f9ac4e7",
+   "total_duration_us": 90523.58602597371,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 7,
+    "shots": 5468769,
+    "stopped": "target"
+   },
+   "noise_scale": 0.05,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.05,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 4940740,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 403
+     },
+     "shots": 4941143,
+     "logical_errors": 403,
+     "logical_error": 8.156007628194529e-05,
+     "logical_error_se": 4.062631101678154e-06,
+     "postselect_accepted": 4783131,
+     "postselect_acceptance": 0.9680211643338393,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "unflagged_padded"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "durations",
+     [
+      [
+       "reset",
+       2396.845691
+      ]
+     ]
+    ],
+    [
+     "flags",
+     false
+    ],
+    [
+     "t2_us",
+     20000000.0
+    ]
+   ],
+   "key": "d185dbe2bbf078a1",
+   "program_ref": "2a528529cb8056b1",
+   "total_duration_us": 138901.74201012176,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 7,
+    "shots": 4941143,
+    "stopped": "target"
+   },
+   "noise_scale": 0.05,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.1,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 1074803,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 407
+     },
+     "shots": 1075210,
+     "logical_errors": 407,
+     "logical_error": 0.00037853070562959796,
+     "logical_error_se": 1.8759518936382768e-05,
+     "postselect_accepted": 903413,
+     "postselect_acceptance": 0.840220050036737,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "flagged"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "flags",
+     true
+    ],
+    [
+     "t2_us",
+     3000000.0
+    ]
+   ],
+   "key": "1e128ca3a8fbeedb",
+   "program_ref": "86816b5aa23a3055",
+   "total_duration_us": 138901.74200986157,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 3,
+    "shots": 1075210,
+    "stopped": "target"
+   },
+   "noise_scale": 0.1,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.1,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 1199581,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 419
+     },
+     "shots": 1200000,
+     "logical_errors": 419,
+     "logical_error": 0.0003491666666666667,
+     "logical_error_se": 1.705492962229092e-05,
+     "postselect_accepted": 1078709,
+     "postselect_acceptance": 0.8989241666666666,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "unflagged"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "flags",
+     false
+    ],
+    [
+     "t2_us",
+     3000000.0
+    ]
+   ],
+   "key": "d71153b28f05d6e8",
+   "program_ref": "a40031cfe5bd6e62",
+   "total_duration_us": 90523.58602597371,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 3,
+    "shots": 1200000,
+    "stopped": "target"
+   },
+   "noise_scale": 0.1,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.1,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 1051803,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 429
+     },
+     "shots": 1052232,
+     "logical_errors": 429,
+     "logical_error": 0.000407704764728691,
+     "logical_error_se": 1.968015845552e-05,
+     "postselect_accepted": 914116,
+     "postselect_acceptance": 0.8687399736940142,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "unflagged_padded"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "durations",
+     [
+      [
+       "reset",
+       2396.845691
+      ]
+     ]
+    ],
+    [
+     "flags",
+     false
+    ],
+    [
+     "t2_us",
+     3000000.0
+    ]
+   ],
+   "key": "0af9386236882ee4",
+   "program_ref": "ea25fdabfe7725ad",
+   "total_duration_us": 138901.74201012176,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 2,
+    "shots": 1052232,
+    "stopped": "target"
+   },
+   "noise_scale": 0.1,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.1,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 1570619,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 410
+     },
+     "shots": 1571029,
+     "logical_errors": 410,
+     "logical_error": 0.0002609754498484751,
+     "logical_error_se": 1.2886976869208835e-05,
+     "postselect_accepted": 1387652,
+     "postselect_acceptance": 0.883275865690576,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "flagged"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "flags",
+     true
+    ],
+    [
+     "t2_us",
+     5000000.0
+    ]
+   ],
+   "key": "6aacfa80164e89c7",
+   "program_ref": "71358fdc28c48400",
+   "total_duration_us": 138901.74200986157,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 3,
+    "shots": 1571029,
+    "stopped": "target"
+   },
+   "noise_scale": 0.1,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.1,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 1537660,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 402
+     },
+     "shots": 1538062,
+     "logical_errors": 402,
+     "logical_error": 0.00026136787723771864,
+     "logical_error_se": 1.3034141198280552e-05,
+     "postselect_accepted": 1424009,
+     "postselect_acceptance": 0.9258462922821057,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "unflagged"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "flags",
+     false
+    ],
+    [
+     "t2_us",
+     5000000.0
+    ]
+   ],
+   "key": "576d55405fb2fd4d",
+   "program_ref": "52fc56a3398ff169",
+   "total_duration_us": 90523.58602597371,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 3,
+    "shots": 1538062,
+    "stopped": "target"
+   },
+   "noise_scale": 0.1,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.1,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 1440646,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 418
+     },
+     "shots": 1441064,
+     "logical_errors": 418,
+     "logical_error": 0.0002900634531151982,
+     "logical_error_se": 1.4185409464501582e-05,
+     "postselect_accepted": 1307755,
+     "postselect_acceptance": 0.9074926582025503,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "unflagged_padded"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "durations",
+     [
+      [
+       "reset",
+       2396.845691
+      ]
+     ]
+    ],
+    [
+     "flags",
+     false
+    ],
+    [
+     "t2_us",
+     5000000.0
+    ]
+   ],
+   "key": "b543d8db5b37ab7d",
+   "program_ref": "2a3fa6904501ac6e",
+   "total_duration_us": 138901.74201012176,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 4,
+    "shots": 1441064,
+    "stopped": "target"
+   },
+   "noise_scale": 0.1,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.1,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 3223768,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 416
+     },
+     "shots": 3224184,
+     "logical_errors": 416,
+     "logical_error": 0.00012902489436086774,
+     "logical_error_se": 6.325557787960447e-06,
+     "postselect_accepted": 2955215,
+     "postselect_acceptance": 0.9165776518957975,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "flagged"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "flags",
+     true
+    ],
+    [
+     "t2_us",
+     10000000.0
+    ]
+   ],
+   "key": "f03d460cd50dde91",
+   "program_ref": "2b043b186974b23b",
+   "total_duration_us": 138901.74200986157,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 6,
+    "shots": 3224184,
+    "stopped": "target"
+   },
+   "noise_scale": 0.1,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.1,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 2099587,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 413
+     },
+     "shots": 2100000,
+     "logical_errors": 413,
+     "logical_error": 0.00019666666666666666,
+     "logical_error_se": 9.676382364364053e-06,
+     "postselect_accepted": 1988495,
+     "postselect_acceptance": 0.946902380952381,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "unflagged"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "flags",
+     false
+    ],
+    [
+     "t2_us",
+     10000000.0
+    ]
+   ],
+   "key": "50148515fba174d8",
+   "program_ref": "b3e4428736c41837",
+   "total_duration_us": 90523.58602597371,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 3,
+    "shots": 2100000,
+    "stopped": "target"
+   },
+   "noise_scale": 0.1,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.1,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 2046084,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 419
+     },
+     "shots": 2046503,
+     "logical_errors": 419,
+     "logical_error": 0.00020473949952675368,
+     "logical_error_se": 1.0001155105404262e-05,
+     "postselect_accepted": 1917996,
+     "postselect_acceptance": 0.9372065420866718,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "unflagged_padded"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "durations",
+     [
+      [
+       "reset",
+       2396.845691
+      ]
+     ]
+    ],
+    [
+     "flags",
+     false
+    ],
+    [
+     "t2_us",
+     10000000.0
+    ]
+   ],
+   "key": "2b5a54cca20ca43d",
+   "program_ref": "01357aa30dafa938",
+   "total_duration_us": 138901.74201012176,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 4,
+    "shots": 2046503,
+    "stopped": "target"
+   },
+   "noise_scale": 0.1,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.1,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 4407803,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 400
+     },
+     "shots": 4408203,
+     "logical_errors": 400,
+     "logical_error": 9.073992282115864e-05,
+     "logical_error_se": 4.536790293048328e-06,
+     "postselect_accepted": 4115747,
+     "postselect_acceptance": 0.9336564128285381,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "flagged"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "flags",
+     true
+    ],
+    [
+     "t2_us",
+     20000000.0
+    ]
+   ],
+   "key": "318aedfd325a3dab",
+   "program_ref": "d4eb414e8be1855b",
+   "total_duration_us": 138901.74200986157,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 6,
+    "shots": 4408203,
+    "stopped": "target"
+   },
+   "noise_scale": 0.1,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.1,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 2412982,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 412
+     },
+     "shots": 2413394,
+     "logical_errors": 412,
+     "logical_error": 0.00017071394061640992,
+     "logical_error_se": 8.409754270940942e-06,
+     "postselect_accepted": 2310542,
+     "postselect_acceptance": 0.9573828392711675,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "unflagged"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "flags",
+     false
+    ],
+    [
+     "t2_us",
+     20000000.0
+    ]
+   ],
+   "key": "4be54b9debf89384",
+   "program_ref": "2111a479e3b4ab32",
+   "total_duration_us": 90523.58602597371,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 4,
+    "shots": 2413394,
+    "stopped": "target"
+   },
+   "noise_scale": 0.1,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.1,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 2381797,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 412
+     },
+     "shots": 2382209,
+     "logical_errors": 412,
+     "logical_error": 0.0001729487211239652,
+     "logical_error_se": 8.519835084356298e-06,
+     "postselect_accepted": 2269021,
+     "postselect_acceptance": 0.9524861168772345,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "unflagged_padded"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "durations",
+     [
+      [
+       "reset",
+       2396.845691
+      ]
+     ]
+    ],
+    [
+     "flags",
+     false
+    ],
+    [
+     "t2_us",
+     20000000.0
+    ]
+   ],
+   "key": "599ec52d865ee22c",
+   "program_ref": "7f54d910840b93a1",
+   "total_duration_us": 138901.74201012176,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 5,
+    "shots": 2382209,
+    "stopped": "target"
+   },
+   "noise_scale": 0.1,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.15,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 753908,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 409
+     },
+     "shots": 754317,
+     "logical_errors": 409,
+     "logical_error": 0.0005422123589949584,
+     "logical_error_se": 2.6803406113846972e-05,
+     "postselect_accepted": 618748,
+     "postselect_acceptance": 0.8202758256807151,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "flagged"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "flags",
+     true
+    ],
+    [
+     "t2_us",
+     3000000.0
+    ]
+   ],
+   "key": "164051a3b41be1b0",
+   "program_ref": "85c6a0b37f6f408b",
+   "total_duration_us": 138901.74200986157,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 2,
+    "shots": 754317,
+    "stopped": "target"
+   },
+   "noise_scale": 0.15,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.15,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 908282,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 409
+     },
+     "shots": 908691,
+     "logical_errors": 409,
+     "logical_error": 0.0004500979981093683,
+     "logical_error_se": 2.2250904399368528e-05,
+     "postselect_accepted": 804133,
+     "postselect_acceptance": 0.8849355831630334,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "unflagged"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "flags",
+     false
+    ],
+    [
+     "t2_us",
+     3000000.0
+    ]
+   ],
+   "key": "04324ca026fdbb52",
+   "program_ref": "151c5f2daf913217",
+   "total_duration_us": 90523.58602597371,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 2,
+    "shots": 908691,
+    "stopped": "target"
+   },
+   "noise_scale": 0.15,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.15,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 578899,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 412
+     },
+     "shots": 579311,
+     "logical_errors": 412,
+     "logical_error": 0.0007111896718688235,
+     "logical_error_se": 3.502533882415839e-05,
+     "postselect_accepted": 495278,
+     "postselect_acceptance": 0.8549431997666194,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "unflagged_padded"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "durations",
+     [
+      [
+       "reset",
+       2396.845691
+      ]
+     ]
+    ],
+    [
+     "flags",
+     false
+    ],
+    [
+     "t2_us",
+     3000000.0
+    ]
+   ],
+   "key": "3bcdd59e1f6a7fe8",
+   "program_ref": "7ef83472936918fe",
+   "total_duration_us": 138901.74201012176,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 2,
+    "shots": 579311,
+    "stopped": "target"
+   },
+   "noise_scale": 0.15,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.15,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 1224309,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 425
+     },
+     "shots": 1224734,
+     "logical_errors": 425,
+     "logical_error": 0.0003470141271492422,
+     "logical_error_se": 1.6829736806500636e-05,
+     "postselect_accepted": 1055212,
+     "postselect_acceptance": 0.8615846379703674,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "flagged"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "flags",
+     true
+    ],
+    [
+     "t2_us",
+     5000000.0
+    ]
+   ],
+   "key": "7a693e79f74d7d7d",
+   "program_ref": "518461ad0ffab189",
+   "total_duration_us": 138901.74200986157,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 4,
+    "shots": 1224734,
+    "stopped": "target"
+   },
+   "noise_scale": 0.15,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.15,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 1099597,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 403
+     },
+     "shots": 1100000,
+     "logical_errors": 403,
+     "logical_error": 0.00036636363636363635,
+     "logical_error_se": 1.8246529285159132e-05,
+     "postselect_accepted": 1002394,
+     "postselect_acceptance": 0.9112672727272727,
+     "postselect_logical_errors": 1,
+     "postselect_logical_error": 9.976117175481896e-07,
+     "postselect_logical_error_se": 9.97611219933496e-07
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "unflagged"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "flags",
+     false
+    ],
+    [
+     "t2_us",
+     5000000.0
+    ]
+   ],
+   "key": "231eac15f94a6988",
+   "program_ref": "4ee270a3a8589ca2",
+   "total_duration_us": 90523.58602597371,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 2,
+    "shots": 1100000,
+    "stopped": "target"
+   },
+   "noise_scale": 0.15,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.15,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 893189,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 401
+     },
+     "shots": 893590,
+     "logical_errors": 401,
+     "logical_error": 0.0004487516646336687,
+     "logical_error_se": 2.2404559997060118e-05,
+     "postselect_accepted": 798133,
+     "postselect_acceptance": 0.893175841269486,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "unflagged_padded"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "durations",
+     [
+      [
+       "reset",
+       2396.845691
+      ]
+     ]
+    ],
+    [
+     "flags",
+     false
+    ],
+    [
+     "t2_us",
+     5000000.0
+    ]
+   ],
+   "key": "2f5e4990662f1958",
+   "program_ref": "56b4108b2632f88c",
+   "total_duration_us": 138901.74201012176,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 3,
+    "shots": 893590,
+    "stopped": "target"
+   },
+   "noise_scale": 0.15,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.15,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 1717944,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 406
+     },
+     "shots": 1718350,
+     "logical_errors": 406,
+     "logical_error": 0.00023627316902842844,
+     "logical_error_se": 1.172465513589666e-05,
+     "postselect_accepted": 1536467,
+     "postselect_acceptance": 0.8941525300433556,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "flagged"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "flags",
+     true
+    ],
+    [
+     "t2_us",
+     10000000.0
+    ]
+   ],
+   "key": "7c99ccb01380aa68",
+   "program_ref": "9cfc1329d1fef37c",
+   "total_duration_us": 138901.74200986157,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 3,
+    "shots": 1718350,
+    "stopped": "target"
+   },
+   "noise_scale": 0.15,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.15,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 1318015,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 422
+     },
+     "shots": 1318437,
+     "logical_errors": 422,
+     "logical_error": 0.0003200759687417753,
+     "logical_error_se": 1.5578560612747304e-05,
+     "postselect_accepted": 1227780,
+     "postselect_acceptance": 0.9312390353122675,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "unflagged"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "flags",
+     false
+    ],
+    [
+     "t2_us",
+     10000000.0
+    ]
+   ],
+   "key": "d0a2eaebd0defdb9",
+   "program_ref": "85d0b1b4cbadc490",
+   "total_duration_us": 90523.58602597371,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 4,
+    "shots": 1318437,
+    "stopped": "target"
+   },
+   "noise_scale": 0.15,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.15,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 1263565,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 403
+     },
+     "shots": 1263968,
+     "logical_errors": 403,
+     "logical_error": 0.000318837185751538,
+     "logical_error_se": 1.5879879347287672e-05,
+     "postselect_accepted": 1165725,
+     "postselect_acceptance": 0.9222741398516419,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "unflagged_padded"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "durations",
+     [
+      [
+       "reset",
+       2396.845691
+      ]
+     ]
+    ],
+    [
+     "flags",
+     false
+    ],
+    [
+     "t2_us",
+     10000000.0
+    ]
+   ],
+   "key": "15a6272d2c093c97",
+   "program_ref": "7da49d9fd55b4252",
+   "total_duration_us": 138901.74201012176,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 3,
+    "shots": 1263968,
+    "stopped": "target"
+   },
+   "noise_scale": 0.15,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.15,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 2552388,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 404
+     },
+     "shots": 2552792,
+     "logical_errors": 404,
+     "logical_error": 0.0001582580954500014,
+     "logical_error_se": 7.87301147337313e-06,
+     "postselect_accepted": 2324374,
+     "postselect_acceptance": 0.9105222830532217,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "flagged"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "flags",
+     true
+    ],
+    [
+     "t2_us",
+     20000000.0
+    ]
+   ],
+   "key": "5798f31879021a2b",
+   "program_ref": "54a5bb18e3e8c004",
+   "total_duration_us": 138901.74200986157,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 4,
+    "shots": 2552792,
+    "stopped": "target"
+   },
+   "noise_scale": 0.15,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.15,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 1382843,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 405
+     },
+     "shots": 1383248,
+     "logical_errors": 405,
+     "logical_error": 0.0002927891455472916,
+     "logical_error_se": 1.4546679588816461e-05,
+     "postselect_accepted": 1302754,
+     "postselect_acceptance": 0.9418079765884353,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "unflagged"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "flags",
+     false
+    ],
+    [
+     "t2_us",
+     20000000.0
+    ]
+   ],
+   "key": "50a2e7fc1627ad2c",
+   "program_ref": "f0a19fa6d258e2ed",
+   "total_duration_us": 90523.58602597371,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 3,
+    "shots": 1383248,
+    "stopped": "target"
+   },
+   "noise_scale": 0.15,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.15,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 1474173,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 427
+     },
+     "shots": 1474600,
+     "logical_errors": 427,
+     "logical_error": 0.0002895700528957005,
+     "logical_error_se": 1.4011247978100151e-05,
+     "postselect_accepted": 1382204,
+     "postselect_acceptance": 0.9373416519734166,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "unflagged_padded"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "durations",
+     [
+      [
+       "reset",
+       2396.845691
+      ]
+     ]
+    ],
+    [
+     "flags",
+     false
+    ],
+    [
+     "t2_us",
+     20000000.0
+    ]
+   ],
+   "key": "6206c3b1de8f19a6",
+   "program_ref": "35299d861b639cac",
+   "total_duration_us": 138901.74201012176,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 4,
+    "shots": 1474600,
+    "stopped": "target"
+   },
+   "noise_scale": 0.15,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.2,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 587425,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 411
+     },
+     "shots": 587836,
+     "logical_errors": 411,
+     "logical_error": 0.0006991745997182888,
+     "logical_error_se": 3.447568107937646e-05,
+     "postselect_accepted": 470617,
+     "postselect_acceptance": 0.8005923420818051,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "flagged"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "flags",
+     true
+    ],
+    [
+     "t2_us",
+     3000000.0
+    ]
+   ],
+   "key": "60e1b656f755b909",
+   "program_ref": "d613853c21f843ca",
+   "total_duration_us": 138901.74200986157,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 2,
+    "shots": 587836,
+    "stopped": "target"
+   },
+   "noise_scale": 0.2,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.2,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 632482,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 452
+     },
+     "shots": 632934,
+     "logical_errors": 452,
+     "logical_error": 0.0007141344911159774,
+     "logical_error_se": 3.3578064878648944e-05,
+     "postselect_accepted": 551020,
+     "postselect_acceptance": 0.8705805028644377,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "unflagged"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "flags",
+     false
+    ],
+    [
+     "t2_us",
+     3000000.0
+    ]
+   ],
+   "key": "5bba2ded44eeaa58",
+   "program_ref": "aabede0035cbc0aa",
+   "total_duration_us": 90523.58602597371,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 3,
+    "shots": 632934,
+    "stopped": "target"
+   },
+   "noise_scale": 0.2,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.2,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 511976,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 445
+     },
+     "shots": 512421,
+     "logical_errors": 445,
+     "logical_error": 0.0008684265477019872,
+     "logical_error_se": 4.1149487201302144e-05,
+     "postselect_accepted": 430941,
+     "postselect_acceptance": 0.8409901233556002,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "unflagged_padded"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "durations",
+     [
+      [
+       "reset",
+       2396.845691
+      ]
+     ]
+    ],
+    [
+     "flags",
+     false
+    ],
+    [
+     "t2_us",
+     3000000.0
+    ]
+   ],
+   "key": "5ce6cbec75d682ef",
+   "program_ref": "cb6bdc3961b2fa50",
+   "total_duration_us": 138901.74201012176,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 2,
+    "shots": 512421,
+    "stopped": "target"
+   },
+   "noise_scale": 0.2,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.2,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 861184,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 437
+     },
+     "shots": 861621,
+     "logical_errors": 437,
+     "logical_error": 0.0005071835528614089,
+     "logical_error_se": 2.42557262036689e-05,
+     "postselect_accepted": 724370,
+     "postselect_acceptance": 0.8407060644993565,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "flagged"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "flags",
+     true
+    ],
+    [
+     "t2_us",
+     5000000.0
+    ]
+   ],
+   "key": "6800ce8dec777484",
+   "program_ref": "344de689def59210",
+   "total_duration_us": 138901.74200986157,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 4,
+    "shots": 861621,
+    "stopped": "target"
+   },
+   "noise_scale": 0.2,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.2,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 714561,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 424
+     },
+     "shots": 714985,
+     "logical_errors": 424,
+     "logical_error": 0.0005930194339741394,
+     "logical_error_se": 2.879102899749723e-05,
+     "postselect_accepted": 640894,
+     "postselect_acceptance": 0.8963740498052407,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "unflagged"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "flags",
+     false
+    ],
+    [
+     "t2_us",
+     5000000.0
+    ]
+   ],
+   "key": "caf6e6df11d049ff",
+   "program_ref": "0f35888e032a5e17",
+   "total_duration_us": 90523.58602597371,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 3,
+    "shots": 714985,
+    "stopped": "target"
+   },
+   "noise_scale": 0.2,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.2,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 765808,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 459
+     },
+     "shots": 766267,
+     "logical_errors": 459,
+     "logical_error": 0.0005990079176057432,
+     "logical_error_se": 2.7950920065950644e-05,
+     "postselect_accepted": 673505,
+     "postselect_acceptance": 0.8789429794053508,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "unflagged_padded"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "durations",
+     [
+      [
+       "reset",
+       2396.845691
+      ]
+     ]
+    ],
+    [
+     "flags",
+     false
+    ],
+    [
+     "t2_us",
+     5000000.0
+    ]
+   ],
+   "key": "57e3634de8530861",
+   "program_ref": "4960b12a1b9627a7",
+   "total_duration_us": 138901.74201012176,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 3,
+    "shots": 766267,
+    "stopped": "target"
+   },
+   "noise_scale": 0.2,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.2,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 1199589,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 411
+     },
+     "shots": 1200000,
+     "logical_errors": 411,
+     "logical_error": 0.0003425,
+     "logical_error_se": 1.6891385717528723e-05,
+     "postselect_accepted": 1046189,
+     "postselect_acceptance": 0.8718241666666666,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "flagged"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "flags",
+     true
+    ],
+    [
+     "t2_us",
+     10000000.0
+    ]
+   ],
+   "key": "b4ba34a90e60f3ed",
+   "program_ref": "95e94687e60f82d7",
+   "total_duration_us": 138901.74200986157,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 3,
+    "shots": 1200000,
+    "stopped": "target"
+   },
+   "noise_scale": 0.2,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.2,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 932501,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 433
+     },
+     "shots": 932934,
+     "logical_errors": 433,
+     "logical_error": 0.00046412715154555415,
+     "logical_error_se": 2.229935081800468e-05,
+     "postselect_accepted": 855836,
+     "postselect_acceptance": 0.9173596417324269,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "unflagged"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "flags",
+     false
+    ],
+    [
+     "t2_us",
+     10000000.0
+    ]
+   ],
+   "key": "76a4f998f3bef03e",
+   "program_ref": "ff96bca01638ee64",
+   "total_duration_us": 90523.58602597371,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 3,
+    "shots": 932934,
+    "stopped": "target"
+   },
+   "noise_scale": 0.2,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.2,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 826455,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 418
+     },
+     "shots": 826873,
+     "logical_errors": 418,
+     "logical_error": 0.0005055189853822776,
+     "logical_error_se": 2.4719491345066574e-05,
+     "postselect_accepted": 750371,
+     "postselect_acceptance": 0.9074803506705382,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "unflagged_padded"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "durations",
+     [
+      [
+       "reset",
+       2396.845691
+      ]
+     ]
+    ],
+    [
+     "flags",
+     false
+    ],
+    [
+     "t2_us",
+     10000000.0
+    ]
+   ],
+   "key": "b3ca8d59512cf89e",
+   "program_ref": "d03708438ec2d0ac",
+   "total_duration_us": 138901.74201012176,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 3,
+    "shots": 826873,
+    "stopped": "target"
+   },
+   "noise_scale": 0.2,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.2,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 1560963,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 432
+     },
+     "shots": 1561395,
+     "logical_errors": 432,
+     "logical_error": 0.00027667566503030946,
+     "logical_error_se": 1.3309722519966744e-05,
+     "postselect_accepted": 1387467,
+     "postselect_acceptance": 0.8886073030847416,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "flagged"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "flags",
+     true
+    ],
+    [
+     "t2_us",
+     20000000.0
+    ]
+   ],
+   "key": "9ff044f964540729",
+   "program_ref": "c0fc4dacdf379c84",
+   "total_duration_us": 138901.74200986157,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 4,
+    "shots": 1561395,
+    "stopped": "target"
+   },
+   "noise_scale": 0.2,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.2,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 1072972,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 435
+     },
+     "shots": 1073407,
+     "logical_errors": 435,
+     "logical_error": 0.00040525168924741503,
+     "logical_error_se": 1.9426393799662665e-05,
+     "postselect_accepted": 995084,
+     "postselect_acceptance": 0.9270332688346545,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "unflagged"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "flags",
+     false
+    ],
+    [
+     "t2_us",
+     20000000.0
+    ]
+   ],
+   "key": "fb844aadf3dcd7c3",
+   "program_ref": "be81438f2da4ba22",
+   "total_duration_us": 90523.58602597371,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 4,
+    "shots": 1073407,
+    "stopped": "target"
+   },
+   "noise_scale": 0.2,
+   "classes": "all"
+  },
+  {
+   "experiment": "F",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": false,
+   "shots": 100000,
+   "scale": 0.2,
+   "keep": null,
+   "samplers": {
+    "stim": {
+     "paired_loss_unaware_counts": {
+      "both_ok": 974799,
+      "aware_only_err": 0,
+      "unaware_only_err": 0,
+      "both_err": 411
+     },
+     "shots": 975210,
+     "logical_errors": 411,
+     "logical_error": 0.00042144768819023595,
+     "logical_error_se": 2.078410029591979e-05,
+     "postselect_accepted": 899080,
+     "postselect_acceptance": 0.9219347627690446,
+     "postselect_logical_errors": 0,
+     "postselect_logical_error": 0.0,
+     "postselect_logical_error_se": 0.0
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "adaptive",
+     [
+      0.05,
+      10000000
+     ]
+    ],
+    [
+     "arm",
+     "unflagged_padded"
+    ],
+    [
+     "code",
+     "five_qubit"
+    ],
+    [
+     "durations",
+     [
+      [
+       "reset",
+       2396.845691
+      ]
+     ]
+    ],
+    [
+     "flags",
+     false
+    ],
+    [
+     "t2_us",
+     20000000.0
+    ]
+   ],
+   "key": "6bdf61d2c136a360",
+   "program_ref": "47a11ceab804ce8a",
+   "total_duration_us": 138901.74201012176,
+   "adaptive": {
+    "target_rel_se": 0.05,
+    "max_shots": 10000000,
+    "batches": 2,
+    "shots": 975210,
+    "stopped": "target"
+   },
+   "noise_scale": 0.2,
+   "classes": "all"
+  }
+ ],
+ "cells": [
+  {
+   "noise_scale": 0.05,
+   "t2_s": 3.0,
+   "arms": {
+    "flagged": {
+     "p_fail_any_observable": 0.00018681818181818182,
+     "p_fail_any_observable_se": 9.214200522344054e-06,
+     "failures": 411,
+     "shots": 2200000,
+     "duration_us": 138901.74200986157,
+     "stopped": "target",
+     "batches": 4,
+     "reset_us": null
+    },
+    "unflagged": {
+     "p_fail_any_observable": 0.00017326330608045915,
+     "p_fail_any_observable_se": 8.494196525516935e-06,
+     "failures": 416,
+     "shots": 2400970,
+     "duration_us": 90523.58602597371,
+     "stopped": "target",
+     "batches": 5,
+     "reset_us": null
+    },
+    "unflagged_padded": {
+     "p_fail_any_observable": 0.0003104441236844205,
+     "p_fail_any_observable_se": 1.5003553683857711e-05,
+     "failures": 428,
+     "shots": 1378670,
+     "duration_us": 138901.74201012176,
+     "stopped": "target",
+     "batches": 4,
+     "reset_us": 2396.845691
+    }
+   },
+   "flagged_over_unflagged": {
+    "ratio": 1.0782328125,
+    "ci_low": 0.9385341701277234,
+    "ci_high": 1.2386884948734351,
+    "level": 0.95,
+    "z": 1.0830408319760978
+   },
+   "flagged_over_padded": {
+    "ratio": 0.6017771559048428,
+    "ci_low": 0.5243086899026415,
+    "ci_high": 0.6906241242574371,
+    "level": 0.95,
+    "z": -7.353815484204332
+   },
+   "padded_over_unflagged": {
+    "ratio": 1.7917476626023632,
+    "ci_low": 1.5618929195109728,
+    "ci_high": 2.055569363351695,
+    "level": 0.95,
+    "z": 8.470489444508617
+   },
+   "padded_duration_matches": true
+  },
+  {
+   "noise_scale": 0.05,
+   "t2_s": 5.0,
+   "arms": {
+    "flagged": {
+     "p_fail_any_observable": 0.00014857442314136207,
+     "p_fail_any_observable_se": 7.223398990135547e-06,
+     "failures": 423,
+     "shots": 2847058,
+     "duration_us": 138901.74200986157,
+     "stopped": "target",
+     "batches": 4,
+     "reset_us": null
+    },
+    "unflagged": {
+     "p_fail_any_observable": 0.00013070099618963665,
+     "p_fail_any_observable_se": 6.446583371002745e-06,
+     "failures": 411,
+     "shots": 3144582,
+     "duration_us": 90523.58602597371,
+     "stopped": "target",
+     "batches": 6,
+     "reset_us": null
+    },
+    "unflagged_padded": {
+     "p_fail_any_observable": 0.00017658538140073556,
+     "p_fail_any_observable_se": 8.720160348854264e-06,
+     "failures": 410,
+     "shots": 2321823,
+     "duration_us": 138901.74201012176,
+     "stopped": "target",
+     "batches": 5,
+     "reset_us": 2396.845691
+    }
+   },
+   "flagged_over_unflagged": {
+    "ratio": 1.1367505028484444,
+    "ci_low": 0.9900953462346656,
+    "ci_high": 1.3052199964585505,
+    "level": 0.95,
+    "z": 1.8505770870047156
+   },
+   "flagged_over_padded": {
+    "ratio": 0.8413744216130407,
+    "ci_low": 0.7327650092090079,
+    "ci_high": 0.9661552820703704,
+    "level": 0.95,
+    "z": -2.492174737111587
+   },
+   "padded_over_unflagged": {
+    "ratio": 1.3510637757077564,
+    "ci_low": 1.1754277464217997,
+    "ci_high": 1.5529345214018377,
+    "level": 0.95,
+    "z": 4.310744502910182
+   },
+   "padded_duration_matches": true
+  },
+  {
+   "noise_scale": 0.05,
+   "t2_s": 10.0,
+   "arms": {
+    "flagged": {
+     "p_fail_any_observable": 7.963065326779207e-05,
+     "p_fail_any_observable_se": 3.927734065228997e-06,
+     "failures": 411,
+     "shots": 5161329,
+     "duration_us": 138901.74200986157,
+     "stopped": "target",
+     "batches": 7,
+     "reset_us": null
+    },
+    "unflagged": {
+     "p_fail_any_observable": 8.98982152429638e-05,
+     "p_fail_any_observable_se": 4.466877434066443e-06,
+     "failures": 405,
+     "shots": 4505095,
+     "duration_us": 90523.58602597371,
+     "stopped": "target",
+     "batches": 6,
+     "reset_us": null
+    },
+    "unflagged_padded": {
+     "p_fail_any_observable": 0.00011179964162624877,
+     "p_fail_any_observable_se": 5.589669593581497e-06,
+     "failures": 400,
+     "shots": 3577829,
+     "duration_us": 138901.74201012176,
+     "stopped": "target",
+     "batches": 6,
+     "reset_us": 2396.845691
+    }
+   },
+   "flagged_over_unflagged": {
+    "ratio": 0.8857868095887993,
+    "ci_low": 0.770315501736233,
+    "ci_high": 1.0186047141199164,
+    "level": 0.95,
+    "z": -1.7321634633311187
+   },
+   "flagged_over_padded": {
+    "ratio": 0.712262151376128,
+    "ci_low": 0.6191445060075212,
+    "ci_high": 0.8194401413048243,
+    "level": 0.95,
+    "z": -4.830990378946018
+   },
+   "padded_over_unflagged": {
+    "ratio": 1.243624707388161,
+    "ci_low": 1.080423437465056,
+    "ci_high": 1.431433129924203,
+    "level": 0.95,
+    "z": 3.092974596223632
+   },
+   "padded_duration_matches": true
+  },
+  {
+   "noise_scale": 0.05,
+   "t2_s": 20.0,
+   "arms": {
+    "flagged": {
+     "p_fail_any_observable": 4.033129334290664e-05,
+     "p_fail_any_observable_se": 2.0165240014047346e-06,
+     "failures": 400,
+     "shots": 9917857,
+     "duration_us": 138901.74200986157,
+     "stopped": "target",
+     "batches": 11,
+     "reset_us": null
+    },
+    "unflagged": {
+     "p_fail_any_observable": 7.423974206992469e-05,
+     "p_fail_any_observable_se": 3.6843197657555094e-06,
+     "failures": 406,
+     "shots": 5468769,
+     "duration_us": 90523.58602597371,
+     "stopped": "target",
+     "batches": 7,
+     "reset_us": null
+    },
+    "unflagged_padded": {
+     "p_fail_any_observable": 8.156007628194529e-05,
+     "p_fail_any_observable_se": 4.062631101678154e-06,
+     "failures": 403,
+     "shots": 4941143,
+     "duration_us": 138901.74201012176,
+     "stopped": "target",
+     "batches": 7,
+     "reset_us": 2396.845691
+    }
+   },
+   "flagged_over_unflagged": {
+    "ratio": 0.5432574550827444,
+    "ci_low": 0.47200551273587016,
+    "ci_high": 0.6252418120881224,
+    "level": 0.95,
+    "z": -8.661193097998535
+   },
+   "flagged_over_padded": {
+    "ratio": 0.49449798457133926,
+    "ci_low": 0.4295317392198952,
+    "ci_high": 0.5692795416499195,
+    "level": 0.95,
+    "z": -9.977650631082376
+   },
+   "padded_over_unflagged": {
+    "ratio": 1.098603982286546,
+    "ci_low": 0.9547799016081238,
+    "ci_high": 1.2640695750769417,
+    "level": 0.95,
+    "z": 1.3373809466224749
+   },
+   "padded_duration_matches": true
+  },
+  {
+   "noise_scale": 0.1,
+   "t2_s": 3.0,
+   "arms": {
+    "flagged": {
+     "p_fail_any_observable": 0.00037853070562959796,
+     "p_fail_any_observable_se": 1.8759518936382768e-05,
+     "failures": 407,
+     "shots": 1075210,
+     "duration_us": 138901.74200986157,
+     "stopped": "target",
+     "batches": 3,
+     "reset_us": null
+    },
+    "unflagged": {
+     "p_fail_any_observable": 0.0003491666666666667,
+     "p_fail_any_observable_se": 1.705492962229092e-05,
+     "failures": 419,
+     "shots": 1200000,
+     "duration_us": 90523.58602597371,
+     "stopped": "target",
+     "batches": 3,
+     "reset_us": null
+    },
+    "unflagged_padded": {
+     "p_fail_any_observable": 0.000407704764728691,
+     "p_fail_any_observable_se": 1.968015845552e-05,
+     "failures": 429,
+     "shots": 1052232,
+     "duration_us": 138901.74201012176,
+     "stopped": "target",
+     "batches": 2,
+     "reset_us": 2396.845691
+    }
+   },
+   "flagged_over_unflagged": {
+    "ratio": 1.084097486290018,
+    "ci_low": 0.9435270452758646,
+    "ci_high": 1.2455216793048667,
+    "level": 0.95,
+    "z": 1.1602325831077616
+   },
+   "flagged_over_padded": {
+    "ratio": 0.9284431735339,
+    "ci_low": 0.8086907512323215,
+    "ci_high": 1.0657924444670488,
+    "level": 0.95,
+    "z": -1.0729917248136747
+   },
+   "padded_over_unflagged": {
+    "ratio": 1.1676508775046044,
+    "ci_low": 1.0181927931791634,
+    "ci_high": 1.339123132512749,
+    "level": 0.95,
+    "z": 2.2565888166122594
+   },
+   "padded_duration_matches": true
+  },
+  {
+   "noise_scale": 0.1,
+   "t2_s": 5.0,
+   "arms": {
+    "flagged": {
+     "p_fail_any_observable": 0.0002609754498484751,
+     "p_fail_any_observable_se": 1.2886976869208835e-05,
+     "failures": 410,
+     "shots": 1571029,
+     "duration_us": 138901.74200986157,
+     "stopped": "target",
+     "batches": 3,
+     "reset_us": null
+    },
+    "unflagged": {
+     "p_fail_any_observable": 0.00026136787723771864,
+     "p_fail_any_observable_se": 1.3034141198280552e-05,
+     "failures": 402,
+     "shots": 1538062,
+     "duration_us": 90523.58602597371,
+     "stopped": "target",
+     "batches": 3,
+     "reset_us": null
+    },
+    "unflagged_padded": {
+     "p_fail_any_observable": 0.0002900634531151982,
+     "p_fail_any_observable_se": 1.4185409464501582e-05,
+     "failures": 418,
+     "shots": 1441064,
+     "duration_us": 138901.74201012176,
+     "stopped": "target",
+     "batches": 4,
+     "reset_us": 2396.845691
+    }
+   },
+   "flagged_over_unflagged": {
+    "ratio": 0.9984985630468788,
+    "ci_low": 0.8680333143050399,
+    "ci_high": 1.148629355450798,
+    "level": 0.95,
+    "z": -0.021407220270125118
+   },
+   "flagged_over_padded": {
+    "ratio": 0.899718482441251,
+    "ci_low": 0.7832053453349108,
+    "ci_high": 1.033515652483933,
+    "level": 0.95,
+    "z": -1.5203039542176493
+   },
+   "padded_over_unflagged": {
+    "ratio": 1.1097899871275323,
+    "ci_low": 0.965459363387153,
+    "ci_high": 1.2758205836177534,
+    "level": 0.95,
+    "z": 1.491214873234224
+   },
+   "padded_duration_matches": true
+  },
+  {
+   "noise_scale": 0.1,
+   "t2_s": 10.0,
+   "arms": {
+    "flagged": {
+     "p_fail_any_observable": 0.00012902489436086774,
+     "p_fail_any_observable_se": 6.325557787960447e-06,
+     "failures": 416,
+     "shots": 3224184,
+     "duration_us": 138901.74200986157,
+     "stopped": "target",
+     "batches": 6,
+     "reset_us": null
+    },
+    "unflagged": {
+     "p_fail_any_observable": 0.00019666666666666666,
+     "p_fail_any_observable_se": 9.676382364364053e-06,
+     "failures": 413,
+     "shots": 2100000,
+     "duration_us": 90523.58602597371,
+     "stopped": "target",
+     "batches": 3,
+     "reset_us": null
+    },
+    "unflagged_padded": {
+     "p_fail_any_observable": 0.00020473949952675368,
+     "p_fail_any_observable_se": 1.0001155105404262e-05,
+     "failures": 419,
+     "shots": 2046503,
+     "duration_us": 138901.74201012176,
+     "stopped": "target",
+     "batches": 4,
+     "reset_us": 2396.845691
+    }
+   },
+   "flagged_over_unflagged": {
+    "ratio": 0.6560587848857682,
+    "ci_low": 0.5711699195112594,
+    "ci_high": 0.7535774290840884,
+    "level": 0.95,
+    "z": -6.068020453072899
+   },
+   "flagged_over_padded": {
+    "ratio": 0.630190533136513,
+    "ci_low": 0.5489176889977604,
+    "ci_high": 0.7234840089863506,
+    "level": 0.95,
+    "z": -6.671160988756819
+   },
+   "padded_over_unflagged": {
+    "ratio": 1.0410483026784085,
+    "ci_low": 0.9065809034901765,
+    "ci_high": 1.1955024765656308,
+    "level": 0.95,
+    "z": 0.5801641034143813
+   },
+   "padded_duration_matches": true
+  },
+  {
+   "noise_scale": 0.1,
+   "t2_s": 20.0,
+   "arms": {
+    "flagged": {
+     "p_fail_any_observable": 9.073992282115864e-05,
+     "p_fail_any_observable_se": 4.536790293048328e-06,
+     "failures": 400,
+     "shots": 4408203,
+     "duration_us": 138901.74200986157,
+     "stopped": "target",
+     "batches": 6,
+     "reset_us": null
+    },
+    "unflagged": {
+     "p_fail_any_observable": 0.00017071394061640992,
+     "p_fail_any_observable_se": 8.409754270940942e-06,
+     "failures": 412,
+     "shots": 2413394,
+     "duration_us": 90523.58602597371,
+     "stopped": "target",
+     "batches": 4,
+     "reset_us": null
+    },
+    "unflagged_padded": {
+     "p_fail_any_observable": 0.0001729487211239652,
+     "p_fail_any_observable_se": 8.519835084356298e-06,
+     "failures": 412,
+     "shots": 2382209,
+     "duration_us": 138901.74201012176,
+     "stopped": "target",
+     "batches": 5,
+     "reset_us": 2396.845691
+    }
+   },
+   "flagged_over_unflagged": {
+    "ratio": 0.5315320031481732,
+    "ci_low": 0.46204879220034184,
+    "ci_high": 0.6114189131186396,
+    "level": 0.95,
+    "z": -9.003514755680218
+   },
+   "flagged_over_padded": {
+    "ratio": 0.5246637398152172,
+    "ci_low": 0.4560783656621273,
+    "ci_high": 0.6035183801739133,
+    "level": 0.95,
+    "z": -9.188799316170542
+   },
+   "padded_over_unflagged": {
+    "ratio": 1.0130907909423565,
+    "ci_low": 0.8816210568419579,
+    "ci_high": 1.1641656500001183,
+    "level": 0.95,
+    "z": 0.18666902228659624
+   },
+   "padded_duration_matches": true
+  },
+  {
+   "noise_scale": 0.15,
+   "t2_s": 3.0,
+   "arms": {
+    "flagged": {
+     "p_fail_any_observable": 0.0005422123589949584,
+     "p_fail_any_observable_se": 2.6803406113846972e-05,
+     "failures": 409,
+     "shots": 754317,
+     "duration_us": 138901.74200986157,
+     "stopped": "target",
+     "batches": 2,
+     "reset_us": null
+    },
+    "unflagged": {
+     "p_fail_any_observable": 0.0004500979981093683,
+     "p_fail_any_observable_se": 2.2250904399368528e-05,
+     "failures": 409,
+     "shots": 908691,
+     "duration_us": 90523.58602597371,
+     "stopped": "target",
+     "batches": 2,
+     "reset_us": null
+    },
+    "unflagged_padded": {
+     "p_fail_any_observable": 0.0007111896718688235,
+     "p_fail_any_observable_se": 3.502533882415839e-05,
+     "failures": 412,
+     "shots": 579311,
+     "duration_us": 138901.74201012176,
+     "stopped": "target",
+     "batches": 2,
+     "reset_us": 2396.845691
+    }
+   },
+   "flagged_over_unflagged": {
+    "ratio": 1.20465401150975,
+    "ci_low": 1.0477821750114795,
+    "ci_high": 1.3850123833521348,
+    "level": 0.95,
+    "z": 2.6626163976440846
+   },
+   "flagged_over_padded": {
+    "ratio": 0.7624019026740979,
+    "ci_low": 0.6632863761384796,
+    "ci_high": 0.8763125139557149,
+    "level": 0.95,
+    "z": -3.8865007078251685
+   },
+   "padded_over_unflagged": {
+    "ratio": 1.5800773939368045,
+    "ci_low": 1.3746853917124684,
+    "ci_high": 1.8161898914960448,
+    "level": 0.95,
+    "z": 6.553977376744412
+   },
+   "padded_duration_matches": true
+  },
+  {
+   "noise_scale": 0.15,
+   "t2_s": 5.0,
+   "arms": {
+    "flagged": {
+     "p_fail_any_observable": 0.0003470141271492422,
+     "p_fail_any_observable_se": 1.6829736806500636e-05,
+     "failures": 425,
+     "shots": 1224734,
+     "duration_us": 138901.74200986157,
+     "stopped": "target",
+     "batches": 4,
+     "reset_us": null
+    },
+    "unflagged": {
+     "p_fail_any_observable": 0.00036636363636363635,
+     "p_fail_any_observable_se": 1.8246529285159132e-05,
+     "failures": 403,
+     "shots": 1100000,
+     "duration_us": 90523.58602597371,
+     "stopped": "target",
+     "batches": 2,
+     "reset_us": null
+    },
+    "unflagged_padded": {
+     "p_fail_any_observable": 0.0004487516646336687,
+     "p_fail_any_observable_se": 2.2404559997060118e-05,
+     "failures": 401,
+     "shots": 893590,
+     "duration_us": 138901.74201012176,
+     "stopped": "target",
+     "batches": 3,
+     "reset_us": 2396.845691
+    }
+   },
+   "flagged_over_unflagged": {
+    "ratio": 0.9471849624421003,
+    "ci_low": 0.8245625899879944,
+    "ci_high": 1.0881846634159151,
+    "level": 0.95,
+    "z": -0.780402656053179
+   },
+   "flagged_over_padded": {
+    "ratio": 0.7732876655343923,
+    "ci_low": 0.673060691488647,
+    "ci_high": 0.888566712921617,
+    "level": 0.95,
+    "z": -3.693054594152272
+   },
+   "padded_over_unflagged": {
+    "ratio": 1.2248804741861925,
+    "ci_low": 1.0640567602415918,
+    "ci_high": 1.409993678330703,
+    "level": 0.95,
+    "z": 2.8757907469496353
+   },
+   "padded_duration_matches": true
+  },
+  {
+   "noise_scale": 0.15,
+   "t2_s": 10.0,
+   "arms": {
+    "flagged": {
+     "p_fail_any_observable": 0.00023627316902842844,
+     "p_fail_any_observable_se": 1.172465513589666e-05,
+     "failures": 406,
+     "shots": 1718350,
+     "duration_us": 138901.74200986157,
+     "stopped": "target",
+     "batches": 3,
+     "reset_us": null
+    },
+    "unflagged": {
+     "p_fail_any_observable": 0.0003200759687417753,
+     "p_fail_any_observable_se": 1.5578560612747304e-05,
+     "failures": 422,
+     "shots": 1318437,
+     "duration_us": 90523.58602597371,
+     "stopped": "target",
+     "batches": 4,
+     "reset_us": null
+    },
+    "unflagged_padded": {
+     "p_fail_any_observable": 0.000318837185751538,
+     "p_fail_any_observable_se": 1.5879879347287672e-05,
+     "failures": 403,
+     "shots": 1263968,
+     "duration_us": 138901.74201012176,
+     "stopped": "target",
+     "batches": 3,
+     "reset_us": 2396.845691
+    }
+   },
+   "flagged_over_unflagged": {
+    "ratio": 0.7381784079486591,
+    "ci_low": 0.6425567032470028,
+    "ci_high": 0.8479495990592845,
+    "level": 0.95,
+    "z": -4.3667924450730915
+   },
+   "flagged_over_padded": {
+    "ratio": 0.7410464637978279,
+    "ci_low": 0.6440441351007935,
+    "ci_high": 0.8526746267034424,
+    "level": 0.95,
+    "z": -4.262028590717173
+   },
+   "padded_over_unflagged": {
+    "ratio": 0.9961297219684846,
+    "ci_low": 0.8668537032803993,
+    "ci_high": 1.1445551381540235,
+    "level": 0.95,
+    "z": -0.05567570406094707
+   },
+   "padded_duration_matches": true
+  },
+  {
+   "noise_scale": 0.15,
+   "t2_s": 20.0,
+   "arms": {
+    "flagged": {
+     "p_fail_any_observable": 0.0001582580954500014,
+     "p_fail_any_observable_se": 7.87301147337313e-06,
+     "failures": 404,
+     "shots": 2552792,
+     "duration_us": 138901.74200986157,
+     "stopped": "target",
+     "batches": 4,
+     "reset_us": null
+    },
+    "unflagged": {
+     "p_fail_any_observable": 0.0002927891455472916,
+     "p_fail_any_observable_se": 1.4546679588816461e-05,
+     "failures": 405,
+     "shots": 1383248,
+     "duration_us": 90523.58602597371,
+     "stopped": "target",
+     "batches": 3,
+     "reset_us": null
+    },
+    "unflagged_padded": {
+     "p_fail_any_observable": 0.0002895700528957005,
+     "p_fail_any_observable_se": 1.4011247978100151e-05,
+     "failures": 427,
+     "shots": 1474600,
+     "duration_us": 138901.74201012176,
+     "stopped": "target",
+     "batches": 4,
+     "reset_us": 2396.845691
+    }
+   },
+   "flagged_over_unflagged": {
+    "ratio": 0.5405189975679593,
+    "ci_low": 0.4697601127785635,
+    "ci_high": 0.6219322681018503,
+    "level": 0.95,
+    "z": -8.749399707518178
+   },
+   "flagged_over_padded": {
+    "ratio": 0.5465278396968901,
+    "ci_low": 0.47583055210045283,
+    "ci_high": 0.6276441308759482,
+    "level": 0.95,
+    "z": -8.704889989738183
+   },
+   "padded_over_unflagged": {
+    "ratio": 0.9890054235256097,
+    "ci_low": 0.8612613749520109,
+    "ci_high": 1.1358434074211643,
+    "level": 0.95,
+    "z": -0.1593884113973855
+   },
+   "padded_duration_matches": true
+  },
+  {
+   "noise_scale": 0.2,
+   "t2_s": 3.0,
+   "arms": {
+    "flagged": {
+     "p_fail_any_observable": 0.0006991745997182888,
+     "p_fail_any_observable_se": 3.447568107937646e-05,
+     "failures": 411,
+     "shots": 587836,
+     "duration_us": 138901.74200986157,
+     "stopped": "target",
+     "batches": 2,
+     "reset_us": null
+    },
+    "unflagged": {
+     "p_fail_any_observable": 0.0007141344911159774,
+     "p_fail_any_observable_se": 3.3578064878648944e-05,
+     "failures": 452,
+     "shots": 632934,
+     "duration_us": 90523.58602597371,
+     "stopped": "target",
+     "batches": 3,
+     "reset_us": null
+    },
+    "unflagged_padded": {
+     "p_fail_any_observable": 0.0008684265477019872,
+     "p_fail_any_observable_se": 4.1149487201302144e-05,
+     "failures": 445,
+     "shots": 512421,
+     "duration_us": 138901.74201012176,
+     "stopped": "target",
+     "batches": 2,
+     "reset_us": 2396.845691
+    }
+   },
+   "flagged_over_unflagged": {
+    "ratio": 0.9790517170311844,
+    "ci_low": 0.8545283184152203,
+    "ci_high": 1.1214698933627658,
+    "level": 0.95,
+    "z": -0.3106148644457412
+   },
+   "flagged_over_padded": {
+    "ratio": 0.8051050507016748,
+    "ci_low": 0.7023546972845763,
+    "ci_high": 0.9227131881041339,
+    "level": 0.95,
+    "z": -3.1687522069198804
+   },
+   "padded_over_unflagged": {
+    "ratio": 1.2160546206708176,
+    "ci_low": 1.064457303767613,
+    "ci_high": 1.3891930868389,
+    "level": 0.95,
+    "z": 2.9291919414625305
+   },
+   "padded_duration_matches": true
+  },
+  {
+   "noise_scale": 0.2,
+   "t2_s": 5.0,
+   "arms": {
+    "flagged": {
+     "p_fail_any_observable": 0.0005071835528614089,
+     "p_fail_any_observable_se": 2.42557262036689e-05,
+     "failures": 437,
+     "shots": 861621,
+     "duration_us": 138901.74200986157,
+     "stopped": "target",
+     "batches": 4,
+     "reset_us": null
+    },
+    "unflagged": {
+     "p_fail_any_observable": 0.0005930194339741394,
+     "p_fail_any_observable_se": 2.879102899749723e-05,
+     "failures": 424,
+     "shots": 714985,
+     "duration_us": 90523.58602597371,
+     "stopped": "target",
+     "batches": 3,
+     "reset_us": null
+    },
+    "unflagged_padded": {
+     "p_fail_any_observable": 0.0005990079176057432,
+     "p_fail_any_observable_se": 2.7950920065950644e-05,
+     "failures": 459,
+     "shots": 766267,
+     "duration_us": 138901.74201012176,
+     "stopped": "target",
+     "batches": 3,
+     "reset_us": 2396.845691
+    }
+   },
+   "flagged_over_unflagged": {
+    "ratio": 0.8552562088269208,
+    "ci_low": 0.7465732579458438,
+    "ci_high": 0.9798304647649603,
+    "level": 0.95,
+    "z": -2.293673570398912
+   },
+   "flagged_over_padded": {
+    "ratio": 0.8467059248375888,
+    "ci_low": 0.7410415278096839,
+    "ci_high": 0.9673294587292834,
+    "level": 0.95,
+    "z": -2.4897238678953855
+   },
+   "padded_over_unflagged": {
+    "ratio": 1.0100982923805242,
+    "ci_low": 0.8832362068513492,
+    "ci_high": 1.15539249959729,
+    "level": 0.95,
+    "z": 0.14916715779870512
+   },
+   "padded_duration_matches": true
+  },
+  {
+   "noise_scale": 0.2,
+   "t2_s": 10.0,
+   "arms": {
+    "flagged": {
+     "p_fail_any_observable": 0.0003425,
+     "p_fail_any_observable_se": 1.6891385717528723e-05,
+     "failures": 411,
+     "shots": 1200000,
+     "duration_us": 138901.74200986157,
+     "stopped": "target",
+     "batches": 3,
+     "reset_us": null
+    },
+    "unflagged": {
+     "p_fail_any_observable": 0.00046412715154555415,
+     "p_fail_any_observable_se": 2.229935081800468e-05,
+     "failures": 433,
+     "shots": 932934,
+     "duration_us": 90523.58602597371,
+     "stopped": "target",
+     "batches": 3,
+     "reset_us": null
+    },
+    "unflagged_padded": {
+     "p_fail_any_observable": 0.0005055189853822776,
+     "p_fail_any_observable_se": 2.4719491345066574e-05,
+     "failures": 418,
+     "shots": 826873,
+     "duration_us": 138901.74201012176,
+     "stopped": "target",
+     "batches": 3,
+     "reset_us": 2396.845691
+    }
+   },
+   "flagged_over_unflagged": {
+    "ratio": 0.7379443302540415,
+    "ci_low": 0.6431931857173898,
+    "ci_high": 0.8465474203153829,
+    "level": 0.95,
+    "z": -4.412712176254631
+   },
+   "flagged_over_padded": {
+    "ratio": 0.6775215370813397,
+    "ci_low": 0.5898357110123356,
+    "ci_high": 0.7782106713600574,
+    "level": 0.95,
+    "z": -5.604433734842368
+   },
+   "padded_over_unflagged": {
+    "ratio": 1.0891820995580364,
+    "ci_low": 0.9499234218913609,
+    "ci_high": 1.2487511020716577,
+    "level": 0.95,
+    "z": 1.2458412437795487
+   },
+   "padded_duration_matches": true
+  },
+  {
+   "noise_scale": 0.2,
+   "t2_s": 20.0,
+   "arms": {
+    "flagged": {
+     "p_fail_any_observable": 0.00027667566503030946,
+     "p_fail_any_observable_se": 1.3309722519966744e-05,
+     "failures": 432,
+     "shots": 1561395,
+     "duration_us": 138901.74200986157,
+     "stopped": "target",
+     "batches": 4,
+     "reset_us": null
+    },
+    "unflagged": {
+     "p_fail_any_observable": 0.00040525168924741503,
+     "p_fail_any_observable_se": 1.9426393799662665e-05,
+     "failures": 435,
+     "shots": 1073407,
+     "duration_us": 90523.58602597371,
+     "stopped": "target",
+     "batches": 4,
+     "reset_us": null
+    },
+    "unflagged_padded": {
+     "p_fail_any_observable": 0.00042144768819023595,
+     "p_fail_any_observable_se": 2.078410029591979e-05,
+     "failures": 411,
+     "shots": 975210,
+     "duration_us": 138901.74201012176,
+     "stopped": "target",
+     "batches": 2,
+     "reset_us": 2396.845691
+    }
+   },
+   "flagged_over_unflagged": {
+    "ratio": 0.6827255070648032,
+    "ci_low": 0.5962357262117128,
+    "ci_high": 0.7817488187188597,
+    "level": 0.95,
+    "z": -5.618964940958596
+   },
+   "flagged_over_padded": {
+    "ratio": 0.6564887476744722,
+    "ci_low": 0.5722215611156288,
+    "ci_high": 0.753255787093376,
+    "level": 0.95,
+    "z": -6.1076767662329265
+   },
+   "padded_over_unflagged": {
+    "ratio": 1.0399652842234863,
+    "ci_low": 0.9065720505107197,
+    "ci_high": 1.1928235597128,
+    "level": 0.95,
+    "z": 0.5696735488005944
+   },
+   "padded_duration_matches": true
+  }
+ ],
+ "note": "p_fail_any_observable is BP+OSD's logical error over all shots (one observable); ratio CIs are conditional-binomial (Clopper-Pearson) at 95%; flagged_over_padded isolates the flags from the flagged schedule's duration, padded_over_unflagged the duration alone",
+ "provenance": {
+  "oraql_version": "0.2.0",
+  "schema_versions": {
+   "physical_parameters.json": "0.9.0",
+   "calibration_update.json": "0.1.0",
+   "calibration_record.json": "0.8.0",
+   "native_program.json": "1.3.0",
+   "circuit_lowering.json": "0.1.0",
+   "logical_lowering.json": "0.1.0",
+   "backend_request.json": "0.1.0",
+   "backend_result.json": "0.1.0",
+   "gate_response.json": "0.1.0",
+   "result_document.json": "0.2.0",
+   "program_document.json": "0.2.0"
+  },
+  "record": {
+   "calibration_ref": "a744c6efe8d7c891",
+   "physical_ref": "3531aa60eebb7ace",
+   "cz_protocol": "time_optimal_two_pulse",
+   "generated_at": "2026-12-04T12:00:00Z"
+  },
+  "options": {
+   "per_row": [
+    "options",
+    "scale",
+    "keep",
+    "program_ref"
+   ]
+  },
+  "seeds": "Point.seed(salt): sha256(Point.key() + salt), 60 bits (oraql.testing.sweep); the program is not hashed into it",
+  "ppvm": {
+   "commit": "57c9b135ae94a572d53d0f3902242aad7242db0f",
+   "dirty": false,
+   "patches": [
+    {
+     "name": "0001-feat-stim-I_ERROR-leak_loss_joint-joint-leak-loss-channel.patch",
+     "sha256": "de552f1035b907827b84f1e61ccd26b4f8bc28d28ca9033b1a9cd2dd8d81bfb0"
+    }
+   ]
+  }
+ }
+}

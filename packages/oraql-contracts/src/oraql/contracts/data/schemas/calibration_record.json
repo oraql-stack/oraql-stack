@@ -1,0 +1,474 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nadsl.local/schemas/calibration_record.json",
+  "$defs": {
+    "CalibrationRecord": {
+      "type": "object",
+      "description": "Pauli+loss channels per native primitive, exactly as PPVM consumes them. Produced by L2, consumed by L3.",
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "pattern": "^0\\.[0-9]+\\.[0-9]+$"
+        },
+        "physical_ref": {
+          "type": "string",
+          "description": "sha256 of the `PhysicalParameters` document it was derived from"
+        },
+        "cz_protocol": {
+          "type": "string",
+          "description": "pluggable CZ implementation id, default `time_optimal_two_pulse`"
+        },
+        "generated_at": {
+          "type": "string",
+          "description": "ISO 8601, UTC"
+        },
+        "primitives": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/PrimitiveChannel"
+          }
+        },
+        "idle": {
+          "$ref": "#/$defs/IdleModel",
+          "description": "rates for spectators and waiting atoms"
+        },
+        "readout": {
+          "$ref": "#/$defs/ReadoutModel"
+        },
+        "approximations": {
+          "type": "array",
+          "items": {
+            "$ref": "common.json#/$defs/ApproximationNote"
+          },
+          "description": "everything the twirl discarded"
+        },
+        "honest": {
+          "type": "boolean",
+          "description": "optional: the record is honest (`build_record(honest=True)`): no channel claims a better fidelity to the ideal output than the actual one, for any pure input; consumers then take the idle as its honest channel (`oraql.contracts.idle.idle_pauli1(honest=True)`) and the readout flip as the larger of the two"
+        }
+      },
+      "required": [
+        "schema_version",
+        "physical_ref",
+        "cz_protocol",
+        "generated_at",
+        "primitives",
+        "idle",
+        "readout",
+        "approximations"
+      ],
+      "additionalProperties": false
+    },
+    "PrimitiveChannel": {
+      "type": "object",
+      "description": "Noise attached to one native primitive.",
+      "properties": {
+        "primitive": {
+          "enum": [
+            "rz",
+            "rx",
+            "ry",
+            "r",
+            "global_r",
+            "cz",
+            "move",
+            "reset"
+          ],
+          "description": "native primitive name"
+        },
+        "arity": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 2
+        },
+        "duration_us": {
+          "type": "number",
+          "minimum": 0,
+          "x-unit": "us"
+        },
+        "pauli1": {
+          "$ref": "common.json#/$defs/Pauli1Probs",
+          "description": "present when arity is 1, per target qubit"
+        },
+        "pauli2": {
+          "$ref": "common.json#/$defs/Pauli2Probs",
+          "description": "present when arity is 2"
+        },
+        "p_loss": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "minimum": 0.0,
+            "maximum": 1.0
+          },
+          "description": "independent loss probability per target, length equals arity"
+        },
+        "p_loss_corr": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "minimum": 0.0,
+            "maximum": 1.0
+          },
+          "minItems": 3,
+          "maxItems": 3,
+          "description": "optional [p0,p1,p2] of `correlated_loss_channel`, arity 2 only"
+        },
+        "p_leak": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "minimum": 0.0,
+            "maximum": 1.0
+          },
+          "description": "part of `p_loss` per target that stays trapped in a non-qubit sublevel (leaked: dark to later gates until a reset, read as a classical bit); the rest is lost"
+        },
+        "p_out_joint": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "minimum": 0.0,
+            "maximum": 1.0
+          },
+          "minItems": 8,
+          "maxItems": 8,
+          "description": "arity 2: joint probabilities of the two atoms ending in qubit (q), leaked (k) or lost (l), cells qk ql kq kk kl lq lk ll (first letter = first target); q,q is 1 minus the sum"
+        },
+        "p_out_alone": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "minimum": 0.0,
+            "maximum": 1.0
+          },
+          "minItems": 2,
+          "maxItems": 2,
+          "description": "arity 2: [leaked, lost] of an atom whose partner is already gone (single-atom pulse); its sum is p2 of `p_loss_corr`"
+        },
+        "p_depart_shape": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "minimum": 0.0,
+            "maximum": 1.0
+          },
+          "minItems": 6,
+          "maxItems": 6,
+          "description": "optional, arity 2, opt-in: how the probability that an atom leaves the qubit space depends on the qubit state, normalised to a maximum of 1. [a in |00>, |01>, |10>, |11> (the pair's computational input, a first), the lone atom in |0>, in |1>]. The scale factor of a state is its entry over the mean of the entries over the four pair inputs (or the two lone ones), so the mean departure rate of `p_loss` is unchanged"
+        },
+        "p_lone_pauli": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "minimum": 0.0,
+            "maximum": 1.0
+          },
+          "minItems": 3,
+          "maxItems": 3,
+          "description": "optional, arity 2, opt-in: [px, py, pz] error on the live atom of a CZ whose partner is already lost or leaked (a dark atom and a lost one give the same), relative to the gate in which the calibrated Z rotation has removed the single-atom phase. PPVM's own two-qubit Pauli channel is skipped when an atom is gone, so this is not otherwise applied"
+        },
+        "single_atom_phase_rad": {
+          "type": "number",
+          "minimum": -3.1416,
+          "maximum": 3.1416,
+          "x-unit": "rad",
+          "description": "optional, with `p_lone_pauli`: the phase theta of |01> that the pulse leaves on each atom (the pair gate is Rz(theta) x Rz(theta) CZ) and that the calibrated Z rotation removes"
+        },
+        "twirl_residual": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0,
+          "description": "norm of the discarded non-Pauli part of the simulated process"
+        },
+        "angle_rad": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 6.2832,
+          "x-unit": "rad",
+          "description": "optional, one-qubit pulses (schema 0.3): the rotation angle of the pulse the entry is for, pi/2 (absent means pi/2). A rotation by theta at the same Rabi frequency lasts |theta|/angle_rad times `duration_us`, and every probability of the entry scales by the same factor (`oraql.contracts.rotation`)"
+        },
+        "target_cphase_rad": {
+          "type": "number",
+          "minimum": -6.2832,
+          "maximum": 6.2832,
+          "x-unit": "rad",
+          "description": "optional, arity 2 (schema 0.2): the conditional phase the pulse is designed and calibrated for (the protocol's `target_cphase`); every ideal gate the record is twirled against has it. Absent means pi. The L3 compiler lowers `cz` only from a record whose value is pi"
+        },
+        "epsilon_diamond": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0,
+          "description": "optional, CZ of an honest record (`build_record(honest=True)`): half the diamond distance of the actual CZ (the pulse as calibrated) to the ideal CZ, with leaked and lost as outcomes (a lower bound, by maximisation over inputs)"
+        },
+        "heating_pauli1": {
+          "$ref": "common.json#/$defs/Pauli1Probs",
+          "description": "optional, `move`, only in records before schema 0.8: the part of the move's error that is not waiting (a constant Z error per added quantum, since replaced by `IdleModel.thermal`). A consumer charges a move of duration t as the idle over t, echoed or not (`oraql.contracts.idle`), plus this; `pauli1` is that sum at `duration_us` with the echoed idle"
+        },
+        "transport": {
+          "$ref": "#/$defs/MoveTransport",
+          "description": "optional, `move` (schema 0.5): what a consumer needs to charge each move the motional quanta its own distance and duration add (`oraql.contracts.transport`)"
+        },
+        "heating": {
+          "$ref": "#/$defs/CZHeating",
+          "description": "optional, `cz` (schema 0.6): how the CZ's Pauli channel grows with the motional quanta its atoms' moves added since their last recooling, through the wider Doppler shift of a hotter atom (and, schema 0.7, its wider spread in position along the pair)"
+        },
+        "position_spread": {
+          "$ref": "#/$defs/CZPositionSpread",
+          "description": "optional, `cz` (schema 0.7): the entry's channels are averaged over the pair distance, which the atoms' thermal position spread makes uncertain; the nodes and weights of that average"
+        },
+        "virtual": {
+          "type": "boolean",
+          "description": "optional, `rz` (schema 0.4): true, the rotation is a frame change with no duration and no error; false, a physical light-shift rotation with the entry's duration and channel (L1 `local_rz_duration_us`, `local_rz_error`). Absent means true"
+        }
+      },
+      "required": [
+        "primitive",
+        "arity",
+        "duration_us",
+        "p_loss"
+      ],
+      "additionalProperties": false
+    },
+    "MoveTransport": {
+      "type": "object",
+      "description": "The trap a move carries its atom in, for the motional quanta of each move: a harmonic trap carried with the sine-acceleration profile of L3 (`oraql.contracts.transport`).",
+      "properties": {
+        "trap_freq_khz": {
+          "type": "number",
+          "minimum": 0,
+          "x-unit": "kHz",
+          "description": "radial trap frequency of the moving tweezer (L1 `trap_freq_radial_khz`)"
+        },
+        "atom_mass_amu": {
+          "type": "number",
+          "minimum": 0,
+          "x-unit": "amu",
+          "description": "L1 `atom_mass_amu`"
+        },
+        "heating_kappa": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0,
+          "description": "only in records before schema 0.8: Z error probability per added quantum"
+        }
+      },
+      "required": [
+        "trap_freq_khz",
+        "atom_mass_amu"
+      ],
+      "additionalProperties": false
+    },
+    "CZHeating": {
+      "type": "object",
+      "description": "The CZ's channel for atoms carrying added motional quanta: a hotter atom has a wider Doppler shift on the Rydberg transition (L1 `doppler_sigma_rad_us` with `move_k_share`) and, schema 0.7, a wider spread of the pair distance (`position_pauli2_per_quantum`). A consumer adds n_a times `pauli2_per_quantum` (plus `position_pauli2_per_quantum` when present) and n_b times its mirror (the two qubits exchanged) to `pauli2.p`, n_a and n_b the quanta of the first and second target.",
+      "properties": {
+        "pauli2_per_quantum": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 15,
+          "maxItems": 15,
+          "description": "change of `pauli2.p` per quantum on the first target alone, order as `pauli2.p` (a finite difference of the pulse simulation at `step_quanta`)"
+        },
+        "step_quanta": {
+          "type": "number",
+          "minimum": 0,
+          "description": "the quanta of the finite difference"
+        },
+        "range_quanta": {
+          "type": "number",
+          "minimum": 0,
+          "description": "the largest quanta per atom at which the linear form is checked against the pulse simulation; beyond it a consumer warns"
+        },
+        "position_pauli2_per_quantum": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 15,
+          "maxItems": 15,
+          "description": "optional (schema 0.7): change of `pauli2.p` per quantum on the first target alone from the wider spread of the pair distance (L1 `position_sigma_pair_um` with `move_pair_share`); a consumer adds it as `pauli2_per_quantum`, n_a times it and n_b times its mirror. The curvature of the channel in the distance from `position_spread`'s nodes, times the variance one quantum adds"
+        }
+      },
+      "required": [
+        "pauli2_per_quantum",
+        "step_quanta",
+        "range_quanta"
+      ],
+      "additionalProperties": false
+    },
+    "CZPositionSpread": {
+      "type": "object",
+      "description": "The average over the pair distance in a CZ entry: the atoms' thermal positions along the pair (L1 `position_sigma_um` per atom) spread the distance, quasi-static over a gate, and the entry's probabilities are the weighted mean of the pulse simulated at `spacing_um` (a three-node Gauss-Hermite rule, exact for a channel quadratic in the distance).",
+      "properties": {
+        "pair_sigma_um": {
+          "type": "number",
+          "minimum": 0,
+          "x-unit": "um",
+          "description": "rms spread of the pair distance of cold atoms (L1 `pair_distance_sigma_um`)"
+        },
+        "spacing_um": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "x-unit": "um",
+          "description": "the distances at which the pulse is simulated, the gate spacing and the gate spacing plus and minus sqrt(3) pair_sigma_um"
+        },
+        "weights": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "description": "the weights of `spacing_um`, summing to 1"
+        }
+      },
+      "required": [
+        "pair_sigma_um",
+        "spacing_um",
+        "weights"
+      ],
+      "additionalProperties": false
+    },
+    "IdleModel": {
+      "type": "object",
+      "description": "Idle noise as a function of waiting time t. Consumers evaluate it at t with `oraql.contracts.idle`: amplitude damping (T1) and dephasing twirled, px = py = (1 - exp(-t/t1))/4 and pz = (1 - exp(-t/t2))/2 - px for an echoed wait, with the free-decay dephasing (1 - exp(-(t/t2star)^2))/2 for one that is not, or the honest channel when the record is `honest`; then trap loss.",
+      "properties": {
+        "t1_us": {
+          "type": "number",
+          "minimum": 0,
+          "x-unit": "us"
+        },
+        "t2_us": {
+          "type": "number",
+          "minimum": 0,
+          "x-unit": "us",
+          "description": "dephasing time of an echoed wait (L1 `t2_ground_us`)"
+        },
+        "loss_rate_per_us": {
+          "type": "number",
+          "minimum": 0,
+          "x-unit": "1/us",
+          "description": "trap lifetime loss, p_loss(t) = 1 - exp(-rate t)"
+        },
+        "t2star_us": {
+          "type": "number",
+          "minimum": 0,
+          "x-unit": "us",
+          "description": "optional (schema 0.4): free-decay (Ramsey) dephasing time of a wait with no echo (L1 `t2star_ground_us`), Gaussian decay. Absent: every wait is charged with `t2_us`"
+        },
+        "echo": {
+          "$ref": "#/$defs/EchoModel",
+          "description": "optional (schema 0.4): the echo L2 calibrated, and the wait from which it pays"
+        },
+        "thermal": {
+          "$ref": "#/$defs/ThermalShift",
+          "description": "optional (schema 0.8): how the motional quanta an atom's moves add dephase it while it waits, through the light shift of its trap"
+        }
+      },
+      "required": [
+        "t1_us",
+        "t2_us",
+        "loss_rate_per_us"
+      ],
+      "additionalProperties": false
+    },
+    "ThermalShift": {
+      "type": "object",
+      "description": "The trap light shift of a moving atom's qubit (L1 `trap_light_shift_ratio`). N added quanta, shared by the two radial axes, add shift^2 ((2 cold_quanta + 1) N + N^2/2) to the variance of its detuning (`oraql.contracts.idle.heat_variance`; the cold atom's own spread is in T2*). A consumer charges it over the stretch of the atom between gates that rotate its Z, with the echo pulses' signs.",
+      "properties": {
+        "shift_rad_us_per_quantum": {
+          "type": "number",
+          "minimum": 0,
+          "x-unit": "rad/us",
+          "description": "shift of the qubit per radial quantum (L1 `trap_shift_rad_us`)"
+        },
+        "cold_quanta": {
+          "type": "number",
+          "minimum": 0,
+          "description": "mean quanta per radial axis of the cold atom (L1 `cold_quanta`)"
+        }
+      },
+      "required": [
+        "shift_rad_us_per_quantum",
+        "cold_quanta"
+      ],
+      "additionalProperties": false
+    },
+    "EchoModel": {
+      "type": "object",
+      "description": "The dynamical decoupling of a wait, and its crossover. L2 derives the crossover from L1's T2 and T2* and the record's own pulse; a circuit compiler may overrule it (`ProgramDocument.echo_min_us`).",
+      "properties": {
+        "sequence": {
+          "enum": [
+            "cpmg2"
+          ],
+          "description": "`cpmg2`: two pi pulses half the wait apart (at 1/4 and 3/4 of one without moves); the compiler moves them to balance the whole stretch"
+        },
+        "pulse": {
+          "enum": [
+            "rx"
+          ],
+          "description": "the primitive whose pi rotation is each echo pulse, charged with its own entry"
+        },
+        "crossover_us": {
+          "type": "number",
+          "minimum": 0,
+          "x-unit": "us",
+          "description": "the shortest wait whose unechoed idle error is at least its echoed idle error plus the error of the sequence's pulses (`oraql.contracts.idle.echo_crossover_us`), for an isolated wait of a cold atom: the record cannot see a stretch's other waits, whose static detuning adds to the wait's, or the quanta moves add. A compiler starts from it and chooses per stretch (`EchoPolicy.rule`)"
+        }
+      },
+      "required": [
+        "sequence",
+        "pulse",
+        "crossover_us"
+      ],
+      "additionalProperties": false
+    },
+    "ReadoutModel": {
+      "type": "object",
+      "description": "Measurement errors.",
+      "properties": {
+        "p_flip_0to1": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0,
+          "description": "P(report 1 given 0)"
+        },
+        "p_flip_1to0": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0,
+          "description": "P(report 0 given 1)"
+        },
+        "p_loss_readout": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0,
+          "description": "loss during imaging"
+        },
+        "p_leak_reads_one": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0,
+          "description": "probability that a leaked atom reads as 1"
+        },
+        "duration_us": {
+          "type": "number",
+          "minimum": 0,
+          "x-unit": "us"
+        }
+      },
+      "required": [
+        "p_flip_0to1",
+        "p_flip_1to0",
+        "p_loss_readout",
+        "duration_us"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "title": "CalibrationRecord",
+  "$ref": "#/$defs/CalibrationRecord"
+}

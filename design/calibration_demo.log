@@ -1,0 +1,4 @@
+update: {'name': 't2star_rydberg_us', 'old_value': 3.0, 'new_value': 2.4828, 'unit': 'us', 'prior_weight': 0.1379}
+CZ average fidelity before 0.99753, after 0.99717; entry source calibrated
+T2* alone to reach F=0.9948: 1.418 us ; Rydberg lifetime alone: 23.94 us (each with the other fixed; not identifiable from one number)
+bounds check: update of t2star_rydberg_us to 51.5 leaves [0.5,20]

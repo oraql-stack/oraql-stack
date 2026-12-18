@@ -1,0 +1,30 @@
+repo,url,licence,last_commit,top_languages
+QuEraComputing/bloqade-analog,https://github.com/QuEraComputing/bloqade-analog,Apache-2.0,2026-08-05,Python/JS
+QuEraComputing/bloqade-circuit,https://github.com/QuEraComputing/bloqade-circuit,Apache-2.0,2026-09-28,Python
+QuEraComputing/bloqade-lanes,https://github.com/QuEraComputing/bloqade-lanes,Apache-2.0,2026-10-06,Python/Rust
+QuEraComputing/kirin,https://github.com/QuEraComputing/kirin,Apache-2.0,2026-10-07,Python/Julia
+QuEraComputing/ppvm,https://github.com/QuEraComputing/ppvm,Apache-2.0,2026-10-08,Rust/Python
+pasqal-io/Pulser,https://github.com/pasqal-io/Pulser,Apache-2.0,2026-10-07,Python
+pasqal-io/qadence,https://github.com/pasqal-io/qadence,"Pasqal OSS licence (MIT-derived, per pyproject)",2025-12-08,Python/JS
+quantumlib/Cirq,https://github.com/quantumlib/Cirq,Apache-2.0,2026-10-07,Python/TS
+Qiskit/qiskit,https://github.com/Qiskit/qiskit,Apache-2.0,2026-10-08,Python/Rust
+qiskit-community/qiskit-pasqal-provider,https://github.com/qiskit-community/qiskit-pasqal-provider,Apache-2.0,2026-09-30,Python
+NVIDIA/cuda-quantum,https://github.com/NVIDIA/cuda-quantum,Apache-2.0,2026-10-08,C++/Python
+munich-quantum-toolkit/core,https://github.com/munich-quantum-toolkit/core,MIT,2026-10-08,C++/Python
+munich-quantum-toolkit/qmap,https://github.com/munich-quantum-toolkit/qmap,MIT,2026-10-06,C++/Python
+UCLA-VAST/Enola,https://github.com/UCLA-VAST/Enola,BSD-3-Clause,2025-11-04,Python
+nikolasibalic/ARC-Alkali-Rydberg-Calculator,https://github.com/nikolasibalic/ARC-Alkali-Rydberg-Calculator,BSD-3-Clause,2026-01-21,Python
+pairinteraction/pairinteraction,https://github.com/pairinteraction/pairinteraction,LGPL-3.0-or-later,2026-10-07,Python/C++
+qutip/qutip,https://github.com/qutip/qutip,BSD-3-Clause,2026-10-08,Python/Cython
+quantumlib/Stim,https://github.com/quantumlib/Stim,Apache-2.0,2026-09-22,C++/Python
+tqec/tqec,https://github.com/tqec/tqec,Apache-2.0,2026-10-08,Python
+oscarhiggott/PyMatching,https://github.com/oscarhiggott/PyMatching,Apache-2.0,2026-05-21,C++/Python
+openqasm/openqasm,https://github.com/openqasm/openqasm,Apache-2.0,2026-07-27,Python
+m-labs/artiq,https://github.com/m-labs/artiq,LGPL-3.0-or-later,2026-01-18,Python/Rust
+OxfordIonTrapGroup/ndscan,https://github.com/OxfordIonTrapGroup/ndscan,LGPL-3.0-or-later,2026-08-31,Python
+qiboteam/qibocal,https://github.com/qiboteam/qibocal,Apache-2.0,2026-10-06,Python/JS
+q-optimize/c3,https://github.com/q-optimize/c3,Apache-2.0,2024-01-25,Python
+qiskit-community/qiskit-experiments,https://github.com/qiskit-community/qiskit-experiments,Apache-2.0,2026-09-09,Python
+nvidia/QCalEval,https://github.com/nvidia/QCalEval,Apache-2.0,2026-07-27,Python
+qua-platform/qualibrate,https://github.com/qua-platform/qualibrate,"none declared (no LICENSE file, GitHub reports none)",2026-03-18,
+QCoDeS/Qcodes,https://github.com/QCoDeS/Qcodes,MIT,2026-10-08,Python/JS

@@ -1,0 +1,157 @@
+# Workspace root and the unreleased end-to-end reference (oraql.testing, oraql.paths, scripts/, design/, notebooks).
+# The released libraries are the members under packages/ (docs/modularity.md, docs/releasing.md).
+[project]
+name = "oraql-stack"
+version = "0.2.0"
+description = "End-to-end reference for the oraql neutral-atom stack with a PPVM error-model target (not published)"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "Jacob M. Taylor" }]
+requires-python = ">=3.12,<3.13"
+classifiers = ["Private :: Do Not Upload"]
+dependencies = ["oraql-contracts", "oraql-atoms", "oraql-native", "oraql-qec", "oraql-ppvm", "oraql-lab[mcp,pulser,validate,viz]"]
+# PPVM is deliberately not a dependency: it needs Rust and is built from the submodule third_party/ppvm
+# with scripts/install_ppvm.sh. See docs/ppvm.md. (The PyPI package "ppvm" is unrelated.)
+
+[dependency-groups]
+dev = ["pytest==9.1.1", "pytest-xdist==3.8.0", "ruff==0.14.0", "import-linter==2.5.2"]   # xdist: the slow tier only (handoff section 5)
+# the end-to-end reference (oraql.testing, scripts/, notebooks, reports); installed by default, never by the packages
+reference = [
+    "matplotlib==3.11.2",
+    "qutip==5.3.1",
+    "cirq-core==1.7.0",
+    "bloqade-circuit==0.15.3",
+    "lark==1.3.1",
+    "marimo==0.25.1",
+    "pandas==3.0.6",
+    "pypdf==6.20.0",
+    "tabulate==0.10.0",
+    "ARC-Alkali-Rydberg-Calculator==3.10.2",
+    "pulser-core==1.9.1",
+]
+
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/oraql"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]           # tests import scripts.* (plain `pytest` does not put the repo root on sys.path)
+addopts = "-m 'not slow'"
+markers = ["ppvm: needs the PPVM build", "slow: takes more than a minute"]
+
+[tool.ruff]
+line-length = 140
+extend-exclude = ["third_party", "review", "notebooks"]
+src = ["src", "packages/*/src"]
+
+[tool.ruff.lint]
+select = ["F"]          # pyflakes only: undefined names, unused imports and locals
+
+[tool.importlinter]
+root_packages = ["oraql"]
+include_external_packages = true
+
+# Package boundaries (docs/modularity.md): each future package imports only itself and oraql.contracts; data crosses
+# packages as contract documents, wired together only in oraql.testing and scripts/.
+[[tool.importlinter.contracts]]
+name = "oraql-atoms (physical, pulse) imports no other package"
+type = "forbidden"
+source_modules = ["oraql.physical", "oraql.pulse"]
+forbidden_modules = ["oraql.native", "oraql.circuit", "oraql.logical", "oraql.backend"]
+
+[[tool.importlinter.contracts]]
+name = "oraql-native imports only oraql.contracts (L1 values arrive as a PhysicalParameters document)"
+type = "forbidden"
+source_modules = ["oraql.native"]
+forbidden_modules = ["oraql.physical", "oraql.pulse", "oraql.circuit", "oraql.logical", "oraql.backend"]
+
+[[tool.importlinter.contracts]]
+name = "oraql-qec (circuit, logical) imports no other package"
+type = "forbidden"
+source_modules = ["oraql.circuit", "oraql.logical"]
+forbidden_modules = ["oraql.physical", "oraql.pulse", "oraql.native", "oraql.backend"]
+
+[[tool.importlinter.contracts]]
+name = "Inside a package, layers import downward only"
+type = "layers"
+layers = ["oraql.logical", "oraql.circuit"]
+
+[[tool.importlinter.contracts]]
+name = "Inside oraql-atoms, L2 may use L1 but not the reverse"
+type = "layers"
+layers = ["oraql.pulse", "oraql.physical"]
+
+[[tool.importlinter.contracts]]
+name = "Backend reads only contracts"
+type = "forbidden"
+source_modules = ["oraql.backend"]
+forbidden_modules = ["oraql.physical", "oraql.pulse", "oraql.native", "oraql.circuit", "oraql.logical"]
+
+[[tool.importlinter.contracts]]
+name = "Contracts depend on no layer"
+type = "forbidden"
+source_modules = ["oraql.contracts"]
+forbidden_modules = ["oraql.physical", "oraql.pulse", "oraql.native", "oraql.circuit", "oraql.logical", "oraql.backend"]
+
+[[tool.importlinter.contracts]]
+name = "Only the backend uses PPVM (docs/ppvm.md)"
+type = "forbidden"
+source_modules = ["oraql.contracts", "oraql.physical", "oraql.pulse", "oraql.native", "oraql.circuit", "oraql.logical"]
+forbidden_modules = ["ppvm"]
+
+[[tool.importlinter.contracts]]
+name = "oraql.testing reaches PPVM only through oraql.backend"
+type = "forbidden"
+source_modules = ["oraql.testing"]
+forbidden_modules = ["ppvm"]
+allow_indirect_imports = "True"
+
+[[tool.importlinter.contracts]]
+name = "oraql.testing sits above every layer, the backend and the contracts (docs/modularity.md)"
+type = "forbidden"
+source_modules = ["oraql.contracts", "oraql.backend", "oraql.physical", "oraql.pulse", "oraql.native", "oraql.circuit", "oraql.logical"]
+forbidden_modules = ["oraql.testing"]
+
+[[tool.importlinter.contracts]]
+name = "Library code does not read repository paths; package data goes through importlib.resources (docs/modularity.md)"
+type = "forbidden"
+source_modules = ["oraql.contracts", "oraql.physical", "oraql.pulse", "oraql.native", "oraql.circuit", "oraql.logical", "oraql.backend"]
+forbidden_modules = ["oraql.paths"]
+
+[[tool.importlinter.contracts]]
+name = "oraql-lab joins the packages; no package imports it (docs/research.md)"
+type = "forbidden"
+source_modules = ["oraql.contracts", "oraql.backend", "oraql.physical", "oraql.pulse", "oraql.native", "oraql.circuit", "oraql.logical"]
+forbidden_modules = ["oraql.lab", "oraql.testing"]
+
+[[tool.importlinter.contracts]]
+name = "oraql-lab is released, so it does not import the unreleased reference"
+type = "forbidden"
+source_modules = ["oraql.lab"]
+forbidden_modules = ["oraql.testing", "oraql.paths"]
+
+[tool.uv]
+default-groups = ["dev", "reference"]
+
+# keep transitive versions identical to the environment the stored logs were produced with
+constraint-dependencies = ["beartype==0.22.9", "narwhals==2.26.0", "pyqrack-cpu==1.81.0"]
+# bloqade-circuit 0.15.3 (needed by PPVM) caps pydantic <2.11; the MCP SDK (mcp >=1.13, all of 2.x) needs >=2.11.
+# Decided 2026-10-17: override the cap and check by the full suite that bloqade and PPVM work with it
+# (tests/test_dependencies.py). Remove the override when bloqade-circuit lifts its cap.
+override-dependencies = ["pydantic>=2.12,<3"]
+
+[tool.uv.workspace]
+members = ["packages/*"]
+
+[tool.uv.sources]
+oraql-contracts = { workspace = true }
+oraql-atoms = { workspace = true }
+oraql-native = { workspace = true }
+oraql-qec = { workspace = true }
+oraql-ppvm = { workspace = true }
+oraql-lab = { workspace = true }

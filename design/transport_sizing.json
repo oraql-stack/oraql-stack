@@ -1,0 +1,512 @@
+{
+ "note": "Transport heating, sized before modelling it (docs/gaps.md, \"Transport physics\"): the motional quanta a move adds, from the\nacceleration profile L3 gives it, and what they would add to the next CZ through the atom's temperature.",
+ "profiles": {
+  "rb87_evered2023": {
+   "atom_temperature_uk": 5.0,
+   "l1_trap_freq_khz": 104.2,
+   "assumed_move_heating_quanta": 0.1,
+   "cz_pauli": 0.00171,
+   "cz_pauli_per_uk": 2.998e-05,
+   "rows": [
+    {
+     "distance_um": 2.0,
+     "duration_us": 75.58,
+     "trap_khz": 20,
+     "added_quanta": 9.23,
+     "added_uk": 8.86,
+     "next_cz_pauli_added": 0.000266
+    },
+    {
+     "distance_um": 2.0,
+     "duration_us": 75.58,
+     "trap_khz": 50,
+     "added_quanta": 0.0142,
+     "added_uk": 0.034,
+     "next_cz_pauli_added": 1.02e-06
+    },
+    {
+     "distance_um": 2.0,
+     "duration_us": 75.58,
+     "trap_khz": 100,
+     "added_quanta": 0.000937,
+     "added_uk": 0.0045,
+     "next_cz_pauli_added": 1.35e-07
+    },
+    {
+     "distance_um": 2.0,
+     "duration_us": 75.58,
+     "trap_khz": 104.2,
+     "added_quanta": 0.000115,
+     "added_uk": 0.000574,
+     "next_cz_pauli_added": 1.72e-08
+    },
+    {
+     "distance_um": 10.0,
+     "duration_us": 169.0,
+     "trap_khz": 20,
+     "added_quanta": 0.607,
+     "added_uk": 0.582,
+     "next_cz_pauli_added": 1.75e-05
+    },
+    {
+     "distance_um": 10.0,
+     "duration_us": 169.0,
+     "trap_khz": 50,
+     "added_quanta": 0.006,
+     "added_uk": 0.0144,
+     "next_cz_pauli_added": 4.32e-07
+    },
+    {
+     "distance_um": 10.0,
+     "duration_us": 169.0,
+     "trap_khz": 100,
+     "added_quanta": 1.81e-05,
+     "added_uk": 8.68e-05,
+     "next_cz_pauli_added": 2.6e-09
+    },
+    {
+     "distance_um": 10.0,
+     "duration_us": 169.0,
+     "trap_khz": 104.2,
+     "added_quanta": 0.000136,
+     "added_uk": 0.000679,
+     "next_cz_pauli_added": 2.04e-08
+    },
+    {
+     "distance_um": 15.0,
+     "duration_us": 207.0,
+     "trap_khz": 20,
+     "added_quanta": 0.0792,
+     "added_uk": 0.076,
+     "next_cz_pauli_added": 2.28e-06
+    },
+    {
+     "distance_um": 15.0,
+     "duration_us": 207.0,
+     "trap_khz": 50,
+     "added_quanta": 0.00322,
+     "added_uk": 0.00772,
+     "next_cz_pauli_added": 2.31e-07
+    },
+    {
+     "distance_um": 15.0,
+     "duration_us": 207.0,
+     "trap_khz": 100,
+     "added_quanta": 8.28e-05,
+     "added_uk": 0.000397,
+     "next_cz_pauli_added": 1.19e-08
+    },
+    {
+     "distance_um": 15.0,
+     "duration_us": 207.0,
+     "trap_khz": 104.2,
+     "added_quanta": 9.75e-05,
+     "added_uk": 0.000487,
+     "next_cz_pauli_added": 1.46e-08
+    },
+    {
+     "distance_um": 20.0,
+     "duration_us": 239.0,
+     "trap_khz": 20,
+     "added_quanta": 0.13,
+     "added_uk": 0.125,
+     "next_cz_pauli_added": 3.74e-06
+    },
+    {
+     "distance_um": 20.0,
+     "duration_us": 239.0,
+     "trap_khz": 50,
+     "added_quanta": 7.46e-05,
+     "added_uk": 0.000179,
+     "next_cz_pauli_added": 5.37e-09
+    },
+    {
+     "distance_um": 20.0,
+     "duration_us": 239.0,
+     "trap_khz": 100,
+     "added_quanta": 9e-06,
+     "added_uk": 4.32e-05,
+     "next_cz_pauli_added": 1.3e-09
+    },
+    {
+     "distance_um": 20.0,
+     "duration_us": 239.0,
+     "trap_khz": 104.2,
+     "added_quanta": 6.8e-06,
+     "added_uk": 3.4e-05,
+     "next_cz_pauli_added": 1.02e-09
+    },
+    {
+     "distance_um": 40.0,
+     "duration_us": 338.0,
+     "trap_khz": 20,
+     "added_quanta": 0.0716,
+     "added_uk": 0.0687,
+     "next_cz_pauli_added": 2.06e-06
+    },
+    {
+     "distance_um": 40.0,
+     "duration_us": 338.0,
+     "trap_khz": 50,
+     "added_quanta": 0.000145,
+     "added_uk": 0.000347,
+     "next_cz_pauli_added": 1.04e-08
+    },
+    {
+     "distance_um": 40.0,
+     "duration_us": 338.0,
+     "trap_khz": 100,
+     "added_quanta": 1.63e-05,
+     "added_uk": 7.81e-05,
+     "next_cz_pauli_added": 2.34e-09
+    },
+    {
+     "distance_um": 40.0,
+     "duration_us": 338.0,
+     "trap_khz": 104.2,
+     "added_quanta": 1.54e-05,
+     "added_uk": 7.68e-05,
+     "next_cz_pauli_added": 2.3e-09
+    }
+   ]
+  },
+  "rb87_bluvstein2024": {
+   "atom_temperature_uk": 5.0,
+   "l1_trap_freq_khz": 104.2,
+   "assumed_move_heating_quanta": 0.1,
+   "cz_pauli": 0.00171,
+   "cz_pauli_per_uk": 2.998e-05,
+   "rows": [
+    {
+     "distance_um": 2.0,
+     "duration_us": 75.58,
+     "trap_khz": 20,
+     "added_quanta": 9.23,
+     "added_uk": 8.86,
+     "next_cz_pauli_added": 0.000266
+    },
+    {
+     "distance_um": 2.0,
+     "duration_us": 75.58,
+     "trap_khz": 50,
+     "added_quanta": 0.0142,
+     "added_uk": 0.034,
+     "next_cz_pauli_added": 1.02e-06
+    },
+    {
+     "distance_um": 2.0,
+     "duration_us": 75.58,
+     "trap_khz": 100,
+     "added_quanta": 0.000937,
+     "added_uk": 0.0045,
+     "next_cz_pauli_added": 1.35e-07
+    },
+    {
+     "distance_um": 2.0,
+     "duration_us": 75.58,
+     "trap_khz": 104.2,
+     "added_quanta": 0.000115,
+     "added_uk": 0.000574,
+     "next_cz_pauli_added": 1.72e-08
+    },
+    {
+     "distance_um": 10.0,
+     "duration_us": 169.0,
+     "trap_khz": 20,
+     "added_quanta": 0.607,
+     "added_uk": 0.582,
+     "next_cz_pauli_added": 1.75e-05
+    },
+    {
+     "distance_um": 10.0,
+     "duration_us": 169.0,
+     "trap_khz": 50,
+     "added_quanta": 0.006,
+     "added_uk": 0.0144,
+     "next_cz_pauli_added": 4.32e-07
+    },
+    {
+     "distance_um": 10.0,
+     "duration_us": 169.0,
+     "trap_khz": 100,
+     "added_quanta": 1.81e-05,
+     "added_uk": 8.68e-05,
+     "next_cz_pauli_added": 2.6e-09
+    },
+    {
+     "distance_um": 10.0,
+     "duration_us": 169.0,
+     "trap_khz": 104.2,
+     "added_quanta": 0.000136,
+     "added_uk": 0.000679,
+     "next_cz_pauli_added": 2.04e-08
+    },
+    {
+     "distance_um": 15.0,
+     "duration_us": 207.0,
+     "trap_khz": 20,
+     "added_quanta": 0.0792,
+     "added_uk": 0.076,
+     "next_cz_pauli_added": 2.28e-06
+    },
+    {
+     "distance_um": 15.0,
+     "duration_us": 207.0,
+     "trap_khz": 50,
+     "added_quanta": 0.00322,
+     "added_uk": 0.00772,
+     "next_cz_pauli_added": 2.31e-07
+    },
+    {
+     "distance_um": 15.0,
+     "duration_us": 207.0,
+     "trap_khz": 100,
+     "added_quanta": 8.28e-05,
+     "added_uk": 0.000397,
+     "next_cz_pauli_added": 1.19e-08
+    },
+    {
+     "distance_um": 15.0,
+     "duration_us": 207.0,
+     "trap_khz": 104.2,
+     "added_quanta": 9.75e-05,
+     "added_uk": 0.000487,
+     "next_cz_pauli_added": 1.46e-08
+    },
+    {
+     "distance_um": 20.0,
+     "duration_us": 239.0,
+     "trap_khz": 20,
+     "added_quanta": 0.13,
+     "added_uk": 0.125,
+     "next_cz_pauli_added": 3.74e-06
+    },
+    {
+     "distance_um": 20.0,
+     "duration_us": 239.0,
+     "trap_khz": 50,
+     "added_quanta": 7.46e-05,
+     "added_uk": 0.000179,
+     "next_cz_pauli_added": 5.37e-09
+    },
+    {
+     "distance_um": 20.0,
+     "duration_us": 239.0,
+     "trap_khz": 100,
+     "added_quanta": 9e-06,
+     "added_uk": 4.32e-05,
+     "next_cz_pauli_added": 1.3e-09
+    },
+    {
+     "distance_um": 20.0,
+     "duration_us": 239.0,
+     "trap_khz": 104.2,
+     "added_quanta": 6.8e-06,
+     "added_uk": 3.4e-05,
+     "next_cz_pauli_added": 1.02e-09
+    },
+    {
+     "distance_um": 40.0,
+     "duration_us": 338.0,
+     "trap_khz": 20,
+     "added_quanta": 0.0716,
+     "added_uk": 0.0687,
+     "next_cz_pauli_added": 2.06e-06
+    },
+    {
+     "distance_um": 40.0,
+     "duration_us": 338.0,
+     "trap_khz": 50,
+     "added_quanta": 0.000145,
+     "added_uk": 0.000347,
+     "next_cz_pauli_added": 1.04e-08
+    },
+    {
+     "distance_um": 40.0,
+     "duration_us": 338.0,
+     "trap_khz": 100,
+     "added_quanta": 1.63e-05,
+     "added_uk": 7.81e-05,
+     "next_cz_pauli_added": 2.34e-09
+    },
+    {
+     "distance_um": 40.0,
+     "duration_us": 338.0,
+     "trap_khz": 104.2,
+     "added_quanta": 1.54e-05,
+     "added_uk": 7.68e-05,
+     "next_cz_pauli_added": 2.3e-09
+    }
+   ]
+  },
+  "cs133_radnaev2024": {
+   "atom_temperature_uk": 2.6,
+   "l1_trap_freq_khz": 60.9,
+   "assumed_move_heating_quanta": 0.1,
+   "cz_pauli": 0.001418,
+   "cz_pauli_per_uk": 5.965e-05,
+   "rows": [
+    {
+     "distance_um": 2.0,
+     "duration_us": 75.58,
+     "trap_khz": 20,
+     "added_quanta": 14.1,
+     "added_uk": 13.5,
+     "next_cz_pauli_added": 0.000808
+    },
+    {
+     "distance_um": 2.0,
+     "duration_us": 75.58,
+     "trap_khz": 50,
+     "added_quanta": 0.0217,
+     "added_uk": 0.052,
+     "next_cz_pauli_added": 3.1e-06
+    },
+    {
+     "distance_um": 2.0,
+     "duration_us": 75.58,
+     "trap_khz": 100,
+     "added_quanta": 0.00143,
+     "added_uk": 0.00688,
+     "next_cz_pauli_added": 4.1e-07
+    },
+    {
+     "distance_um": 2.0,
+     "duration_us": 75.58,
+     "trap_khz": 60.9,
+     "added_quanta": 0.0169,
+     "added_uk": 0.0494,
+     "next_cz_pauli_added": 2.95e-06
+    },
+    {
+     "distance_um": 10.0,
+     "duration_us": 169.0,
+     "trap_khz": 20,
+     "added_quanta": 0.928,
+     "added_uk": 0.89,
+     "next_cz_pauli_added": 5.31e-05
+    },
+    {
+     "distance_um": 10.0,
+     "duration_us": 169.0,
+     "trap_khz": 50,
+     "added_quanta": 0.00918,
+     "added_uk": 0.022,
+     "next_cz_pauli_added": 1.31e-06
+    },
+    {
+     "distance_um": 10.0,
+     "duration_us": 169.0,
+     "trap_khz": 100,
+     "added_quanta": 2.77e-05,
+     "added_uk": 0.000133,
+     "next_cz_pauli_added": 7.92e-09
+    },
+    {
+     "distance_um": 10.0,
+     "duration_us": 169.0,
+     "trap_khz": 60.9,
+     "added_quanta": 0.00219,
+     "added_uk": 0.00641,
+     "next_cz_pauli_added": 3.82e-07
+    },
+    {
+     "distance_um": 15.0,
+     "duration_us": 207.0,
+     "trap_khz": 20,
+     "added_quanta": 0.121,
+     "added_uk": 0.116,
+     "next_cz_pauli_added": 6.93e-06
+    },
+    {
+     "distance_um": 15.0,
+     "duration_us": 207.0,
+     "trap_khz": 50,
+     "added_quanta": 0.00492,
+     "added_uk": 0.0118,
+     "next_cz_pauli_added": 7.04e-07
+    },
+    {
+     "distance_um": 15.0,
+     "duration_us": 207.0,
+     "trap_khz": 100,
+     "added_quanta": 0.000127,
+     "added_uk": 0.000608,
+     "next_cz_pauli_added": 3.62e-08
+    },
+    {
+     "distance_um": 15.0,
+     "duration_us": 207.0,
+     "trap_khz": 60.9,
+     "added_quanta": 0.00206,
+     "added_uk": 0.00603,
+     "next_cz_pauli_added": 3.6e-07
+    },
+    {
+     "distance_um": 20.0,
+     "duration_us": 239.0,
+     "trap_khz": 20,
+     "added_quanta": 0.199,
+     "added_uk": 0.191,
+     "next_cz_pauli_added": 1.14e-05
+    },
+    {
+     "distance_um": 20.0,
+     "duration_us": 239.0,
+     "trap_khz": 50,
+     "added_quanta": 0.000114,
+     "added_uk": 0.000274,
+     "next_cz_pauli_added": 1.63e-08
+    },
+    {
+     "distance_um": 20.0,
+     "duration_us": 239.0,
+     "trap_khz": 100,
+     "added_quanta": 1.38e-05,
+     "added_uk": 6.61e-05,
+     "next_cz_pauli_added": 3.94e-09
+    },
+    {
+     "distance_um": 20.0,
+     "duration_us": 239.0,
+     "trap_khz": 60.9,
+     "added_quanta": 0.00167,
+     "added_uk": 0.00489,
+     "next_cz_pauli_added": 2.92e-07
+    },
+    {
+     "distance_um": 40.0,
+     "duration_us": 338.0,
+     "trap_khz": 20,
+     "added_quanta": 0.11,
+     "added_uk": 0.105,
+     "next_cz_pauli_added": 6.27e-06
+    },
+    {
+     "distance_um": 40.0,
+     "duration_us": 338.0,
+     "trap_khz": 50,
+     "added_quanta": 0.000221,
+     "added_uk": 0.000531,
+     "next_cz_pauli_added": 3.17e-08
+    },
+    {
+     "distance_um": 40.0,
+     "duration_us": 338.0,
+     "trap_khz": 100,
+     "added_quanta": 2.49e-05,
+     "added_uk": 0.000119,
+     "next_cz_pauli_added": 7.12e-09
+    },
+    {
+     "distance_um": 40.0,
+     "duration_us": 338.0,
+     "trap_khz": 60.9,
+     "added_quanta": 0.000799,
+     "added_uk": 0.00234,
+     "next_cz_pauli_added": 1.39e-07
+    }
+   ]
+  }
+ }
+}

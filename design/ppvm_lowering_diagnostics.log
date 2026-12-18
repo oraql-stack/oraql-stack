@@ -1,0 +1,100 @@
+
+== 2. diagnostics: every unsupported construct, default policy warn ==
+Policy is configurable per program (Config.policy, Config.overrides). Hard constructs raise under every policy.
+
+PASS NativeProgram carrying an upstream Diagnostic validates against native_program.json
+-- coherent_crosstalk
+  warning  [policy=warn] ('PPVM-UNSUPPORTED-COHERENT-CROSSTALK', 'coherent_crosstalk', 'L3', 'warning'); python warnings: 1; reduction: dropped; any twirled part already sits in the pauli1/pauli2 channels of the record
+PASS coherent_crosstalk default: construct 'coherent_crosstalk', layer L3, policy=warn, outcome continued
+  raised   [policy=error] LoweringError: [PPVM-UNSUPPORTED-COHERENT-CROSSTALK] construct=coherent_crosstalk layer=L3: flagged by layer L3: coherent_crosstalk reported by the scheduler
+PASS coherent_crosstalk program policy error: construct 'coherent_crosstalk', layer L3, policy=error, outcome raised
+  recorded [policy=ignore] ('PPVM-UNSUPPORTED-COHERENT-CROSSTALK', 'coherent_crosstalk', 'L3', 'info'); python warnings: 0; reduction: dropped; any twirled part already sits in the pauli1/pauli2 channels of the record
+PASS coherent_crosstalk policy ignore: construct 'coherent_crosstalk', layer L3, policy=ignore, outcome continued
+-- coherent_error
+  warning  [policy=warn] ('PPVM-UNSUPPORTED-COHERENT-ERROR', 'coherent_error', 'L2', 'warning'); python warnings: 1; reduction: dropped; the Pauli twirl in the CalibrationRecord is used instead
+PASS coherent_error default: construct 'coherent_error', layer L2, policy=warn, outcome continued
+  raised   [policy=error] LoweringError: [PPVM-UNSUPPORTED-COHERENT-ERROR] construct=coherent_error layer=L2: flagged by layer L2: coherent_error reported by the scheduler
+PASS coherent_error program policy error: construct 'coherent_error', layer L2, policy=error, outcome raised
+  recorded [policy=ignore] ('PPVM-UNSUPPORTED-COHERENT-ERROR', 'coherent_error', 'L2', 'info'); python warnings: 0; reduction: dropped; the Pauli twirl in the CalibrationRecord is used instead
+PASS coherent_error policy ignore: construct 'coherent_error', layer L2, policy=ignore, outcome continued
+-- motional_heating
+  warning  [policy=warn] ('PPVM-UNSUPPORTED-HEATING', 'motional_heating', 'L3', 'warning'); python warnings: 1; reduction: nothing in the program is dropped: the heating already folded into its pauli1 (move) and pauli2 (cz) channels is sampled as it is; what PPVM cannot carry is a motional state, i.e. heating beyond those linear terms
+PASS motional_heating default: construct 'motional_heating', layer L3, policy=warn, outcome continued
+  raised   [policy=error] LoweringError: [PPVM-UNSUPPORTED-HEATING] construct=motional_heating layer=L3: flagged by layer L3: motional_heating reported by the scheduler
+PASS motional_heating program policy error: construct 'motional_heating', layer L3, policy=error, outcome raised
+  recorded [policy=ignore] ('PPVM-UNSUPPORTED-HEATING', 'motional_heating', 'L3', 'info'); python warnings: 0; reduction: nothing in the program is dropped: the heating already folded into its pauli1 (move) and pauli2 (cz) channels is sampled as it is; what PPVM cannot carry is a motional state, i.e. heating beyond those linear terms
+PASS motional_heating policy ignore: construct 'motional_heating', layer L3, policy=ignore, outcome continued
+-- state_dependent_loss
+  warning  [policy=warn] ('PPVM-UNSUPPORTED-STATE-LOSS', 'state_dependent_loss', 'L2', 'warning'); python warnings: 1; reduction: state-averaged loss_channel (GT keeps asymmetric_loss_channel)
+PASS state_dependent_loss default: construct 'state_dependent_loss', layer L2, policy=warn, outcome continued
+  raised   [policy=error] LoweringError: [PPVM-UNSUPPORTED-STATE-LOSS] construct=state_dependent_loss layer=L2: flagged by layer L2: state_dependent_loss reported by the scheduler
+PASS state_dependent_loss program policy error: construct 'state_dependent_loss', layer L2, policy=error, outcome raised
+  recorded [policy=ignore] ('PPVM-UNSUPPORTED-STATE-LOSS', 'state_dependent_loss', 'L2', 'info'); python warnings: 0; reduction: state-averaged loss_channel (GT keeps asymmetric_loss_channel)
+PASS state_dependent_loss policy ignore: construct 'state_dependent_loss', layer L2, policy=ignore, outcome continued
+-- pulse_shape
+  warning  [policy=warn] ('PPVM-UNSUPPORTED-PULSE-SHAPE', 'pulse_shape', 'L2', 'warning'); python warnings: 1; reduction: dropped; only the duration is used
+PASS pulse_shape default: construct 'pulse_shape', layer L2, policy=warn, outcome continued
+  raised   [policy=error] LoweringError: [PPVM-UNSUPPORTED-PULSE-SHAPE] construct=pulse_shape layer=L2: flagged by layer L2: pulse_shape reported by the scheduler
+PASS pulse_shape program policy error: construct 'pulse_shape', layer L2, policy=error, outcome raised
+  recorded [policy=ignore] ('PPVM-UNSUPPORTED-PULSE-SHAPE', 'pulse_shape', 'L2', 'info'); python warnings: 0; reduction: dropped; only the duration is used
+PASS pulse_shape policy ignore: construct 'pulse_shape', layer L2, policy=ignore, outcome continued
+-- non_markovian_noise
+  warning  [policy=warn] ('PPVM-UNSUPPORTED-NON-MARKOVIAN', 'non_markovian_noise', 'L2', 'warning'); python warnings: 1; reduction: dropped; effective Markov rate is used
+PASS non_markovian_noise default: construct 'non_markovian_noise', layer L2, policy=warn, outcome continued
+  raised   [policy=error] LoweringError: [PPVM-UNSUPPORTED-NON-MARKOVIAN] construct=non_markovian_noise layer=L2: flagged by layer L2: non_markovian_noise reported by the scheduler
+PASS non_markovian_noise program policy error: construct 'non_markovian_noise', layer L2, policy=error, outcome raised
+  recorded [policy=ignore] ('PPVM-UNSUPPORTED-NON-MARKOVIAN', 'non_markovian_noise', 'L2', 'info'); python warnings: 0; reduction: dropped; effective Markov rate is used
+PASS non_markovian_noise policy ignore: construct 'non_markovian_noise', layer L2, policy=ignore, outcome continued
+-- per-construct override (program policy warn, coherent_crosstalk error)
+  raised   [policy=warn, override {'coherent_crosstalk': 'error'}] LoweringError: [PPVM-UNSUPPORTED-COHERENT-CROSSTALK] construct=coherent_crosstalk layer=L3: flagged by layer L3: coherent_crosstalk reported by the scheduler
+PASS override: construct 'coherent_crosstalk', layer L3, policy=warn, override {'coherent_crosstalk': 'error'}, outcome raised
+-- leakage_coherence (no reduction)
+  raised   [policy=warn] LoweringError: [PPVM-UNSUPPORTED-LEAKAGE-COHERENCE] construct=leakage_coherence layer=L2: flagged by layer L2: leakage_coherence reported by the scheduler
+PASS leakage_coherence: construct 'leakage_coherence', layer L2, policy=warn, outcome raised (hard)
+-- hard constructs raised from the lowering itself (layer B)
+  warning  [policy=warn] ('PPVM-AMPDAMP-ON-GT', 'amplitude_damping_on_gt', 'B', 'warning'); python warnings: 1; reduction: Pauli twirl px=py=g/4, pz=(2-g-2*sqrt(1-g))/4, non-unital part lost
+PASS amplitude damping on GT: construct 'amplitude_damping_on_gt', layer B, policy=warn, outcome continued
+  raised   [policy=error] LoweringError: [PPVM-AMPDAMP-ON-GT] construct=amplitude_damping_on_gt layer=B: amplitude_damping gamma=0.1 on atom 0
+PASS amplitude damping on GT, policy error: construct 'amplitude_damping_on_gt', layer B, policy=error, outcome raised
+  warning  [policy=warn] ('PPVM-ASYMLOSS-ON-PS', 'asymmetric_loss_on_ps', 'B', 'warning'); python warnings: 1; reduction: symmetric loss_channel with p=(p0+p1)/2
+PASS asymmetric loss on LPS: construct 'asymmetric_loss_on_ps', layer B, policy=warn, outcome continued
+  raised   [policy=warn] LoweringError: [PPVM-PS-NO-LOSS] construct=loss_on_pauli_sum layer=B: channel 'asymmetric_loss' on atoms [0] needs LossyPauliSum
+PASS asymmetric loss on PS (needs LPS): construct 'loss_on_pauli_sum', layer B, policy=warn, outcome raised (hard)
+  raised   [policy=warn] LoweringError: [PPVM-PS-NO-LOSS] construct=loss_on_pauli_sum layer=B: channel 'loss' on atoms [0] needs LossyPauliSum
+PASS loss on PauliSum: construct 'loss_on_pauli_sum', layer B, policy=warn, outcome raised (hard)
+  warning  [policy=warn] ('PPVM-STIM-NO-LOSS', 'loss_in_stim_text', 'B', 'warning'); python warnings: 1; reduction: loss channel dropped from the Stim text; survival is biased
+PASS loss in forced Stim text: construct 'loss_in_stim_text', layer B, policy=warn, outcome continued
+  raised   [policy=warn] LoweringError: [PPVM-PS-NO-LEAKAGE] construct=leakage_on_pauli_sum layer=B: channel 'leak' on atoms [0] needs the tableau's runner
+PASS leakage on LPS: construct 'leakage_on_pauli_sum', layer B, policy=warn, outcome raised (hard)
+  warning  [policy=warn] ('PPVM-STIM-NO-LOSS', 'loss_in_stim_text', 'B', 'warning'); python warnings: 1; reduction: loss channel dropped from the Stim text; survival is biased
+PASS leakage in forced Stim text: construct 'loss_in_stim_text', layer B, policy=warn, outcome continued
+  raised   [policy=error] LoweringError: [PPVM-STIM-NO-LOSS] construct=loss_in_stim_text layer=B: loss and leakage channels cannot be written as Stim text
+PASS loss in forced Stim text, policy error: construct 'loss_in_stim_text', layer B, policy=error, outcome raised
+  warning  [policy=warn] ('PPVM-STIM-SYMMETRIC-READOUT', 'asymmetric_readout_in_stim', 'B', 'warning'); python warnings: 1; reduction: X_ERROR with the mean of the two flip probabilities; the readout's asymmetry is dropped
+PASS asymmetric readout in forced Stim text: construct 'asymmetric_readout_in_stim', layer B, policy=warn, outcome continued
+  warning  [policy=warn] ('PPVM-STIM-NO-JOINT-LEAK', 'joint_leak_loss_in_stim', 'B', 'warning'); python warnings: 1; reduction: independent leak and loss per atom with the table's marginals; the joint cells and the partner-gone rates are lost (docs/ppvm_upstream.md)
+PASS joint leak/loss table in extended Stim text: construct 'joint_leak_loss_in_stim', layer B, policy=warn, outcome continued
+  warning  [policy=warn] ('PPVM-STIM-NO-STATE-DEPENDENCE', 'state_dependent_in_stim', 'B', 'warning'); python warnings: 3; reduction: the departures are the state-averaged ones of the record; the qubit-state dependence is dropped
+PASS state-dependent departures in extended Stim text: construct 'state_dependent_in_stim', layer B, policy=warn, outcome continued
+  warning  [policy=warn] ('PPVM-STIM-NO-LONE-PAULI', 'lone_pauli_in_stim', 'B', 'warning'); python warnings: 3; reduction: dropped; the live atom of a CZ whose partner is gone gets no Pauli error (PPVM skips the pair's channel)
+PASS lone-atom Pauli in extended Stim text: construct 'lone_pauli_in_stim', layer B, policy=warn, outcome continued
+  raised   [policy=warn] LoweringError: [PPVM-STIM-NO-LEAK-VISIBLE] construct=leak_visible_in_stim layer=B: a leaked atom reads its pinned bit in Stim text
+PASS leak_visible in extended Stim text: construct 'leak_visible_in_stim', layer B, policy=warn, outcome raised (hard)
+  raised   [policy=warn] LoweringError: [PPVM-STIM-NO-ROTATION] construct=rotation_in_stim_text layer=B: rotation angle is not a multiple of pi/2, Stim text has no rotations
+PASS rotation in forced Stim text: construct 'rotation_in_stim_text', layer B, policy=warn, outcome raised (hard)
+  raised   [policy=warn] LoweringError: [PPVM-PS-MID-MEASURE] construct=mid_circuit_measure_on_ps layer=B: atom 0 is acted on after its measurement (op 1 (rx))
+PASS mid-circuit measure on PS: construct 'mid_circuit_measure_on_ps', layer B, policy=warn, outcome raised (hard)
+  raised   [policy=warn] LoweringError: [PPVM-PS-NO-RESET] construct=reset_on_ps layer=B: reset of atom [0] in the Heisenberg picture
+PASS reset on PS: construct 'reset_on_ps', layer B, policy=warn, outcome raised (hard)
+  raised   [policy=warn] LoweringError: [PPVM-UNKNOWN-CHANNEL] construct=unknown_noise_kind layer=B: channel kind 'coherent_zz'
+PASS unknown noise kind: construct 'unknown_noise_kind', layer B, policy=warn, outcome raised (hard)
+  raised   [policy=warn] LoweringError: [PPVM-UNKNOWN-OP] construct=unknown_native_op layer=B: native op 'swap'
+PASS unknown native op: construct 'unknown_native_op', layer B, policy=warn, outcome raised (hard)
+  raised   [PPVM-PS-NO-FEEDFORWARD] construct=feed_forward_on_ps layer=B: condition rec[-1] on PS
+PASS feed-forward on PS: construct 'feed_forward_on_ps', layer B (hard)
+  raised   [PPVM-STIM-NO-FEEDFORWARD] construct=feed_forward_in_stim_text layer=B: condition rec[-1]: `CX rec[-1] q` is rejected by the parser
+PASS feed-forward in Stim text: construct 'feed_forward_in_stim_text', layer B (hard)
+PASS feed-forward on GT python_api is accepted
+PASS every entry of ppvm_lowering.UNSUPPORTED has a diagnostic test (missing: [])
+
+ALL PASS

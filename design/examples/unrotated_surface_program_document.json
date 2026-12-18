@@ -1,0 +1,471 @@
+{
+ "format_version": "0.2.0",
+ "dialect": "stim",
+ "n_qubits": 19,
+ "statements": [
+  {
+   "kind": "reset",
+   "name": "r",
+   "targets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "annotation",
+   "name": "round",
+   "targets": [],
+   "args": [
+    0
+   ]
+  },
+  {
+   "kind": "reset",
+   "name": "rx",
+   "targets": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    13,
+    3,
+    14,
+    4,
+    15,
+    8,
+    16,
+    9
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    13,
+    1,
+    14,
+    2,
+    15,
+    6,
+    16,
+    7,
+    17,
+    11,
+    18,
+    12
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    15,
+    3,
+    16,
+    4,
+    17,
+    8,
+    18,
+    9
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    13,
+    0,
+    14,
+    1,
+    15,
+    5,
+    16,
+    6,
+    17,
+    10,
+    18,
+    11
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "measure",
+   "name": "mx",
+   "targets": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "reset",
+   "name": "rx",
+   "targets": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    13,
+    5,
+    14,
+    6,
+    15,
+    7,
+    16,
+    10,
+    17,
+    11,
+    18,
+    12
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    13,
+    3,
+    14,
+    4,
+    16,
+    8,
+    17,
+    9
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    13,
+    0,
+    14,
+    1,
+    15,
+    2,
+    16,
+    5,
+    17,
+    6,
+    18,
+    7
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    14,
+    3,
+    15,
+    4,
+    17,
+    8,
+    18,
+    9
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "measure",
+   "name": "mx",
+   "targets": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "kind": "detector",
+   "name": "detector",
+   "targets": [
+    -6
+   ],
+   "args": [
+    0.0,
+    0.0,
+    6.0
+   ]
+  },
+  {
+   "kind": "detector",
+   "name": "detector",
+   "targets": [
+    -5
+   ],
+   "args": [
+    0.0,
+    0.0,
+    7.0
+   ]
+  },
+  {
+   "kind": "detector",
+   "name": "detector",
+   "targets": [
+    -4
+   ],
+   "args": [
+    0.0,
+    0.0,
+    8.0
+   ]
+  },
+  {
+   "kind": "detector",
+   "name": "detector",
+   "targets": [
+    -3
+   ],
+   "args": [
+    0.0,
+    0.0,
+    9.0
+   ]
+  },
+  {
+   "kind": "detector",
+   "name": "detector",
+   "targets": [
+    -2
+   ],
+   "args": [
+    0.0,
+    0.0,
+    10.0
+   ]
+  },
+  {
+   "kind": "detector",
+   "name": "detector",
+   "targets": [
+    -1
+   ],
+   "args": [
+    0.0,
+    0.0,
+    11.0
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "measure",
+   "name": "m",
+   "targets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "kind": "detector",
+   "name": "detector",
+   "targets": [
+    -13,
+    -10,
+    -8,
+    -19
+   ],
+   "args": [
+    1.0,
+    2.0,
+    6.0
+   ]
+  },
+  {
+   "kind": "detector",
+   "name": "detector",
+   "targets": [
+    -12,
+    -10,
+    -9,
+    -7,
+    -18
+   ],
+   "args": [
+    1.0,
+    2.0,
+    7.0
+   ]
+  },
+  {
+   "kind": "detector",
+   "name": "detector",
+   "targets": [
+    -11,
+    -9,
+    -6,
+    -17
+   ],
+   "args": [
+    1.0,
+    2.0,
+    8.0
+   ]
+  },
+  {
+   "kind": "detector",
+   "name": "detector",
+   "targets": [
+    -8,
+    -5,
+    -3,
+    -16
+   ],
+   "args": [
+    1.0,
+    2.0,
+    9.0
+   ]
+  },
+  {
+   "kind": "detector",
+   "name": "detector",
+   "targets": [
+    -7,
+    -5,
+    -4,
+    -2,
+    -15
+   ],
+   "args": [
+    1.0,
+    2.0,
+    10.0
+   ]
+  },
+  {
+   "kind": "detector",
+   "name": "detector",
+   "targets": [
+    -6,
+    -4,
+    -1,
+    -14
+   ],
+   "args": [
+    1.0,
+    2.0,
+    11.0
+   ]
+  },
+  {
+   "kind": "observable",
+   "name": "observable_include",
+   "targets": [
+    -13,
+    -12,
+    -11
+   ],
+   "args": [
+    0.0
+   ]
+  }
+ ],
+ "text": "R 0 1 2 3 4 5 6 7 8 9 10 11 12\nTICK\nRX 13 14 15 16 17 18\nTICK\nCX 13 3 14 4 15 8 16 9\nTICK\nCX 13 1 14 2 15 6 16 7 17 11 18 12\nTICK\nCX 15 3 16 4 17 8 18 9\nTICK\nCX 13 0 14 1 15 5 16 6 17 10 18 11\nTICK\nMX 13 14 15 16 17 18\nTICK\nRX 13 14 15 16 17 18\nTICK\nCZ 13 5 14 6 15 7 16 10 17 11 18 12\nTICK\nCZ 13 3 14 4 16 8 17 9\nTICK\nCZ 13 0 14 1 15 2 16 5 17 6 18 7\nTICK\nCZ 14 3 15 4 17 8 18 9\nTICK\nMX 13 14 15 16 17 18\nDETECTOR(0, 0, 6) rec[-6]\nDETECTOR(0, 0, 7) rec[-5]\nDETECTOR(0, 0, 8) rec[-4]\nDETECTOR(0, 0, 9) rec[-3]\nDETECTOR(0, 0, 10) rec[-2]\nDETECTOR(0, 0, 11) rec[-1]\nTICK\nM 0 1 2 3 4 5 6 7 8 9 10 11 12\nDETECTOR(1, 2, 6) rec[-13] rec[-10] rec[-8] rec[-19]\nDETECTOR(1, 2, 7) rec[-12] rec[-10] rec[-9] rec[-7] rec[-18]\nDETECTOR(1, 2, 8) rec[-11] rec[-9] rec[-6] rec[-17]\nDETECTOR(1, 2, 9) rec[-8] rec[-5] rec[-3] rec[-16]\nDETECTOR(1, 2, 10) rec[-7] rec[-5] rec[-4] rec[-2] rec[-15]\nDETECTOR(1, 2, 11) rec[-6] rec[-4] rec[-1] rec[-14]\nOBSERVABLE_INCLUDE(0) rec[-13] rec[-12] rec[-11]"
+}

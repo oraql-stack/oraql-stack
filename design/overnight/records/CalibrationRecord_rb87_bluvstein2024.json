@@ -1,0 +1,179 @@
+{
+ "schema_version": "0.1.0",
+ "physical_ref": "487cf64aad455a85",
+ "cz_protocol": "time_optimal_two_pulse",
+ "generated_at": "2026-10-14T00:00:00Z",
+ "primitives": [
+  {
+   "primitive": "rz",
+   "arity": 1,
+   "duration_us": 0.0,
+   "pauli1": {
+    "px": 0.0,
+    "py": 0.0,
+    "pz": 0.0
+   },
+   "p_loss": [
+    0.0
+   ]
+  },
+  {
+   "primitive": "rx",
+   "arity": 1,
+   "duration_us": 6.5,
+   "pauli1": {
+    "px": 6.0058829715586527e-05,
+    "py": 0.00014859471490988842,
+    "pz": 0.0001485947149099995
+   },
+   "p_loss": [
+    0.000349938757145174
+   ],
+   "twirl_residual": 7.968660543943673e-05
+  },
+  {
+   "primitive": "ry",
+   "arity": 1,
+   "duration_us": 6.5,
+   "pauli1": {
+    "px": 0.00014859471490988842,
+    "py": 6.0058829715586527e-05,
+    "pz": 0.0001485947149099995
+   },
+   "p_loss": [
+    0.000349938757145174
+   ],
+   "twirl_residual": 7.968660543944067e-05
+  },
+  {
+   "primitive": "r",
+   "arity": 1,
+   "duration_us": 1.0,
+   "pauli1": {
+    "px": 6.001290274854204e-05,
+    "py": 0.00014765546278006463,
+    "pz": 0.00014765546278006463
+   },
+   "p_loss": [
+    0.00034993875714506295
+   ],
+   "twirl_residual": 7.888252737911131e-05
+  },
+  {
+   "primitive": "global_r",
+   "arity": 1,
+   "duration_us": 1.0,
+   "pauli1": {
+    "px": 6.001290274854204e-05,
+    "py": 0.00014765546278006463,
+    "pz": 0.00014765546278006463
+   },
+   "p_loss": [
+    0.00034993875714506295
+   ],
+   "twirl_residual": 7.888252737911131e-05
+  },
+  {
+   "primitive": "cz",
+   "arity": 2,
+   "duration_us": 0.29704263391863284,
+   "pauli2": {
+    "p": [
+     1.784598709679104e-05,
+     1.7845987096777132e-05,
+     0.000444695847649493,
+     1.7845987096804952e-05,
+     1.7561875057314606e-09,
+     1.7561875057314606e-09,
+     1.7902804655599268e-05,
+     1.7845987096804952e-05,
+     1.7561875057314606e-09,
+     1.7561875057314606e-09,
+     1.7902804655599268e-05,
+     0.0004446958476493956,
+     1.790280465561318e-05,
+     1.7902804655599268e-05,
+     0.0005244335621552644
+    ]
+   },
+   "p_loss": [
+    0.0013330723795169641,
+    0.0013330723795169641
+   ],
+   "p_loss_corr": [
+    0.00030262228630429224,
+    0.0010304500932110925,
+    0.0014526019814727897
+   ],
+   "twirl_residual": 0.012020835422984495
+  },
+  {
+   "primitive": "move",
+   "arity": 1,
+   "duration_us": 200.0,
+   "pauli1": {
+    "px": 8.333319444497889e-07,
+    "py": 8.333319444497889e-07,
+    "pz": 6.582889047529461e-05
+   },
+   "p_loss": [
+    0.001
+   ]
+  },
+  {
+   "primitive": "reset",
+   "arity": 1,
+   "duration_us": 50.0,
+   "pauli1": {
+    "px": 0.0025,
+    "py": 0.0,
+    "pz": 0.0
+   },
+   "p_loss": [
+    0.0
+   ]
+  }
+ ],
+ "idle": {
+  "t1_us": 60000000.0,
+  "t2_us": 1500000.0,
+  "loss_rate_per_us": 1e-07
+ },
+ "readout": {
+  "p_flip_0to1": 0.001,
+  "p_flip_1to0": 0.001,
+  "p_loss_readout": 0.001,
+  "duration_us": 500.0
+ },
+ "approximations": [
+  {
+   "kind": "coherent_error",
+   "bound": 0.012020835422984495,
+   "note": "off-diagonal PTM of the CZ error; Pauli twirl turns coherent accumulation into incoherent"
+  },
+  {
+   "kind": "leakage_as_loss",
+   "note": "population in |r> or other levels at gate end counts as loss; Rydberg decay back to |0>,|1> is kept as Pauli noise"
+  },
+  {
+   "kind": "amplitude_damping_twirl",
+   "note": "T1 and Rydberg decay into |0>,|1> are twirled to px=py, pz; non-unital part dropped"
+  },
+  {
+   "kind": "state_dependent_loss",
+   "note": "loss is averaged over computational inputs; |0> and |1> lose differently"
+  },
+  {
+   "kind": "crosstalk",
+   "note": "no spectator terms in the primitive records; spectators see only the idle model"
+  },
+  {
+   "kind": "motional_heating",
+   "note": "move heating not converted to Pauli noise; only move loss and idle dephasing are recorded"
+  },
+  {
+   "kind": "readout_flip",
+   "note": "readout error is symmetric classical flip; split assumed"
+  }
+ ]
+}

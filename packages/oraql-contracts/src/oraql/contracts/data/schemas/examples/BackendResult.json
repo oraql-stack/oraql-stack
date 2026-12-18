@@ -1,0 +1,32 @@
+{
+  "schema_version": "0.1.0",
+  "request_ref": "0a548ceb7d59e1e3",
+  "backend": "GT",
+  "outcomes": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      0
+    ]
+  ],
+  "measure_labels": [
+    0,
+    1
+  ],
+  "std_error": 0.003,
+  "lost_fraction": [
+    0.003,
+    0.003
+  ],
+  "truncation_report": {
+    "biased_low": false
+  },
+  "diagnostics": []
+}

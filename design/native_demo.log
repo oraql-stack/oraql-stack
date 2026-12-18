@@ -1,0 +1,15 @@
+total_duration_us 901.5940852678373
+idle by atom (us) {0: 390.297, 1: 0.0, 2: 200.0, 3: 195.297}
+cz op4 zone E1 pair [0, 1]: d=2.00 um V/2pi=450.0 MHz; nearest other atom in zone 28.0 um, V/2pi=5.98e-05 MHz
+cz op5 zone E1 pair [2, 3]: d=2.00 um V/2pi=450.0 MHz; nearest other atom in zone 28.0 um, V/2pi=5.98e-05 MHz
+cz op8 zone E2 pair [1, 2]: d=2.00 um V/2pi=450.0 MHz; nearest other atom in zone inf um, V/2pi=0.00e+00 MHz
+PASS NativeProgram validates against native_program.json (18 ops) []
+PASS inv 3: total_duration_us = max end
+PASS inv 1: parallel groups have equal start and disjoint targets
+PASS inv 2: no overlap per atom; busy ops plus idle ops tile [0, T] exactly
+PASS inv 6: unique measure_slot
+PASS inv 5: spectators are not targets
+PASS inv 4: channel p length per kind
+PASS inv 4: Pauli channels sum <= 1
+PASS geometry: every cz pair sits at the 2 um gate spacing
+PASS geometry: coupling to any non-participant in the zone is below 1% of Omega/2pi = 4.6 MHz

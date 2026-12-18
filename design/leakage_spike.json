@@ -1,0 +1,5083 @@
+{
+ "q3": {
+  "css_4_2_2": {
+   "profile": "rb87_evered2023",
+   "blockade_radius_um": 4.293114214762625,
+   "rydberg_lifetime_us": 88.0,
+   "leak_trapped_fraction": 1.0,
+   "p_r_left": 0.0008511488128568381,
+   "p_leak": 0.0004467119629389484,
+   "cz_atom_ends": 144,
+   "with_next": 135,
+   "gap_us": {
+    "min": 582.2538743333346,
+    "q10": 726.9534512958853,
+    "median": 2119.4977112104607,
+    "max": 6488.47179009685
+   },
+   "gap_hist": {
+    "edges": [
+     0,
+     1,
+     10,
+     50,
+     100,
+     200,
+     500,
+     1000,
+     1000000000.0
+    ],
+    "counts": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     25,
+     110
+    ]
+   },
+   "survival_mean": 4.901965307324457e-05,
+   "survival_max": 0.0013380776303809987,
+   "p_blockade_per_cz_atom": 4.172301951994617e-08,
+   "tau_manifold_us": 204.87099413184288,
+   "p_blockade_per_cz_atom_manifold": 4.123050906811661e-06,
+   "cz_duration_us": 0.29704263391863284
+  },
+  "five_qubit": {
+   "profile": "rb87_evered2023",
+   "blockade_radius_um": 4.293114214762625,
+   "rydberg_lifetime_us": 88.0,
+   "leak_trapped_fraction": 1.0,
+   "p_r_left": 0.0008511488128568381,
+   "p_leak": 0.0004467119629389484,
+   "cz_atom_ends": 262,
+   "with_next": 255,
+   "gap_us": {
+    "min": 556.0508102640447,
+    "q10": 653.1342788178232,
+    "median": 2424.3470686215005,
+    "max": 14909.134141503617
+   },
+   "gap_hist": {
+    "edges": [
+     0,
+     1,
+     10,
+     50,
+     100,
+     200,
+     500,
+     1000,
+     1000000000.0
+    ],
+    "counts": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     90,
+     165
+    ]
+   },
+   "survival_mean": 0.00017016181526334118,
+   "survival_max": 0.001802178248689895,
+   "p_blockade_per_cz_atom": 1.4483302705495743e-07,
+   "tau_manifold_us": 204.87099413184288,
+   "p_blockade_per_cz_atom_manifold": 1.0306900291150612e-05,
+   "cz_duration_us": 0.29704263391863284
+  },
+  "bacon_shor": {
+   "profile": "rb87_evered2023",
+   "blockade_radius_um": 4.293114214762625,
+   "rydberg_lifetime_us": 88.0,
+   "leak_trapped_fraction": 1.0,
+   "p_r_left": 0.0008511488128568381,
+   "p_leak": 0.0004467119629389484,
+   "cz_atom_ends": 384,
+   "with_next": 356,
+   "gap_us": {
+    "min": 1591.2126145136972,
+    "q10": 1591.2126145137008,
+    "median": 12288.704981343719,
+    "max": 17285.62284332567
+   },
+   "gap_hist": {
+    "edges": [
+     0,
+     1,
+     10,
+     50,
+     100,
+     200,
+     500,
+     1000,
+     1000000000.0
+    ],
+    "counts": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     356
+    ]
+   },
+   "survival_mean": 3.4210130132593546e-09,
+   "survival_max": 1.403149307161089e-08,
+   "p_blockade_per_cz_atom": 2.911791165003494e-12,
+   "tau_manifold_us": 204.87099413184288,
+   "p_blockade_per_cz_atom_manifold": 1.0909796778130186e-07,
+   "cz_duration_us": 0.29704263391863284
+  }
+ },
+ "q1": {
+  "pulse": "time_optimal_two_pulse",
+  "rounds": 4,
+  "record_options": {
+   "lone_atom": false
+  },
+  "provenance": {
+   "oraql_version": "0.1.1",
+   "schema_versions": {
+    "physical_parameters.json": "0.7.0",
+    "calibration_update.json": "0.1.0",
+    "calibration_record.json": "0.7.0",
+    "native_program.json": "1.2.0",
+    "circuit_lowering.json": "0.1.0",
+    "logical_lowering.json": "0.1.0",
+    "backend_request.json": "0.1.0",
+    "backend_result.json": "0.1.0",
+    "gate_response.json": "0.1.0",
+    "result_document.json": "0.1.0",
+    "program_document.json": "0.2.0"
+   },
+   "options": [
+    {
+     "code": "css_4_2_2",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {},
+     "compile": {
+      "leakage": "track",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 0.125,
+     "decoders": [
+      "postselect"
+     ],
+     "level": "full",
+     "label": "css_4_2_2/track"
+    },
+    {
+     "code": "css_4_2_2",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {},
+     "compile": {
+      "leakage": "track",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 0.25,
+     "decoders": [
+      "postselect"
+     ],
+     "level": "full",
+     "label": "css_4_2_2/track"
+    },
+    {
+     "code": "css_4_2_2",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {},
+     "compile": {
+      "leakage": "track",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 0.5,
+     "decoders": [
+      "postselect"
+     ],
+     "level": "full",
+     "label": "css_4_2_2/track"
+    },
+    {
+     "code": "css_4_2_2",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {},
+     "compile": {
+      "leakage": "track",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 1.0,
+     "decoders": [
+      "postselect"
+     ],
+     "level": "full",
+     "label": "css_4_2_2/track"
+    },
+    {
+     "code": "css_4_2_2",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {},
+     "compile": {
+      "leakage": "as_loss",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 0.125,
+     "decoders": [
+      "postselect"
+     ],
+     "level": "full",
+     "label": "css_4_2_2/as_loss"
+    },
+    {
+     "code": "css_4_2_2",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {},
+     "compile": {
+      "leakage": "as_loss",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 0.25,
+     "decoders": [
+      "postselect"
+     ],
+     "level": "full",
+     "label": "css_4_2_2/as_loss"
+    },
+    {
+     "code": "css_4_2_2",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {},
+     "compile": {
+      "leakage": "as_loss",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 0.5,
+     "decoders": [
+      "postselect"
+     ],
+     "level": "full",
+     "label": "css_4_2_2/as_loss"
+    },
+    {
+     "code": "css_4_2_2",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {},
+     "compile": {
+      "leakage": "as_loss",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 1.0,
+     "decoders": [
+      "postselect"
+     ],
+     "level": "full",
+     "label": "css_4_2_2/as_loss"
+    },
+    {
+     "code": "five_qubit",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {},
+     "compile": {
+      "leakage": "track",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 0.125,
+     "decoders": [
+      "bposd"
+     ],
+     "level": "full",
+     "label": "five_qubit/track"
+    },
+    {
+     "code": "five_qubit",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {},
+     "compile": {
+      "leakage": "track",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 0.25,
+     "decoders": [
+      "bposd"
+     ],
+     "level": "full",
+     "label": "five_qubit/track"
+    },
+    {
+     "code": "five_qubit",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {},
+     "compile": {
+      "leakage": "track",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 0.5,
+     "decoders": [
+      "bposd"
+     ],
+     "level": "full",
+     "label": "five_qubit/track"
+    },
+    {
+     "code": "five_qubit",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {},
+     "compile": {
+      "leakage": "track",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 1.0,
+     "decoders": [
+      "bposd"
+     ],
+     "level": "full",
+     "label": "five_qubit/track"
+    },
+    {
+     "code": "five_qubit",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {},
+     "compile": {
+      "leakage": "as_loss",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 0.125,
+     "decoders": [
+      "bposd"
+     ],
+     "level": "full",
+     "label": "five_qubit/as_loss"
+    },
+    {
+     "code": "five_qubit",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {},
+     "compile": {
+      "leakage": "as_loss",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 0.25,
+     "decoders": [
+      "bposd"
+     ],
+     "level": "full",
+     "label": "five_qubit/as_loss"
+    },
+    {
+     "code": "five_qubit",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {},
+     "compile": {
+      "leakage": "as_loss",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 0.5,
+     "decoders": [
+      "bposd"
+     ],
+     "level": "full",
+     "label": "five_qubit/as_loss"
+    },
+    {
+     "code": "five_qubit",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {},
+     "compile": {
+      "leakage": "as_loss",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 1.0,
+     "decoders": [
+      "bposd"
+     ],
+     "level": "full",
+     "label": "five_qubit/as_loss"
+    },
+    {
+     "code": "bacon_shor",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {},
+     "compile": {
+      "leakage": "track",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 0.25,
+     "decoders": [
+      "matching"
+     ],
+     "level": "full",
+     "label": "bacon_shor/track"
+    },
+    {
+     "code": "bacon_shor",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {},
+     "compile": {
+      "leakage": "track",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 0.5,
+     "decoders": [
+      "matching"
+     ],
+     "level": "full",
+     "label": "bacon_shor/track"
+    },
+    {
+     "code": "bacon_shor",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {},
+     "compile": {
+      "leakage": "track",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 1.0,
+     "decoders": [
+      "matching"
+     ],
+     "level": "full",
+     "label": "bacon_shor/track"
+    },
+    {
+     "code": "bacon_shor",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {},
+     "compile": {
+      "leakage": "as_loss",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 0.25,
+     "decoders": [
+      "matching"
+     ],
+     "level": "full",
+     "label": "bacon_shor/as_loss"
+    },
+    {
+     "code": "bacon_shor",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {},
+     "compile": {
+      "leakage": "as_loss",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 0.5,
+     "decoders": [
+      "matching"
+     ],
+     "level": "full",
+     "label": "bacon_shor/as_loss"
+    },
+    {
+     "code": "bacon_shor",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {},
+     "compile": {
+      "leakage": "as_loss",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 1.0,
+     "decoders": [
+      "matching"
+     ],
+     "level": "full",
+     "label": "bacon_shor/as_loss"
+    }
+   ],
+   "seeds": "unseeded: sinter seeds each batch in its workers, so a rerun draws new samples",
+   "ppvm": {
+    "commit": "864fd4786d5df347fb8d9a429387403ed2dd2b72",
+    "dirty": false,
+    "patches": [
+     "I_ERROR[reset_leakage]",
+     "I_ERROR[reset_loss]",
+     "I_ERROR[leak_loss_joint] (ppvm-work/ppvm commit ba78677)"
+    ]
+   }
+  },
+  "max_shots": 10000000,
+  "max_errors": 200,
+  "max_errors_by_code": {
+   "five_qubit": 1000,
+   "bacon_shor": 1000
+  },
+  "rows": [
+   {
+    "label": "bacon_shor/as_loss",
+    "decoder": "matching",
+    "code": "bacon_shor",
+    "rounds": 4,
+    "basis": "z",
+    "distance": 4,
+    "loss": true,
+    "scale": 0.25,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 759826,
+    "errors": 1014,
+    "discards": 0,
+    "acceptance": 1.0,
+    "acceptance_se": 0.0,
+    "logical_error": 0.0013345160602559007,
+    "logical_error_se": 4.1880788260044205e-05,
+    "logical_error_ci": [
+     0.001254912401395681,
+     0.0014191620936537383
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.6636322000036851,
+      "shots": 504245,
+      "kept": 504245,
+      "errors": 263,
+      "logical_error": 0.0005215718549514621,
+      "logical_error_ci": [
+       0.00046224247646697153,
+       0.0005885117470207677
+      ]
+     },
+     "loss": {
+      "fraction": 0.33636779999631494,
+      "shots": 255581,
+      "kept": 255581,
+      "errors": 751,
+      "logical_error": 0.0029384030894315303,
+      "logical_error_ci": [
+       0.002735893102660115,
+       0.0031558553694840175
+      ]
+     }
+    }
+   },
+   {
+    "label": "bacon_shor/as_loss",
+    "decoder": "matching",
+    "code": "bacon_shor",
+    "rounds": 4,
+    "basis": "z",
+    "distance": 4,
+    "loss": true,
+    "scale": 0.5,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 140617,
+    "errors": 1001,
+    "discards": 0,
+    "acceptance": 1.0,
+    "acceptance_se": 0.0,
+    "logical_error": 0.007118627193013647,
+    "logical_error_se": 0.00022419601662801352,
+    "logical_error_ci": [
+     0.006692467703402807,
+     0.007571716589460934
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.439577007047512,
+      "shots": 61812,
+      "kept": 61812,
+      "errors": 146,
+      "logical_error": 0.0023620009059729503,
+      "logical_error_ci": [
+       0.002009002141618651,
+       0.002776851975103428
+      ]
+     },
+     "loss": {
+      "fraction": 0.560422992952488,
+      "shots": 78805,
+      "kept": 78805,
+      "errors": 855,
+      "logical_error": 0.010849565382907177,
+      "logical_error_ci": [
+       0.010149737345326346,
+       0.011597081478616374
+      ]
+     }
+    }
+   },
+   {
+    "label": "bacon_shor/as_loss",
+    "decoder": "matching",
+    "code": "bacon_shor",
+    "rounds": 4,
+    "basis": "z",
+    "distance": 4,
+    "loss": true,
+    "scale": 1.0,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 29861,
+    "errors": 1007,
+    "discards": 0,
+    "acceptance": 1.0,
+    "acceptance_se": 0.0,
+    "logical_error": 0.033722916178292754,
+    "logical_error_se": 0.0010446269545253527,
+    "logical_error_ci": [
+     0.03173467921854584,
+     0.035831110248089056
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.19577375171628544,
+      "shots": 5846,
+      "kept": 5846,
+      "errors": 57,
+      "logical_error": 0.009750256585699623,
+      "logical_error_ci": [
+       0.007533655959537805,
+       0.012610752736930143
+      ]
+     },
+     "loss": {
+      "fraction": 0.8042262482837146,
+      "shots": 24015,
+      "kept": 24015,
+      "errors": 950,
+      "logical_error": 0.03955860920258172,
+      "logical_error_ci": [
+       0.03716604474193515,
+       0.04209846067034917
+      ]
+     }
+    }
+   },
+   {
+    "label": "bacon_shor/track",
+    "decoder": "matching",
+    "code": "bacon_shor",
+    "rounds": 4,
+    "basis": "z",
+    "distance": 4,
+    "loss": true,
+    "scale": 0.25,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 541417,
+    "errors": 1000,
+    "discards": 0,
+    "acceptance": 1.0,
+    "acceptance_se": 0.0,
+    "logical_error": 0.001847005173461491,
+    "logical_error_se": 5.835346763838447e-05,
+    "logical_error_ci": [
+     0.001736112775700948,
+     0.0019649667654527926
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.7482144077485561,
+      "shots": 405096,
+      "kept": 405096,
+      "errors": 448,
+      "logical_error": 0.0011059106977111598,
+      "logical_error_ci": [
+       0.0010081808371804263,
+       0.001213102677633962
+      ]
+     },
+     "loss": {
+      "fraction": 0.2517855922514439,
+      "shots": 136321,
+      "kept": 136321,
+      "errors": 552,
+      "logical_error": 0.004049266070524717,
+      "logical_error_ci": [
+       0.0037258391440746644,
+       0.004400644532690523
+      ]
+     }
+    }
+   },
+   {
+    "label": "bacon_shor/track",
+    "decoder": "matching",
+    "code": "bacon_shor",
+    "rounds": 4,
+    "basis": "z",
+    "distance": 4,
+    "loss": true,
+    "scale": 0.5,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 106853,
+    "errors": 1000,
+    "discards": 0,
+    "acceptance": 1.0,
+    "acceptance_se": 0.0,
+    "logical_error": 0.009358651605476683,
+    "logical_error_se": 0.0002945584634033694,
+    "logical_error_ci": [
+     0.00879869699539002,
+     0.009953884215095616
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.5569895089515503,
+      "shots": 59516,
+      "kept": 59516,
+      "errors": 311,
+      "logical_error": 0.0052254855837085825,
+      "logical_error_ci": [
+       0.004677310541719144,
+       0.005837529269279279
+      ]
+     },
+     "loss": {
+      "fraction": 0.44301049104844975,
+      "shots": 47337,
+      "kept": 47337,
+      "errors": 689,
+      "logical_error": 0.014555210511861757,
+      "logical_error_ci": [
+       0.013515028300588818,
+       0.01567417817097505
+      ]
+     }
+    }
+   },
+   {
+    "label": "bacon_shor/track",
+    "decoder": "matching",
+    "code": "bacon_shor",
+    "rounds": 4,
+    "basis": "z",
+    "distance": 4,
+    "loss": true,
+    "scale": 1.0,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 24137,
+    "errors": 1001,
+    "discards": 0,
+    "acceptance": 1.0,
+    "acceptance_se": 0.0,
+    "logical_error": 0.04147159961884244,
+    "logical_error_se": 0.0012833237772678838,
+    "logical_error_ci": [
+     0.039028393859079,
+     0.04406073920577652
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.31097485188714424,
+      "shots": 7506,
+      "kept": 7506,
+      "errors": 164,
+      "logical_error": 0.021849187316813217,
+      "logical_error_ci": [
+       0.018778302492745532,
+       0.02540926066437885
+      ]
+     },
+     "loss": {
+      "fraction": 0.6890251481128558,
+      "shots": 16631,
+      "kept": 16631,
+      "errors": 837,
+      "logical_error": 0.05032770128074079,
+      "logical_error_ci": [
+       0.04710763749390485,
+       0.05375545698846162
+      ]
+     }
+    }
+   },
+   {
+    "label": "css_4_2_2/as_loss",
+    "decoder": "postselect",
+    "code": "css_4_2_2",
+    "rounds": 4,
+    "basis": "z",
+    "distance": null,
+    "loss": true,
+    "scale": 0.125,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 10000000,
+    "errors": 113,
+    "discards": 1262243,
+    "acceptance": 0.8737757,
+    "acceptance_se": 0.00010501986768679056,
+    "logical_error": 1.2932380701363062e-05,
+    "logical_error_se": 1.2165681737276667e-06,
+    "logical_error_ci": [
+     1.0757618284948707e-05,
+     1.5546786718417455e-05
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.9370234,
+      "shots": 9370234,
+      "kept": 8737757,
+      "errors": 113,
+      "logical_error": 1.2932380701363062e-05,
+      "logical_error_ci": [
+       1.0757618284948707e-05,
+       1.5546786718417455e-05
+      ]
+     },
+     "loss": {
+      "fraction": 0.0629766,
+      "shots": 629766,
+      "kept": 0,
+      "errors": 0,
+      "logical_error": null,
+      "logical_error_ci": [
+       0.0,
+       1.0
+      ]
+     }
+    }
+   },
+   {
+    "label": "css_4_2_2/as_loss",
+    "decoder": "postselect",
+    "code": "css_4_2_2",
+    "rounds": 4,
+    "basis": "z",
+    "distance": null,
+    "loss": true,
+    "scale": 0.25,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 5893189,
+    "errors": 214,
+    "discards": 1392188,
+    "acceptance": 0.7637632188616384,
+    "acceptance_se": 0.0001749757821126128,
+    "logical_error": 4.754497943901812e-05,
+    "logical_error_se": 3.2500306204443127e-06,
+    "logical_error_ci": [
+     4.158735482941701e-05,
+     5.4356021193811306e-05
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.8780349654490972,
+      "shots": 5174426,
+      "kept": 4501001,
+      "errors": 214,
+      "logical_error": 4.754497943901812e-05,
+      "logical_error_ci": [
+       4.158735482941701e-05,
+       5.4356021193811306e-05
+      ]
+     },
+     "loss": {
+      "fraction": 0.12196503455090274,
+      "shots": 718763,
+      "kept": 0,
+      "errors": 0,
+      "logical_error": null,
+      "logical_error_ci": [
+       0.0,
+       1.0
+      ]
+     }
+    }
+   },
+   {
+    "label": "css_4_2_2/as_loss",
+    "decoder": "postselect",
+    "code": "css_4_2_2",
+    "rounds": 4,
+    "basis": "z",
+    "distance": null,
+    "loss": true,
+    "scale": 0.5,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 1722642,
+    "errors": 200,
+    "discards": 715941,
+    "acceptance": 0.5843936232833056,
+    "acceptance_se": 0.00037548822253880536,
+    "logical_error": 0.0001986687209012408,
+    "logical_error_se": 1.4046604457484373e-05,
+    "logical_error_ci": [
+     0.00017297869377238309,
+     0.0002281732460138177
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.7710911495249738,
+      "shots": 1328314,
+      "kept": 1006701,
+      "errors": 200,
+      "logical_error": 0.0001986687209012408,
+      "logical_error_ci": [
+       0.00017297869377238309,
+       0.0002281732460138177
+      ]
+     },
+     "loss": {
+      "fraction": 0.22890885047502615,
+      "shots": 394328,
+      "kept": 0,
+      "errors": 0,
+      "logical_error": null,
+      "logical_error_ci": [
+       0.0,
+       1.0
+      ]
+     }
+    }
+   },
+   {
+    "label": "css_4_2_2/as_loss",
+    "decoder": "postselect",
+    "code": "css_4_2_2",
+    "rounds": 4,
+    "basis": "z",
+    "distance": null,
+    "loss": true,
+    "scale": 1.0,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 730258,
+    "errors": 200,
+    "discards": 480038,
+    "acceptance": 0.34264602373407754,
+    "acceptance_se": 0.0005553724518559424,
+    "logical_error": 0.0007992966189753017,
+    "logical_error_se": 5.649621378507928e-05,
+    "logical_error_ci": [
+     0.0006959640369465158,
+     0.0009179573121053002
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.5943871891851921,
+      "shots": 434056,
+      "kept": 250220,
+      "errors": 200,
+      "logical_error": 0.0007992966189753017,
+      "logical_error_ci": [
+       0.0006959640369465158,
+       0.0009179573121053002
+      ]
+     },
+     "loss": {
+      "fraction": 0.40561281081480793,
+      "shots": 296202,
+      "kept": 0,
+      "errors": 0,
+      "logical_error": null,
+      "logical_error_ci": [
+       0.0,
+       1.0
+      ]
+     }
+    }
+   },
+   {
+    "label": "css_4_2_2/track",
+    "decoder": "postselect",
+    "code": "css_4_2_2",
+    "rounds": 4,
+    "basis": "z",
+    "distance": null,
+    "loss": true,
+    "scale": 0.125,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 10000000,
+    "errors": 165,
+    "discards": 1218217,
+    "acceptance": 0.8781783,
+    "acceptance_se": 0.0001034317037513692,
+    "logical_error": 1.8788895148058203e-05,
+    "logical_error_se": 1.4626997620226162e-06,
+    "logical_error_ci": [
+     1.613239049775696e-05,
+     2.1882834196443847e-05
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.9550295,
+      "shots": 9550295,
+      "kept": 8781783,
+      "errors": 165,
+      "logical_error": 1.8788895148058203e-05,
+      "logical_error_ci": [
+       1.613239049775696e-05,
+       2.1882834196443847e-05
+      ]
+     },
+     "loss": {
+      "fraction": 0.0449705,
+      "shots": 449705,
+      "kept": 0,
+      "errors": 0,
+      "logical_error": null,
+      "logical_error_ci": [
+       0.0,
+       1.0
+      ]
+     }
+    }
+   },
+   {
+    "label": "css_4_2_2/track",
+    "decoder": "postselect",
+    "code": "css_4_2_2",
+    "rounds": 4,
+    "basis": "z",
+    "distance": null,
+    "loss": true,
+    "scale": 0.25,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 4068259,
+    "errors": 211,
+    "discards": 931179,
+    "acceptance": 0.7711111804828552,
+    "acceptance_se": 0.00020828907569630067,
+    "logical_error": 6.725999974498579e-05,
+    "logical_error_se": 4.63021361717081e-06,
+    "logical_error_ci": [
+     5.877636662747894e-05,
+     7.696804490307452e-05
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.9122253524173363,
+      "shots": 3711169,
+      "kept": 3137080,
+      "errors": 211,
+      "logical_error": 6.725999974498579e-05,
+      "logical_error_ci": [
+       5.877636662747894e-05,
+       7.696804490307452e-05
+      ]
+     },
+     "loss": {
+      "fraction": 0.08777464758266373,
+      "shots": 357090,
+      "kept": 0,
+      "errors": 0,
+      "logical_error": null,
+      "logical_error_ci": [
+       0.0,
+       1.0
+      ]
+     }
+    }
+   },
+   {
+    "label": "css_4_2_2/track",
+    "decoder": "postselect",
+    "code": "css_4_2_2",
+    "rounds": 4,
+    "basis": "z",
+    "distance": null,
+    "loss": true,
+    "scale": 0.5,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 1201810,
+    "errors": 200,
+    "discards": 486289,
+    "acceptance": 0.5953694843610887,
+    "acceptance_se": 0.00044771814438241103,
+    "logical_error": 0.00027951660398506823,
+    "logical_error_se": 1.9762046124062772e-05,
+    "logical_error_ci": [
+     0.00024337325042657733,
+     0.0003210258822393989
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.8321772992403125,
+      "shots": 1000119,
+      "kept": 715521,
+      "errors": 200,
+      "logical_error": 0.00027951660398506823,
+      "logical_error_ci": [
+       0.00024337325042657733,
+       0.0003210258822393989
+      ]
+     },
+     "loss": {
+      "fraction": 0.16782270075968747,
+      "shots": 201691,
+      "kept": 0,
+      "errors": 0,
+      "logical_error": null,
+      "logical_error_ci": [
+       0.0,
+       1.0
+      ]
+     }
+    }
+   },
+   {
+    "label": "css_4_2_2/track",
+    "decoder": "postselect",
+    "code": "css_4_2_2",
+    "rounds": 4,
+    "basis": "z",
+    "distance": null,
+    "loss": true,
+    "scale": 1.0,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 444434,
+    "errors": 200,
+    "discards": 286064,
+    "acceptance": 0.35634087401053927,
+    "acceptance_se": 0.0007183848221695414,
+    "logical_error": 0.0012628654416871883,
+    "logical_error_se": 8.924166821675635e-05,
+    "logical_error_ci": [
+     0.0010996336632205263,
+     0.001450292485694712
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.6923817709716178,
+      "shots": 307718,
+      "kept": 158370,
+      "errors": 200,
+      "logical_error": 0.0012628654416871883,
+      "logical_error_ci": [
+       0.0010996336632205263,
+       0.001450292485694712
+      ]
+     },
+     "loss": {
+      "fraction": 0.30761822902838215,
+      "shots": 136716,
+      "kept": 0,
+      "errors": 0,
+      "logical_error": null,
+      "logical_error_ci": [
+       0.0,
+       1.0
+      ]
+     }
+    }
+   },
+   {
+    "label": "five_qubit/as_loss",
+    "decoder": "bposd",
+    "code": "five_qubit",
+    "rounds": 4,
+    "basis": "z",
+    "distance": null,
+    "loss": true,
+    "scale": 0.125,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 106129,
+    "errors": 1002,
+    "discards": 0,
+    "acceptance": 1.0,
+    "acceptance_se": 0.0,
+    "logical_error": 0.009441340255726521,
+    "logical_error_se": 0.00029685193773767684,
+    "logical_error_ci": [
+     0.008877006434980031,
+     0.010041186743784344
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.8866379594644254,
+      "shots": 94098,
+      "kept": 94098,
+      "errors": 38,
+      "logical_error": 0.00040383430041021065,
+      "logical_error_ci": [
+       0.00029424747569647893,
+       0.0005542120086501058
+      ]
+     },
+     "loss": {
+      "fraction": 0.11336204053557464,
+      "shots": 12031,
+      "kept": 12031,
+      "errors": 964,
+      "logical_error": 0.08012634028759039,
+      "logical_error_ci": [
+       0.07540800289592486,
+       0.08511273050533566
+      ]
+     }
+    }
+   },
+   {
+    "label": "five_qubit/as_loss",
+    "decoder": "bposd",
+    "code": "five_qubit",
+    "rounds": 4,
+    "basis": "z",
+    "distance": null,
+    "loss": true,
+    "scale": 0.25,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 52553,
+    "errors": 1001,
+    "discards": 0,
+    "acceptance": 1.0,
+    "acceptance_se": 0.0,
+    "logical_error": 0.019047437824672237,
+    "logical_error_se": 0.000596270781859042,
+    "logical_error_ci": [
+     0.017913416007443946,
+     0.020251769322109803
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.7842178372309858,
+      "shots": 41213,
+      "kept": 41213,
+      "errors": 35,
+      "logical_error": 0.0008492465969475651,
+      "logical_error_ci": [
+       0.0006107243383721957,
+       0.0011808151666829415
+      ]
+     },
+     "loss": {
+      "fraction": 0.21578216276901413,
+      "shots": 11340,
+      "kept": 11340,
+      "errors": 966,
+      "logical_error": 0.08518518518518518,
+      "logical_error_ci": [
+       0.08018656405222913,
+       0.09046476098037712
+      ]
+     }
+    }
+   },
+   {
+    "label": "five_qubit/as_loss",
+    "decoder": "bposd",
+    "code": "five_qubit",
+    "rounds": 4,
+    "basis": "z",
+    "distance": null,
+    "loss": true,
+    "scale": 0.5,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 22089,
+    "errors": 1006,
+    "discards": 0,
+    "acceptance": 1.0,
+    "acceptance_se": 0.0,
+    "logical_error": 0.04554303046765358,
+    "logical_error_se": 0.0014028172962558712,
+    "logical_error_ci": [
+     0.04287163514505243,
+     0.04837247172438713
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.6109828421386211,
+      "shots": 13496,
+      "kept": 13496,
+      "errors": 49,
+      "logical_error": 0.0036307053941908715,
+      "logical_error_ci": [
+       0.0027475644260774854,
+       0.004796346311364056
+      ]
+     },
+     "loss": {
+      "fraction": 0.38901715786137897,
+      "shots": 8593,
+      "kept": 8593,
+      "errors": 957,
+      "logical_error": 0.11136971953915978,
+      "logical_error_ci": [
+       0.10489097734051546,
+       0.11819578978102833
+      ]
+     }
+    }
+   },
+   {
+    "label": "five_qubit/as_loss",
+    "decoder": "bposd",
+    "code": "five_qubit",
+    "rounds": 4,
+    "basis": "z",
+    "distance": null,
+    "loss": true,
+    "scale": 1.0,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 10385,
+    "errors": 1005,
+    "discards": 0,
+    "acceptance": 1.0,
+    "acceptance_se": 0.0,
+    "logical_error": 0.0967741935483871,
+    "logical_error_se": 0.0029011801595049706,
+    "logical_error_ci": [
+     0.09123608233574806,
+     0.10261051553710815
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.3840154068367838,
+      "shots": 3988,
+      "kept": 3988,
+      "errors": 38,
+      "logical_error": 0.009528585757271816,
+      "logical_error_ci": [
+       0.006950125958671328,
+       0.013051068477500687
+      ]
+     },
+     "loss": {
+      "fraction": 0.6159845931632162,
+      "shots": 6397,
+      "kept": 6397,
+      "errors": 967,
+      "logical_error": 0.15116460841019227,
+      "logical_error_ci": [
+       0.14259592253841824,
+       0.16015201610764984
+      ]
+     }
+    }
+   },
+   {
+    "label": "five_qubit/track",
+    "decoder": "bposd",
+    "code": "five_qubit",
+    "rounds": 4,
+    "basis": "z",
+    "distance": null,
+    "loss": true,
+    "scale": 0.125,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 127762,
+    "errors": 1000,
+    "discards": 0,
+    "acceptance": 1.0,
+    "acceptance_se": 0.0,
+    "logical_error": 0.007827053427466696,
+    "logical_error_se": 0.00024654260974293896,
+    "logical_error_ci": [
+     0.007358409043034257,
+     0.008325294636337898
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.9181290211486983,
+      "shots": 117302,
+      "kept": 117302,
+      "errors": 201,
+      "logical_error": 0.001713525771086597,
+      "logical_error_ci": [
+       0.0014925979413166423,
+       0.0019670899520098906
+      ]
+     },
+     "loss": {
+      "fraction": 0.08187097885130164,
+      "shots": 10460,
+      "kept": 10460,
+      "errors": 799,
+      "logical_error": 0.07638623326959847,
+      "logical_error_ci": [
+       0.07145001852667092,
+       0.08163349145306732
+      ]
+     }
+    }
+   },
+   {
+    "label": "five_qubit/track",
+    "decoder": "bposd",
+    "code": "five_qubit",
+    "rounds": 4,
+    "basis": "z",
+    "distance": null,
+    "loss": true,
+    "scale": 0.25,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 60234,
+    "errors": 1000,
+    "discards": 0,
+    "acceptance": 1.0,
+    "acceptance_se": 0.0,
+    "logical_error": 0.01660191918185742,
+    "logical_error_se": 0.0005206225482902504,
+    "logical_error_ci": [
+     0.01561189410268707,
+     0.017653600589274142
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.8415678852475346,
+      "shots": 50691,
+      "kept": 50691,
+      "errors": 197,
+      "logical_error": 0.003886291452131542,
+      "logical_error_ci": [
+       0.0033809611712405157,
+       0.004466811648311998
+      ]
+     },
+     "loss": {
+      "fraction": 0.15843211475246538,
+      "shots": 9543,
+      "kept": 9543,
+      "errors": 803,
+      "logical_error": 0.08414544692444724,
+      "logical_error_ci": [
+       0.07874155874925887,
+       0.08988401056991785
+      ]
+     }
+    }
+   },
+   {
+    "label": "five_qubit/track",
+    "decoder": "bposd",
+    "code": "five_qubit",
+    "rounds": 4,
+    "basis": "z",
+    "distance": null,
+    "loss": true,
+    "scale": 0.5,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 24465,
+    "errors": 1008,
+    "discards": 0,
+    "acceptance": 1.0,
+    "acceptance_se": 0.0,
+    "logical_error": 0.041201716738197426,
+    "logical_error_se": 0.0012707165019013827,
+    "logical_error_ci": [
+     0.038782297615400765,
+     0.0437651982170133
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.7030860412834662,
+      "shots": 17201,
+      "kept": 17201,
+      "errors": 173,
+      "logical_error": 0.010057554793325969,
+      "logical_error_ci": [
+       0.008671929522967508,
+       0.011661974626431922
+      ]
+     },
+     "loss": {
+      "fraction": 0.2969139587165338,
+      "shots": 7264,
+      "kept": 7264,
+      "errors": 835,
+      "logical_error": 0.11495044052863436,
+      "logical_error_ci": [
+       0.10781796235722123,
+       0.12248997390820317
+      ]
+     }
+    }
+   },
+   {
+    "label": "five_qubit/track",
+    "decoder": "bposd",
+    "code": "five_qubit",
+    "rounds": 4,
+    "basis": "z",
+    "distance": null,
+    "loss": true,
+    "scale": 1.0,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 11465,
+    "errors": 1016,
+    "discards": 0,
+    "acceptance": 1.0,
+    "acceptance_se": 0.0,
+    "logical_error": 0.08861753161796773,
+    "logical_error_se": 0.002654135738904964,
+    "logical_error_ci": [
+     0.08355226844296731,
+     0.09395838790788857
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.5025730484081988,
+      "shots": 5762,
+      "kept": 5762,
+      "errors": 158,
+      "logical_error": 0.027421034363068378,
+      "logical_error_ci": [
+       0.0235088501684984,
+       0.03196294773867962
+      ]
+     },
+     "loss": {
+      "fraction": 0.4974269515918011,
+      "shots": 5703,
+      "kept": 5703,
+      "errors": 858,
+      "logical_error": 0.1504471330878485,
+      "logical_error_ci": [
+       0.14140378216012015,
+       0.1599610918886006
+      ]
+     }
+    }
+   }
+  ],
+  "analysis": {
+   "css_4_2_2": {
+    "decoder": "postselect",
+    "scales": [
+     0.125,
+     0.25,
+     0.5,
+     1.0
+    ],
+    "ratio": [
+     1.452856638072669,
+     1.414660402393368,
+     1.406948223741861,
+     1.5799709540948415
+    ],
+    "z": [
+     3.0783160431007057,
+     3.4850702546439534,
+     3.334548437093583,
+     4.388963426028771
+    ],
+    "slope_track": {
+     "slope": 2.0326588144779034,
+     "slope_se": 0.0475203635214306,
+     "points": 4
+    },
+    "slope_as_loss": {
+     "slope": 2.000235002711662,
+     "slope_se": 0.05142435981973328,
+     "points": 4
+    },
+    "excess": [
+     5.856514446695141e-06,
+     1.9715020305967665e-05,
+     8.084788308382744e-05,
+     0.0004635688227118866
+    ],
+    "excess_se": [
+     1.9025059041033455e-06,
+     5.6569936516191745e-06,
+     2.4245526675958273e-05,
+     0.00010562148227590352
+    ],
+    "slope_excess": {
+     "slope": 2.1357804368137927,
+     "slope_se": 0.17675581978626104,
+     "points": 4
+    }
+   },
+   "five_qubit": {
+    "decoder": "bposd",
+    "scales": [
+     0.125,
+     0.25,
+     0.5,
+     1.0
+    ],
+    "ratio": [
+     0.8290193145744641,
+     0.8716090497144385,
+     0.9046766610636611,
+     0.9157144933856666
+    ],
+    "z": [
+     -4.183377322005287,
+     -3.0894444989762575,
+     -2.2936174968278724,
+     -2.0743866078673547
+    ],
+    "slope_track": {
+     "slope": 1.181250350397022,
+     "slope_se": 0.01984400464749517,
+     "points": 4
+    },
+    "slope_as_loss": {
+     "slope": 1.133208013448347,
+     "slope_se": 0.019833103992689474,
+     "points": 4
+    },
+    "excess": [
+     -0.0016142868282598248,
+     -0.002445518642814816,
+     -0.004341313729456155,
+     -0.008156661930419362
+    ],
+    "excess_se": [
+     0.00038588123996570846,
+     0.0007915722854465203,
+     0.0018927801760582552,
+     0.003932083778156041
+    ],
+    "slope_excess": {
+     "error": "needs two positive points"
+    }
+   },
+   "bacon_shor": {
+    "decoder": "matching",
+    "scales": [
+     0.25,
+     0.5,
+     1.0
+    ],
+    "ratio": [
+     1.3840261863220422,
+     1.3146708419653494,
+     1.2297750111402723
+    ],
+    "z": [
+     7.135041590661874,
+     6.051279776124192,
+     4.682718815884172
+    ],
+    "slope_track": {
+     "slope": 2.243768993428981,
+     "slope_se": 0.03189829035563112,
+     "points": 3
+    },
+    "slope_as_loss": {
+     "slope": 2.32930374487872,
+     "slope_se": 0.03180749112146456,
+     "points": 3
+    },
+    "excess": [
+     0.0005124891132055902,
+     0.002240024412463036,
+     0.007748683440549686
+    ],
+    "excess_se": [
+     7.182706739597991e-05,
+     0.000370173664966084,
+     0.0016547402791441388
+    ],
+    "slope_excess": {
+     "slope": 1.9842859413706435,
+     "slope_se": 0.17872005867550136,
+     "points": 3
+    }
+   }
+  }
+ },
+ "q2": [
+  {
+   "profile": "rb87_evered2023",
+   "pulse": "time_optimal_two_pulse",
+   "default": true,
+   "case": "dark",
+   "pauli": [
+    5.203771464545128e-05,
+    5.2037714645479075e-05,
+    0.0016638490871850628
+   ],
+   "departures": [
+    0.0005459884357949901,
+    0.0009066174830249976
+   ],
+   "a_pops": [
+    0.0,
+    0.0,
+    0.0,
+    0.9999999999999993,
+    0.0
+   ],
+   "backend_departures": [
+    0.0005459884357939688,
+    0.0009066174802329454
+   ],
+   "cz_pauli": 0.0018567197819554307,
+   "p_leak": 0.00044672570492788075
+  },
+  {
+   "profile": "rb87_evered2023",
+   "pulse": "time_optimal_two_pulse",
+   "default": true,
+   "case": "rydberg",
+   "pauli": [
+    6.262691109932394e-05,
+    6.262691109932394e-05,
+    0.18570857033023702
+   ],
+   "departures": [
+    0.00047569517857952486,
+    0.267508272552525
+   ],
+   "a_pops": [
+    0.00017800826541967656,
+    0.26836595966887544,
+    0.729759217207564,
+    0.0009205821736314311,
+    0.0007762326845052807
+   ],
+   "backend_departures": [
+    0.0005459884357939688,
+    0.0009066174802329454
+   ],
+   "cz_pauli": 0.0018567197819554307,
+   "p_leak": 0.00044672570492788075
+  },
+  {
+   "profile": "rb87_evered2023",
+   "pulse": "smooth_phase_sinusoid",
+   "default": false,
+   "case": "dark",
+   "pauli": [
+    4.5190019149075696e-05,
+    4.5190019149075696e-05,
+    0.0012786920412125816
+   ],
+   "departures": [
+    0.00047309886745759174,
+    0.0009359651446551888
+   ],
+   "a_pops": [
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "backend_departures": [
+    0.00047309886745719855,
+    0.0009359651429809658
+   ],
+   "cz_pauli": 0.0015778740120551043,
+   "p_leak": 0.00039811523838604126
+  },
+  {
+   "profile": "rb87_evered2023",
+   "pulse": "smooth_phase_sinusoid",
+   "default": false,
+   "case": "rydberg",
+   "pauli": [
+    4.086090856414391e-05,
+    4.086090856414391e-05,
+    0.07165805017178928
+   ],
+   "departures": [
+    0.0003660463330341825,
+    0.12329818640584703
+   ],
+   "a_pops": [
+    0.00016791774848294886,
+    0.12421331599485913,
+    0.873974881592468,
+    0.0008738993861935807,
+    0.0007699852779916745
+   ],
+   "backend_departures": [
+    0.00047309886745719855,
+    0.0009359651429809658
+   ],
+   "cz_pauli": 0.0015778740120551043,
+   "p_leak": 0.00039811523838604126
+  },
+  {
+   "profile": "cs133_radnaev2024",
+   "pulse": "time_optimal_two_pulse",
+   "default": false,
+   "case": "dark",
+   "pauli": [
+    9.690681667535165e-05,
+    9.690681667537947e-05,
+    0.0005589781541748658
+   ],
+   "departures": [
+    0.0009340015064971826,
+    0.0010664241996270825
+   ],
+   "a_pops": [
+    0.0,
+    0.0,
+    0.0,
+    1.0000000000000007,
+    0.0
+   ],
+   "backend_departures": [
+    0.0009340015064971767,
+    0.0010664241995474635
+   ],
+   "cz_pauli": 0.049791072092352014,
+   "p_leak": 0.0009154165653739301
+  },
+  {
+   "profile": "cs133_radnaev2024",
+   "pulse": "time_optimal_two_pulse",
+   "default": false,
+   "case": "rydberg",
+   "pauli": [
+    0.00016224092038972558,
+    0.00016224092038972558,
+    0.26306221744279296
+   ],
+   "departures": [
+    0.0009243644793165294,
+    0.40430397318393596
+   ],
+   "a_pops": [
+    0.00038556585692730867,
+    0.3098724835585109,
+    0.6870358840397701,
+    0.001840999457465537,
+    0.0008650670873265378
+   ],
+   "backend_departures": [
+    0.0009340015064971767,
+    0.0010664241995474635
+   ],
+   "cz_pauli": 0.049791072092352014,
+   "p_leak": 0.0009154165653739301
+  },
+  {
+   "profile": "cs133_radnaev2024",
+   "pulse": "smooth_phase_sinusoid",
+   "default": false,
+   "case": "dark",
+   "pauli": [
+    8.61074932620604e-05,
+    8.610749326203259e-05,
+    0.0004954185601867668
+   ],
+   "departures": [
+    0.0008281292643024737,
+    0.0009649660133481421
+   ],
+   "a_pops": [
+    0.0,
+    0.0,
+    0.0,
+    0.9999999999999986,
+    0.0
+   ],
+   "backend_departures": [
+    0.0008281292643024714,
+    0.000964966013301375
+   ],
+   "cz_pauli": 0.07533350777902996,
+   "p_leak": 0.0008132000030801604
+  },
+  {
+   "profile": "cs133_radnaev2024",
+   "pulse": "smooth_phase_sinusoid",
+   "default": false,
+   "case": "rydberg",
+   "pauli": [
+    8.911642306117076e-05,
+    8.91164230611997e-05,
+    0.020937200380730554
+   ],
+   "departures": [
+    0.0008070329409171685,
+    0.0402680684985692
+   ],
+   "a_pops": [
+    0.0003435141235815491,
+    0.03965380566149096,
+    0.957489980049976,
+    0.0016499937833971497,
+    0.0008627063815467609
+   ],
+   "backend_departures": [
+    0.0008281292643024714,
+    0.000964966013301375
+   ],
+   "cz_pauli": 0.07533350777902996,
+   "p_leak": 0.0008132000030801604
+  },
+  {
+   "profile": "cs133_radnaev2024",
+   "pulse": "sinusoid_v3p43",
+   "default": true,
+   "case": "dark",
+   "pauli": [
+    8.905502763378547e-05,
+    8.905502763378547e-05,
+    0.0005245118589080899
+   ],
+   "departures": [
+    0.0008565709024012667,
+    0.000932577148509309
+   ],
+   "a_pops": [
+    0.0,
+    0.0,
+    0.0,
+    0.999999999999997,
+    0.0
+   ],
+   "backend_departures": [
+    0.0008565709024012686,
+    0.0009325771484872945
+   ],
+   "cz_pauli": 0.001278867547863562,
+   "p_leak": 0.0008429375392047201
+  },
+  {
+   "profile": "cs133_radnaev2024",
+   "pulse": "sinusoid_v3p43",
+   "default": true,
+   "case": "rydberg",
+   "pauli": [
+    9.999322129444076e-05,
+    9.99932212944093e-05,
+    0.06632137443138358
+   ],
+   "departures": [
+    0.0008289551127734734,
+    0.11663825005613644
+   ],
+   "a_pops": [
+    0.0003550850796255299,
+    0.11577065735422372,
+    0.8813064324858938,
+    0.0017027353018371238,
+    0.000865089778411169
+   ],
+   "backend_departures": [
+    0.0008565709024012686,
+    0.0009325771484872945
+   ],
+   "cz_pauli": 0.001278867547863562,
+   "p_leak": 0.0008429375392047201
+  }
+ ],
+ "q4": [
+  {
+   "atoms": 4,
+   "basis": "z",
+   "scale": 1,
+   "observable": "survival",
+   "dm": 0.9783720492065919,
+   "dm_as_loss": 0.971683861593514,
+   "shots": 400000,
+   "run_gt_api": {
+    "mean": 0.9784375,
+    "se": 0.00022966068088474753,
+    "z": 0.2849891115705352
+   },
+   "run_gt_presampled": {
+    "mean": 0.97849,
+    "se": 0.0002293870774391579,
+    "z": 0.5141998177265424
+   },
+   "model_gap_se": 29.15677590797083
+  },
+  {
+   "atoms": 4,
+   "basis": "z",
+   "scale": 1,
+   "observable": "Z0Z3",
+   "dm": 0.9616852497224831,
+   "dm_as_loss": 0.9598744748301344,
+   "shots": 400000,
+   "run_gt_api": {
+    "mean": 0.9613975,
+    "se": 0.00036794185129907387,
+    "z": -0.7820521679368334
+   },
+   "run_gt_presampled": {
+    "mean": 0.961545,
+    "se": 0.0003671557836204186,
+    "z": -0.3819896859589219
+   },
+   "model_gap_se": 4.931898047453249
+  },
+  {
+   "atoms": 4,
+   "basis": "z",
+   "scale": 1,
+   "observable": "Z0Z1",
+   "dm": 0.968209113045702,
+   "dm_as_loss": 0.9648697845133727,
+   "shots": 400000,
+   "run_gt_api": {
+    "mean": 0.9684525,
+    "se": 0.000318344768243258,
+    "z": 0.7645388854390137
+   },
+   "run_gt_presampled": {
+    "mean": 0.96803,
+    "se": 0.0003217453287153388,
+    "z": -0.5566919849845913
+   },
+   "model_gap_se": 10.378794140267882
+  },
+  {
+   "atoms": 4,
+   "basis": "z",
+   "scale": 1,
+   "observable": "Z0Z1Z2Z3",
+   "dm": 0.9581058287755791,
+   "dm_as_loss": 0.9585581836133822,
+   "shots": 400000,
+   "run_gt_api": {
+    "mean": 0.9577625,
+    "se": 0.00039092405405451213,
+    "z": -0.8782492968092284
+   },
+   "run_gt_presampled": {
+    "mean": 0.9582,
+    "se": 0.0003884034978513875,
+    "z": 0.24245719964379595
+   },
+   "model_gap_se": 1.164651812626361
+  },
+  {
+   "atoms": 4,
+   "basis": "x",
+   "scale": 1,
+   "observable": "X0X1X2X3",
+   "dm": 0.9444408682253002,
+   "dm_as_loss": 0.9444881745827234,
+   "shots": 400000,
+   "run_gt_api": {
+    "mean": 0.94493,
+    "se": 0.0004626756670951393,
+    "z": 1.0571806764138991
+   },
+   "run_gt_presampled": {
+    "mean": 0.945,
+    "se": 0.00046234514640859593,
+    "z": 1.2093384759048904
+   },
+   "model_gap_se": 0.10231827410905711
+  },
+  {
+   "atoms": 4,
+   "basis": "x",
+   "scale": 1,
+   "observable": "X0X1",
+   "dm": 9.550477908528908e-05,
+   "dm_as_loss": 2.0816681711721685e-16,
+   "shots": 400000,
+   "run_gt_api": {
+    "mean": 0.002375,
+    "se": 0.001564062663120482,
+    "z": 1.4574193698651816
+   },
+   "run_gt_presampled": {
+    "mean": 0.001745,
+    "se": 0.001564072729525791,
+    "z": 1.0546154215058907
+   },
+   "model_gap_se": 0.06106159725324082
+  },
+  {
+   "atoms": 4,
+   "basis": "z",
+   "scale": 30,
+   "observable": "survival",
+   "dm": 0.5156878044494655,
+   "dm_as_loss": 0.4155837921321995,
+   "shots": 400000,
+   "run_gt_api": {
+    "mean": 0.5151675,
+    "se": 0.0007902065732613504,
+    "z": -0.6584410546195343
+   },
+   "run_gt_presampled": {
+    "mean": 0.51775,
+    "se": 0.0007900720880304282,
+    "z": 2.610135937943842
+   },
+   "model_gap_se": 126.70237796504803
+  },
+  {
+   "atoms": 4,
+   "basis": "z",
+   "scale": 30,
+   "observable": "Z0Z3",
+   "dm": 0.43479049813627546,
+   "dm_as_loss": 0.41053298298751295,
+   "shots": 400000,
+   "run_gt_api": {
+    "mean": 0.4339625,
+    "se": 0.0009039425669060982,
+    "z": -0.9159853364461595
+   },
+   "run_gt_presampled": {
+    "mean": 0.43711,
+    "se": 0.0009037223918523897,
+    "z": 2.5666088221740067
+   },
+   "model_gap_se": 26.84177726197652
+  },
+  {
+   "atoms": 4,
+   "basis": "z",
+   "scale": 30,
+   "observable": "Z0Z1",
+   "dm": 0.46015209993738,
+   "dm_as_loss": 0.4126694492015656,
+   "shots": 400000,
+   "run_gt_api": {
+    "mean": 0.4597325,
+    "se": 0.0008715134651562616,
+    "z": -0.48146122137627073
+   },
+   "run_gt_presampled": {
+    "mean": 0.46245,
+    "se": 0.0008716231370651154,
+    "z": 2.63634587576164
+   },
+   "model_gap_se": 54.476124734016935
+  },
+  {
+   "atoms": 4,
+   "basis": "z",
+   "scale": 30,
+   "observable": "Z0Z1Z2Z3",
+   "dm": 0.40371629127550346,
+   "dm_as_loss": 0.40997001254308146,
+   "shots": 400000,
+   "run_gt_api": {
+    "mean": 0.4026475,
+    "se": 0.0009394724228951365,
+    "z": -1.1376505041093312
+   },
+   "run_gt_presampled": {
+    "mean": 0.405035,
+    "se": 0.0009403424017596362,
+    "z": 1.402370798156988
+   },
+   "model_gap_se": 6.650472483082325
+  },
+  {
+   "atoms": 4,
+   "basis": "x",
+   "scale": 30,
+   "observable": "X0X1X2X3",
+   "dm": 0.3963131816224184,
+   "dm_as_loss": 0.3969690622221774,
+   "shots": 400000,
+   "run_gt_api": {
+    "mean": 0.3945975,
+    "se": 0.0009485531254847852,
+    "z": -1.8087354058757341
+   },
+   "run_gt_presampled": {
+    "mean": 0.39611,
+    "se": 0.000946166955579072,
+    "z": -0.21474182882876136
+   },
+   "model_gap_se": 0.6931975333651412
+  },
+  {
+   "atoms": 4,
+   "basis": "x",
+   "scale": 30,
+   "observable": "X0X1",
+   "dm": 0.0015985762947465405,
+   "dm_as_loss": 7.632783294297951e-17,
+   "shots": 400000,
+   "run_gt_api": {
+    "mean": 0.0025125,
+    "se": 0.001135344084793175,
+    "z": 0.8049750886049214
+   },
+   "run_gt_presampled": {
+    "mean": 0.001145,
+    "se": 0.0011346750376896913,
+    "z": -0.39974114145497197
+   },
+   "model_gap_se": 1.4088406298258935
+  },
+  {
+   "atoms": 6,
+   "basis": "z",
+   "scale": 30,
+   "observable": "survival",
+   "dm": 0.32862516705853906,
+   "dm_as_loss": 0.22975667923945503,
+   "shots": 400000,
+   "run_gt_api": {
+    "mean": 0.3273925,
+    "se": 0.0007419690045105551,
+    "z": -1.6613457584420528
+   },
+   "run_gt_presampled": {
+    "mean": 0.32781,
+    "se": 0.0007422114839752328,
+    "z": -1.0982948608839764
+   },
+   "model_gap_se": 133.20797367557736
+  },
+  {
+   "atoms": 6,
+   "basis": "z",
+   "scale": 30,
+   "observable": "Z0Z5",
+   "dm": 0.25344820749537283,
+   "dm_as_loss": 0.22565658018322204,
+   "shots": 400000,
+   "run_gt_api": {
+    "mean": 0.2521525,
+    "se": 0.0008121149491827506,
+    "z": -1.595473025926604
+   },
+   "run_gt_presampled": {
+    "mean": 0.253405,
+    "se": 0.0008117828603857258,
+    "z": -0.05322543438809854
+   },
+   "model_gap_se": 34.23529698439969
+  },
+  {
+   "atoms": 6,
+   "basis": "z",
+   "scale": 30,
+   "observable": "Z0Z1",
+   "dm": 0.29321414211185964,
+   "dm_as_loss": 0.2281295764884141,
+   "shots": 400000,
+   "run_gt_api": {
+    "mean": 0.2915875,
+    "se": 0.0007784115809909615,
+    "z": -2.089694130435261
+   },
+   "run_gt_presampled": {
+    "mean": 0.29217,
+    "se": 0.0007785359613053256,
+    "z": -1.3411610558220155
+   },
+   "model_gap_se": 83.59866320667074
+  },
+  {
+   "atoms": 6,
+   "basis": "z",
+   "scale": 30,
+   "observable": "Z0Z1Z2Z3Z4Z5",
+   "dm": 0.21882071467401093,
+   "dm_as_loss": 0.22502902704305897,
+   "shots": 400000,
+   "run_gt_api": {
+    "mean": 0.2173075,
+    "se": 0.0008369149462017887,
+    "z": -1.8080865694637644
+   },
+   "run_gt_presampled": {
+    "mean": 0.218415,
+    "se": 0.0008368177639710004,
+    "z": -0.4848303794193735
+   },
+   "model_gap_se": 7.418953846757946
+  }
+ ],
+ "q5": {
+  "record_options": {
+   "lone_atom": false
+  },
+  "provenance": {
+   "oraql_version": "0.1.1",
+   "schema_versions": {
+    "physical_parameters.json": "0.7.0",
+    "calibration_update.json": "0.1.0",
+    "calibration_record.json": "0.7.0",
+    "native_program.json": "1.2.0",
+    "circuit_lowering.json": "0.1.0",
+    "logical_lowering.json": "0.1.0",
+    "backend_request.json": "0.1.0",
+    "backend_result.json": "0.1.0",
+    "gate_response.json": "0.1.0",
+    "result_document.json": "0.1.0",
+    "program_document.json": "0.2.0"
+   },
+   "options": [
+    {
+     "code": "css_4_2_2",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {},
+     "compile": {
+      "leakage": "track",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 1.0,
+     "decoders": [
+      "postselect"
+     ],
+     "level": "full",
+     "label": "css_4_2_2/track/visible"
+    },
+    {
+     "code": "five_qubit",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {},
+     "compile": {
+      "leakage": "track",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 1.0,
+     "decoders": [
+      "bposd"
+     ],
+     "level": "full",
+     "label": "five_qubit/track/visible"
+    },
+    {
+     "code": "bacon_shor",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {},
+     "compile": {
+      "leakage": "track",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 1.0,
+     "decoders": [
+      "matching"
+     ],
+     "level": "full",
+     "label": "bacon_shor/track/visible"
+    }
+   ],
+   "seeds": "unseeded: sinter seeds each batch in its workers, so a rerun draws new samples",
+   "ppvm": {
+    "commit": "864fd4786d5df347fb8d9a429387403ed2dd2b72",
+    "dirty": false,
+    "patches": [
+     "I_ERROR[reset_leakage]",
+     "I_ERROR[reset_loss]",
+     "I_ERROR[leak_loss_joint] (ppvm-work/ppvm commit ba78677)"
+    ]
+   }
+  },
+  "log_shots": 20000,
+  "round_bins": [
+   0,
+   0.5,
+   1,
+   2,
+   3,
+   4,
+   1000000000.0
+  ],
+  "durations": {
+   "css_4_2_2": {
+    "data": {
+     "per_shot": 0.03725,
+     "ended_by": {
+      "reset": 0.0,
+      "loss": 0.005369127516778523,
+      "end": 0.9946308724832215
+     },
+     "mean_rounds": 2.276375838926174,
+     "hist": [
+      32,
+      89,
+      188,
+      188,
+      228,
+      20
+     ]
+    },
+    "ancilla": {
+     "per_shot": 0.1228,
+     "ended_by": {
+      "reset": 0.8762214983713354,
+      "loss": 0.005293159609120521,
+      "end": 0.11848534201954397
+     },
+     "mean_rounds": 0.4253664495114007,
+     "hist": [
+      837,
+      1619,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "five_qubit": {
+    "data": {
+     "per_shot": 0.1087,
+     "ended_by": {
+      "reset": 0.0,
+      "loss": 0.023459061637534497,
+      "end": 0.9765409383624655
+     },
+     "mean_rounds": 2.130547159066018,
+     "hist": [
+      201,
+      316,
+      478,
+      521,
+      534,
+      124
+     ]
+    },
+    "ancilla": {
+     "per_shot": 0.1824,
+     "ended_by": {
+      "reset": 0.9492872807017544,
+      "loss": 0.0024671052631578946,
+      "end": 0.04824561403508772
+     },
+     "mean_rounds": 0.1900323725981621,
+     "hist": [
+      3648,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "bacon_shor": {
+    "data": {
+     "per_shot": 0.27335,
+     "ended_by": {
+      "reset": 0.0,
+      "loss": 0.015364916773367477,
+      "end": 0.9846350832266325
+     },
+     "mean_rounds": 2.1973660142674225,
+     "hist": [
+      80,
+      624,
+      1352,
+      1364,
+      1372,
+      675
+     ]
+    },
+    "ancilla": {
+     "per_shot": 0.23035,
+     "ended_by": {
+      "reset": 0.8730193184284784,
+      "loss": 0.0017364879531148252,
+      "end": 0.12524419361840677
+     },
+     "mean_rounds": 0.49942117068229497,
+     "hist": [
+      8,
+      4599,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "rows": [
+   {
+    "label": "bacon_shor/track/visible",
+    "decoder": "matching",
+    "code": "bacon_shor",
+    "rounds": 4,
+    "basis": "z",
+    "distance": 4,
+    "loss": true,
+    "scale": 1.0,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 34205,
+    "errors": 1199,
+    "discards": 0,
+    "acceptance": 1.0,
+    "acceptance_se": 0.0,
+    "logical_error": 0.03505335477269405,
+    "logical_error_se": 0.0009944241140355872,
+    "logical_error_ci": [
+     0.03315590647398456,
+     0.03705522864963215
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.19198947522292062,
+      "shots": 6567,
+      "kept": 6567,
+      "errors": 69,
+      "logical_error": 0.010507080858839652,
+      "logical_error_ci": [
+       0.008311274384818615,
+       0.013275245064988239
+      ]
+     },
+     "loss": {
+      "fraction": 0.8080105247770794,
+      "shots": 27638,
+      "kept": 27638,
+      "errors": 1130,
+      "logical_error": 0.04088573702872856,
+      "logical_error_ci": [
+       0.03861417295436959,
+       0.04328491440600366
+      ]
+     }
+    }
+   },
+   {
+    "label": "css_4_2_2/track/visible",
+    "decoder": "postselect",
+    "code": "css_4_2_2",
+    "rounds": 4,
+    "basis": "z",
+    "distance": null,
+    "loss": true,
+    "scale": 1.0,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 893741,
+    "errors": 248,
+    "discards": 588513,
+    "acceptance": 0.34151728520902586,
+    "acceptance_se": 0.0005016175164446664,
+    "logical_error": 0.0008125073715386531,
+    "logical_error_se": 5.157330506543228e-05,
+    "logical_error_ci": [
+     0.0007175119665733104,
+     0.0009200681672026148
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.5942448651231174,
+      "shots": 531101,
+      "kept": 305228,
+      "errors": 248,
+      "logical_error": 0.0008125073715386531,
+      "logical_error_ci": [
+       0.0007175119665733104,
+       0.0009200681672026148
+      ]
+     },
+     "loss": {
+      "fraction": 0.4057551348768827,
+      "shots": 362640,
+      "kept": 0,
+      "errors": 0,
+      "logical_error": null,
+      "logical_error_ci": [
+       0.0,
+       1.0
+      ]
+     }
+    }
+   },
+   {
+    "label": "five_qubit/track/visible",
+    "decoder": "bposd",
+    "code": "five_qubit",
+    "rounds": 4,
+    "basis": "z",
+    "distance": null,
+    "loss": true,
+    "scale": 1.0,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 11182,
+    "errors": 1057,
+    "discards": 0,
+    "acceptance": 1.0,
+    "acceptance_se": 0.0,
+    "logical_error": 0.09452691826149168,
+    "logical_error_se": 0.002766659914321396,
+    "logical_error_ci": [
+     0.08924266135559693,
+     0.10008968177359596
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.37792881416562335,
+      "shots": 4226,
+      "kept": 4226,
+      "errors": 31,
+      "logical_error": 0.007335541883577852,
+      "logical_error_ci": [
+       0.005172703929253683,
+       0.010393269037677278
+      ]
+     },
+     "loss": {
+      "fraction": 0.6220711858343767,
+      "shots": 6956,
+      "kept": 6956,
+      "errors": 1026,
+      "logical_error": 0.1474985623921794,
+      "logical_error_ci": [
+       0.13935984598362952,
+       0.1560264168301678
+      ]
+     }
+    }
+   }
+  ]
+ },
+ "rydberg": {
+  "record_options": {
+   "lone_atom": false
+  },
+  "provenance": {
+   "oraql_version": "0.1.1",
+   "schema_versions": {
+    "physical_parameters.json": "0.7.0",
+    "calibration_update.json": "0.1.0",
+    "calibration_record.json": "0.7.0",
+    "native_program.json": "1.2.0",
+    "circuit_lowering.json": "0.1.0",
+    "logical_lowering.json": "0.1.0",
+    "backend_request.json": "0.1.0",
+    "backend_result.json": "0.1.0",
+    "gate_response.json": "0.1.0",
+    "result_document.json": "0.1.0",
+    "program_document.json": "0.2.0"
+   },
+   "options": [
+    {
+     "code": "css_4_2_2",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {
+      "rydberg_branch_bbr_fraction": 0.0
+     },
+     "compile": {
+      "leakage": "track",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 1.0,
+     "decoders": [
+      "postselect"
+     ],
+     "level": "full",
+     "label": "css_4_2_2/track/before"
+    },
+    {
+     "code": "css_4_2_2",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {},
+     "compile": {
+      "leakage": "track",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 1.0,
+     "decoders": [
+      "postselect"
+     ],
+     "level": "full",
+     "label": "css_4_2_2/track/default"
+    },
+    {
+     "code": "css_4_2_2",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {
+      "rydberg_ejection_us": 4.0
+     },
+     "compile": {
+      "leakage": "track",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 1.0,
+     "decoders": [
+      "postselect"
+     ],
+     "level": "full",
+     "label": "css_4_2_2/track/ej4"
+    },
+    {
+     "code": "css_4_2_2",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {
+      "rydberg_ejection_us": 15.0
+     },
+     "compile": {
+      "leakage": "track",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 1.0,
+     "decoders": [
+      "postselect"
+     ],
+     "level": "full",
+     "label": "css_4_2_2/track/ej15"
+    },
+    {
+     "code": "css_4_2_2",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {
+      "rydberg_ejection_us": 1000000000.0
+     },
+     "compile": {
+      "leakage": "track",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 1.0,
+     "decoders": [
+      "postselect"
+     ],
+     "level": "full",
+     "label": "css_4_2_2/track/noej"
+    },
+    {
+     "code": "css_4_2_2",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {
+      "rydberg_branch_bbr_fraction": 0.0
+     },
+     "compile": {
+      "leakage": "as_loss",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 1.0,
+     "decoders": [
+      "postselect"
+     ],
+     "level": "full",
+     "label": "css_4_2_2/as_loss/before"
+    },
+    {
+     "code": "css_4_2_2",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {},
+     "compile": {
+      "leakage": "as_loss",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 1.0,
+     "decoders": [
+      "postselect"
+     ],
+     "level": "full",
+     "label": "css_4_2_2/as_loss/default"
+    },
+    {
+     "code": "css_4_2_2",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {
+      "rydberg_ejection_us": 4.0
+     },
+     "compile": {
+      "leakage": "as_loss",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 1.0,
+     "decoders": [
+      "postselect"
+     ],
+     "level": "full",
+     "label": "css_4_2_2/as_loss/ej4"
+    },
+    {
+     "code": "css_4_2_2",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {
+      "rydberg_ejection_us": 15.0
+     },
+     "compile": {
+      "leakage": "as_loss",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 1.0,
+     "decoders": [
+      "postselect"
+     ],
+     "level": "full",
+     "label": "css_4_2_2/as_loss/ej15"
+    },
+    {
+     "code": "css_4_2_2",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {
+      "rydberg_ejection_us": 1000000000.0
+     },
+     "compile": {
+      "leakage": "as_loss",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 1.0,
+     "decoders": [
+      "postselect"
+     ],
+     "level": "full",
+     "label": "css_4_2_2/as_loss/noej"
+    },
+    {
+     "code": "five_qubit",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {
+      "rydberg_branch_bbr_fraction": 0.0
+     },
+     "compile": {
+      "leakage": "track",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 1.0,
+     "decoders": [
+      "bposd"
+     ],
+     "level": "full",
+     "label": "five_qubit/track/before"
+    },
+    {
+     "code": "five_qubit",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {},
+     "compile": {
+      "leakage": "track",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 1.0,
+     "decoders": [
+      "bposd"
+     ],
+     "level": "full",
+     "label": "five_qubit/track/default"
+    },
+    {
+     "code": "five_qubit",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {
+      "rydberg_ejection_us": 4.0
+     },
+     "compile": {
+      "leakage": "track",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 1.0,
+     "decoders": [
+      "bposd"
+     ],
+     "level": "full",
+     "label": "five_qubit/track/ej4"
+    },
+    {
+     "code": "five_qubit",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {
+      "rydberg_ejection_us": 15.0
+     },
+     "compile": {
+      "leakage": "track",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 1.0,
+     "decoders": [
+      "bposd"
+     ],
+     "level": "full",
+     "label": "five_qubit/track/ej15"
+    },
+    {
+     "code": "five_qubit",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {
+      "rydberg_ejection_us": 1000000000.0
+     },
+     "compile": {
+      "leakage": "track",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 1.0,
+     "decoders": [
+      "bposd"
+     ],
+     "level": "full",
+     "label": "five_qubit/track/noej"
+    },
+    {
+     "code": "five_qubit",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {
+      "rydberg_branch_bbr_fraction": 0.0
+     },
+     "compile": {
+      "leakage": "as_loss",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 1.0,
+     "decoders": [
+      "bposd"
+     ],
+     "level": "full",
+     "label": "five_qubit/as_loss/before"
+    },
+    {
+     "code": "five_qubit",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {},
+     "compile": {
+      "leakage": "as_loss",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 1.0,
+     "decoders": [
+      "bposd"
+     ],
+     "level": "full",
+     "label": "five_qubit/as_loss/default"
+    },
+    {
+     "code": "five_qubit",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {
+      "rydberg_ejection_us": 4.0
+     },
+     "compile": {
+      "leakage": "as_loss",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 1.0,
+     "decoders": [
+      "bposd"
+     ],
+     "level": "full",
+     "label": "five_qubit/as_loss/ej4"
+    },
+    {
+     "code": "five_qubit",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {
+      "rydberg_ejection_us": 15.0
+     },
+     "compile": {
+      "leakage": "as_loss",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 1.0,
+     "decoders": [
+      "bposd"
+     ],
+     "level": "full",
+     "label": "five_qubit/as_loss/ej15"
+    },
+    {
+     "code": "five_qubit",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {
+      "rydberg_ejection_us": 1000000000.0
+     },
+     "compile": {
+      "leakage": "as_loss",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 1.0,
+     "decoders": [
+      "bposd"
+     ],
+     "level": "full",
+     "label": "five_qubit/as_loss/noej"
+    },
+    {
+     "code": "bacon_shor",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {
+      "rydberg_branch_bbr_fraction": 0.0
+     },
+     "compile": {
+      "leakage": "track",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 1.0,
+     "decoders": [
+      "matching"
+     ],
+     "level": "full",
+     "label": "bacon_shor/track/before"
+    },
+    {
+     "code": "bacon_shor",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {},
+     "compile": {
+      "leakage": "track",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 1.0,
+     "decoders": [
+      "matching"
+     ],
+     "level": "full",
+     "label": "bacon_shor/track/default"
+    },
+    {
+     "code": "bacon_shor",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {
+      "rydberg_ejection_us": 4.0
+     },
+     "compile": {
+      "leakage": "track",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 1.0,
+     "decoders": [
+      "matching"
+     ],
+     "level": "full",
+     "label": "bacon_shor/track/ej4"
+    },
+    {
+     "code": "bacon_shor",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {
+      "rydberg_ejection_us": 15.0
+     },
+     "compile": {
+      "leakage": "track",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 1.0,
+     "decoders": [
+      "matching"
+     ],
+     "level": "full",
+     "label": "bacon_shor/track/ej15"
+    },
+    {
+     "code": "bacon_shor",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {
+      "rydberg_ejection_us": 1000000000.0
+     },
+     "compile": {
+      "leakage": "track",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 1.0,
+     "decoders": [
+      "matching"
+     ],
+     "level": "full",
+     "label": "bacon_shor/track/noej"
+    },
+    {
+     "code": "bacon_shor",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {
+      "rydberg_branch_bbr_fraction": 0.0
+     },
+     "compile": {
+      "leakage": "as_loss",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 1.0,
+     "decoders": [
+      "matching"
+     ],
+     "level": "full",
+     "label": "bacon_shor/as_loss/before"
+    },
+    {
+     "code": "bacon_shor",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {},
+     "compile": {
+      "leakage": "as_loss",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 1.0,
+     "decoders": [
+      "matching"
+     ],
+     "level": "full",
+     "label": "bacon_shor/as_loss/default"
+    },
+    {
+     "code": "bacon_shor",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {
+      "rydberg_ejection_us": 4.0
+     },
+     "compile": {
+      "leakage": "as_loss",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 1.0,
+     "decoders": [
+      "matching"
+     ],
+     "level": "full",
+     "label": "bacon_shor/as_loss/ej4"
+    },
+    {
+     "code": "bacon_shor",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {
+      "rydberg_ejection_us": 15.0
+     },
+     "compile": {
+      "leakage": "as_loss",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 1.0,
+     "decoders": [
+      "matching"
+     ],
+     "level": "full",
+     "label": "bacon_shor/as_loss/ej15"
+    },
+    {
+     "code": "bacon_shor",
+     "code_options": {},
+     "pulse": "time_optimal_two_pulse",
+     "pulse_params": {},
+     "profile": "rb87_evered2023",
+     "overrides": {
+      "rydberg_ejection_us": 1000000000.0
+     },
+     "compile": {
+      "leakage": "as_loss",
+      "lone_atom": false
+     },
+     "classes": {},
+     "rounds": 4,
+     "basis": "z",
+     "loss": true,
+     "scale": 1.0,
+     "decoders": [
+      "matching"
+     ],
+     "level": "full",
+     "label": "bacon_shor/as_loss/noej"
+    }
+   ],
+   "seeds": "unseeded: sinter seeds each batch in its workers, so a rerun draws new samples",
+   "ppvm": {
+    "commit": "864fd4786d5df347fb8d9a429387403ed2dd2b72",
+    "dirty": false,
+    "patches": [
+     "I_ERROR[reset_leakage]",
+     "I_ERROR[reset_loss]",
+     "I_ERROR[leak_loss_joint] (ppvm-work/ppvm commit ba78677)"
+    ]
+   }
+  },
+  "records": [
+   {
+    "key": "before",
+    "name": "black-body transfer counted as leakage (before 2026-10-18)",
+    "overrides": {
+     "rydberg_branch_bbr_fraction": 0.0
+    },
+    "fate": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "p_leak": 0.0008153343759253473,
+    "p_loss": 0.0014055915405450925,
+    "p_out_joint": [
+     0.000663753928971518,
+     0.0004391616332735242,
+     0.000663753928971518,
+     5.721762583483101e-07,
+     0.00015100827069548095,
+     0.0004391616332735279,
+     0.00015100827069548095,
+     8.726064758831427e-08
+    ],
+    "pauli": 0.0018567197819554307
+   },
+   {
+    "key": "default",
+    "name": "black-body split, ejected at once (default)",
+    "overrides": {},
+    "fate": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "p_leak": 0.00044672570492788075,
+    "p_loss": 0.0013340771724646983,
+    "p_out_joint": [
+     0.0003668617845204077,
+     0.0008075681458050187,
+     0.00036686178452040774,
+     1.8341975842137486e-07,
+     7.96805006490516e-05,
+     0.0008075681458050224,
+     7.968050064905159e-05,
+     1.0282107960726501e-07
+    ],
+    "pauli": 0.0018567197819554307
+   },
+   {
+    "key": "ej4",
+    "name": "ejection 4 us",
+    "overrides": {
+     "rydberg_ejection_us": 4.0
+    },
+    "fate": [
+     0.004725910857568866,
+     0.01442466587342104,
+     0.98084942326901
+    ],
+    "p_leak": 0.00045952545335934384,
+    "p_loss": 0.0013298836285299265,
+    "p_out_joint": [
+     0.0003788872551460977,
+     0.0007921032266808224,
+     0.0003788872551460978,
+     2.4821703494837003e-06,
+     7.815602786376235e-05,
+     0.0007921032266808259,
+     7.815602786376234e-05,
+     9.892062273269513e-08
+    ],
+    "pauli": 0.0018624446694573292
+   },
+   {
+    "key": "ej15",
+    "name": "ejection 15 us",
+    "overrides": {
+     "rydberg_ejection_us": 15.0
+    },
+    "fate": [
+     0.016835537519906563,
+     0.05138628527771738,
+     0.9317781772023761
+    ],
+    "p_leak": 0.0004923234005801676,
+    "p_loss": 0.0013191381335397878,
+    "p_out_joint": [
+     0.0004097012646523574,
+     0.0007524759878177868,
+     0.0004097012646523576,
+     8.372661137502504e-06,
+     7.424947479030747e-05,
+     0.0007524759878177903,
+     7.424947479030745e-05,
+     8.927034828915867e-08
+    ],
+    "pauli": 0.001877113663992837
+   },
+   {
+    "key": "noej",
+    "name": "no ejection",
+    "overrides": {
+     "rydberg_ejection_us": 1000000000.0
+    },
+    "fate": [
+     0.2467763741923987,
+     0.7532234209366491,
+     2.0487095220289575e-07
+    ],
+    "p_leak": 0.0011150996128767561,
+    "p_loss": 0.0011150997946725028,
+    "p_out_joint": [
+     0.000994823403137531,
+     1.6545245335707572e-10,
+     0.0009948234031375341,
+     0.00012027619339913515,
+     1.6340086730870122e-11,
+     1.654524533570765e-10,
+     1.6340086730870122e-11,
+     4.315617360943215e-21
+    ],
+    "pauli": 0.0021555433403486674
+   }
+  ],
+  "rows": [
+   {
+    "label": "bacon_shor/as_loss/before",
+    "decoder": "matching",
+    "code": "bacon_shor",
+    "rounds": 4,
+    "basis": "z",
+    "distance": 4,
+    "loss": true,
+    "scale": 1.0,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 5353,
+    "errors": 200,
+    "discards": 0,
+    "acceptance": 1.0,
+    "acceptance_se": 0.0,
+    "logical_error": 0.037362226788716604,
+    "logical_error_se": 0.0025920847917725747,
+    "logical_error_ci": [
+     0.03260451274887019,
+     0.04278349200378108
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.19428357930132636,
+      "shots": 1040,
+      "kept": 1040,
+      "errors": 9,
+      "logical_error": 0.008653846153846154,
+      "logical_error_ci": [
+       0.004559362469775187,
+       0.016364885040575046
+      ]
+     },
+     "loss": {
+      "fraction": 0.8057164206986737,
+      "shots": 4313,
+      "kept": 4313,
+      "errors": 191,
+      "logical_error": 0.044284720612102944,
+      "logical_error_ci": [
+       0.03853976673620888,
+       0.050840765549247206
+      ]
+     }
+    }
+   },
+   {
+    "label": "bacon_shor/as_loss/default",
+    "decoder": "matching",
+    "code": "bacon_shor",
+    "rounds": 4,
+    "basis": "z",
+    "distance": 4,
+    "loss": true,
+    "scale": 1.0,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 5865,
+    "errors": 200,
+    "discards": 0,
+    "acceptance": 1.0,
+    "acceptance_se": 0.0,
+    "logical_error": 0.03410059676044331,
+    "logical_error_se": 0.0023698067396149543,
+    "logical_error_ci": [
+     0.029752258201693985,
+     0.039058868000792044
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.1979539641943734,
+      "shots": 1161,
+      "kept": 1161,
+      "errors": 20,
+      "logical_error": 0.017226528854435832,
+      "logical_error_ci": [
+       0.011178754651471239,
+       0.02645863741969106
+      ]
+     },
+     "loss": {
+      "fraction": 0.8020460358056266,
+      "shots": 4704,
+      "kept": 4704,
+      "errors": 180,
+      "logical_error": 0.03826530612244898,
+      "logical_error_ci": [
+       0.03314920957268234,
+       0.04413495393868134
+      ]
+     }
+    }
+   },
+   {
+    "label": "bacon_shor/as_loss/ej15",
+    "decoder": "matching",
+    "code": "bacon_shor",
+    "rounds": 4,
+    "basis": "z",
+    "distance": 4,
+    "loss": true,
+    "scale": 1.0,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 6330,
+    "errors": 234,
+    "discards": 0,
+    "acceptance": 1.0,
+    "acceptance_se": 0.0,
+    "logical_error": 0.03696682464454976,
+    "logical_error_se": 0.002371509358672228,
+    "logical_error_ci": [
+     0.03259243599137605,
+     0.041902890825764434
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.20031595576619274,
+      "shots": 1268,
+      "kept": 1268,
+      "errors": 18,
+      "logical_error": 0.014195583596214511,
+      "logical_error_ci": [
+       0.008997951415725566,
+       0.022327962125709148
+      ]
+     },
+     "loss": {
+      "fraction": 0.7996840442338072,
+      "shots": 5062,
+      "kept": 5062,
+      "errors": 216,
+      "logical_error": 0.04267088107467404,
+      "logical_error_ci": [
+       0.0374411062224541,
+       0.04859427238077739
+      ]
+     }
+    }
+   },
+   {
+    "label": "bacon_shor/as_loss/ej4",
+    "decoder": "matching",
+    "code": "bacon_shor",
+    "rounds": 4,
+    "basis": "z",
+    "distance": 4,
+    "loss": true,
+    "scale": 1.0,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 6377,
+    "errors": 200,
+    "discards": 0,
+    "acceptance": 1.0,
+    "acceptance_se": 0.0,
+    "logical_error": 0.03136270973812137,
+    "logical_error_se": 0.0021826252395890358,
+    "logical_error_ci": [
+     0.027358899518481423,
+     0.03593080822163861
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.19507605457111493,
+      "shots": 1244,
+      "kept": 1244,
+      "errors": 10,
+      "logical_error": 0.008038585209003215,
+      "logical_error_ci": [
+       0.004372162440811355,
+       0.014734108739761564
+      ]
+     },
+     "loss": {
+      "fraction": 0.804923945428885,
+      "shots": 5133,
+      "kept": 5133,
+      "errors": 190,
+      "logical_error": 0.037015390609779854,
+      "logical_error_ci": [
+       0.03218695834568063,
+       0.042536311299231126
+      ]
+     }
+    }
+   },
+   {
+    "label": "bacon_shor/as_loss/noej",
+    "decoder": "matching",
+    "code": "bacon_shor",
+    "rounds": 4,
+    "basis": "z",
+    "distance": 4,
+    "loss": true,
+    "scale": 1.0,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 6587,
+    "errors": 235,
+    "discards": 0,
+    "acceptance": 1.0,
+    "acceptance_se": 0.0,
+    "logical_error": 0.035676332169424625,
+    "logical_error_se": 0.002285376096729171,
+    "logical_error_ci": [
+     0.0314607697892175,
+     0.04043317468063593
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.20191285866099895,
+      "shots": 1330,
+      "kept": 1330,
+      "errors": 18,
+      "logical_error": 0.013533834586466165,
+      "logical_error_ci": [
+       0.00857768289964093,
+       0.021292130727404438
+      ]
+     },
+     "loss": {
+      "fraction": 0.798087141339001,
+      "shots": 5257,
+      "kept": 5257,
+      "errors": 217,
+      "logical_error": 0.041278295605858856,
+      "logical_error_ci": [
+       0.036227132303493254,
+       0.04699939936018581
+      ]
+     }
+    }
+   },
+   {
+    "label": "bacon_shor/track/before",
+    "decoder": "matching",
+    "code": "bacon_shor",
+    "rounds": 4,
+    "basis": "z",
+    "distance": 4,
+    "loss": true,
+    "scale": 1.0,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 4373,
+    "errors": 205,
+    "discards": 0,
+    "acceptance": 1.0,
+    "acceptance_se": 0.0,
+    "logical_error": 0.046878573061971185,
+    "logical_error_se": 0.0031964768955383017,
+    "logical_error_ci": [
+     0.04100132169952195,
+     0.05355124332819118
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.3535330436771095,
+      "shots": 1546,
+      "kept": 1546,
+      "errors": 31,
+      "logical_error": 0.020051746442432083,
+      "logical_error_ci": [
+       0.014161777146720135,
+       0.028321015933553358
+      ]
+     },
+     "loss": {
+      "fraction": 0.6464669563228904,
+      "shots": 2827,
+      "kept": 2827,
+      "errors": 174,
+      "logical_error": 0.0615493455960382,
+      "logical_error_ci": [
+       0.0532708600703852,
+       0.07101783202739942
+      ]
+     }
+    }
+   },
+   {
+    "label": "bacon_shor/track/default",
+    "decoder": "matching",
+    "code": "bacon_shor",
+    "rounds": 4,
+    "basis": "z",
+    "distance": 4,
+    "loss": true,
+    "scale": 1.0,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 4949,
+    "errors": 200,
+    "discards": 0,
+    "acceptance": 1.0,
+    "acceptance_se": 0.0,
+    "logical_error": 0.0404122044857547,
+    "logical_error_se": 0.002799238494951395,
+    "logical_error_ci": [
+     0.03527272508455254,
+     0.0462646291486214
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.3069306930693069,
+      "shots": 1519,
+      "kept": 1519,
+      "errors": 22,
+      "logical_error": 0.014483212639894667,
+      "logical_error_ci": [
+       0.009583701828709101,
+       0.02183230361795062
+      ]
+     },
+     "loss": {
+      "fraction": 0.693069306930693,
+      "shots": 3430,
+      "kept": 3430,
+      "errors": 178,
+      "logical_error": 0.051895043731778424,
+      "logical_error_ci": [
+       0.044960241877966704,
+       0.05983247773961844
+      ]
+     }
+    }
+   },
+   {
+    "label": "bacon_shor/track/ej15",
+    "decoder": "matching",
+    "code": "bacon_shor",
+    "rounds": 4,
+    "basis": "z",
+    "distance": 4,
+    "loss": true,
+    "scale": 1.0,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 4521,
+    "errors": 205,
+    "discards": 0,
+    "acceptance": 1.0,
+    "acceptance_se": 0.0,
+    "logical_error": 0.0453439504534395,
+    "logical_error_se": 0.003094324728155179,
+    "logical_error_ci": [
+     0.039655376465229514,
+     0.05180453231920175
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.32448573324485736,
+      "shots": 1467,
+      "kept": 1467,
+      "errors": 31,
+      "logical_error": 0.021131561008861623,
+      "logical_error_ci": [
+       0.014926401927337771,
+       0.02983817367346112
+      ]
+     },
+     "loss": {
+      "fraction": 0.6755142667551427,
+      "shots": 3054,
+      "kept": 3054,
+      "errors": 174,
+      "logical_error": 0.05697445972495088,
+      "logical_error_ci": [
+       0.0492963960377783,
+       0.0657656791200716
+      ]
+     }
+    }
+   },
+   {
+    "label": "bacon_shor/track/ej4",
+    "decoder": "matching",
+    "code": "bacon_shor",
+    "rounds": 4,
+    "basis": "z",
+    "distance": 4,
+    "loss": true,
+    "scale": 1.0,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 4905,
+    "errors": 204,
+    "discards": 0,
+    "acceptance": 1.0,
+    "acceptance_se": 0.0,
+    "logical_error": 0.04159021406727829,
+    "logical_error_se": 0.0028507011552739397,
+    "logical_error_ci": [
+     0.0363522629171904,
+     0.04754565711347426
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.3241590214067278,
+      "shots": 1590,
+      "kept": 1590,
+      "errors": 31,
+      "logical_error": 0.01949685534591195,
+      "logical_error_ci": [
+       0.013768934417700298,
+       0.02754106778076158
+      ]
+     },
+     "loss": {
+      "fraction": 0.6758409785932722,
+      "shots": 3315,
+      "kept": 3315,
+      "errors": 173,
+      "logical_error": 0.052187028657616895,
+      "logical_error_ci": [
+       0.0451209630603043,
+       0.06028979230686961
+      ]
+     }
+    }
+   },
+   {
+    "label": "bacon_shor/track/noej",
+    "decoder": "matching",
+    "code": "bacon_shor",
+    "rounds": 4,
+    "basis": "z",
+    "distance": 4,
+    "loss": true,
+    "scale": 1.0,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 4494,
+    "errors": 219,
+    "discards": 0,
+    "acceptance": 1.0,
+    "acceptance_se": 0.0,
+    "logical_error": 0.048731642189586116,
+    "logical_error_se": 0.003211740992750725,
+    "logical_error_ci": [
+     0.04281295298031237,
+     0.0554211867012629
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.4523809523809524,
+      "shots": 2033,
+      "kept": 2033,
+      "errors": 56,
+      "logical_error": 0.027545499262174127,
+      "logical_error_ci": [
+       0.02127310201638511,
+       0.03560004904258777
+      ]
+     },
+     "loss": {
+      "fraction": 0.5476190476190477,
+      "shots": 2461,
+      "kept": 2461,
+      "errors": 163,
+      "logical_error": 0.06623323852092645,
+      "logical_error_ci": [
+       0.0570681372388986,
+       0.07675044161014387
+      ]
+     }
+    }
+   },
+   {
+    "label": "css_4_2_2/as_loss/before",
+    "decoder": "postselect",
+    "code": "css_4_2_2",
+    "rounds": 4,
+    "basis": "z",
+    "distance": null,
+    "loss": true,
+    "scale": 1.0,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 674834,
+    "errors": 200,
+    "discards": 444033,
+    "acceptance": 0.34201151690637993,
+    "acceptance_se": 0.0005774721361308313,
+    "logical_error": 0.0008665473719784576,
+    "logical_error_se": 6.124759806284269e-05,
+    "logical_error_ci": [
+     0.0007545237090203602,
+     0.0009951865535567314
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.5934837308138001,
+      "shots": 400503,
+      "kept": 230801,
+      "errors": 200,
+      "logical_error": 0.0008665473719784576,
+      "logical_error_ci": [
+       0.0007545237090203602,
+       0.0009951865535567314
+      ]
+     },
+     "loss": {
+      "fraction": 0.4065162691861999,
+      "shots": 274331,
+      "kept": 0,
+      "errors": 0,
+      "logical_error": null,
+      "logical_error_ci": [
+       0.0,
+       1.0
+      ]
+     }
+    }
+   },
+   {
+    "label": "css_4_2_2/as_loss/default",
+    "decoder": "postselect",
+    "code": "css_4_2_2",
+    "rounds": 4,
+    "basis": "z",
+    "distance": null,
+    "loss": true,
+    "scale": 1.0,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 645394,
+    "errors": 200,
+    "discards": 423920,
+    "acceptance": 0.34316092185548674,
+    "acceptance_se": 0.0005909706907854276,
+    "logical_error": 0.0009030405374897279,
+    "logical_error_se": 6.382577061244082e-05,
+    "logical_error_ci": [
+     0.0007863009169114914,
+     0.0010370941328260714
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.5952240027022253,
+      "shots": 384154,
+      "kept": 221474,
+      "errors": 200,
+      "logical_error": 0.0009030405374897279,
+      "logical_error_ci": [
+       0.0007863009169114914,
+       0.0010370941328260714
+      ]
+     },
+     "loss": {
+      "fraction": 0.4047759972977747,
+      "shots": 261240,
+      "kept": 0,
+      "errors": 0,
+      "logical_error": null,
+      "logical_error_ci": [
+       0.0,
+       1.0
+      ]
+     }
+    }
+   },
+   {
+    "label": "css_4_2_2/as_loss/ej15",
+    "decoder": "postselect",
+    "code": "css_4_2_2",
+    "rounds": 4,
+    "basis": "z",
+    "distance": null,
+    "loss": true,
+    "scale": 1.0,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 606994,
+    "errors": 200,
+    "discards": 398406,
+    "acceptance": 0.34364095855972215,
+    "acceptance_se": 0.0006095804045978509,
+    "logical_error": 0.0009588279287399083,
+    "logical_error_se": 6.776686127892783e-05,
+    "logical_error_ci": [
+     0.0008348792564055953,
+     0.001101158111606213
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.5966418119454229,
+      "shots": 362158,
+      "kept": 208588,
+      "errors": 200,
+      "logical_error": 0.0009588279287399083,
+      "logical_error_ci": [
+       0.0008348792564055953,
+       0.001101158111606213
+      ]
+     },
+     "loss": {
+      "fraction": 0.4033581880545771,
+      "shots": 244836,
+      "kept": 0,
+      "errors": 0,
+      "logical_error": null,
+      "logical_error_ci": [
+       0.0,
+       1.0
+      ]
+     }
+    }
+   },
+   {
+    "label": "css_4_2_2/as_loss/ej4",
+    "decoder": "postselect",
+    "code": "css_4_2_2",
+    "rounds": 4,
+    "basis": "z",
+    "distance": null,
+    "loss": true,
+    "scale": 1.0,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 665362,
+    "errors": 200,
+    "discards": 437090,
+    "acceptance": 0.3430794063983215,
+    "acceptance_se": 0.0005820023876777158,
+    "logical_error": 0.0008761477535571599,
+    "logical_error_se": 6.192585584722593e-05,
+    "logical_error_ci": [
+     0.000762883433993928,
+     0.0010062113469931813
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.5957568962459533,
+      "shots": 396394,
+      "kept": 228272,
+      "errors": 200,
+      "logical_error": 0.0008761477535571599,
+      "logical_error_ci": [
+       0.000762883433993928,
+       0.0010062113469931813
+      ]
+     },
+     "loss": {
+      "fraction": 0.40424310375404665,
+      "shots": 268968,
+      "kept": 0,
+      "errors": 0,
+      "logical_error": null,
+      "logical_error_ci": [
+       0.0,
+       1.0
+      ]
+     }
+    }
+   },
+   {
+    "label": "css_4_2_2/as_loss/noej",
+    "decoder": "postselect",
+    "code": "css_4_2_2",
+    "rounds": 4,
+    "basis": "z",
+    "distance": null,
+    "loss": true,
+    "scale": 1.0,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 572178,
+    "errors": 200,
+    "discards": 374343,
+    "acceptance": 0.3457577886601722,
+    "acceptance_se": 0.0006287669255938766,
+    "logical_error": 0.0010109434629868325,
+    "logical_error_se": 7.14483552777151e-05,
+    "logical_error_ci": [
+     0.0008802605247216982,
+     0.0011610049655833158
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.6112748130826421,
+      "shots": 349758,
+      "kept": 197835,
+      "errors": 200,
+      "logical_error": 0.0010109434629868325,
+      "logical_error_ci": [
+       0.0008802605247216982,
+       0.0011610049655833158
+      ]
+     },
+     "loss": {
+      "fraction": 0.3887251869173579,
+      "shots": 222420,
+      "kept": 0,
+      "errors": 0,
+      "logical_error": null,
+      "logical_error_ci": [
+       0.0,
+       1.0
+      ]
+     }
+    }
+   },
+   {
+    "label": "css_4_2_2/track/before",
+    "decoder": "postselect",
+    "code": "css_4_2_2",
+    "rounds": 4,
+    "basis": "z",
+    "distance": null,
+    "loss": true,
+    "scale": 1.0,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 440594,
+    "errors": 200,
+    "discards": 282153,
+    "acceptance": 0.3596077114077813,
+    "acceptance_se": 0.0007229666359307602,
+    "logical_error": 0.0012622995310557243,
+    "logical_error_se": 8.920170283959782e-05,
+    "logical_error_ci": [
+     0.001099140861949257,
+     0.0014496426511140048
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.7213557152389728,
+      "shots": 317825,
+      "kept": 158441,
+      "errors": 200,
+      "logical_error": 0.0012622995310557243,
+      "logical_error_ci": [
+       0.001099140861949257,
+       0.0014496426511140048
+      ]
+     },
+     "loss": {
+      "fraction": 0.27864428476102715,
+      "shots": 122769,
+      "kept": 0,
+      "errors": 0,
+      "logical_error": null,
+      "logical_error_ci": [
+       0.0,
+       1.0
+      ]
+     }
+    }
+   },
+   {
+    "label": "css_4_2_2/track/default",
+    "decoder": "postselect",
+    "code": "css_4_2_2",
+    "rounds": 4,
+    "basis": "z",
+    "distance": null,
+    "loss": true,
+    "scale": 1.0,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 542994,
+    "errors": 200,
+    "discards": 349639,
+    "acceptance": 0.3560904908709857,
+    "acceptance_se": 0.0006498230199662567,
+    "logical_error": 0.0010343668381991673,
+    "logical_error_se": 7.31029435666879e-05,
+    "logical_error_ci": [
+     0.0009006572706776769,
+     0.0011879030281858427
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.6926798454494894,
+      "shots": 376121,
+      "kept": 193355,
+      "errors": 200,
+      "logical_error": 0.0010343668381991673,
+      "logical_error_ci": [
+       0.0009006572706776769,
+       0.0011879030281858427
+      ]
+     },
+     "loss": {
+      "fraction": 0.3073201545505107,
+      "shots": 166873,
+      "kept": 0,
+      "errors": 0,
+      "logical_error": null,
+      "logical_error_ci": [
+       0.0,
+       1.0
+      ]
+     }
+    }
+   },
+   {
+    "label": "css_4_2_2/track/ej15",
+    "decoder": "postselect",
+    "code": "css_4_2_2",
+    "rounds": 4,
+    "basis": "z",
+    "distance": null,
+    "loss": true,
+    "scale": 1.0,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 497682,
+    "errors": 200,
+    "discards": 320314,
+    "acceptance": 0.3563882157683019,
+    "acceptance_se": 0.0006788873158116527,
+    "logical_error": 0.0011275991159622931,
+    "logical_error_se": 7.968833185788494e-05,
+    "logical_error_ci": [
+     0.0009818431984581874,
+     0.0012949646440781897
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.698178756716136,
+      "shots": 347471,
+      "kept": 177368,
+      "errors": 200,
+      "logical_error": 0.0011275991159622931,
+      "logical_error_ci": [
+       0.0009818431984581874,
+       0.0012949646440781897
+      ]
+     },
+     "loss": {
+      "fraction": 0.301821243283864,
+      "shots": 150211,
+      "kept": 0,
+      "errors": 0,
+      "logical_error": null,
+      "logical_error_ci": [
+       0.0,
+       1.0
+      ]
+     }
+    }
+   },
+   {
+    "label": "css_4_2_2/track/ej4",
+    "decoder": "postselect",
+    "code": "css_4_2_2",
+    "rounds": 4,
+    "basis": "z",
+    "distance": null,
+    "loss": true,
+    "scale": 1.0,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 472978,
+    "errors": 200,
+    "discards": 304377,
+    "acceptance": 0.35646689698040923,
+    "acceptance_se": 0.0006964253616842881,
+    "logical_error": 0.001186232584622867,
+    "logical_error_se": 8.382954551692266e-05,
+    "logical_error_ci": [
+     0.0010329012249099317,
+     0.0013622945249136605
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.6938229685101632,
+      "shots": 328163,
+      "kept": 168601,
+      "errors": 200,
+      "logical_error": 0.001186232584622867,
+      "logical_error_ci": [
+       0.0010329012249099317,
+       0.0013622945249136605
+      ]
+     },
+     "loss": {
+      "fraction": 0.3061770314898367,
+      "shots": 144815,
+      "kept": 0,
+      "errors": 0,
+      "logical_error": null,
+      "logical_error_ci": [
+       0.0,
+       1.0
+      ]
+     }
+    }
+   },
+   {
+    "label": "css_4_2_2/track/noej",
+    "decoder": "postselect",
+    "code": "css_4_2_2",
+    "rounds": 4,
+    "basis": "z",
+    "distance": null,
+    "loss": true,
+    "scale": 1.0,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 372370,
+    "errors": 200,
+    "discards": 234511,
+    "acceptance": 0.37022047963047505,
+    "acceptance_se": 0.0007912926724603368,
+    "logical_error": 0.0014507576581869882,
+    "logical_error_se": 0.00010250961848435602,
+    "logical_error_ci": [
+     0.0012632541528580592,
+     0.0016660456882965284
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.7869968042538336,
+      "shots": 293054,
+      "kept": 137859,
+      "errors": 200,
+      "logical_error": 0.0014507576581869882,
+      "logical_error_ci": [
+       0.0012632541528580592,
+       0.0016660456882965284
+      ]
+     },
+     "loss": {
+      "fraction": 0.21300319574616644,
+      "shots": 79316,
+      "kept": 0,
+      "errors": 0,
+      "logical_error": null,
+      "logical_error_ci": [
+       0.0,
+       1.0
+      ]
+     }
+    }
+   },
+   {
+    "label": "five_qubit/as_loss/before",
+    "decoder": "bposd",
+    "code": "five_qubit",
+    "rounds": 4,
+    "basis": "z",
+    "distance": null,
+    "loss": true,
+    "scale": 1.0,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 2257,
+    "errors": 207,
+    "discards": 0,
+    "acceptance": 1.0,
+    "acceptance_se": 0.0,
+    "logical_error": 0.09171466548515729,
+    "logical_error_se": 0.0060752585406622555,
+    "logical_error_ci": [
+     0.0804908242973547,
+     0.10432601559094178
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.37040319007532124,
+      "shots": 836,
+      "kept": 836,
+      "errors": 9,
+      "logical_error": 0.01076555023923445,
+      "logical_error_ci": [
+       0.005673903016425109,
+       0.02033290588658708
+      ]
+     },
+     "loss": {
+      "fraction": 0.6295968099246788,
+      "shots": 1421,
+      "kept": 1421,
+      "errors": 198,
+      "logical_error": 0.13933849401829698,
+      "logical_error_ci": [
+       0.12230317903927988,
+       0.1583186107793217
+      ]
+     }
+    }
+   },
+   {
+    "label": "five_qubit/as_loss/default",
+    "decoder": "bposd",
+    "code": "five_qubit",
+    "rounds": 4,
+    "basis": "z",
+    "distance": null,
+    "loss": true,
+    "scale": 1.0,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 2121,
+    "errors": 207,
+    "discards": 0,
+    "acceptance": 1.0,
+    "acceptance_se": 0.0,
+    "logical_error": 0.09759547383309759,
+    "logical_error_se": 0.0064438457612230465,
+    "logical_error_ci": [
+     0.08568352879323614,
+     0.110962470607378
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.3870815652993871,
+      "shots": 821,
+      "kept": 821,
+      "errors": 8,
+      "logical_error": 0.0097442143727162,
+      "logical_error_ci": [
+       0.004945588461339704,
+       0.019109454349304184
+      ]
+     },
+     "loss": {
+      "fraction": 0.6129184347006129,
+      "shots": 1300,
+      "kept": 1300,
+      "errors": 199,
+      "logical_error": 0.15307692307692308,
+      "logical_error_ci": [
+       0.1345280585685077,
+       0.1736701151973854
+      ]
+     }
+    }
+   },
+   {
+    "label": "five_qubit/as_loss/ej15",
+    "decoder": "bposd",
+    "code": "five_qubit",
+    "rounds": 4,
+    "basis": "z",
+    "distance": null,
+    "loss": true,
+    "scale": 1.0,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 2001,
+    "errors": 207,
+    "discards": 0,
+    "acceptance": 1.0,
+    "acceptance_se": 0.0,
+    "logical_error": 0.10344827586206896,
+    "logical_error_se": 0.006808097380813806,
+    "logical_error_ci": [
+     0.09085541476659695,
+     0.11756085113690384
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.384807596201899,
+      "shots": 770,
+      "kept": 770,
+      "errors": 6,
+      "logical_error": 0.007792207792207792,
+      "logical_error_ci": [
+       0.0035759416126052365,
+       0.016895431340205776
+      ]
+     },
+     "loss": {
+      "fraction": 0.6151924037981009,
+      "shots": 1231,
+      "kept": 1231,
+      "errors": 201,
+      "logical_error": 0.16328188464662877,
+      "logical_error_ci": [
+       0.14368660117039736,
+       0.18497223248081748
+      ]
+     }
+    }
+   },
+   {
+    "label": "five_qubit/as_loss/ej4",
+    "decoder": "bposd",
+    "code": "five_qubit",
+    "rounds": 4,
+    "basis": "z",
+    "distance": null,
+    "loss": true,
+    "scale": 1.0,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 2281,
+    "errors": 213,
+    "discards": 0,
+    "acceptance": 1.0,
+    "acceptance_se": 0.0,
+    "logical_error": 0.0933800964489259,
+    "logical_error_se": 0.006092241925382233,
+    "logical_error_ci": [
+     0.08211343986096954,
+     0.10601408722887336
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.3787812362998685,
+      "shots": 864,
+      "kept": 864,
+      "errors": 8,
+      "logical_error": 0.009259259259259259,
+      "logical_error_ci": [
+       0.004699073575833548,
+       0.018164084862296172
+      ]
+     },
+     "loss": {
+      "fraction": 0.6212187637001315,
+      "shots": 1417,
+      "kept": 1417,
+      "errors": 205,
+      "logical_error": 0.14467184191954835,
+      "logical_error_ci": [
+       0.1273161714527204,
+       0.16394894916311742
+      ]
+     }
+    }
+   },
+   {
+    "label": "five_qubit/as_loss/noej",
+    "decoder": "bposd",
+    "code": "five_qubit",
+    "rounds": 4,
+    "basis": "z",
+    "distance": null,
+    "loss": true,
+    "scale": 1.0,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 2121,
+    "errors": 203,
+    "discards": 0,
+    "acceptance": 1.0,
+    "acceptance_se": 0.0,
+    "logical_error": 0.09570957095709572,
+    "logical_error_se": 0.006387947197169504,
+    "logical_error_ci": [
+     0.08391011613267163,
+     0.10897089673906432
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.3965110796793965,
+      "shots": 841,
+      "kept": 841,
+      "errors": 14,
+      "logical_error": 0.016646848989298454,
+      "logical_error_ci": [
+       0.009941580169747543,
+       0.02774785179004232
+      ]
+     },
+     "loss": {
+      "fraction": 0.6034889203206035,
+      "shots": 1280,
+      "kept": 1280,
+      "errors": 189,
+      "logical_error": 0.14765625,
+      "logical_error_ci": [
+       0.12927604457902656,
+       0.16814507029994288
+      ]
+     }
+    }
+   },
+   {
+    "label": "five_qubit/track/before",
+    "decoder": "bposd",
+    "code": "five_qubit",
+    "rounds": 4,
+    "basis": "z",
+    "distance": null,
+    "loss": true,
+    "scale": 1.0,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 2249,
+    "errors": 200,
+    "discards": 0,
+    "acceptance": 1.0,
+    "acceptance_se": 0.0,
+    "logical_error": 0.08892841262783459,
+    "logical_error_se": 0.006002080195769339,
+    "logical_error_ci": [
+     0.0778544560325216,
+     0.10140430765508075
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.5504668741662961,
+      "shots": 1238,
+      "kept": 1238,
+      "errors": 43,
+      "logical_error": 0.034733441033925685,
+      "logical_error_ci": [
+       0.025887476894226685,
+       0.04645798165700883
+      ]
+     },
+     "loss": {
+      "fraction": 0.44953312583370386,
+      "shots": 1011,
+      "kept": 1011,
+      "errors": 157,
+      "logical_error": 0.1552917903066271,
+      "logical_error_ci": [
+       0.13427492453656925,
+       0.17891838563124413
+      ]
+     }
+    }
+   },
+   {
+    "label": "five_qubit/track/default",
+    "decoder": "bposd",
+    "code": "five_qubit",
+    "rounds": 4,
+    "basis": "z",
+    "distance": null,
+    "loss": true,
+    "scale": 1.0,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 2217,
+    "errors": 200,
+    "discards": 0,
+    "acceptance": 1.0,
+    "acceptance_se": 0.0,
+    "logical_error": 0.09021199819576003,
+    "logical_error_se": 0.0060844231107449725,
+    "logical_error_ci": [
+     0.07898463018478649,
+     0.10285706442323958
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.5024808299503835,
+      "shots": 1114,
+      "kept": 1114,
+      "errors": 33,
+      "logical_error": 0.0296229802513465,
+      "logical_error_ci": [
+       0.02116971200635858,
+       0.041309265337121925
+      ]
+     },
+     "loss": {
+      "fraction": 0.4975191700496166,
+      "shots": 1103,
+      "kept": 1103,
+      "errors": 167,
+      "logical_error": 0.1514052583862194,
+      "logical_error_ci": [
+       0.13146343539836342,
+       0.17376687036535204
+      ]
+     }
+    }
+   },
+   {
+    "label": "five_qubit/track/ej15",
+    "decoder": "bposd",
+    "code": "five_qubit",
+    "rounds": 4,
+    "basis": "z",
+    "distance": null,
+    "loss": true,
+    "scale": 1.0,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 2513,
+    "errors": 203,
+    "discards": 0,
+    "acceptance": 1.0,
+    "acceptance_se": 0.0,
+    "logical_error": 0.0807799442896936,
+    "logical_error_se": 0.005435822613475914,
+    "logical_error_ci": [
+     0.07075453324647044,
+     0.09208511466780436
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.5192996418623159,
+      "shots": 1305,
+      "kept": 1305,
+      "errors": 39,
+      "logical_error": 0.029885057471264367,
+      "logical_error_ci": [
+       0.021937593137159383,
+       0.040592204204245405
+      ]
+     },
+     "loss": {
+      "fraction": 0.480700358137684,
+      "shots": 1208,
+      "kept": 1208,
+      "errors": 164,
+      "logical_error": 0.1357615894039735,
+      "logical_error_ci": [
+       0.11759587770717891,
+       0.15623660997107872
+      ]
+     }
+    }
+   },
+   {
+    "label": "five_qubit/track/ej4",
+    "decoder": "bposd",
+    "code": "five_qubit",
+    "rounds": 4,
+    "basis": "z",
+    "distance": null,
+    "loss": true,
+    "scale": 1.0,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 2377,
+    "errors": 205,
+    "discards": 0,
+    "acceptance": 1.0,
+    "acceptance_se": 0.0,
+    "logical_error": 0.08624316365166176,
+    "logical_error_se": 0.0057578860839795345,
+    "logical_error_ci": [
+     0.07561468572733833,
+     0.09820687384218534
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.4955826672275978,
+      "shots": 1178,
+      "kept": 1178,
+      "errors": 46,
+      "logical_error": 0.03904923599320883,
+      "logical_error_ci": [
+       0.029402217396427007,
+       0.05169291413388974
+      ]
+     },
+     "loss": {
+      "fraction": 0.5044173327724022,
+      "shots": 1199,
+      "kept": 1199,
+      "errors": 159,
+      "logical_error": 0.13261050875729774,
+      "logical_error_ci": [
+       0.11458125997857672,
+       0.1529864729631506
+      ]
+     }
+    }
+   },
+   {
+    "label": "five_qubit/track/noej",
+    "decoder": "bposd",
+    "code": "five_qubit",
+    "rounds": 4,
+    "basis": "z",
+    "distance": null,
+    "loss": true,
+    "scale": 1.0,
+    "profile": "rb87_evered2023",
+    "level": "full",
+    "shots": 3025,
+    "errors": 211,
+    "discards": 0,
+    "acceptance": 1.0,
+    "acceptance_se": 0.0,
+    "logical_error": 0.06975206611570248,
+    "logical_error_se": 0.004631431079846664,
+    "logical_error_ci": [
+     0.06120952230333361,
+     0.07938601098569674
+    ],
+    "classes": {
+     "clean": {
+      "fraction": 0.6350413223140496,
+      "shots": 1921,
+      "kept": 1921,
+      "errors": 74,
+      "logical_error": 0.038521603331598125,
+      "logical_error_ci": [
+       0.03079576622217929,
+       0.048089478153253984
+      ]
+     },
+     "loss": {
+      "fraction": 0.3649586776859504,
+      "shots": 1104,
+      "kept": 1104,
+      "errors": 137,
+      "logical_error": 0.12409420289855072,
+      "logical_error_ci": [
+       0.10593970202991881,
+       0.14485571854284174
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

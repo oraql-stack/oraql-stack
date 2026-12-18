@@ -1,0 +1,2209 @@
+{
+ "schema_version": "1.3.0",
+ "n_atoms": 4,
+ "calibration_ref": "a744c6efe8d7c891",
+ "ops": [
+  {
+   "op_id": 0,
+   "name": "rz",
+   "targets": [
+    0
+   ],
+   "start_us": 0.0,
+   "duration_us": 0.0,
+   "source_op": 0,
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      0
+     ],
+     "p": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "origin": "record:rz"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      0
+     ],
+     "p": [
+      0.0
+     ],
+     "origin": "record:rz"
+    }
+   ],
+   "params": [
+    3.141592653589793
+   ],
+   "site_id": "S:0"
+  },
+  {
+   "op_id": 1,
+   "name": "ry",
+   "targets": [
+    0
+   ],
+   "start_us": 0.0,
+   "duration_us": 5.0,
+   "source_op": 0,
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      0
+     ],
+     "p": [
+      3.8767827133758156e-05,
+      4.255863609359284e-08,
+      3.8767827133674876e-05
+     ],
+     "origin": "record:ry@pi/2"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      0
+     ],
+     "p": [
+      0.00014998875056249084
+     ],
+     "origin": "record:ry@pi/2"
+    }
+   ],
+   "params": [
+    1.5707963267948966
+   ],
+   "site_id": "S:0"
+  },
+  {
+   "op_id": 2,
+   "name": "idle",
+   "targets": [
+    1
+   ],
+   "start_us": 0.0,
+   "duration_us": 5.0,
+   "source_op": -1,
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      1
+     ],
+     "p": [
+      2.0833332465277804e-08,
+      2.0833332465277804e-08,
+      1.041666519097235e-07
+     ],
+     "origin": "idle:unechoed"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      1
+     ],
+     "p": [
+      4.999998750000208e-07
+     ],
+     "origin": "idle:trap_loss"
+    }
+   ],
+   "echoed": false
+  },
+  {
+   "op_id": 3,
+   "name": "idle",
+   "targets": [
+    2
+   ],
+   "start_us": 0.0,
+   "duration_us": 513.9542532518756,
+   "source_op": -1,
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      2
+     ],
+     "p": [
+      2.1414668834029463e-06,
+      2.1414668834029463e-06,
+      0.0013168605731731357
+     ],
+     "origin": "idle:unechoed"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      2
+     ],
+     "p": [
+      5.139410460294184e-05
+     ],
+     "origin": "idle:trap_loss"
+    }
+   ],
+   "echoed": false
+  },
+  {
+   "op_id": 4,
+   "name": "idle",
+   "targets": [
+    3
+   ],
+   "start_us": 0.0,
+   "duration_us": 1359.2641037340193,
+   "source_op": -1,
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      3
+     ],
+     "p": [
+      5.663536279969813e-06,
+      5.663536279969813e-06,
+      0.009147513604413123
+     ],
+     "origin": "idle:unechoed"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      3
+     ],
+     "p": [
+      0.00013591717279743168
+     ],
+     "origin": "idle:trap_loss"
+    }
+   ],
+   "echoed": false
+  },
+  {
+   "op_id": 5,
+   "name": "move",
+   "targets": [
+    0
+   ],
+   "start_us": 5.0,
+   "duration_us": 261.0097077421037,
+   "source_op": -1,
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      0
+     ],
+     "p": [
+      1.087538083440406e-06,
+      1.087538083440406e-06,
+      0.00012940028575242793
+     ],
+     "origin": "move:echoed"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      0
+     ],
+     "p": [
+      0.001
+     ],
+     "origin": "record:move"
+    }
+   ],
+   "params": [
+    -5.0,
+    20.0
+   ],
+   "parallel_group": 0,
+   "site_id": "E1:0",
+   "echoed": true
+  },
+  {
+   "op_id": 6,
+   "name": "move",
+   "targets": [
+    1
+   ],
+   "start_us": 5.0,
+   "duration_us": 261.0097077421037,
+   "source_op": -1,
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      1
+     ],
+     "p": [
+      1.087538083440406e-06,
+      1.087538083440406e-06,
+      0.00033942679691188906
+     ],
+     "origin": "move:unechoed"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      1
+     ],
+     "p": [
+      0.001
+     ],
+     "origin": "record:move"
+    }
+   ],
+   "params": [
+    -13.0,
+    20.0
+   ],
+   "parallel_group": 0,
+   "site_id": "E1:0",
+   "echoed": false
+  },
+  {
+   "op_id": 7,
+   "name": "ry",
+   "targets": [
+    1
+   ],
+   "start_us": 266.0097077421037,
+   "duration_us": 5.0,
+   "source_op": 2,
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      1
+     ],
+     "p": [
+      3.8767827133758156e-05,
+      4.255863609359284e-08,
+      3.8767827133674876e-05
+     ],
+     "origin": "record:ry@pi/2"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      1
+     ],
+     "p": [
+      0.00014998875056249084
+     ],
+     "origin": "record:ry@pi/2"
+    }
+   ],
+   "params": [
+    -1.5707963267948966
+   ],
+   "site_id": "E1:0"
+  },
+  {
+   "op_id": 8,
+   "name": "idle",
+   "targets": [
+    0
+   ],
+   "start_us": 266.0097077421037,
+   "duration_us": 5.0,
+   "source_op": -1,
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      0
+     ],
+     "p": [
+      2.0833332465277804e-08,
+      2.0833332465277804e-08,
+      2.479160417545139e-06
+     ],
+     "origin": "idle:echoed"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      0
+     ],
+     "p": [
+      4.999998750000208e-07
+     ],
+     "origin": "idle:trap_loss"
+    }
+   ],
+   "echoed": true
+  },
+  {
+   "op_id": 9,
+   "name": "cz",
+   "targets": [
+    0,
+    1
+   ],
+   "start_us": 271.0097077421037,
+   "duration_us": 0.29704263391863284,
+   "source_op": 2,
+   "noise": [
+    {
+     "kind": "pauli2",
+     "targets": [
+      0,
+      1
+     ],
+     "p": [
+      1.7846267943423693e-05,
+      1.7846267943427142e-05,
+      0.0005430570064116732,
+      1.7846267949434696e-05,
+      1.7564243594607823e-09,
+      1.756424355084137e-09,
+      1.7906286988336264e-05,
+      1.784626794943003e-05,
+      1.7564243539247947e-09,
+      1.7564243544173978e-09,
+      1.7906286988335654e-05,
+      0.0005430568230606407,
+      1.7906286992255418e-05,
+      1.7906286992258288e-05,
+      0.0004910436432050862
+     ],
+     "origin": "record:cz+heating"
+    },
+    {
+     "kind": "correlated_loss",
+     "targets": [
+      0,
+      1
+     ],
+     "p": [
+      0.00015962702531741485,
+      0.00113823375047837,
+      0.0014526059160269167
+     ],
+     "origin": "record:cz"
+    }
+   ],
+   "zone": "E1",
+   "parallel_group": 1,
+   "site_id": "E1:0",
+   "added_quanta": [
+    0.10001611541083799,
+    0.10002157569121604
+   ]
+  },
+  {
+   "op_id": 10,
+   "name": "ry",
+   "targets": [
+    1
+   ],
+   "start_us": 271.30675037602236,
+   "duration_us": 5.0,
+   "source_op": 2,
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      1
+     ],
+     "p": [
+      3.8767827133758156e-05,
+      4.255863609359284e-08,
+      3.8767827133674876e-05
+     ],
+     "origin": "record:ry@pi/2"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      1
+     ],
+     "p": [
+      0.00014998875056249084
+     ],
+     "origin": "record:ry@pi/2"
+    }
+   ],
+   "params": [
+    1.5707963267948966
+   ],
+   "site_id": "E1:0"
+  },
+  {
+   "op_id": 11,
+   "name": "move",
+   "targets": [
+    0
+   ],
+   "start_us": 271.30675037602236,
+   "duration_us": 242.64750287585326,
+   "source_op": -1,
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      0
+     ],
+     "p": [
+      1.0110292176170524e-06,
+      1.0110292176170524e-06,
+      0.00012029800395812054
+     ],
+     "origin": "move:echoed"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      0
+     ],
+     "p": [
+      0.001
+     ],
+     "origin": "record:move"
+    }
+   ],
+   "params": [
+    5.0,
+    -20.0
+   ],
+   "parallel_group": 2,
+   "site_id": "S:0",
+   "echoed": true
+  },
+  {
+   "op_id": 12,
+   "name": "idle",
+   "targets": [
+    1
+   ],
+   "start_us": 276.30675037602236,
+   "duration_us": 237.6475028758532,
+   "source_op": -1,
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      1
+     ],
+     "p": [
+      9.901959676681016e-07,
+      9.901959676681016e-07,
+      0.00011781943750474129
+     ],
+     "origin": "idle:echoed"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      1
+     ],
+     "p": [
+      2.3764467908144103e-05
+     ],
+     "origin": "idle:trap_loss"
+    }
+   ],
+   "echoed": true
+  },
+  {
+   "op_id": 13,
+   "name": "move",
+   "targets": [
+    1
+   ],
+   "start_us": 513.9542532518756,
+   "duration_us": 295.0411025219408,
+   "source_op": -1,
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      1
+     ],
+     "p": [
+      1.2293349046362293e-06,
+      1.2293349046362293e-06,
+      0.0001462694561833909
+     ],
+     "origin": "move:echoed"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      1
+     ],
+     "p": [
+      0.001
+     ],
+     "origin": "record:move"
+    }
+   ],
+   "params": [
+    -2.0,
+    0.0
+   ],
+   "parallel_group": 3,
+   "site_id": "E1:0",
+   "echoed": true
+  },
+  {
+   "op_id": 14,
+   "name": "move",
+   "targets": [
+    2
+   ],
+   "start_us": 513.9542532518756,
+   "duration_us": 295.0411025219408,
+   "source_op": -1,
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      2
+     ],
+     "p": [
+      1.2293349046362293e-06,
+      1.2293349046362293e-06,
+      0.00043382754163109953
+     ],
+     "origin": "move:unechoed"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      2
+     ],
+     "p": [
+      0.001
+     ],
+     "origin": "record:move"
+    }
+   ],
+   "params": [
+    -23.0,
+    20.0
+   ],
+   "parallel_group": 3,
+   "site_id": "E1:0",
+   "echoed": false
+  },
+  {
+   "op_id": 15,
+   "name": "idle",
+   "targets": [
+    0
+   ],
+   "start_us": 513.9542532518756,
+   "duration_us": 264.04169943957163,
+   "source_op": -1,
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      0
+     ],
+     "p": [
+      1.1001713269038827e-06,
+      1.1001713269038827e-06,
+      0.00013090325042205864
+     ],
+     "origin": "idle:echoed"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      0
+     ],
+     "p": [
+      2.6403821356930004e-05
+     ],
+     "origin": "idle:trap_loss"
+    }
+   ],
+   "echoed": true
+  },
+  {
+   "op_id": 16,
+   "name": "rx",
+   "targets": [
+    0
+   ],
+   "start_us": 777.9959526914472,
+   "duration_us": 10.0,
+   "source_op": -1,
+   "params": [
+    3.141592653589793
+   ],
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      0
+     ],
+     "p": [
+      8.511727224270516e-08,
+      7.753565426768286e-05,
+      7.753565426734975e-05
+     ],
+     "origin": "echo:record:rx@pi"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      0
+     ],
+     "p": [
+      0.0002999775011247596
+     ],
+     "origin": "echo:record:rx@pi"
+    }
+   ]
+  },
+  {
+   "op_id": 17,
+   "name": "idle",
+   "targets": [
+    0
+   ],
+   "start_us": 787.9959526914472,
+   "duration_us": 908.537815352443,
+   "source_op": -1,
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      0
+     ],
+     "p": [
+      3.7855455696353323e-06,
+      3.7855455696353323e-06,
+      0.00045027706434727324
+     ],
+     "origin": "idle:echoed"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      0
+     ],
+     "p": [
+      9.084965445542255e-05
+     ],
+     "origin": "idle:trap_loss"
+    }
+   ],
+   "echoed": true
+  },
+  {
+   "op_id": 18,
+   "name": "ry",
+   "targets": [
+    2
+   ],
+   "start_us": 808.9953557738163,
+   "duration_us": 5.0,
+   "source_op": 4,
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      2
+     ],
+     "p": [
+      3.8767827133758156e-05,
+      4.255863609359284e-08,
+      3.8767827133674876e-05
+     ],
+     "origin": "record:ry@pi/2"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      2
+     ],
+     "p": [
+      0.00014998875056249084
+     ],
+     "origin": "record:ry@pi/2"
+    }
+   ],
+   "params": [
+    -1.5707963267948966
+   ],
+   "site_id": "E1:0"
+  },
+  {
+   "op_id": 19,
+   "name": "idle",
+   "targets": [
+    1
+   ],
+   "start_us": 808.9953557738163,
+   "duration_us": 5.0,
+   "source_op": -1,
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      1
+     ],
+     "p": [
+      2.0833332465277804e-08,
+      2.0833332465277804e-08,
+      2.479160417545139e-06
+     ],
+     "origin": "idle:echoed"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      1
+     ],
+     "p": [
+      4.999998750000208e-07
+     ],
+     "origin": "idle:trap_loss"
+    }
+   ],
+   "echoed": true
+  },
+  {
+   "op_id": 20,
+   "name": "cz",
+   "targets": [
+    1,
+    2
+   ],
+   "start_us": 813.9953557738163,
+   "duration_us": 0.29704263391863284,
+   "source_op": 4,
+   "noise": [
+    {
+     "kind": "pauli2",
+     "targets": [
+      1,
+      2
+     ],
+     "p": [
+      1.7846356867813104e-05,
+      1.7846356867815828e-05,
+      0.0005436852920993309,
+      1.7846246871561894e-05,
+      1.756427642536449e-09,
+      1.75642763737717e-09,
+      1.7906345649742075e-05,
+      1.7846246871562565e-05,
+      1.7564276368844302e-09,
+      1.7564276367104009e-09,
+      1.790634564974147e-05,
+      0.0005470430522095568,
+      1.790627381348269e-05,
+      1.7906273813484955e-05,
+      0.0004916672040805301
+     ],
+     "origin": "record:cz+heating"
+    },
+    {
+     "kind": "correlated_loss",
+     "targets": [
+      1,
+      2
+     ],
+     "p": [
+      0.00015962702531741485,
+      0.00113823375047837,
+      0.0014526059160269167
+     ],
+     "origin": "record:cz"
+    }
+   ],
+   "zone": "E1",
+   "parallel_group": 4,
+   "site_id": "E1:0",
+   "added_quanta": [
+    0.20002168798413103,
+    0.10002608002950962
+   ]
+  },
+  {
+   "op_id": 21,
+   "name": "ry",
+   "targets": [
+    2
+   ],
+   "start_us": 814.2923984077349,
+   "duration_us": 5.0,
+   "source_op": 4,
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      2
+     ],
+     "p": [
+      3.8767827133758156e-05,
+      4.255863609359284e-08,
+      3.8767827133674876e-05
+     ],
+     "origin": "record:ry@pi/2"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      2
+     ],
+     "p": [
+      0.00014998875056249084
+     ],
+     "origin": "record:ry@pi/2"
+    }
+   ],
+   "params": [
+    1.5707963267948966
+   ],
+   "site_id": "E1:0"
+  },
+  {
+   "op_id": 22,
+   "name": "move",
+   "targets": [
+    1
+   ],
+   "start_us": 814.2923984077349,
+   "duration_us": 168.99684380026943,
+   "source_op": -1,
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      1
+     ],
+     "p": [
+      7.041525241710394e-07,
+      7.041525241710394e-07,
+      8.378712979485462e-05
+     ],
+     "origin": "move:echoed:leg"
+    }
+   ],
+   "params": [
+    0.0,
+    -10.0
+   ],
+   "parallel_group": 5,
+   "site_id": "E1:0",
+   "segment": [
+    1,
+    3
+   ],
+   "echoed": true
+  },
+  {
+   "op_id": 23,
+   "name": "idle",
+   "targets": [
+    2
+   ],
+   "start_us": 819.2923984077349,
+   "duration_us": 8.580089177708942,
+   "source_op": -1,
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      2
+     ],
+     "p": [
+      3.575036901760925e-08,
+      3.575036901760925e-08,
+      4.254275815406924e-06
+     ],
+     "origin": "idle:echoed"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      2
+     ],
+     "p": [
+      8.58008549681348e-07
+     ],
+     "origin": "idle:trap_loss"
+    }
+   ],
+   "echoed": true
+  },
+  {
+   "op_id": 24,
+   "name": "rx",
+   "targets": [
+    2
+   ],
+   "start_us": 827.8724875854439,
+   "duration_us": 10.0,
+   "source_op": -1,
+   "params": [
+    3.141592653589793
+   ],
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      2
+     ],
+     "p": [
+      8.511727224270516e-08,
+      7.753565426768286e-05,
+      7.753565426734975e-05
+     ],
+     "origin": "echo:record:rx@pi"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      2
+     ],
+     "p": [
+      0.0002999775011247596
+     ],
+     "origin": "echo:record:rx@pi"
+    }
+   ]
+  },
+  {
+   "op_id": 25,
+   "name": "idle",
+   "targets": [
+    2
+   ],
+   "start_us": 837.8724875854439,
+   "duration_us": 511.3916161485754,
+   "source_op": -1,
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      2
+     ],
+     "p": [
+      2.1307893200412147e-06,
+      2.1307893200412147e-06,
+      0.00025349964955154197
+     ],
+     "origin": "idle:echoed"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      2
+     ],
+     "p": [
+      5.113785403022189e-05
+     ],
+     "origin": "idle:trap_loss"
+    }
+   ],
+   "echoed": true
+  },
+  {
+   "op_id": 26,
+   "name": "move",
+   "targets": [
+    1
+   ],
+   "start_us": 983.2892422080043,
+   "duration_us": 206.97801772574545,
+   "source_op": -1,
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      1
+     ],
+     "p": [
+      8.624069196957949e-07,
+      8.624069196957949e-07,
+      0.00010261589270709308
+     ],
+     "origin": "move:echoed:leg"
+    }
+   ],
+   "params": [
+    15.0,
+    0.0
+   ],
+   "parallel_group": 6,
+   "segment": [
+    2,
+    3
+   ],
+   "echoed": true
+  },
+  {
+   "op_id": 27,
+   "name": "move",
+   "targets": [
+    1
+   ],
+   "start_us": 1190.2672599337498,
+   "duration_us": 168.99684380026943,
+   "source_op": -1,
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      1
+     ],
+     "p": [
+      7.041525241710394e-07,
+      7.041525241710394e-07,
+      8.378712979485462e-05
+     ],
+     "origin": "move:echoed"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      1
+     ],
+     "p": [
+      0.001
+     ],
+     "origin": "record:move"
+    }
+   ],
+   "params": [
+    0.0,
+    -10.0
+   ],
+   "parallel_group": 7,
+   "site_id": "S:1",
+   "segment": [
+    3,
+    3
+   ],
+   "echoed": true
+  },
+  {
+   "op_id": 28,
+   "name": "rx",
+   "targets": [
+    2
+   ],
+   "start_us": 1349.2641037340193,
+   "duration_us": 10.0,
+   "source_op": -1,
+   "params": [
+    3.141592653589793
+   ],
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      2
+     ],
+     "p": [
+      8.511727224270516e-08,
+      7.753565426768286e-05,
+      7.753565426734975e-05
+     ],
+     "origin": "echo:record:rx@pi"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      2
+     ],
+     "p": [
+      0.0002999775011247596
+     ],
+     "origin": "echo:record:rx@pi"
+    }
+   ]
+  },
+  {
+   "op_id": 29,
+   "name": "move",
+   "targets": [
+    2
+   ],
+   "start_us": 1359.2641037340193,
+   "duration_us": 331.9726216759523,
+   "source_op": -1,
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      2
+     ],
+     "p": [
+      1.3832154303991664e-06,
+      1.3832154303991664e-06,
+      0.0001645755470007147
+     ],
+     "origin": "move:echoed"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      2
+     ],
+     "p": [
+      0.001
+     ],
+     "origin": "record:move"
+    }
+   ],
+   "params": [
+    -2.0,
+    0.0
+   ],
+   "parallel_group": 8,
+   "site_id": "E1:0",
+   "echoed": true
+  },
+  {
+   "op_id": 30,
+   "name": "move",
+   "targets": [
+    3
+   ],
+   "start_us": 1359.2641037340193,
+   "duration_us": 331.9726216759523,
+   "source_op": -1,
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      3
+     ],
+     "p": [
+      1.3832154303991664e-06,
+      1.3832154303991664e-06,
+      0.0005493423707137981
+     ],
+     "origin": "move:unechoed"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      3
+     ],
+     "p": [
+      0.001
+     ],
+     "origin": "record:move"
+    }
+   ],
+   "params": [
+    -33.0,
+    20.0
+   ],
+   "parallel_group": 8,
+   "site_id": "E1:0",
+   "echoed": false
+  },
+  {
+   "op_id": 31,
+   "name": "rx",
+   "targets": [
+    1
+   ],
+   "start_us": 1359.2641037340193,
+   "duration_us": 10.0,
+   "source_op": -1,
+   "params": [
+    3.141592653589793
+   ],
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      1
+     ],
+     "p": [
+      8.511727224270516e-08,
+      7.753565426768286e-05,
+      7.753565426734975e-05
+     ],
+     "origin": "echo:record:rx@pi"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      1
+     ],
+     "p": [
+      0.0002999775011247596
+     ],
+     "origin": "echo:record:rx@pi"
+    }
+   ]
+  },
+  {
+   "op_id": 32,
+   "name": "idle",
+   "targets": [
+    1
+   ],
+   "start_us": 1369.2641037340193,
+   "duration_us": 327.2696643098709,
+   "source_op": -1,
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      1
+     ],
+     "p": [
+      1.3636198823592384e-06,
+      1.3636198823592384e-06,
+      0.00016224443883507277
+     ],
+     "origin": "idle:echoed"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      1
+     ],
+     "p": [
+      3.2726430909663215e-05
+     ],
+     "origin": "idle:trap_loss"
+    }
+   ],
+   "echoed": true
+  },
+  {
+   "op_id": 33,
+   "name": "ry",
+   "targets": [
+    3
+   ],
+   "start_us": 1691.2367254099715,
+   "duration_us": 5.0,
+   "source_op": 6,
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      3
+     ],
+     "p": [
+      3.8767827133758156e-05,
+      4.255863609359284e-08,
+      3.8767827133674876e-05
+     ],
+     "origin": "record:ry@pi/2"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      3
+     ],
+     "p": [
+      0.00014998875056249084
+     ],
+     "origin": "record:ry@pi/2"
+    }
+   ],
+   "params": [
+    -1.5707963267948966
+   ],
+   "site_id": "E1:0"
+  },
+  {
+   "op_id": 34,
+   "name": "idle",
+   "targets": [
+    2
+   ],
+   "start_us": 1691.2367254099715,
+   "duration_us": 5.0,
+   "source_op": -1,
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      2
+     ],
+     "p": [
+      2.0833332465277804e-08,
+      2.0833332465277804e-08,
+      2.479160417545139e-06
+     ],
+     "origin": "idle:echoed"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      2
+     ],
+     "p": [
+      4.999998750000208e-07
+     ],
+     "origin": "idle:trap_loss"
+    }
+   ],
+   "echoed": true
+  },
+  {
+   "op_id": 35,
+   "name": "cz",
+   "targets": [
+    2,
+    3
+   ],
+   "start_us": 1696.2367254099715,
+   "duration_us": 0.29704263391863284,
+   "source_op": 6,
+   "noise": [
+    {
+     "kind": "pauli2",
+     "targets": [
+      2,
+      3
+     ],
+     "p": [
+      1.7846356869643454e-05,
+      1.7846356869646178e-05,
+      0.0005436857290674761,
+      1.7846246879734404e-05,
+      1.7564276430204849e-09,
+      1.7564276378611588e-09,
+      1.7906345651023948e-05,
+      1.784624687973507e-05,
+      1.7564276373683806e-09,
+      1.7564276371943212e-09,
+      1.7906345651023338e-05,
+      0.0005470432955761797,
+      1.790627381890649e-05,
+      1.7906273818908754e-05,
+      0.0004916672960143864
+     ],
+     "origin": "record:cz+heating"
+    },
+    {
+     "kind": "correlated_loss",
+     "targets": [
+      2,
+      3
+     ],
+     "p": [
+      0.00015962702531741485,
+      0.00113823375047837,
+      0.0014526059160269167
+     ],
+     "origin": "record:cz"
+    }
+   ],
+   "zone": "E1",
+   "parallel_group": 9,
+   "site_id": "E1:0",
+   "added_quanta": [
+    0.20002617763924804,
+    0.10003633522513171
+   ]
+  },
+  {
+   "op_id": 36,
+   "name": "ry",
+   "targets": [
+    3
+   ],
+   "start_us": 1696.5337680438902,
+   "duration_us": 5.0,
+   "source_op": 6,
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      3
+     ],
+     "p": [
+      3.8767827133758156e-05,
+      4.255863609359284e-08,
+      3.8767827133674876e-05
+     ],
+     "origin": "record:ry@pi/2"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      3
+     ],
+     "p": [
+      0.00014998875056249084
+     ],
+     "origin": "record:ry@pi/2"
+    }
+   ],
+   "params": [
+    1.5707963267948966
+   ],
+   "site_id": "E1:0"
+  },
+  {
+   "op_id": 37,
+   "name": "move",
+   "targets": [
+    0
+   ],
+   "start_us": 1696.5337680438902,
+   "duration_us": 238.99762850058852,
+   "source_op": -1,
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      0
+     ],
+     "p": [
+      9.958214687597236e-07,
+      9.958214687597236e-07,
+      0.0001184887139524854
+     ],
+     "origin": "move:echoed"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      0
+     ],
+     "p": [
+      0.001
+     ],
+     "origin": "record:move"
+    }
+   ],
+   "params": [
+    0.0,
+    -20.0
+   ],
+   "parallel_group": 10,
+   "site_id": "R:0",
+   "echoed": true
+  },
+  {
+   "op_id": 38,
+   "name": "move",
+   "targets": [
+    1
+   ],
+   "start_us": 1696.5337680438902,
+   "duration_us": 238.99762850058852,
+   "source_op": -1,
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      1
+     ],
+     "p": [
+      9.958214687597236e-07,
+      9.958214687597236e-07,
+      0.0001184887139524854
+     ],
+     "origin": "move:echoed"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      1
+     ],
+     "p": [
+      0.001
+     ],
+     "origin": "record:move"
+    }
+   ],
+   "params": [
+    0.0,
+    -20.0
+   ],
+   "parallel_group": 10,
+   "site_id": "R:1",
+   "echoed": true
+  },
+  {
+   "op_id": 39,
+   "name": "rx",
+   "targets": [
+    2
+   ],
+   "start_us": 1696.5337680438902,
+   "duration_us": 10.0,
+   "source_op": -1,
+   "params": [
+    3.141592653589793
+   ],
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      2
+     ],
+     "p": [
+      8.511727224270516e-08,
+      7.753565426768286e-05,
+      7.753565426734975e-05
+     ],
+     "origin": "echo:record:rx@pi"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      2
+     ],
+     "p": [
+      0.0002999775011247596
+     ],
+     "origin": "echo:record:rx@pi"
+    }
+   ]
+  },
+  {
+   "op_id": 40,
+   "name": "rx",
+   "targets": [
+    3
+   ],
+   "start_us": 1701.5337680438902,
+   "duration_us": 10.0,
+   "source_op": -1,
+   "params": [
+    3.141592653589793
+   ],
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      3
+     ],
+     "p": [
+      8.511727224270516e-08,
+      7.753565426768286e-05,
+      7.753565426734975e-05
+     ],
+     "origin": "echo:record:rx@pi"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      3
+     ],
+     "p": [
+      0.0002999775011247596
+     ],
+     "origin": "echo:record:rx@pi"
+    }
+   ]
+  },
+  {
+   "op_id": 41,
+   "name": "idle",
+   "targets": [
+    2
+   ],
+   "start_us": 1706.5337680438902,
+   "duration_us": 218.99762850058846,
+   "source_op": -1,
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      2
+     ],
+     "p": [
+      9.124884534780444e-07,
+      9.124884534780444e-07,
+      0.00010857433668170587
+     ],
+     "origin": "idle:echoed"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      2
+     ],
+     "p": [
+      2.1899523052002912e-05
+     ],
+     "origin": "idle:trap_loss"
+    },
+    {
+     "kind": "pauli1",
+     "targets": [
+      2
+     ],
+     "p": [
+      0.0,
+      0.0,
+      1.0556230565944135e-05
+     ],
+     "origin": "detuning:heat"
+    }
+   ],
+   "echoed": true
+  },
+  {
+   "op_id": 42,
+   "name": "idle",
+   "targets": [
+    3
+   ],
+   "start_us": 1711.5337680438902,
+   "duration_us": 213.99762850058846,
+   "source_op": -1,
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      3
+     ],
+     "p": [
+      8.916551953173631e-07,
+      8.916551953173631e-07,
+      0.00010609571112535038
+     ],
+     "origin": "idle:echoed"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      3
+     ],
+     "p": [
+      2.1399533876767152e-05
+     ],
+     "origin": "idle:trap_loss"
+    },
+    {
+     "kind": "pauli1",
+     "targets": [
+      3
+     ],
+     "p": [
+      0.0,
+      0.0,
+      0.00014590836441840337
+     ],
+     "origin": "detuning:static"
+    },
+    {
+     "kind": "pauli1",
+     "targets": [
+      3
+     ],
+     "p": [
+      0.0,
+      0.0,
+      1.0103606119031521e-05
+     ],
+     "origin": "detuning:heat"
+    }
+   ],
+   "echoed": true
+  },
+  {
+   "op_id": 43,
+   "name": "rx",
+   "targets": [
+    2
+   ],
+   "start_us": 1925.5313965444786,
+   "duration_us": 10.0,
+   "source_op": -1,
+   "params": [
+    3.141592653589793
+   ],
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      2
+     ],
+     "p": [
+      8.511727224270516e-08,
+      7.753565426768286e-05,
+      7.753565426734975e-05
+     ],
+     "origin": "echo:record:rx@pi"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      2
+     ],
+     "p": [
+      0.0002999775011247596
+     ],
+     "origin": "echo:record:rx@pi"
+    }
+   ]
+  },
+  {
+   "op_id": 44,
+   "name": "rx",
+   "targets": [
+    3
+   ],
+   "start_us": 1925.5313965444786,
+   "duration_us": 10.0,
+   "source_op": -1,
+   "params": [
+    3.141592653589793
+   ],
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      3
+     ],
+     "p": [
+      8.511727224270516e-08,
+      7.753565426768286e-05,
+      7.753565426734975e-05
+     ],
+     "origin": "echo:record:rx@pi"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      3
+     ],
+     "p": [
+      0.0002999775011247596
+     ],
+     "origin": "echo:record:rx@pi"
+    }
+   ]
+  },
+  {
+   "op_id": 45,
+   "name": "move",
+   "targets": [
+    2
+   ],
+   "start_us": 1935.5313965444786,
+   "duration_us": 384.8365337955029,
+   "source_op": -1,
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      2
+     ],
+     "p": [
+      1.60348041516039e-06,
+      1.60348041516039e-06,
+      0.0001907777664421954
+     ],
+     "origin": "move:echoed"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      2
+     ],
+     "p": [
+      0.001
+     ],
+     "origin": "record:move"
+    }
+   ],
+   "params": [
+    25.0,
+    -40.0
+   ],
+   "parallel_group": 11,
+   "site_id": "R:2",
+   "echoed": true
+  },
+  {
+   "op_id": 46,
+   "name": "move",
+   "targets": [
+    3
+   ],
+   "start_us": 1935.5313965444786,
+   "duration_us": 384.8365337955029,
+   "source_op": -1,
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      3
+     ],
+     "p": [
+      1.60348041516039e-06,
+      1.60348041516039e-06,
+      0.0001907777664421954
+     ],
+     "origin": "move:echoed"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      3
+     ],
+     "p": [
+      0.001
+     ],
+     "origin": "record:move"
+    }
+   ],
+   "params": [
+    33.0,
+    -40.0
+   ],
+   "parallel_group": 11,
+   "site_id": "R:3",
+   "echoed": true
+  },
+  {
+   "op_id": 47,
+   "name": "rx",
+   "targets": [
+    0
+   ],
+   "start_us": 1935.5313965444786,
+   "duration_us": 10.0,
+   "source_op": -1,
+   "params": [
+    3.141592653589793
+   ],
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      0
+     ],
+     "p": [
+      8.511727224270516e-08,
+      7.753565426768286e-05,
+      7.753565426734975e-05
+     ],
+     "origin": "echo:record:rx@pi"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      0
+     ],
+     "p": [
+      0.0002999775011247596
+     ],
+     "origin": "echo:record:rx@pi"
+    }
+   ]
+  },
+  {
+   "op_id": 48,
+   "name": "idle",
+   "targets": [
+    1
+   ],
+   "start_us": 1935.5313965444786,
+   "duration_us": 374.83653379550265,
+   "source_op": -1,
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      1
+     ],
+     "p": [
+      1.5618140122682581e-06,
+      1.5618140122682581e-06,
+      0.0001858213316670918
+     ],
+     "origin": "idle:echoed"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      1
+     ],
+     "p": [
+      3.748295087619242e-05
+     ],
+     "origin": "idle:trap_loss"
+    },
+    {
+     "kind": "pauli1",
+     "targets": [
+      1
+     ],
+     "p": [
+      0.0,
+      0.0,
+      0.00010018115337512683
+     ],
+     "origin": "detuning:static"
+    },
+    {
+     "kind": "pauli1",
+     "targets": [
+      1
+     ],
+     "p": [
+      0.0,
+      0.0,
+      0.00045234571186465245
+     ],
+     "origin": "detuning:heat"
+    }
+   ],
+   "echoed": true
+  },
+  {
+   "op_id": 49,
+   "name": "idle",
+   "targets": [
+    0
+   ],
+   "start_us": 1945.5313965444786,
+   "duration_us": 374.83653379550265,
+   "source_op": -1,
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      0
+     ],
+     "p": [
+      1.5618140122682581e-06,
+      1.5618140122682581e-06,
+      0.0001858213316670918
+     ],
+     "origin": "idle:echoed"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      0
+     ],
+     "p": [
+      3.748295087619242e-05
+     ],
+     "origin": "idle:trap_loss"
+    },
+    {
+     "kind": "pauli1",
+     "targets": [
+      0
+     ],
+     "p": [
+      0.0,
+      0.0,
+      0.00017019383122547342
+     ],
+     "origin": "detuning:heat"
+    }
+   ],
+   "echoed": true
+  },
+  {
+   "op_id": 50,
+   "name": "rx",
+   "targets": [
+    1
+   ],
+   "start_us": 2310.3679303399813,
+   "duration_us": 10.0,
+   "source_op": -1,
+   "params": [
+    3.141592653589793
+   ],
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      1
+     ],
+     "p": [
+      8.511727224270516e-08,
+      7.753565426768286e-05,
+      7.753565426734975e-05
+     ],
+     "origin": "echo:record:rx@pi"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      1
+     ],
+     "p": [
+      0.0002999775011247596
+     ],
+     "origin": "echo:record:rx@pi"
+    }
+   ]
+  },
+  {
+   "op_id": 51,
+   "name": "measure",
+   "targets": [
+    0
+   ],
+   "start_us": 2320.3679303399813,
+   "duration_us": 500.0,
+   "source_op": 8,
+   "noise": [
+    {
+     "kind": "loss",
+     "targets": [
+      0
+     ],
+     "p": [
+      0.001
+     ],
+     "origin": "readout"
+    },
+    {
+     "kind": "readout_flip",
+     "targets": [
+      0
+     ],
+     "p": [
+      0.00085,
+      0.00085
+     ],
+     "origin": "readout"
+    }
+   ],
+   "zone": "R",
+   "parallel_group": 12,
+   "measure_slot": 0,
+   "site_id": "R:0"
+  },
+  {
+   "op_id": 52,
+   "name": "measure",
+   "targets": [
+    1
+   ],
+   "start_us": 2320.3679303399813,
+   "duration_us": 500.0,
+   "source_op": 8,
+   "noise": [
+    {
+     "kind": "loss",
+     "targets": [
+      1
+     ],
+     "p": [
+      0.001
+     ],
+     "origin": "readout"
+    },
+    {
+     "kind": "readout_flip",
+     "targets": [
+      1
+     ],
+     "p": [
+      0.00085,
+      0.00085
+     ],
+     "origin": "readout"
+    }
+   ],
+   "zone": "R",
+   "parallel_group": 12,
+   "measure_slot": 1,
+   "site_id": "R:1"
+  },
+  {
+   "op_id": 53,
+   "name": "measure",
+   "targets": [
+    2
+   ],
+   "start_us": 2320.3679303399813,
+   "duration_us": 500.0,
+   "source_op": 8,
+   "noise": [
+    {
+     "kind": "loss",
+     "targets": [
+      2
+     ],
+     "p": [
+      0.001
+     ],
+     "origin": "readout"
+    },
+    {
+     "kind": "readout_flip",
+     "targets": [
+      2
+     ],
+     "p": [
+      0.00085,
+      0.00085
+     ],
+     "origin": "readout"
+    }
+   ],
+   "zone": "R",
+   "parallel_group": 12,
+   "measure_slot": 2,
+   "site_id": "R:2"
+  },
+  {
+   "op_id": 54,
+   "name": "measure",
+   "targets": [
+    3
+   ],
+   "start_us": 2320.3679303399813,
+   "duration_us": 500.0,
+   "source_op": 8,
+   "noise": [
+    {
+     "kind": "loss",
+     "targets": [
+      3
+     ],
+     "p": [
+      0.001
+     ],
+     "origin": "readout"
+    },
+    {
+     "kind": "readout_flip",
+     "targets": [
+      3
+     ],
+     "p": [
+      0.00085,
+      0.00085
+     ],
+     "origin": "readout"
+    }
+   ],
+   "zone": "R",
+   "parallel_group": 12,
+   "measure_slot": 3,
+   "site_id": "R:3"
+  }
+ ],
+ "total_duration_us": 2820.3679303399813,
+ "diagnostics": [],
+ "echo": {
+  "enabled": true,
+  "min_us": 479.8918890989942,
+  "source": "record",
+  "rule": "stretch"
+ },
+ "motion": "lane"
+}

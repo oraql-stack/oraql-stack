@@ -1,0 +1,34 @@
+{
+  "format_version": "0.2.0",
+  "dialect": "nadsl",
+  "n_qubits": 2,
+  "statements": [
+    {
+      "kind": "gate",
+      "name": "rx",
+      "targets": [
+        0
+      ],
+      "args": [
+        1.5707963267948966
+      ]
+    },
+    {
+      "kind": "gate",
+      "name": "cz",
+      "targets": [
+        0,
+        1
+      ]
+    },
+    {
+      "kind": "measure",
+      "name": "m",
+      "targets": [
+        0,
+        1
+      ]
+    }
+  ],
+  "text": "rx(1.5707963267948966) 0\ncz 0 1\nm 0 1\n"
+}

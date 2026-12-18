@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bacon–Shor Memory Inspector</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+{{COMMON_CSS}}</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="eyebrow">oraql-stack · neutral-atom stack · PPVM target</div>
+    <h1>Bacon–Shor Memory Inspector</h1>
+    <p>A [[16,1,4]] Bacon–Shor memory traced through every layer of the stack, from the twirled gate channels of L2 to logical error rates from PPVM sampling. Each of its 24 weight-2 gauge operators is measured with one ancilla; stabilizers are products of gauge outcomes, and PyMatching corrects, with erasure weights for lost atoms.</p>
+    <div class="meta" id="meta"></div>
+    <div class="jump" aria-label="Go to"><a href="#L5" data-tab="L5">Results and decoding</a><a href="#L3" data-tab="L3">Schedule with mobile data</a><a href="#B" data-tab="B">Backend checks</a>{{LINKS}}</div>
+  </header>
+  <div class="summary" id="summary"></div>
+  <div class="shell">
+    <nav class="stack" id="nav" role="tablist" aria-label="Layers"></nav>
+    <main id="panels"></main>
+  </div>
+</div>
+<div id="tip"></div>
+<script id="data" type="application/json">{{DATA}}</script>
+<script>
+{{COMMON_JS}}
+codePage(D, {
+  l5Lede: "The code has distance 4, so it corrects any single fault. Detectors are Stim <code>DETECTOR</code> instructions: the stabilizers fixed by the preparation from round 0, the others round-to-round, and a final comparison of the data parity with the last round. PyMatching decodes on the detector error model of the decoder-ready noisy circuit; a shot with lost atoms is decoded on a graph whose erased-measurement edges have weight 0. Postselection on all detectors is reported for comparison.",
+  codeNote: "X stabilizer: X on two adjacent rows, the product of that row pair's four X gauges. Z stabilizer: Z on two adjacent columns, the product of four Z gauges. 12 ancillas measure the X gauges, are reset, then measure the Z gauges.",
+  decodingNote: "An ancilla fault between its two gates spreads to one data atom only, so weight-2 gauges need no cat state or verifier.",
+  kinds: { 0: "X stabilizer", 1: "Z stabilizer", 2: "final data parity" },
+  timelineCaption: "1 round, Z basis", docCaption: "1 round, Z basis", scheduleCaption: "1 round, Z basis",
+  l3Lede: "Every atom is mobile here. A gauge layer never pairs all 16 data atoms, and a zone-wide Rydberg pulse would hit unpaired atoms in a fixed data zone, so data atoms live in storage S and move into the entangling zone E1 for their gates, like the ancillas; measured ancillas go to readout R.",
+  l3TimeNote: "Data atoms move about four times per round and are never reset, so their heating leaves the linear model's range from round 4 (L3-HEATING-RANGE).",
+});
+</script>
+</body>
+</html>

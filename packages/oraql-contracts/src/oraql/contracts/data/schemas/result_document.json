@@ -1,0 +1,190 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nadsl.local/schemas/result_document.json",
+  "$defs": {
+    "ResultDocument": {
+      "type": "object",
+      "description": "One result: tidy tables, Vega-Lite figures that draw them, and where the numbers come from. Produced by `oraql.lab.views`; read by the visualizer, `scripts.figure` and MCP tools.",
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "description": "semver of this schema",
+          "pattern": "^0\\.[0-9]+\\.[0-9]+$"
+        },
+        "id": {
+          "type": "string",
+          "description": "stable id, for example `leakage`; a job's document is `job:<job id>`"
+        },
+        "title": {
+          "type": "string"
+        },
+        "question": {
+          "type": "string",
+          "description": "the question the result answers, shown as its heading"
+        },
+        "provenance": {
+          "$ref": "#/$defs/ResultProvenance"
+        },
+        "tables": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ResultTable"
+          }
+        },
+        "figures": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ResultFigure"
+          }
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "how to read the result and what it leaves out"
+        }
+      },
+      "required": [
+        "schema_version",
+        "id",
+        "title",
+        "question",
+        "provenance",
+        "tables",
+        "figures"
+      ],
+      "additionalProperties": false
+    },
+    "ResultProvenance": {
+      "type": "object",
+      "description": "Where the numbers of a result come from.",
+      "properties": {
+        "script": {
+          "type": "string",
+          "description": "command that writes the sources, for example `python -m scripts.leakage_study`"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ResultSource"
+          },
+          "description": "files or jobs the tables are read from"
+        },
+        "generated": {
+          "type": "string",
+          "description": "ISO date, for documents not stored in the repository (jobs)"
+        },
+        "build": {
+          "type": "object",
+          "description": "the software that produced the rows: the PPVM build (commit, patches with their sha256) and package versions (`oraql.lab.provenance.build`); for documents not stored in the repository, whose build is in `design/regenerate_receipt.json`"
+        }
+      },
+      "required": [
+        "script",
+        "sources"
+      ],
+      "additionalProperties": false
+    },
+    "ResultSource": {
+      "type": "object",
+      "description": "A source of a result and the hash of its contents.",
+      "properties": {
+        "path": {
+          "type": "string",
+          "description": "path relative to the repository root, or `job:<job id>`"
+        },
+        "ref": {
+          "type": "string",
+          "description": "16 hex digits of the sha256 of the sorted-key JSON of its contents"
+        }
+      },
+      "required": [
+        "path",
+        "ref"
+      ],
+      "additionalProperties": false
+    },
+    "ResultTable": {
+      "type": "object",
+      "description": "Tidy rows: one value per cell and one unit per column. The standard error of column `x` is column `x_se`.",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "unique within the document"
+        },
+        "columns": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ResultColumn"
+          },
+          "description": "in display order; every row has exactly these keys"
+        },
+        "rows": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        }
+      },
+      "required": [
+        "name",
+        "columns",
+        "rows"
+      ],
+      "additionalProperties": false
+    },
+    "ResultColumn": {
+      "type": "object",
+      "description": "One column of a `ResultTable`.",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "never `p_L` or `p_l`: a failure probability is `p_fail_any_observable` or `p_fail_per_observable` (`oraql.contracts.estimands`)"
+        },
+        "unit": {
+          "type": "string",
+          "description": "unit string, `1` for dimensionless numbers and labels"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "unit"
+      ],
+      "additionalProperties": false
+    },
+    "ResultFigure": {
+      "type": "object",
+      "description": "A figure: a Vega-Lite spec that draws one table.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "unique within the document"
+        },
+        "title": {
+          "type": "string"
+        },
+        "table": {
+          "type": "string",
+          "description": "`ResultTable.name` of the rows it draws; a concat of panels may name further tables in their own `data`"
+        },
+        "spec": {
+          "type": "object",
+          "description": "Vega-Lite spec with data `{\"name\": table}` and no config (the theme is applied when rendered); checked against Vega-Lite's own schema by `oraql.lab.views`"
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "table",
+        "spec"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "title": "ResultDocument",
+  "$ref": "#/$defs/ResultDocument"
+}

@@ -1,0 +1,2481 @@
+{
+ "format_version": "0.2.0",
+ "dialect": "stim",
+ "n_qubits": 7,
+ "statements": [
+  {
+   "kind": "reset",
+   "name": "r",
+   "targets": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "annotation",
+   "name": "round",
+   "targets": [],
+   "args": [
+    0
+   ]
+  },
+  {
+   "kind": "reset",
+   "name": "rx",
+   "targets": [
+    5
+   ]
+  },
+  {
+   "kind": "reset",
+   "name": "r",
+   "targets": [
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    0
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    1
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    2
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    3
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "measure",
+   "name": "mx",
+   "targets": [
+    5
+   ]
+  },
+  {
+   "kind": "measure",
+   "name": "m",
+   "targets": [
+    6
+   ]
+  },
+  {
+   "kind": "detector",
+   "name": "detector",
+   "targets": [
+    -1
+   ],
+   "args": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "reset",
+   "name": "rx",
+   "targets": [
+    5
+   ]
+  },
+  {
+   "kind": "reset",
+   "name": "r",
+   "targets": [
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    1
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    2
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    3
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    4
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "measure",
+   "name": "mx",
+   "targets": [
+    5
+   ]
+  },
+  {
+   "kind": "measure",
+   "name": "m",
+   "targets": [
+    6
+   ]
+  },
+  {
+   "kind": "detector",
+   "name": "detector",
+   "targets": [
+    -1
+   ],
+   "args": [
+    0.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "reset",
+   "name": "rx",
+   "targets": [
+    5
+   ]
+  },
+  {
+   "kind": "reset",
+   "name": "r",
+   "targets": [
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    0
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    2
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    3
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    4
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "measure",
+   "name": "mx",
+   "targets": [
+    5
+   ]
+  },
+  {
+   "kind": "measure",
+   "name": "m",
+   "targets": [
+    6
+   ]
+  },
+  {
+   "kind": "detector",
+   "name": "detector",
+   "targets": [
+    -1
+   ],
+   "args": [
+    0.0,
+    1.0,
+    2.0
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "reset",
+   "name": "rx",
+   "targets": [
+    5
+   ]
+  },
+  {
+   "kind": "reset",
+   "name": "r",
+   "targets": [
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    0
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    1
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    3
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    4
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "measure",
+   "name": "mx",
+   "targets": [
+    5
+   ]
+  },
+  {
+   "kind": "measure",
+   "name": "m",
+   "targets": [
+    6
+   ]
+  },
+  {
+   "kind": "detector",
+   "name": "detector",
+   "targets": [
+    -1
+   ],
+   "args": [
+    0.0,
+    1.0,
+    3.0
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "reset",
+   "name": "rx",
+   "targets": [
+    5
+   ]
+  },
+  {
+   "kind": "reset",
+   "name": "r",
+   "targets": [
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    0
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    1
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    2
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    3
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    4
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "measure",
+   "name": "mx",
+   "targets": [
+    5
+   ]
+  },
+  {
+   "kind": "measure",
+   "name": "m",
+   "targets": [
+    6
+   ]
+  },
+  {
+   "kind": "detector",
+   "name": "detector",
+   "targets": [
+    -1
+   ],
+   "args": [
+    0.0,
+    1.0,
+    4.0
+   ]
+  },
+  {
+   "kind": "detector",
+   "name": "detector",
+   "targets": [
+    -2
+   ],
+   "args": [
+    0.0,
+    3.0,
+    0.0
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "reset",
+   "name": "rx",
+   "targets": [
+    5
+   ]
+  },
+  {
+   "kind": "reset",
+   "name": "r",
+   "targets": [
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    0
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    1
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    2
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    3
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    4
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "measure",
+   "name": "mx",
+   "targets": [
+    5
+   ]
+  },
+  {
+   "kind": "measure",
+   "name": "m",
+   "targets": [
+    6
+   ]
+  },
+  {
+   "kind": "detector",
+   "name": "detector",
+   "targets": [
+    -1
+   ],
+   "args": [
+    0.0,
+    1.0,
+    5.0
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "annotation",
+   "name": "round",
+   "targets": [],
+   "args": [
+    1
+   ]
+  },
+  {
+   "kind": "reset",
+   "name": "rx",
+   "targets": [
+    5
+   ]
+  },
+  {
+   "kind": "reset",
+   "name": "r",
+   "targets": [
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    0
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    1
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    2
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    3
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "measure",
+   "name": "mx",
+   "targets": [
+    5
+   ]
+  },
+  {
+   "kind": "measure",
+   "name": "m",
+   "targets": [
+    6
+   ]
+  },
+  {
+   "kind": "detector",
+   "name": "detector",
+   "targets": [
+    -1
+   ],
+   "args": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "kind": "detector",
+   "name": "detector",
+   "targets": [
+    -14,
+    -2
+   ],
+   "args": [
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "reset",
+   "name": "rx",
+   "targets": [
+    5
+   ]
+  },
+  {
+   "kind": "reset",
+   "name": "r",
+   "targets": [
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    1
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    2
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    3
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    4
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "measure",
+   "name": "mx",
+   "targets": [
+    5
+   ]
+  },
+  {
+   "kind": "measure",
+   "name": "m",
+   "targets": [
+    6
+   ]
+  },
+  {
+   "kind": "detector",
+   "name": "detector",
+   "targets": [
+    -1
+   ],
+   "args": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "kind": "detector",
+   "name": "detector",
+   "targets": [
+    -14,
+    -2
+   ],
+   "args": [
+    1.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "reset",
+   "name": "rx",
+   "targets": [
+    5
+   ]
+  },
+  {
+   "kind": "reset",
+   "name": "r",
+   "targets": [
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    0
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    2
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    3
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    4
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "measure",
+   "name": "mx",
+   "targets": [
+    5
+   ]
+  },
+  {
+   "kind": "measure",
+   "name": "m",
+   "targets": [
+    6
+   ]
+  },
+  {
+   "kind": "detector",
+   "name": "detector",
+   "targets": [
+    -1
+   ],
+   "args": [
+    1.0,
+    1.0,
+    2.0
+   ]
+  },
+  {
+   "kind": "detector",
+   "name": "detector",
+   "targets": [
+    -14,
+    -2
+   ],
+   "args": [
+    1.0,
+    0.0,
+    2.0
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "reset",
+   "name": "rx",
+   "targets": [
+    5
+   ]
+  },
+  {
+   "kind": "reset",
+   "name": "r",
+   "targets": [
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    0
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    1
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    3
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    4
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "measure",
+   "name": "mx",
+   "targets": [
+    5
+   ]
+  },
+  {
+   "kind": "measure",
+   "name": "m",
+   "targets": [
+    6
+   ]
+  },
+  {
+   "kind": "detector",
+   "name": "detector",
+   "targets": [
+    -1
+   ],
+   "args": [
+    1.0,
+    1.0,
+    3.0
+   ]
+  },
+  {
+   "kind": "detector",
+   "name": "detector",
+   "targets": [
+    -14,
+    -2
+   ],
+   "args": [
+    1.0,
+    0.0,
+    3.0
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "reset",
+   "name": "rx",
+   "targets": [
+    5
+   ]
+  },
+  {
+   "kind": "reset",
+   "name": "r",
+   "targets": [
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    0
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    1
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    2
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    3
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    4
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "measure",
+   "name": "mx",
+   "targets": [
+    5
+   ]
+  },
+  {
+   "kind": "measure",
+   "name": "m",
+   "targets": [
+    6
+   ]
+  },
+  {
+   "kind": "detector",
+   "name": "detector",
+   "targets": [
+    -1
+   ],
+   "args": [
+    1.0,
+    1.0,
+    4.0
+   ]
+  },
+  {
+   "kind": "detector",
+   "name": "detector",
+   "targets": [
+    -2
+   ],
+   "args": [
+    1.0,
+    3.0,
+    0.0
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "reset",
+   "name": "rx",
+   "targets": [
+    5
+   ]
+  },
+  {
+   "kind": "reset",
+   "name": "r",
+   "targets": [
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    0
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    1
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    2
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    3
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    4
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "measure",
+   "name": "mx",
+   "targets": [
+    5
+   ]
+  },
+  {
+   "kind": "measure",
+   "name": "m",
+   "targets": [
+    6
+   ]
+  },
+  {
+   "kind": "detector",
+   "name": "detector",
+   "targets": [
+    -1
+   ],
+   "args": [
+    1.0,
+    1.0,
+    5.0
+   ]
+  },
+  {
+   "kind": "detector",
+   "name": "detector",
+   "targets": [
+    -2,
+    -14
+   ],
+   "args": [
+    1.0,
+    3.0,
+    1.0
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "annotation",
+   "name": "round",
+   "targets": [],
+   "args": [
+    2
+   ]
+  },
+  {
+   "kind": "reset",
+   "name": "rx",
+   "targets": [
+    5
+   ]
+  },
+  {
+   "kind": "reset",
+   "name": "r",
+   "targets": [
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    0
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    1
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    2
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    3
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "measure",
+   "name": "mx",
+   "targets": [
+    5
+   ]
+  },
+  {
+   "kind": "measure",
+   "name": "m",
+   "targets": [
+    6
+   ]
+  },
+  {
+   "kind": "detector",
+   "name": "detector",
+   "targets": [
+    -1
+   ],
+   "args": [
+    2.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "kind": "detector",
+   "name": "detector",
+   "targets": [
+    -14,
+    -2
+   ],
+   "args": [
+    2.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "reset",
+   "name": "rx",
+   "targets": [
+    5
+   ]
+  },
+  {
+   "kind": "reset",
+   "name": "r",
+   "targets": [
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    1
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    2
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    3
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    4
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "measure",
+   "name": "mx",
+   "targets": [
+    5
+   ]
+  },
+  {
+   "kind": "measure",
+   "name": "m",
+   "targets": [
+    6
+   ]
+  },
+  {
+   "kind": "detector",
+   "name": "detector",
+   "targets": [
+    -1
+   ],
+   "args": [
+    2.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "kind": "detector",
+   "name": "detector",
+   "targets": [
+    -14,
+    -2
+   ],
+   "args": [
+    2.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "reset",
+   "name": "rx",
+   "targets": [
+    5
+   ]
+  },
+  {
+   "kind": "reset",
+   "name": "r",
+   "targets": [
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    0
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    2
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    3
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    4
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "measure",
+   "name": "mx",
+   "targets": [
+    5
+   ]
+  },
+  {
+   "kind": "measure",
+   "name": "m",
+   "targets": [
+    6
+   ]
+  },
+  {
+   "kind": "detector",
+   "name": "detector",
+   "targets": [
+    -1
+   ],
+   "args": [
+    2.0,
+    1.0,
+    2.0
+   ]
+  },
+  {
+   "kind": "detector",
+   "name": "detector",
+   "targets": [
+    -14,
+    -2
+   ],
+   "args": [
+    2.0,
+    0.0,
+    2.0
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "reset",
+   "name": "rx",
+   "targets": [
+    5
+   ]
+  },
+  {
+   "kind": "reset",
+   "name": "r",
+   "targets": [
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    0
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    1
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    3
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    4
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "measure",
+   "name": "mx",
+   "targets": [
+    5
+   ]
+  },
+  {
+   "kind": "measure",
+   "name": "m",
+   "targets": [
+    6
+   ]
+  },
+  {
+   "kind": "detector",
+   "name": "detector",
+   "targets": [
+    -1
+   ],
+   "args": [
+    2.0,
+    1.0,
+    3.0
+   ]
+  },
+  {
+   "kind": "detector",
+   "name": "detector",
+   "targets": [
+    -14,
+    -2
+   ],
+   "args": [
+    2.0,
+    0.0,
+    3.0
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "reset",
+   "name": "rx",
+   "targets": [
+    5
+   ]
+  },
+  {
+   "kind": "reset",
+   "name": "r",
+   "targets": [
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    0
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    1
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    2
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    3
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cx",
+   "targets": [
+    5,
+    6
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "gate",
+   "name": "cz",
+   "targets": [
+    5,
+    4
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "measure",
+   "name": "mx",
+   "targets": [
+    5
+   ]
+  },
+  {
+   "kind": "measure",
+   "name": "m",
+   "targets": [
+    6
+   ]
+  },
+  {
+   "kind": "detector",
+   "name": "detector",
+   "targets": [
+    -1
+   ],
+   "args": [
+    2.0,
+    1.0,
+    5.0
+   ]
+  },
+  {
+   "kind": "detector",
+   "name": "detector",
+   "targets": [
+    -2,
+    -12
+   ],
+   "args": [
+    2.0,
+    3.0,
+    1.0
+   ]
+  },
+  {
+   "kind": "tick",
+   "name": "tick",
+   "targets": []
+  },
+  {
+   "kind": "measure",
+   "name": "m",
+   "targets": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "kind": "detector",
+   "name": "detector",
+   "targets": [
+    -5,
+    -4,
+    -3,
+    -2,
+    -1,
+    -7
+   ],
+   "args": [
+    3.0,
+    2.0,
+    4.0
+   ]
+  },
+  {
+   "kind": "observable",
+   "name": "observable_include",
+   "targets": [
+    -7
+   ],
+   "args": [
+    0.0
+   ]
+  }
+ ],
+ "text": "R 0 1 2 3 4\nTICK\nRX 5\nR 6\nTICK\nCX 5 0\nTICK\nCX 5 6\nTICK\nCZ 5 1\nTICK\nCZ 5 2\nTICK\nCX 5 6\nTICK\nCX 5 3\nTICK\nMX 5\nM 6\nDETECTOR(0, 1, 0) rec[-1]\nTICK\nRX 5\nR 6\nTICK\nCX 5 1\nTICK\nCX 5 6\nTICK\nCZ 5 2\nTICK\nCZ 5 3\nTICK\nCX 5 6\nTICK\nCX 5 4\nTICK\nMX 5\nM 6\nDETECTOR(0, 1, 1) rec[-1]\nTICK\nRX 5\nR 6\nTICK\nCX 5 0\nTICK\nCX 5 6\nTICK\nCX 5 2\nTICK\nCZ 5 3\nTICK\nCX 5 6\nTICK\nCZ 5 4\nTICK\nMX 5\nM 6\nDETECTOR(0, 1, 2) rec[-1]\nTICK\nRX 5\nR 6\nTICK\nCZ 5 0\nTICK\nCX 5 6\nTICK\nCX 5 1\nTICK\nCX 5 3\nTICK\nCX 5 6\nTICK\nCZ 5 4\nTICK\nMX 5\nM 6\nDETECTOR(0, 1, 3) rec[-1]\nTICK\nRX 5\nR 6\nTICK\nCZ 5 0\nTICK\nCX 5 6\nTICK\nCZ 5 1\nTICK\nCZ 5 2\nTICK\nCZ 5 3\nTICK\nCX 5 6\nTICK\nCZ 5 4\nTICK\nMX 5\nM 6\nDETECTOR(0, 1, 4) rec[-1]\nDETECTOR(0, 3, 0) rec[-2]\nTICK\nRX 5\nR 6\nTICK\nCZ 5 0\nTICK\nCX 5 6\nTICK\nCZ 5 1\nTICK\nCZ 5 2\nTICK\nCZ 5 3\nTICK\nCX 5 6\nTICK\nCZ 5 4\nTICK\nMX 5\nM 6\nDETECTOR(0, 1, 5) rec[-1]\nTICK\nRX 5\nR 6\nTICK\nCX 5 0\nTICK\nCX 5 6\nTICK\nCZ 5 1\nTICK\nCZ 5 2\nTICK\nCX 5 6\nTICK\nCX 5 3\nTICK\nMX 5\nM 6\nDETECTOR(1, 1, 0) rec[-1]\nDETECTOR(1, 0, 0) rec[-14] rec[-2]\nTICK\nRX 5\nR 6\nTICK\nCX 5 1\nTICK\nCX 5 6\nTICK\nCZ 5 2\nTICK\nCZ 5 3\nTICK\nCX 5 6\nTICK\nCX 5 4\nTICK\nMX 5\nM 6\nDETECTOR(1, 1, 1) rec[-1]\nDETECTOR(1, 0, 1) rec[-14] rec[-2]\nTICK\nRX 5\nR 6\nTICK\nCX 5 0\nTICK\nCX 5 6\nTICK\nCX 5 2\nTICK\nCZ 5 3\nTICK\nCX 5 6\nTICK\nCZ 5 4\nTICK\nMX 5\nM 6\nDETECTOR(1, 1, 2) rec[-1]\nDETECTOR(1, 0, 2) rec[-14] rec[-2]\nTICK\nRX 5\nR 6\nTICK\nCZ 5 0\nTICK\nCX 5 6\nTICK\nCX 5 1\nTICK\nCX 5 3\nTICK\nCX 5 6\nTICK\nCZ 5 4\nTICK\nMX 5\nM 6\nDETECTOR(1, 1, 3) rec[-1]\nDETECTOR(1, 0, 3) rec[-14] rec[-2]\nTICK\nRX 5\nR 6\nTICK\nCZ 5 0\nTICK\nCX 5 6\nTICK\nCZ 5 1\nTICK\nCZ 5 2\nTICK\nCZ 5 3\nTICK\nCX 5 6\nTICK\nCZ 5 4\nTICK\nMX 5\nM 6\nDETECTOR(1, 1, 4) rec[-1]\nDETECTOR(1, 3, 0) rec[-2]\nTICK\nRX 5\nR 6\nTICK\nCZ 5 0\nTICK\nCX 5 6\nTICK\nCZ 5 1\nTICK\nCZ 5 2\nTICK\nCZ 5 3\nTICK\nCX 5 6\nTICK\nCZ 5 4\nTICK\nMX 5\nM 6\nDETECTOR(1, 1, 5) rec[-1]\nDETECTOR(1, 3, 1) rec[-2] rec[-14]\nTICK\nRX 5\nR 6\nTICK\nCX 5 0\nTICK\nCX 5 6\nTICK\nCZ 5 1\nTICK\nCZ 5 2\nTICK\nCX 5 6\nTICK\nCX 5 3\nTICK\nMX 5\nM 6\nDETECTOR(2, 1, 0) rec[-1]\nDETECTOR(2, 0, 0) rec[-14] rec[-2]\nTICK\nRX 5\nR 6\nTICK\nCX 5 1\nTICK\nCX 5 6\nTICK\nCZ 5 2\nTICK\nCZ 5 3\nTICK\nCX 5 6\nTICK\nCX 5 4\nTICK\nMX 5\nM 6\nDETECTOR(2, 1, 1) rec[-1]\nDETECTOR(2, 0, 1) rec[-14] rec[-2]\nTICK\nRX 5\nR 6\nTICK\nCX 5 0\nTICK\nCX 5 6\nTICK\nCX 5 2\nTICK\nCZ 5 3\nTICK\nCX 5 6\nTICK\nCZ 5 4\nTICK\nMX 5\nM 6\nDETECTOR(2, 1, 2) rec[-1]\nDETECTOR(2, 0, 2) rec[-14] rec[-2]\nTICK\nRX 5\nR 6\nTICK\nCZ 5 0\nTICK\nCX 5 6\nTICK\nCX 5 1\nTICK\nCX 5 3\nTICK\nCX 5 6\nTICK\nCZ 5 4\nTICK\nMX 5\nM 6\nDETECTOR(2, 1, 3) rec[-1]\nDETECTOR(2, 0, 3) rec[-14] rec[-2]\nTICK\nRX 5\nR 6\nTICK\nCZ 5 0\nTICK\nCX 5 6\nTICK\nCZ 5 1\nTICK\nCZ 5 2\nTICK\nCZ 5 3\nTICK\nCX 5 6\nTICK\nCZ 5 4\nTICK\nMX 5\nM 6\nDETECTOR(2, 1, 5) rec[-1]\nDETECTOR(2, 3, 1) rec[-2] rec[-12]\nTICK\nM 0 1 2 3 4\nDETECTOR(3, 2, 4) rec[-5] rec[-4] rec[-3] rec[-2] rec[-1] rec[-7]\nOBSERVABLE_INCLUDE(0) rec[-7]"
+}

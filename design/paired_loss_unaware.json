@@ -1,0 +1,438 @@
+{
+ "rows": [
+  {
+   "study": "memory_bs.json",
+   "key": "e2e227d89e430de0",
+   "program_ref": "ccf21e4cf74d3812",
+   "experiment": "E1",
+   "rounds": 1,
+   "basis": "z",
+   "options": {},
+   "aware_errors": 140,
+   "unaware_errors": 318,
+   "paired_loss_unaware_counts": {
+    "both_ok": 49655,
+    "aware_only_err": 27,
+    "unaware_only_err": 205,
+    "both_err": 113
+   },
+   "shots": 50000,
+   "difference": 0.00356,
+   "difference_se": 0.0003042146084592257,
+   "mcnemar_exact_p": 4.6801901811884625e-35
+  },
+  {
+   "study": "memory_bs.json",
+   "key": "5983bf4e3057e96f",
+   "program_ref": "b83032c42509bc8a",
+   "experiment": "E1",
+   "rounds": 1,
+   "basis": "x",
+   "options": {},
+   "aware_errors": 572,
+   "unaware_errors": 955,
+   "paired_loss_unaware_counts": {
+    "both_ok": 48960,
+    "aware_only_err": 85,
+    "unaware_only_err": 468,
+    "both_err": 487
+   },
+   "shots": 50000,
+   "difference": 0.00766,
+   "difference_se": 0.00046906981143535556,
+   "mcnemar_exact_p": 4.3784836975923575e-65
+  },
+  {
+   "study": "memory_bs.json",
+   "key": "9402384dff1e5b3a",
+   "program_ref": "5e75319aa220ef34",
+   "experiment": "E1",
+   "rounds": 2,
+   "basis": "z",
+   "options": {},
+   "aware_errors": 405,
+   "unaware_errors": 873,
+   "paired_loss_unaware_counts": {
+    "both_ok": 48992,
+    "aware_only_err": 135,
+    "unaware_only_err": 603,
+    "both_err": 270
+   },
+   "shots": 50000,
+   "difference": 0.00936,
+   "difference_se": 0.0005417082314309059,
+   "mcnemar_exact_p": 2.132872960175369e-71
+  },
+  {
+   "study": "memory_bs.json",
+   "key": "a4f6e228ce93fe8b",
+   "program_ref": "dde60900102867af",
+   "experiment": "E1",
+   "rounds": 2,
+   "basis": "x",
+   "options": {},
+   "aware_errors": 1693,
+   "unaware_errors": 2547,
+   "paired_loss_unaware_counts": {
+    "both_ok": 47028,
+    "aware_only_err": 425,
+    "unaware_only_err": 1279,
+    "both_err": 1268
+   },
+   "shots": 50000,
+   "difference": 0.01708,
+   "difference_se": 0.0008220495556838408,
+   "mcnemar_exact_p": 3.4770461938054913e-99
+  },
+  {
+   "study": "memory_bs.json",
+   "key": "9801767e7804a0a2",
+   "program_ref": "8cd132c7695e9a3d",
+   "experiment": "E1",
+   "rounds": 3,
+   "basis": "z",
+   "options": {},
+   "aware_errors": 939,
+   "unaware_errors": 2030,
+   "paired_loss_unaware_counts": {
+    "both_ok": 47638,
+    "aware_only_err": 332,
+    "unaware_only_err": 1423,
+    "both_err": 607
+   },
+   "shots": 50000,
+   "difference": 0.02182,
+   "difference_se": 0.000832152481219638,
+   "mcnemar_exact_p": 1.4866892162611624e-160
+  },
+  {
+   "study": "memory_bs.json",
+   "key": "81b8d00ef4941c16",
+   "program_ref": "caca8306595253c9",
+   "experiment": "E1",
+   "rounds": 3,
+   "basis": "x",
+   "options": {},
+   "aware_errors": 3363,
+   "unaware_errors": 4977,
+   "paired_loss_unaware_counts": {
+    "both_ok": 43908,
+    "aware_only_err": 1115,
+    "unaware_only_err": 2729,
+    "both_err": 2248
+   },
+   "shots": 50000,
+   "difference": 0.03228,
+   "difference_se": 0.001231568119106694,
+   "mcnemar_exact_p": 7.29903595274881e-154
+  },
+  {
+   "study": "memory_bs.json",
+   "key": "ebf9441f69652d77",
+   "program_ref": "49d97020e9d88239",
+   "experiment": "E1",
+   "rounds": 4,
+   "basis": "z",
+   "options": {},
+   "aware_errors": 1629,
+   "unaware_errors": 3486,
+   "paired_loss_unaware_counts": {
+    "both_ok": 45852,
+    "aware_only_err": 662,
+    "unaware_only_err": 2519,
+    "both_err": 967
+   },
+   "shots": 50000,
+   "difference": 0.03714,
+   "difference_se": 0.0011157116150690555,
+   "mcnemar_exact_p": 4.479642874963492e-253
+  },
+  {
+   "study": "memory_bs.json",
+   "key": "cc2466880cc90c8e",
+   "program_ref": "2803454109d539bc",
+   "experiment": "E1",
+   "rounds": 4,
+   "basis": "x",
+   "options": {},
+   "aware_errors": 5492,
+   "unaware_errors": 7712,
+   "paired_loss_unaware_counts": {
+    "both_ok": 40177,
+    "aware_only_err": 2111,
+    "unaware_only_err": 4331,
+    "both_err": 3381
+   },
+   "shots": 50000,
+   "difference": 0.0444,
+   "difference_se": 0.0015929133058644465,
+   "mcnemar_exact_p": 1.081239312139395e-171
+  },
+  {
+   "study": "memory_bs.json",
+   "key": "73061e67e0c2adad",
+   "program_ref": "3b9f59fb82187ced",
+   "experiment": "E1",
+   "rounds": 6,
+   "basis": "z",
+   "options": {},
+   "aware_errors": 3492,
+   "unaware_errors": 6932,
+   "paired_loss_unaware_counts": {
+    "both_ok": 41436,
+    "aware_only_err": 1632,
+    "unaware_only_err": 5072,
+    "both_err": 1860
+   },
+   "shots": 50000,
+   "difference": 0.0688,
+   "difference_se": 0.0016083939815853578,
+   "mcnemar_exact_p": 0.0
+  },
+  {
+   "study": "memory_bs.json",
+   "key": "aa4b7ad24173b7f2",
+   "program_ref": "75a81476420c1267",
+   "experiment": "E1",
+   "rounds": 6,
+   "basis": "x",
+   "options": {},
+   "aware_errors": 9629,
+   "unaware_errors": 12818,
+   "paired_loss_unaware_counts": {
+    "both_ok": 32957,
+    "aware_only_err": 4225,
+    "unaware_only_err": 7414,
+    "both_err": 5404
+   },
+   "shots": 50000,
+   "difference": 0.06378,
+   "difference_se": 0.002138747818701401,
+   "mcnemar_exact_p": 2.3422023215298082e-194
+  },
+  {
+   "study": "memory_513.json",
+   "key": "c6133e4404829fa4",
+   "program_ref": "be11c6b1cc3e0669",
+   "experiment": "E1",
+   "rounds": 3,
+   "basis": "z",
+   "options": {
+    "flags": true
+   },
+   "aware_errors": 2690,
+   "unaware_errors": 4027,
+   "paired_loss_unaware_counts": {
+    "both_ok": 44980,
+    "aware_only_err": 993,
+    "unaware_only_err": 2330,
+    "both_err": 1697
+   },
+   "shots": 50000,
+   "difference": 0.02674,
+   "difference_se": 0.0011466906505243689,
+   "mcnemar_exact_p": 3.4198314508773833e-122
+  },
+  {
+   "study": "memory_513.json",
+   "key": "2da9ca2ef1a224ec",
+   "program_ref": "6c69f6ad1941f730",
+   "experiment": "E1",
+   "rounds": 3,
+   "basis": "x",
+   "options": {
+    "flags": true
+   },
+   "aware_errors": 3033,
+   "unaware_errors": 4184,
+   "paired_loss_unaware_counts": {
+    "both_ok": 44784,
+    "aware_only_err": 1032,
+    "unaware_only_err": 2183,
+    "both_err": 2001
+   },
+   "shots": 50000,
+   "difference": 0.02302,
+   "difference_se": 0.0011293367929895847,
+   "mcnemar_exact_p": 1.8200476569392135e-93
+  },
+  {
+   "study": "memory_513.json",
+   "key": "aff89e5be44f29f7",
+   "program_ref": "d3994c8820a100d4",
+   "experiment": "E1",
+   "rounds": 4,
+   "basis": "z",
+   "options": {
+    "flags": true
+   },
+   "aware_errors": 4583,
+   "unaware_errors": 6323,
+   "paired_loss_unaware_counts": {
+    "both_ok": 42088,
+    "aware_only_err": 1589,
+    "unaware_only_err": 3329,
+    "both_err": 2994
+   },
+   "shots": 50000,
+   "difference": 0.0348,
+   "difference_se": 0.001393907887917993,
+   "mcnemar_exact_p": 1.1203337825648944e-138
+  },
+  {
+   "study": "memory_513.json",
+   "key": "47f8e5ccb081c827",
+   "program_ref": "4fca523f00700707",
+   "experiment": "E1",
+   "rounds": 4,
+   "basis": "x",
+   "options": {
+    "flags": true
+   },
+   "aware_errors": 5176,
+   "unaware_errors": 6499,
+   "paired_loss_unaware_counts": {
+    "both_ok": 41782,
+    "aware_only_err": 1719,
+    "unaware_only_err": 3042,
+    "both_err": 3457
+   },
+   "shots": 50000,
+   "difference": 0.02646,
+   "difference_se": 0.0013749172222355787,
+   "mcnemar_exact_p": 7.079185403108935e-83
+  },
+  {
+   "study": "memory_513.json",
+   "key": "12ceb3d0be76f4c2",
+   "program_ref": "b429eae4c06cca50",
+   "experiment": "E1",
+   "rounds": 5,
+   "basis": "z",
+   "options": {
+    "flags": true
+   },
+   "aware_errors": 8396,
+   "unaware_errors": 10216,
+   "paired_loss_unaware_counts": {
+    "both_ok": 37389,
+    "aware_only_err": 2395,
+    "unaware_only_err": 4215,
+    "both_err": 6001
+   },
+   "shots": 50000,
+   "difference": 0.0364,
+   "difference_se": 0.0016178692159751356,
+   "mcnemar_exact_p": 2.7475018234501223e-112
+  },
+  {
+   "study": "memory_513.json",
+   "key": "0f7107567f2e7735",
+   "program_ref": "3dab7a6e29a372ab",
+   "experiment": "E1",
+   "rounds": 5,
+   "basis": "x",
+   "options": {
+    "flags": true
+   },
+   "aware_errors": 8488,
+   "unaware_errors": 9993,
+   "paired_loss_unaware_counts": {
+    "both_ok": 37324,
+    "aware_only_err": 2683,
+    "unaware_only_err": 4188,
+    "both_err": 5805
+   },
+   "shots": 50000,
+   "difference": 0.0301,
+   "difference_se": 0.0016523558333482531,
+   "mcnemar_exact_p": 3.7352847204764415e-74
+  },
+  {
+   "study": "memory_513.json",
+   "key": "95a992b561f663cd",
+   "program_ref": "2c93f57dc1b5b470",
+   "experiment": "E1",
+   "rounds": 6,
+   "basis": "z",
+   "options": {
+    "flags": true
+   },
+   "aware_errors": 9835,
+   "unaware_errors": 12002,
+   "paired_loss_unaware_counts": {
+    "both_ok": 35037,
+    "aware_only_err": 2961,
+    "unaware_only_err": 5128,
+    "both_err": 6874
+   },
+   "shots": 50000,
+   "difference": 0.04334,
+   "difference_se": 0.0017883044729575554,
+   "mcnemar_exact_p": 1.0613512850509705e-129
+  },
+  {
+   "study": "memory_513.json",
+   "key": "596f3718c2adac0c",
+   "program_ref": "18cfc9ea42acc988",
+   "experiment": "E1",
+   "rounds": 6,
+   "basis": "x",
+   "options": {
+    "flags": true
+   },
+   "aware_errors": 10189,
+   "unaware_errors": 11805,
+   "paired_loss_unaware_counts": {
+    "both_ok": 34816,
+    "aware_only_err": 3379,
+    "unaware_only_err": 4995,
+    "both_err": 6810
+   },
+   "shots": 50000,
+   "difference": 0.03232,
+   "difference_se": 0.0018244748153920898,
+   "mcnemar_exact_p": 3.9266273037046673e-70
+  }
+ ],
+ "provenance": {
+  "oraql_version": "0.2.0",
+  "schema_versions": {
+   "physical_parameters.json": "0.9.0",
+   "calibration_update.json": "0.1.0",
+   "calibration_record.json": "0.8.0",
+   "native_program.json": "1.3.0",
+   "circuit_lowering.json": "0.1.0",
+   "logical_lowering.json": "0.1.0",
+   "backend_request.json": "0.1.0",
+   "backend_result.json": "0.1.0",
+   "gate_response.json": "0.1.0",
+   "result_document.json": "0.2.0",
+   "program_document.json": "0.2.0"
+  },
+  "record": {
+   "calibration_ref": "a744c6efe8d7c891",
+   "physical_ref": "3531aa60eebb7ace",
+   "cz_protocol": "time_optimal_two_pulse",
+   "generated_at": "2026-12-04T12:00:00Z"
+  },
+  "options": {
+   "sampler": "ppvm_gt_api",
+   "studies": [
+    "memory_bs.json",
+    "memory_513.json"
+   ]
+  },
+  "seeds": "Point.seed(salt): sha256(Point.key() + salt), 60 bits (oraql.testing.sweep); the program is not hashed into it",
+  "ppvm": {
+   "commit": "57c9b135ae94a572d53d0f3902242aad7242db0f",
+   "dirty": false,
+   "patches": [
+    {
+     "name": "0001-feat-stim-I_ERROR-leak_loss_joint-joint-leak-loss-channel.patch",
+     "sha256": "de552f1035b907827b84f1e61ccd26b4f8bc28d28ca9033b1a9cd2dd8d81bfb0"
+    }
+   ]
+  }
+ }
+}

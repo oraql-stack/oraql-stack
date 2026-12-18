@@ -1,0 +1,640 @@
+{
+ "note": "scripts/kappa_removal.py: kappa, no heat dephasing and the trap light shift of the added quanta, on the same programs",
+ "rounds": 2,
+ "kappa": 0.002,
+ "programs": {
+  "cs133_radnaev2024": {
+   "surface d3": {
+    "kappa": {
+     "kappa_z": 0.027717466524969214,
+     "heat_z": 0,
+     "static_z": 0.012862088057015782,
+     "stretches_heated": 0,
+     "pauli_total": 0.7709865115909269
+    },
+    "no heat": {
+     "kappa_z": 0.0,
+     "heat_z": 0,
+     "static_z": 0.012862088057015782,
+     "stretches_heated": 0,
+     "pauli_total": 0.7432690450659589
+    },
+    "now": {
+     "kappa_z": 0.0,
+     "heat_z": 0.029952022572614524,
+     "static_z": 0.012862088057015782,
+     "stretches_heated": 51,
+     "pauli_total": 0.7968440922088391
+    }
+   },
+   "unrotated surface d3": {
+    "kappa": {
+     "kappa_z": 0.045842468194638664,
+     "heat_z": 0,
+     "static_z": 0.03249371694579776,
+     "stretches_heated": 0,
+     "pauli_total": 1.3619120230855135
+    },
+    "no heat": {
+     "kappa_z": 0.0,
+     "heat_z": 0,
+     "static_z": 0.03249371694579776,
+     "stretches_heated": 0,
+     "pauli_total": 1.3160695548908814
+    },
+    "now": {
+     "kappa_z": 0.0,
+     "heat_z": 0.073757535726961,
+     "static_z": 0.03175515239608169,
+     "stretches_heated": 111,
+     "pauli_total": 1.4316141057347165
+    }
+   },
+   "[[4,2,2]]": {
+    "kappa": {
+     "kappa_z": 0.016088611866006276,
+     "heat_z": 0,
+     "static_z": 0.025164498580787332,
+     "stretches_heated": 0,
+     "pauli_total": 0.5902400734370483
+    },
+    "no heat": {
+     "kappa_z": 0.0,
+     "heat_z": 0,
+     "static_z": 0.025164498580787332,
+     "stretches_heated": 0,
+     "pauli_total": 0.5741514615710415
+    },
+    "now": {
+     "kappa_z": 0.0,
+     "heat_z": 0.0013758589017775391,
+     "static_z": 0.025164498580787332,
+     "stretches_heated": 31,
+     "pauli_total": 0.5755273204728192
+    }
+   },
+   "[[5,1,3]]": {
+    "kappa": {
+     "kappa_z": 0.038970119033383245,
+     "heat_z": 0,
+     "static_z": 0.02791511980261655,
+     "stretches_heated": 0,
+     "pauli_total": 1.279995167142665
+    },
+    "no heat": {
+     "kappa_z": 0.0,
+     "heat_z": 0,
+     "static_z": 0.02791511980261655,
+     "stretches_heated": 0,
+     "pauli_total": 1.2410250481092842
+    },
+    "now": {
+     "kappa_z": 0.0,
+     "heat_z": 0.008930386389071041,
+     "static_z": 0.02791511980261655,
+     "stretches_heated": 89,
+     "pauli_total": 1.273575313904153
+    }
+   },
+   "Bacon-Shor": {
+    "kappa": {
+     "kappa_z": 0.04851701873599783,
+     "heat_z": 0,
+     "static_z": 0.11995075181990135,
+     "stretches_heated": 0,
+     "pauli_total": 1.738566563460101
+    },
+    "no heat": {
+     "kappa_z": 0.0,
+     "heat_z": 0,
+     "static_z": 0.11995075181990135,
+     "stretches_heated": 0,
+     "pauli_total": 1.6900495447241137
+    },
+    "now": {
+     "kappa_z": 0.0,
+     "heat_z": 0.04984709808747722,
+     "static_z": 0.11995075181990135,
+     "stretches_heated": 154,
+     "pauli_total": 1.7777001938984778
+    }
+   }
+  },
+  "rb87_bluvstein2024": {
+   "surface d3": {
+    "kappa": {
+     "kappa_z": 0.027230926833211266,
+     "heat_z": 0,
+     "static_z": 0.0019245198984221916,
+     "stretches_heated": 0,
+     "pauli_total": 0.530179723613736
+    },
+    "no heat": {
+     "kappa_z": 0.0,
+     "heat_z": 0,
+     "static_z": 0.0019245198984221916,
+     "stretches_heated": 0,
+     "pauli_total": 0.5029487967805242
+    },
+    "now": {
+     "kappa_z": 0.0,
+     "heat_z": 0.04215566375631559,
+     "static_z": 0.005937366229652302,
+     "stretches_heated": 55,
+     "pauli_total": 0.5789918623022604
+    }
+   },
+   "unrotated surface d3": {
+    "kappa": {
+     "kappa_z": 0.04504944781637274,
+     "heat_z": 0,
+     "static_z": 0.004766439298911718,
+     "stretches_heated": 0,
+     "pauli_total": 0.8772206628377077
+    },
+    "no heat": {
+     "kappa_z": 0.0,
+     "heat_z": 0,
+     "static_z": 0.004766439298911718,
+     "stretches_heated": 0,
+     "pauli_total": 0.832171215021331
+    },
+    "now": {
+     "kappa_z": 0.0,
+     "heat_z": 0.08706627414842918,
+     "static_z": 2.122854781195411e-05,
+     "stretches_heated": 75,
+     "pauli_total": 0.9785391739010877
+    }
+   },
+   "[[4,2,2]]": {
+    "kappa": {
+     "kappa_z": 0.016006856137973074,
+     "heat_z": 0,
+     "static_z": 0.017010914083404667,
+     "stretches_heated": 0,
+     "pauli_total": 0.3589390715701162
+    },
+    "no heat": {
+     "kappa_z": 0.0,
+     "heat_z": 0,
+     "static_z": 0.017010914083404667,
+     "stretches_heated": 0,
+     "pauli_total": 0.3429322154321431
+    },
+    "now": {
+     "kappa_z": 0.0,
+     "heat_z": 0.014674113403535829,
+     "static_z": 0.017010914083404667,
+     "stretches_heated": 27,
+     "pauli_total": 0.3576063288356791
+    }
+   },
+   "[[5,1,3]]": {
+    "kappa": {
+     "kappa_z": 0.038428736248560566,
+     "heat_z": 0,
+     "static_z": 0.016379316794832226,
+     "stretches_heated": 0,
+     "pauli_total": 0.7007338311122981
+    },
+    "no heat": {
+     "kappa_z": 0.0,
+     "heat_z": 0,
+     "static_z": 0.016379316794832226,
+     "stretches_heated": 0,
+     "pauli_total": 0.6623050948637375
+    },
+    "now": {
+     "kappa_z": 0.0,
+     "heat_z": 0.021016046339189624,
+     "static_z": 0.016379316794832226,
+     "stretches_heated": 89,
+     "pauli_total": 0.6975491674901725
+    }
+   },
+   "Bacon-Shor": {
+    "kappa": {
+     "kappa_z": 0.04671153944983713,
+     "heat_z": 0,
+     "static_z": 0.0062194102914427075,
+     "stretches_heated": 0,
+     "pauli_total": 1.1833485573633948
+    },
+    "no heat": {
+     "kappa_z": 0.0,
+     "heat_z": 0,
+     "static_z": 0.0062194102914427075,
+     "stretches_heated": 0,
+     "pauli_total": 1.136637017913556
+    },
+    "now": {
+     "kappa_z": 0.0,
+     "heat_z": 0.15160003613720682,
+     "static_z": 0.006204705338586809,
+     "stretches_heated": 131,
+     "pauli_total": 1.3210182889464976
+    }
+   }
+  },
+  "rb87_evered2023": {
+   "surface d3": {
+    "kappa": {
+     "kappa_z": 0.027230926833211266,
+     "heat_z": 0,
+     "static_z": 0.0012817574530125248,
+     "stretches_heated": 0,
+     "pauli_total": 0.5034666524835728
+    },
+    "no heat": {
+     "kappa_z": 0.0,
+     "heat_z": 0,
+     "static_z": 0.0012817574530125248,
+     "stretches_heated": 0,
+     "pauli_total": 0.47623572565036154
+    },
+    "now": {
+     "kappa_z": 0.0,
+     "heat_z": 0.035774883247561506,
+     "static_z": 0.0002648239122419263,
+     "stretches_heated": 51,
+     "pauli_total": 0.5169223658004448
+    }
+   },
+   "unrotated surface d3": {
+    "kappa": {
+     "kappa_z": 0.04504944781637274,
+     "heat_z": 0,
+     "static_z": 1.2161953762253262e-05,
+     "stretches_heated": 0,
+     "pauli_total": 0.8294206295994264
+    },
+    "no heat": {
+     "kappa_z": 0.0,
+     "heat_z": 0,
+     "static_z": 1.2161953762253262e-05,
+     "stretches_heated": 0,
+     "pauli_total": 0.7843711817830538
+    },
+    "now": {
+     "kappa_z": 0.0,
+     "heat_z": 0.058366353098967004,
+     "static_z": 0,
+     "stretches_heated": 65,
+     "pauli_total": 0.8586973127599339
+    }
+   },
+   "[[4,2,2]]": {
+    "kappa": {
+     "kappa_z": 0.016006856137973077,
+     "heat_z": 0,
+     "static_z": 0.00861915237527633,
+     "stretches_heated": 0,
+     "pauli_total": 0.30554064348399707
+    },
+    "no heat": {
+     "kappa_z": 0.0,
+     "heat_z": 0,
+     "static_z": 0.00861915237527633,
+     "stretches_heated": 0,
+     "pauli_total": 0.28953378734602403
+    },
+    "now": {
+     "kappa_z": 0.0,
+     "heat_z": 0.010125996942058839,
+     "static_z": 0.00861915237527633,
+     "stretches_heated": 27,
+     "pauli_total": 0.29996032802389816
+    }
+   },
+   "[[5,1,3]]": {
+    "kappa": {
+     "kappa_z": 0.03842873624856057,
+     "heat_z": 0,
+     "static_z": 0.0013869020420728387,
+     "stretches_heated": 0,
+     "pauli_total": 0.5859089722019744
+    },
+    "no heat": {
+     "kappa_z": 0.0,
+     "heat_z": 0,
+     "static_z": 0.0013869020420728387,
+     "stretches_heated": 0,
+     "pauli_total": 0.5474802359534138
+    },
+    "now": {
+     "kappa_z": 0.0,
+     "heat_z": 0.016188745074078977,
+     "static_z": 0.0013869020420728387,
+     "stretches_heated": 84,
+     "pauli_total": 0.5653973039982721
+    }
+   },
+   "Bacon-Shor": {
+    "kappa": {
+     "kappa_z": 0.046711539449837136,
+     "heat_z": 0,
+     "static_z": 0.005840126985920772,
+     "stretches_heated": 0,
+     "pauli_total": 1.1723457891126008
+    },
+    "no heat": {
+     "kappa_z": 0.0,
+     "heat_z": 0,
+     "static_z": 0.005840126985920772,
+     "stretches_heated": 0,
+     "pauli_total": 1.1256342496627638
+    },
+    "now": {
+     "kappa_z": 0.0,
+     "heat_z": 0.09607821570610818,
+     "static_z": 0.005827761128208541,
+     "stretches_heated": 115,
+     "pauli_total": 1.2382565782274917
+    }
+   }
+  }
+ },
+ "logical_error": {
+  "shots": 1000000,
+  "seed": 11,
+  "note": "loss removed; same seed in every case",
+  "rows": [
+   {
+    "profile": "cs133_radnaev2024",
+    "code": "surface d3",
+    "basis": "x",
+    "case": "kappa",
+    "logical_error": 0.020616,
+    "se": 0.000142094970157286
+   },
+   {
+    "profile": "cs133_radnaev2024",
+    "code": "surface d3",
+    "basis": "x",
+    "case": "no heat",
+    "logical_error": 0.018609,
+    "se": 0.00013513957643488455
+   },
+   {
+    "profile": "cs133_radnaev2024",
+    "code": "surface d3",
+    "basis": "x",
+    "case": "now",
+    "logical_error": 0.022733,
+    "se": 0.0001490510339145623
+   },
+   {
+    "profile": "cs133_radnaev2024",
+    "code": "surface d3",
+    "basis": "z",
+    "case": "kappa",
+    "logical_error": 0.013947,
+    "se": 0.00011727097335231766
+   },
+   {
+    "profile": "cs133_radnaev2024",
+    "code": "surface d3",
+    "basis": "z",
+    "case": "no heat",
+    "logical_error": 0.013646,
+    "se": 0.00011601632076565779
+   },
+   {
+    "profile": "cs133_radnaev2024",
+    "code": "surface d3",
+    "basis": "z",
+    "case": "now",
+    "logical_error": 0.015294,
+    "se": 0.0001227195728643153
+   },
+   {
+    "profile": "cs133_radnaev2024",
+    "code": "[[4,2,2]]",
+    "basis": "x",
+    "case": "kappa",
+    "logical_error": 0.003520621737462684,
+    "se": 7.649083595174852e-05,
+    "acceptance": 0.59961
+   },
+   {
+    "profile": "cs133_radnaev2024",
+    "code": "[[4,2,2]]",
+    "basis": "x",
+    "case": "no heat",
+    "logical_error": 0.0034440725828400074,
+    "se": 7.524157652185241e-05,
+    "acceptance": 0.606259
+   },
+   {
+    "profile": "cs133_radnaev2024",
+    "code": "[[4,2,2]]",
+    "basis": "x",
+    "case": "now",
+    "logical_error": 0.0033628935419560612,
+    "se": 7.440339602819575e-05,
+    "acceptance": 0.605431
+   },
+   {
+    "profile": "cs133_radnaev2024",
+    "code": "[[4,2,2]]",
+    "basis": "z",
+    "case": "kappa",
+    "logical_error": 0.0028799482975158156,
+    "se": 6.9160945105289e-05,
+    "acceptance": 0.600358
+   },
+   {
+    "profile": "cs133_radnaev2024",
+    "code": "[[4,2,2]]",
+    "basis": "z",
+    "case": "no heat",
+    "logical_error": 0.0030305729878117183,
+    "se": 7.060103861626395e-05,
+    "acceptance": 0.606156
+   },
+   {
+    "profile": "cs133_radnaev2024",
+    "code": "[[4,2,2]]",
+    "basis": "z",
+    "case": "now",
+    "logical_error": 0.002969466354856184,
+    "se": 6.992585648618455e-05,
+    "acceptance": 0.605496
+   },
+   {
+    "profile": "cs133_radnaev2024",
+    "code": "[[5,1,3]]",
+    "basis": "z",
+    "case": "kappa",
+    "logical_error": 0.029945,
+    "se": 0.00017043560946879615
+   },
+   {
+    "profile": "cs133_radnaev2024",
+    "code": "[[5,1,3]]",
+    "basis": "z",
+    "case": "no heat",
+    "logical_error": 0.029413,
+    "se": 0.0001689611654523015
+   },
+   {
+    "profile": "cs133_radnaev2024",
+    "code": "[[5,1,3]]",
+    "basis": "z",
+    "case": "now",
+    "logical_error": 0.033246,
+    "se": 0.00017927828503195805
+   },
+   {
+    "profile": "rb87_evered2023",
+    "code": "surface d3",
+    "basis": "x",
+    "case": "kappa",
+    "logical_error": 0.012195,
+    "se": 0.00010975555555414951
+   },
+   {
+    "profile": "rb87_evered2023",
+    "code": "surface d3",
+    "basis": "x",
+    "case": "no heat",
+    "logical_error": 0.010781,
+    "se": 0.00010327037348145886
+   },
+   {
+    "profile": "rb87_evered2023",
+    "code": "surface d3",
+    "basis": "x",
+    "case": "now",
+    "logical_error": 0.012795,
+    "se": 0.00011238900290953738
+   },
+   {
+    "profile": "rb87_evered2023",
+    "code": "surface d3",
+    "basis": "z",
+    "case": "kappa",
+    "logical_error": 0.00179,
+    "se": 4.227050863190553e-05
+   },
+   {
+    "profile": "rb87_evered2023",
+    "code": "surface d3",
+    "basis": "z",
+    "case": "no heat",
+    "logical_error": 0.001717,
+    "se": 4.1401110021350875e-05
+   },
+   {
+    "profile": "rb87_evered2023",
+    "code": "surface d3",
+    "basis": "z",
+    "case": "now",
+    "logical_error": 0.001744,
+    "se": 4.1724794355394975e-05
+   },
+   {
+    "profile": "rb87_evered2023",
+    "code": "[[4,2,2]]",
+    "basis": "x",
+    "case": "kappa",
+    "logical_error": 0.000518577462827831,
+    "se": 2.572989328152549e-05,
+    "acceptance": 0.782911
+   },
+   {
+    "profile": "rb87_evered2023",
+    "code": "[[4,2,2]]",
+    "basis": "x",
+    "case": "no heat",
+    "logical_error": 0.0005329601770135033,
+    "se": 2.5937180982223415e-05,
+    "acceptance": 0.791804
+   },
+   {
+    "profile": "rb87_evered2023",
+    "code": "[[4,2,2]]",
+    "basis": "x",
+    "case": "now",
+    "logical_error": 0.0005459260270233384,
+    "se": 2.6381126510585963e-05,
+    "acceptance": 0.783989
+   },
+   {
+    "profile": "rb87_evered2023",
+    "code": "[[4,2,2]]",
+    "basis": "z",
+    "case": "kappa",
+    "logical_error": 0.00048439243988984557,
+    "se": 2.4908423805140835e-05,
+    "acceptance": 0.780359
+   },
+   {
+    "profile": "rb87_evered2023",
+    "code": "[[4,2,2]]",
+    "basis": "z",
+    "case": "no heat",
+    "logical_error": 0.00048142827098837226,
+    "se": 2.4690803633480372e-05,
+    "acceptance": 0.789318
+   },
+   {
+    "profile": "rb87_evered2023",
+    "code": "[[4,2,2]]",
+    "basis": "z",
+    "case": "now",
+    "logical_error": 0.00044648682671961394,
+    "se": 2.3894555797432433e-05,
+    "acceptance": 0.781658
+   },
+   {
+    "profile": "rb87_evered2023",
+    "code": "[[5,1,3]]",
+    "basis": "z",
+    "case": "kappa",
+    "logical_error": 0.004174,
+    "se": 6.447152645936033e-05
+   },
+   {
+    "profile": "rb87_evered2023",
+    "code": "[[5,1,3]]",
+    "basis": "z",
+    "case": "no heat",
+    "logical_error": 0.004049,
+    "se": 6.350279993039676e-05
+   },
+   {
+    "profile": "rb87_evered2023",
+    "code": "[[5,1,3]]",
+    "basis": "z",
+    "case": "now",
+    "logical_error": 0.004409,
+    "se": 6.625376003669527e-05
+   }
+  ]
+ },
+ "provenance": {
+  "oraql_version": "0.2.0",
+  "schema_versions": {
+   "physical_parameters.json": "0.9.0",
+   "calibration_update.json": "0.1.0",
+   "calibration_record.json": "0.8.0",
+   "native_program.json": "1.3.0",
+   "circuit_lowering.json": "0.1.0",
+   "logical_lowering.json": "0.1.0",
+   "backend_request.json": "0.1.0",
+   "backend_result.json": "0.1.0",
+   "gate_response.json": "0.1.0",
+   "result_document.json": "0.2.0",
+   "program_document.json": "0.2.0"
+  },
+  "record": {
+   "calibration_ref": "a744c6efe8d7c891",
+   "physical_ref": "3531aa60eebb7ace",
+   "cz_protocol": "time_optimal_two_pulse",
+   "generated_at": "2026-12-04T12:00:00Z"
+  },
+  "seeds": "fixed seed 11 (Stim sampler)"
+ }
+}

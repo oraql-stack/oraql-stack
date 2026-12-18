@@ -1,0 +1,57 @@
+{
+ "arc_version": "3.10.2",
+ "states": {
+  "Rb87_53S": {
+   "c6_ghz_um6": {
+    "value": 31.269203001890368,
+    "method": "ARC 3.10.2 PairStateInteractions(Rubidium87,53,0,0.5,53,0,0.5,0.5,0.5).getC6perturbatively(0,0,5,25e9), sign flipped to V=+C6/r^6"
+   },
+   "rydberg_lifetime_us": {
+    "value": 72.5936324889618,
+    "method": "ARC 3.10.2 Rubidium87.getStateLifetime(53,0,0.5,temperature=300,includeLevelsUpTo=83)"
+   },
+   "rydberg_lifetime_rad_us": {
+    "value": 155.04886242543142,
+    "method": "ARC 3.10.2 Rubidium87.getStateLifetime(53,0,0.5,temperature=0)"
+   },
+   "intermediate_lifetime_ns": {
+    "value": 118.14274517914511,
+    "method": "ARC 3.10.2 Rubidium87.getStateLifetime(6,1,1.5)"
+   }
+  },
+  "Cs133_69S": {
+   "c6_ghz_um6": {
+    "value": 538.0115284047206,
+    "method": "ARC 3.10.2 PairStateInteractions(Caesium,69,0,0.5,69,0,0.5,-0.5,-0.5).getC6perturbatively(0,0,5,25e9), sign flipped to V=+C6/r^6"
+   },
+   "rydberg_lifetime_us": {
+    "value": 134.3744320195675,
+    "method": "ARC 3.10.2 Caesium.getStateLifetime(69,0,0.5,temperature=300,includeLevelsUpTo=99)"
+   },
+   "rydberg_lifetime_rad_us": {
+    "value": 328.6203010400251,
+    "method": "ARC 3.10.2 Caesium.getStateLifetime(69,0,0.5,temperature=0)"
+   },
+   "intermediate_lifetime_ns": {
+    "value": 154.36819436296378,
+    "method": "ARC 3.10.2 Caesium.getStateLifetime(7,1,0.5)"
+   }
+  }
+ },
+ "pulser": [
+  {
+   "device": "pulser-core 1.9.1 AnalogDevice",
+   "n": 60,
+   "c6_pulser_ghz_um6": 137.78409798144378,
+   "c6_arc_ghz_um6": 138.88273417699025,
+   "min_atom_distance_um": 5
+  },
+  {
+   "device": "pulser-core 1.9.1 DigitalAnalogDevice",
+   "n": 70,
+   "c6_pulser_ghz_um6": 862.6450223912011,
+   "c6_arc_ghz_um6": 862.7244161203786,
+   "min_atom_distance_um": 4
+  }
+ ]
+}

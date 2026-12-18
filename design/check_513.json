@@ -1,0 +1,958 @@
+{
+ "study": "five_qubit",
+ "code": {
+  "stabilizers": [
+   "XZZXI",
+   "IXZZX",
+   "XIXZZ",
+   "ZXIXZ"
+  ],
+  "logical_z": [
+   "ZZZZZ"
+  ],
+  "logical_x": [
+   "XXXXX"
+  ],
+  "checks": [
+   "XZZXI",
+   "IXZZX",
+   "XIXZZ",
+   "ZXIXZ"
+  ],
+  "distance": 3
+ },
+ "determinism": [
+  {
+   "rounds": 1,
+   "basis": "z",
+   "flags": true,
+   "ok": true,
+   "qubits": 7,
+   "detectors": 8,
+   "measurements": 17
+  },
+  {
+   "rounds": 1,
+   "basis": "z",
+   "flags": false,
+   "ok": true,
+   "qubits": 6,
+   "detectors": 2,
+   "measurements": 11
+  },
+  {
+   "rounds": 1,
+   "basis": "x",
+   "flags": true,
+   "ok": true,
+   "qubits": 7,
+   "detectors": 8,
+   "measurements": 17
+  },
+  {
+   "rounds": 1,
+   "basis": "x",
+   "flags": false,
+   "ok": true,
+   "qubits": 6,
+   "detectors": 2,
+   "measurements": 11
+  },
+  {
+   "rounds": 2,
+   "basis": "z",
+   "flags": true,
+   "ok": true,
+   "qubits": 7,
+   "detectors": 20,
+   "measurements": 29
+  },
+  {
+   "rounds": 2,
+   "basis": "z",
+   "flags": false,
+   "ok": true,
+   "qubits": 6,
+   "detectors": 8,
+   "measurements": 17
+  },
+  {
+   "rounds": 2,
+   "basis": "x",
+   "flags": true,
+   "ok": true,
+   "qubits": 7,
+   "detectors": 20,
+   "measurements": 29
+  },
+  {
+   "rounds": 2,
+   "basis": "x",
+   "flags": false,
+   "ok": true,
+   "qubits": 6,
+   "detectors": 8,
+   "measurements": 17
+  },
+  {
+   "rounds": 3,
+   "basis": "z",
+   "flags": true,
+   "ok": true,
+   "qubits": 7,
+   "detectors": 30,
+   "measurements": 39
+  },
+  {
+   "rounds": 3,
+   "basis": "z",
+   "flags": false,
+   "ok": true,
+   "qubits": 6,
+   "detectors": 13,
+   "measurements": 22
+  },
+  {
+   "rounds": 3,
+   "basis": "x",
+   "flags": true,
+   "ok": true,
+   "qubits": 7,
+   "detectors": 30,
+   "measurements": 39
+  },
+  {
+   "rounds": 3,
+   "basis": "x",
+   "flags": false,
+   "ok": true,
+   "qubits": 6,
+   "detectors": 13,
+   "measurements": 22
+  }
+ ],
+ "distance": [
+  {
+   "basis": "z",
+   "flags": true,
+   "rounds": 4,
+   "expected": 3,
+   "round_structure": {
+    "rounds": 4,
+    "readout": "logical_check",
+    "preparation_checks": [
+     0,
+     1
+    ],
+    "readout_checks": [
+     1,
+     2,
+     3
+    ]
+   },
+   "distance": 3,
+   "distance_exact": true,
+   "d_le_2_exhaustive": true,
+   "undetectable_single_faults": 0,
+   "weight2_syndromes": 0,
+   "search_bound": 4,
+   "dem_faults": 493,
+   "dem_terms": 624,
+   "examples": [
+    {
+     "detectors": [
+      5,
+      7,
+      11
+     ],
+     "detector_coords": [
+      [
+       0,
+       3,
+       0
+      ],
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       2
+      ]
+     ],
+     "observables": [],
+     "fault": "X5 Y6 from DEPOLARIZE2 (tick 35)",
+     "tick": 35,
+     "instruction": "DEPOLARIZE2(0.001) 5 6"
+    },
+    {
+     "detectors": [
+      5,
+      7,
+      11,
+      15
+     ],
+     "detector_coords": [
+      [
+       0,
+       3,
+       0
+      ],
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       2
+      ],
+      [
+       1,
+       3,
+       0
+      ]
+     ],
+     "observables": [
+      0
+     ],
+     "fault": "Y5 X0 from DEPOLARIZE2 (tick 26)",
+     "tick": 26,
+     "instruction": "DEPOLARIZE2(0.001) 5 0"
+    },
+    {
+     "detectors": [
+      15
+     ],
+     "detector_coords": [
+      [
+       1,
+       3,
+       0
+      ]
+     ],
+     "observables": [],
+     "fault": "Z5 from Z_ERROR (tick 82)",
+     "tick": 82,
+     "instruction": "Z_ERROR(0.001) 5"
+    }
+   ],
+   "caveats": [
+    "Circuit distance under uniform circuit-level test noise (DEPOLARIZE1/2 after every gate, a flip after every reset and before every measurement), not under the hardware noise model; a fault is one term of the undecomposed detector error model.",
+    "Distance at least 3 is proved: no undetected logical of one or two faults exists (every DEM term checked, grouped by the detectors it fires). It is exactly 3: Stim's search (search_for_undetectable_logical_errors) found the three-fault logical in `examples`.",
+    "Counted for 4 syndrome rounds (from 0), with preparation checks after rounds 0, 1 and readout checks after rounds 1, 2, 3; the distance depends on this structure."
+   ]
+  },
+  {
+   "basis": "z",
+   "flags": false,
+   "rounds": 4,
+   "expected": 2,
+   "round_structure": {
+    "rounds": 4,
+    "readout": "logical_check",
+    "preparation_checks": [
+     0,
+     1
+    ],
+    "readout_checks": [
+     1,
+     2,
+     3
+    ]
+   },
+   "distance": 2,
+   "distance_exact": true,
+   "d_le_2_exhaustive": true,
+   "undetectable_single_faults": 0,
+   "weight2_syndromes": 13,
+   "search_bound": null,
+   "dem_faults": 250,
+   "dem_terms": 396,
+   "examples": [
+    {
+     "detectors": [
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "detector_coords": [
+      [
+       1,
+       3,
+       0
+      ],
+      [
+       2,
+       0,
+       0
+      ],
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       2,
+       0,
+       2
+      ],
+      [
+       2,
+       0,
+       3
+      ]
+     ],
+     "observables": [],
+     "fault": "Y5 from DEPOLARIZE2 (tick 58)",
+     "tick": 58,
+     "instruction": "DEPOLARIZE2(0.001) 5 1"
+    },
+    {
+     "detectors": [
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "detector_coords": [
+      [
+       1,
+       3,
+       0
+      ],
+      [
+       2,
+       0,
+       0
+      ],
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       2,
+       0,
+       2
+      ],
+      [
+       2,
+       0,
+       3
+      ]
+     ],
+     "observables": [
+      0
+     ],
+     "fault": "Y3 from DEPOLARIZE2 (tick 53)",
+     "tick": 53,
+     "instruction": "DEPOLARIZE2(0.001) 5 3"
+    }
+   ],
+   "caveats": [
+    "Circuit distance under uniform circuit-level test noise (DEPOLARIZE1/2 after every gate, a flip after every reset and before every measurement), not under the hardware noise model; a fault is one term of the undecomposed detector error model.",
+    "Distance 2 is exact: no single fault is an undetected logical (every DEM term checked), and the two faults in `examples` fire the same detectors and differ on the observable.",
+    "Counted for 4 syndrome rounds (from 0), with preparation checks after rounds 0, 1 and readout checks after rounds 1, 2, 3; the distance depends on this structure."
+   ]
+  },
+  {
+   "basis": "x",
+   "flags": true,
+   "rounds": 4,
+   "expected": 3,
+   "round_structure": {
+    "rounds": 4,
+    "readout": "logical_check",
+    "preparation_checks": [
+     0,
+     1
+    ],
+    "readout_checks": [
+     1,
+     2,
+     3
+    ]
+   },
+   "distance": 3,
+   "distance_exact": true,
+   "d_le_2_exhaustive": true,
+   "undetectable_single_faults": 0,
+   "weight2_syndromes": 0,
+   "search_bound": 4,
+   "dem_faults": 489,
+   "dem_terms": 609,
+   "examples": [
+    {
+     "detectors": [
+      5,
+      7,
+      9
+     ],
+     "detector_coords": [
+      [
+       0,
+       3,
+       0
+      ],
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       1
+      ]
+     ],
+     "observables": [],
+     "fault": "Z5 X2 from DEPOLARIZE2 (tick 37)",
+     "tick": 37,
+     "instruction": "DEPOLARIZE2(0.001) 5 2"
+    },
+    {
+     "detectors": [
+      5,
+      7,
+      9,
+      15
+     ],
+     "detector_coords": [
+      [
+       0,
+       3,
+       0
+      ],
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       1
+      ],
+      [
+       1,
+       3,
+       0
+      ]
+     ],
+     "observables": [
+      0
+     ],
+     "fault": "Z5 Y1 from DEPOLARIZE2 (tick 28)",
+     "tick": 28,
+     "instruction": "DEPOLARIZE2(0.001) 5 1"
+    },
+    {
+     "detectors": [
+      15
+     ],
+     "detector_coords": [
+      [
+       1,
+       3,
+       0
+      ]
+     ],
+     "observables": [],
+     "fault": "Z5 from Z_ERROR (tick 82)",
+     "tick": 82,
+     "instruction": "Z_ERROR(0.001) 5"
+    }
+   ],
+   "caveats": [
+    "Circuit distance under uniform circuit-level test noise (DEPOLARIZE1/2 after every gate, a flip after every reset and before every measurement), not under the hardware noise model; a fault is one term of the undecomposed detector error model.",
+    "Distance at least 3 is proved: no undetected logical of one or two faults exists (every DEM term checked, grouped by the detectors it fires). It is exactly 3: Stim's search (search_for_undetectable_logical_errors) found the three-fault logical in `examples`.",
+    "Counted for 4 syndrome rounds (from 0), with preparation checks after rounds 0, 1 and readout checks after rounds 1, 2, 3; the distance depends on this structure."
+   ]
+  },
+  {
+   "basis": "x",
+   "flags": false,
+   "rounds": 4,
+   "expected": 2,
+   "round_structure": {
+    "rounds": 4,
+    "readout": "logical_check",
+    "preparation_checks": [
+     0,
+     1
+    ],
+    "readout_checks": [
+     1,
+     2,
+     3
+    ]
+   },
+   "distance": 2,
+   "distance_exact": true,
+   "d_le_2_exhaustive": true,
+   "undetectable_single_faults": 0,
+   "weight2_syndromes": 19,
+   "search_bound": null,
+   "dem_faults": 275,
+   "dem_terms": 405,
+   "examples": [
+    {
+     "detectors": [
+      5,
+      6
+     ],
+     "detector_coords": [
+      [
+       1,
+       3,
+       0
+      ],
+      [
+       2,
+       0,
+       0
+      ]
+     ],
+     "observables": [],
+     "fault": "Z5 X1 from DEPOLARIZE2 (tick 58)",
+     "tick": 58,
+     "instruction": "DEPOLARIZE2(0.001) 5 1"
+    },
+    {
+     "detectors": [
+      5,
+      6
+     ],
+     "detector_coords": [
+      [
+       1,
+       3,
+       0
+      ],
+      [
+       2,
+       0,
+       0
+      ]
+     ],
+     "observables": [
+      0
+     ],
+     "fault": "X5 Y2 from DEPOLARIZE2 (tick 35)",
+     "tick": 35,
+     "instruction": "DEPOLARIZE2(0.001) 5 2"
+    }
+   ],
+   "caveats": [
+    "Circuit distance under uniform circuit-level test noise (DEPOLARIZE1/2 after every gate, a flip after every reset and before every measurement), not under the hardware noise model; a fault is one term of the undecomposed detector error model.",
+    "Distance 2 is exact: no single fault is an undetected logical (every DEM term checked), and the two faults in `examples` fire the same detectors and differ on the observable.",
+    "Counted for 4 syndrome rounds (from 0), with preparation checks after rounds 0, 1 and readout checks after rounds 1, 2, 3; the distance depends on this structure."
+   ]
+  }
+ ],
+ "ablations": [
+  {
+   "label": "default",
+   "rounds": 3,
+   "round_structure": {
+    "rounds": 3,
+    "readout": "logical_check",
+    "preparation_checks": [
+     0,
+     1
+    ],
+    "readout_checks": [
+     0,
+     1,
+     2
+    ]
+   },
+   "distance_z": 3,
+   "distance_x": 3,
+   "distance_exact": true,
+   "expected": 3
+  },
+  {
+   "label": "default",
+   "rounds": 2,
+   "round_structure": {
+    "rounds": 2,
+    "readout": "logical_check",
+    "preparation_checks": [
+     0,
+     1
+    ],
+    "readout_checks": [
+     0,
+     1
+    ]
+   },
+   "distance_z": 2,
+   "distance_x": 2,
+   "distance_exact": true,
+   "expected": 2
+  },
+  {
+   "label": "default",
+   "rounds": 1,
+   "round_structure": {
+    "rounds": 1,
+    "readout": "logical_check",
+    "preparation_checks": [
+     0
+    ],
+    "readout_checks": [
+     0
+    ]
+   },
+   "distance_z": 1,
+   "distance_x": 1,
+   "distance_exact": true,
+   "expected": 1
+  },
+  {
+   "label": "no flags, 3 rounds",
+   "flags": false,
+   "rounds": 3,
+   "round_structure": {
+    "rounds": 3,
+    "readout": "logical_check",
+    "preparation_checks": [
+     0,
+     1
+    ],
+    "readout_checks": [
+     0,
+     1,
+     2
+    ]
+   },
+   "distance_z": 3,
+   "distance_x": 3,
+   "distance_exact": true,
+   "expected": 3
+  },
+  {
+   "label": "one preparation check",
+   "prep_rounds": 1,
+   "rounds": 4,
+   "round_structure": {
+    "rounds": 4,
+    "readout": "logical_check",
+    "preparation_checks": [
+     0
+    ],
+    "readout_checks": [
+     1,
+     2,
+     3
+    ]
+   },
+   "distance_z": 2,
+   "distance_x": 2,
+   "distance_exact": true,
+   "expected": 2
+  },
+  {
+   "label": "two readout checks",
+   "readout_rounds": 2,
+   "rounds": 4,
+   "round_structure": {
+    "rounds": 4,
+    "readout": "logical_check",
+    "preparation_checks": [
+     0,
+     1
+    ],
+    "readout_checks": [
+     2,
+     3
+    ]
+   },
+   "distance_z": 2,
+   "distance_x": 2,
+   "distance_exact": true,
+   "expected": 2
+  },
+  {
+   "label": "no flags",
+   "flags": false,
+   "rounds": 4,
+   "round_structure": {
+    "rounds": 4,
+    "readout": "logical_check",
+    "preparation_checks": [
+     0,
+     1
+    ],
+    "readout_checks": [
+     1,
+     2,
+     3
+    ]
+   },
+   "distance_z": 2,
+   "distance_x": 2,
+   "distance_exact": true,
+   "expected": 2
+  }
+ ],
+ "mixed_basis_readout": {
+  "assignments": 243,
+  "stabilizer_elements": 15,
+  "best_checked_with_logical": 1
+ },
+ "decoder": [
+  {
+   "basis": "z",
+   "rounds": 3,
+   "p": 0.002,
+   "shots": 20000,
+   "syndromes": 1098,
+   "known_fraction": 0.99685,
+   "agreement": 0.999247630034609,
+   "logical_error_bposd": 0.00295,
+   "logical_error_lookup": 0.0041
+  },
+  {
+   "basis": "x",
+   "rounds": 3,
+   "p": 0.002,
+   "shots": 20000,
+   "syndromes": 1098,
+   "known_fraction": 0.99725,
+   "agreement": 0.9994484833291551,
+   "logical_error_bposd": 0.0018,
+   "logical_error_lookup": 0.00265
+  }
+ ],
+ "e2_dem_audit": [
+  {
+   "rounds": 3,
+   "basis": "z",
+   "scale": 0.1,
+   "flags": true,
+   "imaging_channels": 6,
+   "imaging_inert": true,
+   "dem_num_errors": 377,
+   "misdecoded_single_terms": 4,
+   "misdecoded_prior_sum": 1.40517494917e-09,
+   "no_fault_prob": 0.93280787097,
+   "exactly_one_fault_mass": 1.31075825314e-09
+  },
+  {
+   "rounds": 3,
+   "basis": "z",
+   "scale": 0.1,
+   "flags": false,
+   "imaging_channels": 5,
+   "imaging_inert": true,
+   "dem_num_errors": 181,
+   "misdecoded_single_terms": 2,
+   "misdecoded_prior_sum": 1.40517494839e-09,
+   "no_fault_prob": 0.957153388778,
+   "exactly_one_fault_mass": 1.34496796462e-09
+  },
+  {
+   "rounds": 3,
+   "basis": "z",
+   "scale": 0.2,
+   "flags": true,
+   "imaging_channels": 6,
+   "imaging_inert": true,
+   "dem_num_errors": 377,
+   "misdecoded_single_terms": 7,
+   "misdecoded_prior_sum": 2.60640153565e-05,
+   "no_fault_prob": 0.870238934814,
+   "exactly_one_fault_mass": 2.26822164839e-05
+  },
+  {
+   "rounds": 3,
+   "basis": "z",
+   "scale": 0.2,
+   "flags": false,
+   "imaging_channels": 5,
+   "imaging_inert": true,
+   "dem_num_errors": 181,
+   "misdecoded_single_terms": 2,
+   "misdecoded_prior_sum": 2.81034989529e-09,
+   "no_fault_prob": 0.916197617389,
+   "exactly_one_fault_mass": 2.57483588171e-09
+  },
+  {
+   "rounds": 3,
+   "basis": "z",
+   "scale": 0.3,
+   "flags": true,
+   "imaging_channels": 6,
+   "imaging_inert": true,
+   "dem_num_errors": 377,
+   "misdecoded_single_terms": 8,
+   "misdecoded_prior_sum": 3.90956137277e-05,
+   "no_fault_prob": 0.811968036233,
+   "exactly_one_fault_mass": 3.17450090819e-05
+  },
+  {
+   "rounds": 3,
+   "basis": "z",
+   "scale": 0.3,
+   "flags": false,
+   "imaging_channels": 5,
+   "imaging_inert": true,
+   "dem_num_errors": 181,
+   "misdecoded_single_terms": 4,
+   "misdecoded_prior_sum": 3.32827813737e-05,
+   "no_fault_prob": 0.877046978981,
+   "exactly_one_fault_mass": 2.91910485125e-05
+  },
+  {
+   "rounds": 3,
+   "basis": "z",
+   "scale": 0.5,
+   "flags": true,
+   "imaging_channels": 6,
+   "imaging_inert": true,
+   "dem_num_errors": 377,
+   "misdecoded_single_terms": 12,
+   "misdecoded_prior_sum": 0.000130307201087,
+   "no_fault_prob": 0.707134713943,
+   "exactly_one_fault_mass": 9.21477466781e-05
+  },
+  {
+   "rounds": 3,
+   "basis": "z",
+   "scale": 0.5,
+   "flags": false,
+   "imaging_channels": 5,
+   "imaging_inert": true,
+   "dem_num_errors": 181,
+   "misdecoded_single_terms": 4,
+   "misdecoded_prior_sum": 5.54684149745e-05,
+   "no_fault_prob": 0.803837988423,
+   "exactly_one_fault_mass": 4.45888554375e-05
+  },
+  {
+   "rounds": 3,
+   "basis": "z",
+   "scale": 1.0,
+   "flags": true,
+   "imaging_channels": 6,
+   "imaging_inert": true,
+   "dem_num_errors": 377,
+   "misdecoded_single_terms": 13,
+   "misdecoded_prior_sum": 0.000260584946227,
+   "no_fault_prob": 0.501677531707,
+   "exactly_one_fault_mass": 0.000130738127998
+  },
+  {
+   "rounds": 3,
+   "basis": "z",
+   "scale": 1.0,
+   "flags": false,
+   "imaging_channels": 5,
+   "imaging_inert": true,
+   "dem_num_errors": 181,
+   "misdecoded_single_terms": 6,
+   "misdecoded_prior_sum": 0.000221830731679,
+   "no_fault_prob": 0.647127044487,
+   "exactly_one_fault_mass": 0.000143560626299
+  }
+ ],
+ "compile": [
+  {
+   "rounds": 1,
+   "flags": true,
+   "total_duration_us": 40193.64215478961,
+   "n_ops": 655,
+   "n_cz": 38,
+   "n_move": 144,
+   "n_move_passes": 129,
+   "move_passes": 129,
+   "n_measure": 17,
+   "diagnostics": [
+    "L3-HEATING-RANGE"
+   ]
+  },
+  {
+   "rounds": 1,
+   "flags": false,
+   "total_duration_us": 26693.74212940018,
+   "n_ops": 408,
+   "n_cz": 26,
+   "n_move": 92,
+   "n_move_passes": 89,
+   "move_passes": 89,
+   "n_measure": 11,
+   "diagnostics": [
+    "L3-HEATING-RANGE"
+   ]
+  },
+  {
+   "rounds": 3,
+   "flags": true,
+   "total_duration_us": 113034.58186195117,
+   "n_ops": 1771,
+   "n_cz": 107,
+   "n_move": 403,
+   "n_move_passes": 366,
+   "move_passes": 366,
+   "n_measure": 39,
+   "diagnostics": [
+    "L3-HEATING-RANGE"
+   ]
+  },
+  {
+   "rounds": 3,
+   "flags": false,
+   "total_duration_us": 73957.29413366303,
+   "n_ops": 1096,
+   "n_cz": 73,
+   "n_move": 252,
+   "n_move_passes": 249,
+   "move_passes": 249,
+   "n_measure": 22,
+   "diagnostics": [
+    "L3-HEATING-RANGE"
+   ]
+  },
+  {
+   "rounds": 4,
+   "flags": true,
+   "total_duration_us": 138901.74200986157,
+   "n_ops": 2164,
+   "n_cz": 131,
+   "n_move": 495,
+   "n_move_passes": 450,
+   "move_passes": 450,
+   "n_measure": 47,
+   "diagnostics": [
+    "L3-HEATING-RANGE"
+   ]
+  },
+  {
+   "rounds": 4,
+   "flags": false,
+   "total_duration_us": 90523.58602597371,
+   "n_ops": 1347,
+   "n_cz": 89,
+   "n_move": 308,
+   "n_move_passes": 305,
+   "move_passes": 305,
+   "n_measure": 26,
+   "diagnostics": [
+    "L3-HEATING-RANGE"
+   ]
+  }
+ ],
+ "round_time_us": {
+  "True": 32902.69995169065,
+  "False": 21276.614632191176
+ }
+}

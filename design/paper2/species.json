@@ -1,0 +1,126 @@
+{
+ "entry": "species",
+ "quick": false,
+ "profiles": {
+  "rb87_evered2023": {
+   "profile": "rb87_evered2023",
+   "cz_protocol": "time_optimal_two_pulse",
+   "cz_one_minus_F_avg": 0.0033110098250943576,
+   "cz_one_minus_F_avg_leak": 0.0037982227096122756,
+   "cz_one_minus_F_measured": 0.005199999999999982,
+   "cz_duration_us": 0.29704263391863284,
+   "t2star_ground_us": 10000.0,
+   "thermal_t2star_us": 10617.930999749411,
+   "t2_echo_us": 1000000.0,
+   "echo_crossover_us": 479.8918890989942,
+   "readout_duration_us": 500.0,
+   "readout_flip_0to1": 0.00085,
+   "readout_flip_1to0": 0.00085,
+   "circuits": {
+    "css_4_2_2_r1": {
+     "n_atoms": 9,
+     "n_ops": 299,
+     "total_duration_us": 12303.138733139042,
+     "echo_rx_pulses": 56,
+     "cpmg2_sequences": 28,
+     "loss_free_exact": {
+      "p_fail_any_observable": 0.0003481814605986812,
+      "p_fail_per_observable": [
+       0.00024077725510307589,
+       0.00021595687340452644
+      ],
+      "acceptance": 0.9096677267330149
+     }
+    },
+    "repetition_r1": {
+     "n_atoms": 5,
+     "n_ops": 80,
+     "total_duration_us": 3811.450377338655,
+     "echo_rx_pulses": 18,
+     "cpmg2_sequences": 9,
+     "loss_free_exact": {
+      "p_fail_any_observable": 1.9620421531191082e-08,
+      "p_fail_per_observable": [
+       1.9620421531191082e-08
+      ],
+      "acceptance": 0.9720174914102876
+     }
+    }
+   }
+  },
+  "rb87_bluvstein2024": {
+   "profile": "rb87_bluvstein2024",
+   "cz_protocol": "time_optimal_two_pulse",
+   "cz_one_minus_F_avg": 0.0033109497963372814,
+   "cz_one_minus_F_avg_leak": 0.0037981611456112674,
+   "cz_one_minus_F_measured": 0.0050000000000000044,
+   "cz_duration_us": 0.29704263391863284,
+   "t2star_ground_us": 10000.0,
+   "thermal_t2star_us": 10938.48307813099,
+   "t2_echo_us": 1500000.0,
+   "echo_crossover_us": 787.499055482864,
+   "readout_duration_us": 500.0,
+   "readout_flip_0to1": 0.001,
+   "readout_flip_1to0": 0.001,
+   "circuits": {
+    "css_4_2_2_r1": {
+     "n_atoms": 9,
+     "n_ops": 284,
+     "total_duration_us": 12327.138733139042,
+     "echo_rx_pulses": 48,
+     "cpmg2_sequences": 24,
+     "loss_free_exact": {
+      "p_fail_any_observable": 0.000494541224916012,
+      "p_fail_per_observable": [
+       0.000341891254575354,
+       0.00030572970019727215
+      ],
+      "acceptance": 0.8936259725200688
+     }
+    },
+    "repetition_r1": {
+     "n_atoms": 5,
+     "n_ops": 78,
+     "total_duration_us": 3811.450377338655,
+     "echo_rx_pulses": 16,
+     "cpmg2_sequences": 8,
+     "loss_free_exact": {
+      "p_fail_any_observable": 2.9700271815597187e-08,
+      "p_fail_per_observable": [
+       2.9700271815597187e-08
+      ],
+      "acceptance": 0.9651721320272256
+     }
+    }
+   }
+  },
+  "cs133_radnaev2024": {
+   "profile": "cs133_radnaev2024",
+   "cz_protocol": "sinusoid_v3p43",
+   "cz_one_minus_F_avg": 0.003769123039081612,
+   "cz_one_minus_F_avg_leak": 0.004456509365344807,
+   "cz_one_minus_F_measured": 0.00649999999999995,
+   "cz_duration_us": 0.41887297731921613,
+   "t2star_ground_us": 12700.0,
+   "thermal_t2star_us": 33655.991396195685,
+   "t2_echo_us": 2800000.0,
+   "echo_crossover_us": 1266.509298634036,
+   "readout_duration_us": 6000.0,
+   "readout_flip_0to1": 0.0013617,
+   "readout_flip_1to0": 0.0026383,
+   "circuits": {
+    "css_4_2_2_r1": {
+     "refused": [
+      "L3-GLOBAL-READOUT"
+     ]
+    },
+    "repetition_r1": {
+     "refused": [
+      "L3-GLOBAL-READOUT"
+     ]
+    }
+   }
+  }
+ },
+ "note": "records rebuilt from each profile (oraql.testing.sweep.built_record); circuits loss-free, exact (oraql.lab.full_dm, twirled), postselected; with loss: design/circuits/<profile>.json"
+}

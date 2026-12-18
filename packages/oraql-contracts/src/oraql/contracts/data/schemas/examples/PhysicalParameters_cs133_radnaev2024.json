@@ -1,0 +1,804 @@
+{
+ "schema_version": "0.9.0",
+ "profile_id": "cs133_radnaev2024",
+ "species": "Cs133",
+ "sites": [
+  {
+   "id": 0,
+   "x": 0.0,
+   "y": 0.0,
+   "zone": "entangling",
+   "trap": "tweezer_array"
+  },
+  {
+   "id": 1,
+   "x": 6.0,
+   "y": 0.0,
+   "zone": "entangling",
+   "trap": "tweezer_array"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "hyperfine_splitting_mhz",
+   "value": 9192.63177,
+   "unit": "MHz",
+   "source": "citation",
+   "citation": "https://steck.us/alkalidata (Cs D line data)",
+   "note": "6S1/2 F=3 to F=4 (defines the SI second); qubit |0>=F=3,mF=0, |1>=F=4,mF=0",
+   "valid_lo": 1000,
+   "valid_hi": 20000
+  },
+  {
+   "name": "atom_mass_amu",
+   "value": 132.905451961,
+   "unit": "amu",
+   "source": "citation",
+   "citation": "https://steck.us/alkalidata (Cs D line data)",
+   "note": "Cs-133 mass"
+  },
+  {
+   "name": "rydberg_n",
+   "value": 69,
+   "unit": "1",
+   "source": "citation",
+   "citation": "arXiv:2408.08288",
+   "locator": "p.5",
+   "note": "|R> = 69S1/2, mJ=-1/2, two-photon 459 nm + 1040 nm via 7P1/2",
+   "valid_lo": 20,
+   "valid_hi": 200
+  },
+  {
+   "name": "c6_ghz_um6",
+   "value": 480.5568,
+   "unit": "GHz*um^6",
+   "source": "citation",
+   "citation": "arXiv:2408.08288",
+   "locator": "p.5, Fig. 3b",
+   "note": "derived: measured blockade 10.3(1) MHz at the 6 um spacing => 10.3 MHz x 6^6 um^6; ARC 3.10.2 gives 538 (ratio 1.12)",
+   "valid_lo": 1,
+   "valid_hi": 5000
+  },
+  {
+   "name": "rprime_blockade_factor",
+   "value": 1.0,
+   "unit": "1",
+   "source": "assumed",
+   "note": "as for Rb: an atom in |R'> shifts a partner's |r> by at least V (nS-nP dipole-dipole at least the nS-nS van der Waals shift)",
+   "valid_lo": 0,
+   "valid_hi": 10
+  },
+  {
+   "name": "gate_spacing_um",
+   "value": 6.0,
+   "unit": "um",
+   "source": "citation",
+   "citation": "arXiv:2408.08288",
+   "locator": "p.3",
+   "note": "atom spacing, nearest-neighbour CZ",
+   "valid_lo": 1.5,
+   "valid_hi": 10
+  },
+  {
+   "name": "rabi_two_photon_mhz",
+   "value": 3.0,
+   "unit": "MHz",
+   "source": "citation",
+   "citation": "arXiv:2408.08288",
+   "locator": "p.5, Fig. 3a",
+   "note": "Omega/2pi, |1> to |R>",
+   "valid_lo": 0.1,
+   "valid_hi": 10
+  },
+  {
+   "name": "rabi_lower_mhz",
+   "value": 129.6148139681572,
+   "unit": "MHz",
+   "source": "citation",
+   "citation": "arXiv:2408.08288",
+   "locator": "p.5",
+   "note": "derived: 459-nm light shift 2 MHz = Om^2/(4|Delta|) at |Delta| = 2.1 GHz",
+   "valid_lo": 1,
+   "valid_hi": 1000
+  },
+  {
+   "name": "rabi_upper_mhz",
+   "value": 97.21111047611791,
+   "unit": "MHz",
+   "source": "citation",
+   "citation": "arXiv:2408.08288",
+   "locator": "p.5",
+   "note": "derived: Omega = Om_459 Om_1040 / (2|Delta|)",
+   "valid_lo": 1,
+   "valid_hi": 1000
+  },
+  {
+   "name": "intermediate_detuning_ghz",
+   "value": 2.1,
+   "unit": "GHz",
+   "source": "citation",
+   "citation": "arXiv:2408.08288",
+   "locator": "p.5",
+   "note": "|Delta|/2pi from 7P1/2 (red detuned, -2.1 GHz)",
+   "valid_lo": 0.5,
+   "valid_hi": 50
+  },
+  {
+   "name": "rydberg_lower_wavelength_nm",
+   "value": 459.0,
+   "unit": "nm",
+   "source": "citation",
+   "citation": "arXiv:2408.08288",
+   "locator": "p.2, Fig. 1c",
+   "note": "ground to intermediate 7P1/2, sigma+ polarized",
+   "valid_lo": 200,
+   "valid_hi": 2000
+  },
+  {
+   "name": "rydberg_upper_wavelength_nm",
+   "value": 1040.0,
+   "unit": "nm",
+   "source": "citation",
+   "citation": "arXiv:2408.08288",
+   "locator": "p.2, Fig. 1c",
+   "note": "intermediate 7P1/2 to 69S1/2, sigma- polarized",
+   "valid_lo": 200,
+   "valid_hi": 2000
+  },
+  {
+   "name": "rydberg_beam_angle_deg",
+   "value": 180.0,
+   "unit": "deg",
+   "source": "citation",
+   "citation": "arXiv:2408.08288",
+   "locator": "p.2, Fig. 1c; p.12",
+   "note": "counter-propagating: the 1040-nm light is focused onto the atoms from one side of the cell and the 459-nm light from the opposing side",
+   "valid_lo": 0,
+   "valid_hi": 180
+  },
+  {
+   "name": "t2_ground_us",
+   "value": 2800000.0,
+   "unit": "us",
+   "source": "citation",
+   "citation": "arXiv:2408.08288",
+   "locator": "p.4",
+   "note": "XY8 dynamical decoupling, best estimate 2.8 s, 97% CI lower bound 128 ms",
+   "valid_lo": 1000.0,
+   "valid_hi": 100000000.0
+  },
+  {
+   "name": "t2star_ground_us",
+   "value": 12700.0,
+   "unit": "us",
+   "source": "citation",
+   "citation": "arXiv:2408.08288",
+   "locator": "p.4",
+   "note": "clock-qubit Ramsey T2* = 12.7(5) ms, limited by ~1 mG field noise",
+   "valid_lo": 100.0,
+   "valid_hi": 10000000.0
+  },
+  {
+   "name": "t1_ground_us",
+   "value": 60000000.0,
+   "unit": "us",
+   "source": "assumed",
+   "note": "hyperfine population relaxation, ~1 min; not reported",
+   "valid_lo": 1000000.0,
+   "valid_hi": 10000000000.0
+  },
+  {
+   "name": "t2star_rydberg_us",
+   "value": 15.0,
+   "unit": "us",
+   "source": "citation",
+   "citation": "arXiv:2408.08288",
+   "locator": "p.4",
+   "note": "Doppler-limited ground-Rydberg T2* = 15(1) us",
+   "valid_lo": 0.5,
+   "valid_hi": 20
+  },
+  {
+   "name": "rabi_rel_sigma",
+   "value": 0.01,
+   "unit": "1",
+   "source": "assumed",
+   "note": "shot-to-shot relative 1 sigma of the two-photon Rabi frequency, constant during a gate; Radnaev name shot-to-shot Rydberg intensity fluctuations as a leading CZ error (p.5) but give no number; typical stabilised Rydberg lasers give ~1% (Omega ~ sqrt(I_lower I_upper), so 1% of Omega is ~1.4% rms intensity per beam)",
+   "valid_lo": 0,
+   "valid_hi": 0.2
+  },
+  {
+   "name": "laser_linewidth_khz",
+   "value": 1.0,
+   "unit": "kHz",
+   "source": "assumed",
+   "note": "FWHM of white (fast) two-photon frequency noise beyond the quasi-static part already in t2star_rydberg_us; not reported; lasers locked to a high-finesse cavity (p.12); cavity-locked Rydberg lasers are typically ~1 kHz",
+   "valid_lo": 0,
+   "valid_hi": 1000
+  },
+  {
+   "name": "rydberg_lifetime_us",
+   "value": 134.3744320195675,
+   "unit": "us",
+   "source": "computed",
+   "method": "ARC 3.10.2 Caesium.getStateLifetime(69,0,0.5,temperature=300,includeLevelsUpTo=99)",
+   "note": "69S1/2 at 300 K, radiative plus blackbody; not quoted in the paper",
+   "valid_lo": 20,
+   "valid_hi": 500
+  },
+  {
+   "name": "intermediate_lifetime_ns",
+   "value": 154.36819436296378,
+   "unit": "ns",
+   "source": "computed",
+   "method": "ARC 3.10.2 Caesium.getStateLifetime(7,1,0.5)",
+   "note": "7P1/2 lifetime; not quoted in the paper",
+   "valid_lo": 10,
+   "valid_hi": 1000
+  },
+  {
+   "name": "rydberg_branch_loss",
+   "value": 0.894,
+   "unit": "1",
+   "source": "assumed",
+   "note": "Rb-87 53S value of rb87_evered2023 reused; Cs 69S branching not reported",
+   "valid_lo": 0,
+   "valid_hi": 1
+  },
+  {
+   "name": "rydberg_branch_to_1",
+   "value": 0.053,
+   "unit": "1",
+   "source": "assumed",
+   "note": "Rb-87 value reused",
+   "valid_lo": 0,
+   "valid_hi": 1
+  },
+  {
+   "name": "rydberg_branch_to_0",
+   "value": 0.053,
+   "unit": "1",
+   "source": "assumed",
+   "note": "Rb-87 value reused",
+   "valid_lo": 0,
+   "valid_hi": 1
+  },
+  {
+   "name": "rydberg_branch_bbr_fraction",
+   "value": 0.6612,
+   "unit": "1",
+   "source": "computed",
+   "method": "oraql.physical.derived.rydberg_branch_bbr_fraction: (1 - tau_300K / tau_0K) / rydberg_branch_loss, tau_0K from ARC 3.10.2 Caesium.getStateLifetime(69,0,0.5,temperature=0)",
+   "note": "share of rydberg_branch_loss that is black-body transfer: 69S1/2 lifetime 328.6 us at 0 K and rydberg_lifetime_us = 134.4 us at 300 K, so black-body is 0.5911 of all decay, divided by the assumed branch 0.894",
+   "valid_lo": 0,
+   "valid_hi": 1
+  },
+  {
+   "name": "rydberg_ejection_us",
+   "value": 0.0,
+   "unit": "us",
+   "source": "assumed",
+   "note": "time for the tweezer to eject an atom left in the Rydberg manifold after a gate; 0 = at once, as for rb87_evered2023",
+   "valid_lo": 0,
+   "valid_hi": 1000
+  },
+  {
+   "name": "intermediate_branch_loss",
+   "value": 0.6142,
+   "unit": "1",
+   "source": "assumed",
+   "note": "Rb-87 6P3/2 value reused; the paper gives a per-gate 4x4 transition matrix (Eq. 3, p.17) instead",
+   "valid_lo": 0,
+   "valid_hi": 1
+  },
+  {
+   "name": "intermediate_branch_to_1",
+   "value": 0.2504,
+   "unit": "1",
+   "source": "assumed",
+   "note": "Rb-87 value reused",
+   "valid_lo": 0,
+   "valid_hi": 1
+  },
+  {
+   "name": "intermediate_branch_to_0",
+   "value": 0.1354,
+   "unit": "1",
+   "source": "assumed",
+   "note": "Rb-87 value reused",
+   "valid_lo": 0,
+   "valid_hi": 1
+  },
+  {
+   "name": "leak_trapped_fraction",
+   "value": 1.0,
+   "unit": "1",
+   "source": "assumed",
+   "note": "fraction of decays to ground sublevels outside the qubit that leave the atom trapped (leakage) rather than lost; black-body transfer is split off by rydberg_branch_bbr_fraction; Rb-87 value of rb87_evered2023 reused",
+   "valid_lo": 0,
+   "valid_hi": 1
+  },
+  {
+   "name": "leak_reads_one",
+   "value": 0.5714,
+   "unit": "1",
+   "source": "assumed",
+   "note": "probability that a leaked atom reads as |1>: a leaked atom is spread evenly over the 14 non-qubit sublevels, 8 of them in F=4 (the level the readout counts as |1>)",
+   "valid_lo": 0,
+   "valid_hi": 1
+  },
+  {
+   "name": "trap_lifetime_s",
+   "value": 26.0,
+   "unit": "s",
+   "source": "citation",
+   "citation": "arXiv:2408.08288",
+   "locator": "p.3",
+   "note": "vacuum lifetime 26(2) s, background-gas limited",
+   "valid_lo": 1,
+   "valid_hi": 1000
+  },
+  {
+   "name": "trap_depth_mk",
+   "value": 1.0,
+   "unit": "mK",
+   "source": "citation",
+   "citation": "arXiv:2408.08288",
+   "locator": "p.12",
+   "note": "estimated trap depth for the benchmarking data",
+   "valid_lo": 0.1,
+   "valid_hi": 10
+  },
+  {
+   "name": "atom_temperature_uk",
+   "value": 2.6,
+   "unit": "uK",
+   "source": "citation",
+   "citation": "arXiv:2408.08288",
+   "locator": "p.4",
+   "note": "2.6(3) uK after Raman sideband cooling",
+   "valid_lo": 0.5,
+   "valid_hi": 100
+  },
+  {
+   "name": "move_duration_us",
+   "value": 200.0,
+   "unit": "us",
+   "source": "assumed",
+   "note": "transport assumed (decided 2026-11-03): Radnaev's array is static, but AOD transport is feasible for Cs; Rb value (Bluvstein et al., ~200 us between gates)",
+   "valid_lo": 50,
+   "valid_hi": 2000
+  },
+  {
+   "name": "move_loss_prob",
+   "value": 0.001,
+   "unit": "1",
+   "source": "assumed",
+   "note": "transport assumed (decided 2026-11-03): Radnaev's array is static, but AOD transport is feasible for Cs; Rb value (SLM-AOD transfer infidelity <~ 0.1%, Bluvstein et al.)",
+   "valid_lo": 0,
+   "valid_hi": 0.05
+  },
+  {
+   "name": "trap_freq_radial_khz",
+   "value": 60.9,
+   "unit": "kHz",
+   "source": "citation",
+   "citation": "arXiv:2408.08288",
+   "locator": "p.13",
+   "note": "radial trap frequency from sideband thermometry (n = 0.49(22)). Sets the motional quanta a move adds (oraql.contracts.transport); transport is assumed on this profile (decided 2026-11-03), with the moving tweezer as stiff as the static one (decided 2026-11-14)",
+   "valid_lo": 10,
+   "valid_hi": 500
+  },
+  {
+   "name": "move_k_share",
+   "value": 0.333333,
+   "unit": "1",
+   "source": "assumed",
+   "note": "share of a move's added motion (along the move, in the array plane) that lies along the Rydberg beams' k_eff, the cos^2 of the angle between them; no profile gives the beam geometry against the move axis, so 1/3, the average over orientations (decided 2026-11-15). The CZ's Doppler width takes h f_trap * share per added quantum on top of k_B T (oraql.physical.physical.doppler_sigma_rad_us)",
+   "valid_lo": 0,
+   "valid_hi": 1
+  },
+  {
+   "name": "move_pair_share",
+   "value": 0.5,
+   "unit": "1",
+   "source": "assumed",
+   "note": "share of a move's added motion (along the move, in the array plane) that lies along the axis of the atom's next CZ pair (also in the plane), the cos^2 of the angle between them; the quanta are mostly L1's heating per transfer, whose direction no profile gives, so 1/2, the average over in-plane orientations (decided 2026-11-16). The CZ pays for the wider spread of the pair distance, 2 x0^2 n share more variance per atom (oraql.physical.physical.position_sigma_pair_um; the record's cz `heating`)",
+   "valid_lo": 0,
+   "valid_hi": 1
+  },
+  {
+   "name": "move_heating_quanta",
+   "value": 0.1,
+   "unit": "1",
+   "source": "assumed",
+   "note": "transport assumed (decided 2026-11-03): Radnaev's array is static, but AOD transport is feasible for Cs; Rb value (mean added quanta per move, itself assumed)",
+   "valid_lo": 0,
+   "valid_hi": 5
+  },
+  {
+   "name": "tweezer_wavelength_nm",
+   "value": 1064.0,
+   "unit": "nm",
+   "source": "citation",
+   "citation": "arXiv:2408.08288",
+   "locator": "p.3",
+   "note": "optical tweezers at 1064 nm; with the hyperfine splitting and the D lines it sets how far a trap shifts the qubit (trap_light_shift_ratio)",
+   "valid_lo": 500,
+   "valid_hi": 1200
+  },
+  {
+   "name": "trap_light_shift_ratio",
+   "value": 0.000147584,
+   "unit": "1",
+   "source": "computed",
+   "method": "hyperfine splitting x sum(g/D^2) / sum(g/D) over D1 (g = 1) and D2 (g = 2), D the detuning from tweezer_wavelength_nm (oraql.physical.derived.trap_light_shift_ratio)",
+   "note": "differential over mean light shift of the qubit in the tweezer: each radial motional quantum shifts the qubit by this times pi times trap_freq_radial_khz (half an oscillator quantum of mean potential energy), so a hotter atom dephases (oraql.contracts.idle.heat_variance). The moving tweezer is assumed to shift the qubit as the static one does",
+   "valid_lo": 1e-06,
+   "valid_hi": 0.01
+  },
+  {
+   "name": "trap_freq_axial_khz",
+   "value": 11.2,
+   "unit": "kHz",
+   "source": "computed",
+   "method": "oraql.physical.derived.trap_freq_axial_khz: w0 = sqrt(4 U / m) / (2 pi f_r), f_z = f_r lambda / (sqrt(2) pi w0)",
+   "note": "axial trap frequency (along the tweezer beam) of a Gaussian tweezer of trap_depth_mk and trap_freq_radial_khz at tweezer_wavelength_nm: waist w0 = 1.31 um, f_z = f_r lambda / (sqrt(2) pi w0). Its quanta at atom_temperature_uk (n_z = 4.35) dephase the cold atom through the trap light shift with the radial ones (oraql.physical.physical.thermal_t2star_us); moves heat only the radial axes. Not given by Radnaev et al.; belongs in L0 once the beam model gives it",
+   "valid_lo": 1,
+   "valid_hi": 500
+  },
+  {
+   "name": "move_max_accel_um_us2",
+   "value": 0.0022,
+   "unit": "um/us^2",
+   "source": "assumed",
+   "note": "transport assumed (decided 2026-11-03): Radnaev's array is static, but AOD transport is feasible for Cs; Rb value (peak AOD acceleration for move_timing='distance')",
+   "valid_lo": 0.0001,
+   "valid_hi": 1
+  },
+  {
+   "name": "move_min_duration_us",
+   "value": 20.0,
+   "unit": "us",
+   "source": "assumed",
+   "note": "transport assumed (decided 2026-11-03): Radnaev's array is static, but AOD transport is feasible for Cs; Rb value",
+   "valid_lo": 1,
+   "valid_hi": 500
+  },
+  {
+   "name": "reset_recools_motion",
+   "value": 1.0,
+   "unit": "1",
+   "source": "assumed",
+   "note": "FLAG (decided 2026-10-15, not from a paper): 1 means the optical-pumping reset also recools the motion, so added quanta restart from 0 at every reset; L3 checks the heating range between resets",
+   "valid_lo": 0,
+   "valid_hi": 1
+  },
+  {
+   "name": "transport_available",
+   "value": 1.0,
+   "unit": "1",
+   "source": "assumed",
+   "note": "FLAG, decided 2026-11-03: 1, AOD transport assumed although the paper's array is static (Radnaev et al.); feasible for Cs, not shown on this hardware. 0 would make L3 refuse a program that needs a move (L3-NO-TRANSPORT)",
+   "valid_lo": 0,
+   "valid_hi": 1
+  },
+  {
+   "name": "r_move_min_um",
+   "value": 2.0,
+   "unit": "um",
+   "source": "assumed",
+   "note": "transport assumed (decided 2026-11-03): Radnaev's array is static, but AOD transport is feasible for Cs; Rb value (smallest distance between atoms during a move pass, rule c)",
+   "valid_lo": 0.5,
+   "valid_hi": 20
+  },
+  {
+   "name": "move_partner_dip_frac",
+   "value": 0.05,
+   "unit": "1",
+   "source": "assumed",
+   "note": "how far below their spacing two atoms meeting or parting (CZ partners) may come on the way, as a fraction of it (rule c, 04 section 4): two straight paths converging on their spacing at an angle dip below it before they arrive. Decided 2026-11-13: 5%; the check circuits dip at most 3.0% (scripts/full_dm.py and check_circuits on Rb, 1.94 um against 2 um), and without it the lane-routing motion compiler routes those approaches around through the lanes. Atoms that do not meet or part keep the full r_move_min_um. No measured value",
+   "valid_lo": 0,
+   "valid_hi": 0.5
+  },
+  {
+   "name": "feedforward_latency_us",
+   "value": 100.0,
+   "unit": "us",
+   "source": "assumed",
+   "note": "classical decision latency between the end of a readout and an operation that depends on it (04 section 6); 0.1 ms decided 2026-10-15",
+   "valid_lo": 0,
+   "valid_hi": 10000
+  },
+  {
+   "name": "position_sigma_um",
+   "value": 0.035160994492557884,
+   "unit": "um",
+   "source": "citation",
+   "citation": "arXiv:2408.08288",
+   "locator": "p.13",
+   "note": "derived: x0 sqrt(2n+1) with radial n = 0.49(22), f = 60.9 kHz; the cold spread of the CZ pair's distance (the record's cz `position_spread`)",
+   "valid_lo": 0.005,
+   "valid_hi": 0.3
+  },
+  {
+   "name": "zone_readout_y_um",
+   "value": -40.0,
+   "unit": "um",
+   "source": "assumed",
+   "note": "y of the readout zone R; the zoned layout of L3 (04 section 2) after Bluvstein et al. 2023 (readout and storage below two entangling zones), not from a paper: a mixed design with single-zone gate parameters (docs/gaps.md)",
+   "valid_lo": -1000,
+   "valid_hi": 1000
+  },
+  {
+   "name": "zone_storage_y_um",
+   "value": -20.0,
+   "unit": "um",
+   "source": "assumed",
+   "note": "y of the storage zone S; the zoned layout of L3 (04 section 2) after Bluvstein et al. 2023 (readout and storage below two entangling zones), not from a paper: a mixed design with single-zone gate parameters (docs/gaps.md)",
+   "valid_lo": -1000,
+   "valid_hi": 1000
+  },
+  {
+   "name": "zone_e1_y_um",
+   "value": 0.0,
+   "unit": "um",
+   "source": "assumed",
+   "note": "y of the entangling zone E1 (cat preparation); the zoned layout of L3 (04 section 2) after Bluvstein et al. 2023 (readout and storage below two entangling zones), not from a paper: a mixed design with single-zone gate parameters (docs/gaps.md)",
+   "valid_lo": -1000,
+   "valid_hi": 1000
+  },
+  {
+   "name": "zone_e2_y_um",
+   "value": 40.0,
+   "unit": "um",
+   "source": "assumed",
+   "note": "y of the entangling zone E2 (data); the zoned layout of L3 (04 section 2) after Bluvstein et al. 2023 (readout and storage below two entangling zones), not from a paper: a mixed design with single-zone gate parameters (docs/gaps.md)",
+   "valid_lo": -1000,
+   "valid_hi": 1000
+  },
+  {
+   "name": "zone_half_width_um",
+   "value": 5.0,
+   "unit": "um",
+   "source": "assumed",
+   "note": "an atom with |y - y_zone| below this is in the zone and its beam; the beam's tail outside it is checked against L0's beam model by scripts/halo_check.py",
+   "valid_lo": 0.5,
+   "valid_hi": 100
+  },
+  {
+   "name": "site_pitch_um",
+   "value": 22.0,
+   "unit": "um",
+   "source": "assumed",
+   "note": "derived: the smallest whole um >= r_min + gate_spacing_um = 15.88 + 6 um (04 section 2, rule 3); Radnaev's array is static with individual addressing, so the zoned layout and its pitch are this stack's, not the paper's",
+   "valid_lo": 1,
+   "valid_hi": 500
+  },
+  {
+   "name": "storage_pitch_um",
+   "value": 10.0,
+   "unit": "um",
+   "source": "assumed",
+   "note": "x spacing of the storage and readout sites; the zoned layout of L3 (04 section 2) after Bluvstein et al. 2023 (readout and storage below two entangling zones), not from a paper: a mixed design with single-zone gate parameters (docs/gaps.md)",
+   "valid_lo": 1,
+   "valid_hi": 500
+  },
+  {
+   "name": "storage_offset_um",
+   "value": 5.0,
+   "unit": "um",
+   "source": "assumed",
+   "note": "x of the first storage and readout site, half a storage pitch off the entangling columns",
+   "valid_lo": 0,
+   "valid_hi": 500
+  },
+  {
+   "name": "global_pulse_duration_us",
+   "value": 2.05,
+   "unit": "us",
+   "source": "citation",
+   "citation": "arXiv:2408.08288",
+   "locator": "p.4",
+   "note": "global microwave R(pi/2); R(pi) takes 4.1 us at 120 kHz",
+   "valid_lo": 0.05,
+   "valid_hi": 20
+  },
+  {
+   "name": "local_pulse_duration_us",
+   "value": 2.3,
+   "unit": "us",
+   "source": "assumed",
+   "note": "no local Rabi drive: local rx taken as global R(pi/2) plus local light-shift RZ(pi) of 0.25 us",
+   "valid_lo": 0.05,
+   "valid_hi": 20
+  },
+  {
+   "name": "single_qubit_depol_error",
+   "value": 0.0002,
+   "unit": "1",
+   "source": "citation",
+   "citation": "arXiv:2408.08288",
+   "locator": "p.4",
+   "note": "global R Clifford RB, F = 99.980% on 24 qubits",
+   "valid_lo": 0,
+   "valid_hi": 0.01
+  },
+  {
+   "name": "local_rz_duration_us",
+   "value": 0.25,
+   "unit": "us",
+   "source": "citation",
+   "citation": "arXiv:2408.08288",
+   "note": "local light-shift RZ(pi), 0.25 us",
+   "valid_lo": 0,
+   "valid_hi": 20
+  },
+  {
+   "name": "local_rz_error",
+   "value": 0.00098,
+   "unit": "1",
+   "source": "citation",
+   "citation": "arXiv:2408.08288",
+   "note": "local RZ fidelity 99.902%; L2 makes rz a physical op with this error and adds it to the local rx and ry, which include one local RZ",
+   "valid_lo": 0,
+   "valid_hi": 0.01
+  },
+  {
+   "name": "raman_scattering_error",
+   "value": 0.0,
+   "unit": "1",
+   "source": "assumed",
+   "note": "microwave rotations scatter no photons; the local light-shift RZ's error is local_rz_error",
+   "valid_lo": 0,
+   "valid_hi": 0.01
+  },
+  {
+   "name": "raman_loss_fraction",
+   "value": 0.5,
+   "unit": "1",
+   "source": "assumed",
+   "note": "no effect: microwave rotations scatter no photons (raman_scattering_error 0); the Rb value",
+   "valid_lo": 0,
+   "valid_hi": 1
+  },
+  {
+   "name": "raman_dephasing_fraction",
+   "value": 0.25,
+   "unit": "1",
+   "source": "assumed",
+   "note": "no effect: raman_scattering_error is 0; the Rb value",
+   "valid_lo": 0,
+   "valid_hi": 1
+  },
+  {
+   "name": "readout_duration_us",
+   "value": 6000.0,
+   "unit": "us",
+   "source": "citation",
+   "citation": "arXiv:2408.08288",
+   "locator": "p.7",
+   "note": "non-destructive state-selective readout, 6 ms camera exposure",
+   "valid_lo": 100,
+   "valid_hi": 20000
+  },
+  {
+   "name": "readout_fidelity",
+   "value": 0.996,
+   "unit": "1",
+   "source": "citation",
+   "citation": "arXiv:2408.08288",
+   "locator": "p.7",
+   "note": "bright-dark discrimination 99.6(2)%",
+   "valid_lo": 0.9,
+   "valid_hi": 1
+  },
+  {
+   "name": "readout_flip_0to1",
+   "value": 0.0013617,
+   "unit": "1",
+   "source": "assumed",
+   "note": "1-F (0.4%) split in the ratio of the raw dark and bright errors, 1.6% : 3.1% (p.7; decided 2026-11-07): 0.004 x 16/47. The raw errors include state preparation, so the ratio, not their size, is used. |0> is F=3, read dark: this is a dark atom read bright",
+   "valid_lo": 0,
+   "valid_hi": 0.1
+  },
+  {
+   "name": "readout_flip_1to0",
+   "value": 0.0026383,
+   "unit": "1",
+   "source": "assumed",
+   "note": "1-F (0.4%) split in the ratio of the raw dark and bright errors (p.7): 0.004 x 31/47, a bright atom (|1>, F=4) read dark",
+   "valid_lo": 0,
+   "valid_hi": 0.1
+  },
+  {
+   "name": "readout_loss_prob",
+   "value": 0.009,
+   "unit": "1",
+   "source": "citation",
+   "citation": "arXiv:2408.08288",
+   "locator": "p.7",
+   "note": "state-averaged loss 0.9(3)% (bright 1.0%, dark 0.8%)",
+   "valid_lo": 0,
+   "valid_hi": 0.05
+  },
+  {
+   "name": "reset_error",
+   "value": 0.005,
+   "unit": "1",
+   "source": "assumed",
+   "note": "state preparation error not separated; dark-state error 1.6% bounds it from above",
+   "valid_lo": 0,
+   "valid_hi": 0.05
+  },
+  {
+   "name": "local_imaging_dephasing",
+   "value": 0.0,
+   "unit": "1",
+   "source": "assumed",
+   "note": "0 holds only for a readout of every atom at once. Readout is global (readout_scope_local = 0), so a mid-circuit readout images the data atoms too, and no channel models what that does to them (a projective or shelved channel is deferred to v0.3): the compiler refuses such a circuit (L3-GLOBAL-READOUT) unless a study or check allows it, and then charges the data atoms nothing for the imaging",
+   "valid_lo": 0,
+   "valid_hi": 0.05
+  },
+  {
+   "name": "reset_duration_us",
+   "value": 50.0,
+   "unit": "us",
+   "source": "assumed",
+   "note": "optical pumping into |0>; no reset duration reported, so the Rb value is kept. Radnaev's 10 ms of optical pumping (p.13, Methods 6.2) is the first step of initial state preparation, into the stretched state before cooling and microwave transfer, and is not a reset",
+   "valid_lo": 1,
+   "valid_hi": 1000
+  },
+  {
+   "name": "reset_loss_prob",
+   "value": 0.0,
+   "unit": "1",
+   "source": "assumed",
+   "note": "atom loss during the reset; no figure reported; taken as 0, as for Rb",
+   "valid_lo": 0,
+   "valid_hi": 0.05
+  },
+  {
+   "name": "readout_scope_local",
+   "value": 0.0,
+   "unit": "1",
+   "source": "citation",
+   "citation": "arXiv:2408.08288",
+   "locator": "p.7",
+   "note": "FLAG: 0, every readout images the whole array (non-destructive global readout)",
+   "valid_lo": 0,
+   "valid_hi": 1
+  },
+  {
+   "name": "cz_fidelity_measured",
+   "value": 0.9935,
+   "unit": "1",
+   "source": "citation",
+   "citation": "arXiv:2408.08288",
+   "locator": "p.5, p.17",
+   "note": "CZ 99.35(4)%; 99.73(3)% post-selected on retention; fitted model loss |1>->L 0.39% per gate",
+   "valid_lo": 0.9,
+   "valid_hi": 1
+  },
+  {
+   "name": "blockade_radius_um",
+   "value": 7.3695,
+   "unit": "um",
+   "source": "computed",
+   "method": "oraql.physical.physical.blockade_radius_um: (C6/Omega)^(1/6)",
+   "note": "derived, never stored: V(R_b) = Omega",
+   "valid_lo": 1,
+   "valid_hi": 20
+  },
+  {
+   "name": "doppler_sigma_rad_us",
+   "value": 0.097531,
+   "unit": "rad/us",
+   "source": "computed",
+   "method": "oraql.physical.physical.doppler_sigma_rad_us: k_eff sqrt(k_B T / m)",
+   "note": "derived, never stored: rms Doppler detuning of one atom, independent per atom; oraql.pulse.twirl option doppler='per_atom'",
+   "valid_lo": 0,
+   "valid_hi": 10
+  }
+ ]
+}

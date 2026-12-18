@@ -1,0 +1,10 @@
+{
+ "n": 500,
+ "seed": 20261014,
+ "failures": 0,
+ "max_qubits": 6,
+ "with_slm": 250,
+ "measurements": 3403,
+ "random_dimension_total": 1532,
+ "failed": []
+}

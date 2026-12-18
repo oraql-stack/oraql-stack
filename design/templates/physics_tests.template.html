@@ -1,0 +1,240 @@
+<title>oraql Physics Unit Tests</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* Layout: one reading column for the method, widening to a full-width results matrix; summary tiles first, then method, results, limits, how to run. */
+:root {
+  --bg: #f4f6f9; --surface: #ffffff; --ink: #151922; --muted: #586172; --line: #dbe0e8; --accent: #3a3fc0;
+  --right: #1d7349; --approximate: #8f6200; --measured: #2b6390; --assumed: #5a5f9a; --missing: #b3441c; --refused: #636a78; --wrong: #c1242c;
+  --display: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --body: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0f1217; --surface: #161a21; --ink: #e6e9ef; --muted: #9aa3b3; --line: #2a3039; --accent: #a3a6ff;
+  --right: #5ccf93; --approximate: #e2b450; --measured: #7fb7e6; --assumed: #a9adec; --missing: #f08a62; --refused: #a3aab8; --wrong: #ff7a7f;
+  color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0f1217; --surface: #161a21; --ink: #e6e9ef; --muted: #9aa3b3; --line: #2a3039; --accent: #a3a6ff;
+  --right: #5ccf93; --approximate: #e2b450; --measured: #7fb7e6; --assumed: #a9adec; --missing: #f08a62; --refused: #a3aab8; --wrong: #ff7a7f;
+  color-scheme: dark }
+
+body { background: var(--bg); color: var(--ink); font: 15px/1.55 var(--body); }
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 40px 64px; display: grid; gap: 48px; }
+.read { max-width: 68ch; }
+h1, h2, h3, h4 { font-family: var(--display); font-weight: 600; text-wrap: balance; margin: 0; letter-spacing: -0.01em; }
+h1 { font-size: clamp(30px, 5vw, 42px); line-height: 1.1; }
+h2 { font-size: 24px; line-height: 1.2; }
+h3 { font-size: 17px; }
+p { margin: 0; }
+a { color: var(--accent); }
+code, .mono { font-family: var(--mono); font-size: 0.86em; }
+.eyebrow { font: 500 12px/1 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
+header { display: grid; gap: 14px; border-bottom: 1px solid var(--line); padding-bottom: 28px; }
+header .lede { font-size: 17px; color: var(--ink); max-width: 64ch; }
+.snap { font: 13px/1.5 var(--mono); color: var(--muted); }
+section { display: grid; gap: 18px; }
+.wrap > *, section > * { min-width: 0; }   /* grid items may shrink below a wide table; the table scrolls in its own box */
+section > .intro { color: var(--muted); max-width: 70ch; }
+
+/* summary */
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+.tile { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 18px 18px 16px; display: grid; gap: 8px; align-content: start; }
+.tile .who { font: 600 15px/1.2 var(--display); }
+.tile .who span { font-weight: 500; color: var(--muted); }
+.tile .big { font: 600 40px/1 var(--display); font-variant-numeric: tabular-nums; color: var(--right); }
+.tile .big span { font-size: 22px; color: var(--muted); }
+.tile .cap { font-size: 13px; color: var(--muted); }
+.kv { margin: 6px 0 0; display: grid; gap: 6px; border-top: 1px solid var(--line); padding-top: 10px; }
+.kv div { display: flex; justify-content: space-between; gap: 12px; font-size: 13px; }
+.kv dt { color: var(--muted); }
+.kv dd { margin: 0; font: 500 13px var(--mono); font-variant-numeric: tabular-nums; text-align: right; }
+.kv small { color: var(--muted); font-weight: 400; }
+
+/* method */
+.ladder { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+.ladder > div { border-top: 2px solid var(--ink); padding-top: 12px; display: grid; gap: 6px; align-content: start; }
+.ladder .step { font: 500 12px var(--mono); color: var(--muted); letter-spacing: 0.04em; }
+.ladder p { font-size: 14px; color: var(--muted); }
+.ladder p b { color: var(--ink); font-weight: 600; }
+.pass { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; max-width: 78ch; }
+.pass li { padding-left: 18px; position: relative; font-size: 14.5px; }
+.pass li::before { content: ""; position: absolute; left: 2px; top: 0.62em; width: 7px; height: 7px; border-radius: 2px; background: var(--accent); }
+
+/* verdicts */
+.legend { margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 8px 22px; }
+.legend div { display: flex; gap: 10px; align-items: baseline; font-size: 14px; }
+.legend dt { display: flex; gap: 6px; align-items: center; flex: none; width: 128px; }
+.legend dd { margin: 0; color: var(--muted); }
+.chip, .dot { --c: var(--muted); color: var(--c); background: color-mix(in srgb, var(--c) 13%, transparent); border: 1px solid color-mix(in srgb, var(--c) 35%, transparent); }
+.chip { display: inline-block; font: 500 11.5px/1 var(--mono); padding: 3px 6px 4px; border-radius: 4px; white-space: nowrap; vertical-align: 1px; }
+.dot { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 5px; font: 600 12px/1 var(--mono); }
+.w-right { --c: var(--right); } .w-approximate { --c: var(--approximate); } .w-measured { --c: var(--measured); } .w-assumed { --c: var(--assumed); }
+.w-missing { --c: var(--missing); } .w-refused { --c: var(--refused); } .w-wrong { --c: var(--wrong); }
+
+/* matrix */
+.bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; }
+.bar .key { font: 12.5px var(--mono); color: var(--muted); }
+button.tool { font: 500 13px var(--body); color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 6px 12px; cursor: pointer; }
+button.tool:hover { border-color: var(--muted); }
+.tw { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
+table.m { border-collapse: collapse; width: 100%; min-width: 760px; font-size: 14px; }
+table.m th, table.m td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+table.m thead th { font: 500 12px var(--mono); letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); border-bottom: 0; padding-bottom: 2px; white-space: nowrap; }
+table.m thead tr.sub th { text-transform: none; letter-spacing: 0; font-size: 11px; padding-top: 0; border-bottom: 1px solid var(--line); }
+table.m thead tr.sub th span { display: inline-block; width: 22px; margin-right: 3px; text-align: center; }
+table.m td.lv { white-space: nowrap; }
+table.m td.lv .dot + .dot { margin-left: 3px; }
+table.m tbody.grp th { font: 600 13px var(--display); background: color-mix(in srgb, var(--ink) 4%, var(--surface)); color: var(--ink); padding: 8px 12px; }
+table.m tbody.case > tr:first-child > th { font-weight: 400; min-width: 0; }
+button.open { all: unset; cursor: pointer; display: grid; gap: 1px; padding: 2px 0 2px 22px; position: relative; }
+button.open::before { content: "▸"; position: absolute; left: 2px; top: 2px; color: var(--muted); transition: transform 0.15s; }
+button.open[aria-expanded="true"]::before { transform: rotate(90deg); }
+button.open:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
+button.open .t { color: var(--ink); }
+button.open code { color: var(--muted); font-size: 12px; }
+td.ex { font: 500 13px var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+td.ex.ok { color: var(--right); } td.ex.bad { color: var(--wrong); }
+tr.detail > td { background: color-mix(in srgb, var(--ink) 3%, var(--surface)); padding: 14px 12px 18px; }
+.profs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+@media (max-width: 900px) { .profs { grid-template-columns: minmax(0, 1fr); } }
+.prof { display: grid; gap: 8px; align-content: start; min-width: 0; }
+.prof h4 { font-size: 14px; }
+.prof h4 span { color: var(--muted); font-weight: 500; }
+.prof dl { margin: 0; display: grid; gap: 8px; }
+.prof .dl { display: grid; gap: 2px; }
+.prof dt { font: 500 11px var(--mono); text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
+.prof dd { margin: 0; font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; }
+.size { font: 12px var(--mono); color: var(--muted); white-space: nowrap; }
+.apx-h { font: 500 11px var(--mono); text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); margin-top: 4px; }
+ul.exp, ul.apx { margin: 0; padding: 0; list-style: none; display: grid; gap: 4px; font-size: 13px; }
+ul.exp li { display: flex; gap: 6px; }
+ul.exp .mark { flex: none; font-weight: 600; }
+ul.exp li.pass .mark { color: var(--right); } ul.exp li.fail .mark { color: var(--wrong); }
+ul.apx li { padding-left: 12px; position: relative; color: var(--muted); }
+ul.apx li::before { content: "–"; position: absolute; left: 0; }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* limits */
+ul.limits { margin: 0; padding: 0; list-style: none; display: grid; gap: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
+ul.limits li { padding: 12px 16px; border-bottom: 1px solid var(--line); display: grid; gap: 4px; }
+ul.limits li:last-child { border-bottom: 0; }
+ul.limits .lh { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: baseline; }
+ul.limits .lh strong { font-weight: 600; }
+ul.limits .lvl { font: 12px var(--mono); color: var(--muted); }
+ul.limits .who { font-size: 12.5px; color: var(--muted); margin-left: auto; }
+ul.limits p { font-size: 13.5px; color: var(--muted); max-width: 95ch; }
+
+/* running */
+table.tiers { border-collapse: collapse; width: 100%; min-width: 620px; font-size: 14px; }
+table.tiers th, table.tiers td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+table.tiers tr:last-child td { border-bottom: 0; }
+table.tiers thead th { font: 500 12px var(--mono); text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+table.tiers code { white-space: nowrap; }
+footer { border-top: 1px solid var(--line); padding-top: 20px; font-size: 13px; color: var(--muted); display: grid; gap: 6px; max-width: 80ch; }
+@media (prefers-reduced-motion: reduce) { button.open::before { transition: none; } }
+</style>
+
+<div class="wrap">
+  <header>
+    <p class="eyebrow">oraql · neutral-atom software stack</p>
+    <h1>oraql Physics Unit Tests</h1>
+    <p class="lede">A fixed suite of physics checks that the stack must answer the same way every time. Each check takes one operation or one small circuit on a published parameter set and tests it at four levels, from the atom-physics inputs to sampled shots. The results below are the committed ones; a physics change shows up as a reviewed difference in them.</p>
+    <p class="snap">{{NCASES}} operation checks and {{NCIRC}} circuit checks on each of three parameter profiles: {{PROFILES}} · results_ref {{REF}}</p>
+  </header>
+
+  <section aria-labelledby="h-sum">
+    <h2 id="h-sum">Summary</h2>
+    <div class="tiles">{{TILES}}</div>
+  </section>
+
+  <section aria-labelledby="h-how">
+    <h2 id="h-how">What each check tests</h2>
+    <p class="intro">An operation check (a rotation, a wait, reset, measure, a move, a CZ in several settings) runs these four levels. Each level has a verdict, and the asserts below decide pass or fail.</p>
+    <div class="ladder">
+      <div><span class="step">Level 1</span><h3>Inputs</h3><p>The physical parameters the operation reads, each with its value, unit and source: <b>cited</b> from a paper, <b>derived</b>, or <b>assumed</b>.</p></div>
+      <div><span class="step">Level 2</span><h3>Simulation</h3><p>What the pulse layer computes for the operation (error, loss, leakage, the coherent part), against an <b>independent QuTiP model</b> written separately.</p></div>
+      <div><span class="step">Level 3</span><h3>Channel</h3><p>The noise channel the compiler attaches to the operation, its <b>twirled</b> form and the <b>honest</b> one that never predicts a better result than the real gate.</p></div>
+      <div><span class="step">Level 4</span><h3>Sampling</h3><p>PPVM's two samplers (its Python runner and its Stim export) against the <b>exact density matrix</b>, with a control {{CONTROL_PCT}} too noisy and three structurally wrong channels that must be caught.</p></div>
+    </div>
+    <p class="intro">A circuit check (GHZ-3, a ZZ check, a spectator graph, one syndrome round of [[4,2,2]] and of a repetition code) runs four levels of its own: the <b>ledger</b> (every atom covered by operations at every moment, every channel sourced, the error budget by class), the <b>atom paths</b> (every compiled move pass, with the closest any two non-partner atoms come), the <b>exact runs</b> (twirled channels against the untwirled Lindblad maps and the Rydberg crosstalk), and <b>sampling</b> (PPVM against exact).</p>
+    <h3>Pass conditions</h3>
+    <ul class="pass">
+      <li>Level 2 equals the independent QuTiP model: to {{REL_PULSE}} of the error for one-qubit pulses, {{REL_WAIT}} for waits, and floating-point precision ({{REL_CZ}} of the Pauli error) for the CZ.</li>
+      <li>Level 3 equals what the compiler attaches to the operation in a compiled program.</li>
+      <li>Inputs are honest: each parameter is raised by {{SWEEP}} in turn (a zero one to {{SWEEP_ZERO}} of its upper bound, a flag toggled), and every listed input must change the channel while no other parameter does. This also catches constants hard-coded below the parameter layer. The circuits toggle each flag too: a compiled circuit must change exactly where it reads the flag.</li>
+      <li>Level 4: the channel scaled up to about {{TARGET}} total error, |z| &lt; {{Z_FAIL}} on both samplers against the exact distribution, and the ×{{CONTROL}} control at |z| &gt; {{Z_FAIL}}, so the check can fail. Three structural controls (the CZ's Pauli with its atoms exchanged, its joint departures made independent, X and Z exchanged) must be caught at |z| &gt; {{Z_FAIL}} wherever the shots resolve them (expected |z| of at least {{RESOLVE}}); where one changes nothing the check sees, by symmetry, the result says so.</li>
+      <li>Circuits: every atom's timeline is covered, every channel names its source, and no two atoms that are not CZ partners come closer than the minimum move distance on the way (partners may dip {{DIP}} below their spacing as they meet).</li>
+      <li>What a person should judge but no assert can (the CZ's share of the measured error, how often the twirled channel overclaims, a spectator's blockade against its channel) is reported, not asserted. A change in it still shows in the committed results.</li>
+    </ul>
+    <h3>Verdicts</h3>
+    <dl class="legend">{{LEGEND}}</dl>
+  </section>
+
+  <section aria-labelledby="h-ops">
+    <h2 id="h-ops">Operations</h2>
+    <div class="bar">
+      <p class="key">Each cell: {{KEY}}. Open a row for the notes and asserts.</p>
+      <button class="tool" type="button" data-all="ops" id="all-ops">Expand all</button>
+    </div>
+    <div id="ops">{{OPS}}</div>
+  </section>
+
+  <section aria-labelledby="h-circ">
+    <h2 id="h-circ">Small circuits</h2>
+    <div class="bar">
+      <p class="key">Same profile order in each cell. Syndrome extraction is covered by one round of each code.</p>
+      <button class="tool" type="button" data-all="circ" id="all-circ">Expand all</button>
+    </div>
+    <div id="circ">{{CIRC}}</div>
+  </section>
+
+  <section aria-labelledby="h-lim">
+    <h2 id="h-lim">Known limits</h2>
+    <p class="intro">Every verdict on every profile that is not plain right, apart from inputs that are partly assumed (those are listed in each row). An approximation carries its size: the largest effect on an observable or an error rate that it leaves out.</p>
+    <ul class="limits">{{LIMITS}}</ul>
+  </section>
+
+  <section aria-labelledby="h-run">
+    <h2 id="h-run">Running the tests</h2>
+    <p class="intro">The checks are seeded, so a clean rerun is byte-identical. A run rewrites the committed results; any number that moved shows in <code>git diff design/</code>, and CI fails on one.</p>
+    <div class="tw"><table class="tiers">
+      <thead><tr><th>Command</th><th>Where</th><th>What it reruns</th></tr></thead>
+      <tbody>
+        <tr><td><code>uv run pytest</code></td><td>CI, every pull request</td><td>Operations levels 1 to 3 and every circuit's ledger, atom paths and exact runs, on all three profiles</td></tr>
+        <tr><td><code>uv run pytest -m slow</code></td><td>locally</td><td>The independent CZ model, the honest channels and the {{SWEEP}} input sweep</td></tr>
+        <tr><td><code>uv run pytest -m ppvm</code></td><td>locally, with the PPVM build</td><td>Level 4 of operations and circuits: PPVM and Stim against the exact density matrix</td></tr>
+        <tr><td><code>python -m scripts.note_acceptance</code></td><td>locally</td><td>Every check through the MCP server, as an agent would call it; each result must equal the committed one</td></tr>
+      </tbody>
+    </table></div>
+    <p class="intro">On your own parameters or pulse, the MCP tools <code>check_operations</code> and <code>check_circuits</code> run the same checks and return the same documents with pass or fail.</p>
+  </section>
+
+  <footer>
+    <p>Built by <code>python -m scripts.build_test_report</code> from <code>design/operations/&lt;profile&gt;.json</code> and <code>design/circuits/&lt;profile&gt;.json</code>; every number on this page is read from those files, and the thresholds from <code>oraql.lab.operations</code>. results_ref {{REF}} is the sha256 of those documents (16 hex digits): two pages with the same ref show the same results. The method is described in <code>docs/operations.md</code>.</p>
+  </footer>
+</div>
+
+<script>
+(function () {
+  function setRow(btn, open) {
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+    var d = document.getElementById(btn.getAttribute("aria-controls"));
+    if (d) d.hidden = !open;
+  }
+  document.addEventListener("click", function (ev) {
+    var b = ev.target.closest("button.open");
+    if (b) { setRow(b, b.getAttribute("aria-expanded") !== "true"); return; }
+    var a = ev.target.closest("button[data-all]");
+    if (a) {
+      var box = document.getElementById(a.getAttribute("data-all"));
+      var btns = box.querySelectorAll("button.open");
+      var anyClosed = Array.prototype.some.call(btns, function (x) { return x.getAttribute("aria-expanded") !== "true"; });
+      btns.forEach(function (x) { setRow(x, anyClosed); });
+      a.textContent = anyClosed ? "Collapse all" : "Expand all";
+    }
+  });
+})();
+</script>

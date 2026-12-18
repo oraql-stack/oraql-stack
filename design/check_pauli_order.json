@@ -1,0 +1,9 @@
+{
+ "n": 200,
+ "shots": 20000,
+ "max_exact_diff": 5.551115123125783e-16,
+ "max_abs_z": 3.6661234686355484,
+ "n_above_3sigma": 8,
+ "n_sampled": 1200,
+ "passed": true
+}

@@ -1,0 +1,142 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nadsl.local/schemas/common.json",
+  "$defs": {
+    "Diagnostic": {
+      "type": "object",
+      "description": "A compile or validation message. Unsupported constructs are never dropped silently.",
+      "properties": {
+        "code": {
+          "type": "string",
+          "description": "stable id, for example `PPVM-UNSUPPORTED-COHERENT`"
+        },
+        "severity": {
+          "enum": [
+            "error",
+            "warning",
+            "info"
+          ]
+        },
+        "construct": {
+          "type": "string",
+          "description": "name of the construct, for example `coherent_crosstalk`"
+        },
+        "layer": {
+          "enum": [
+            "L1",
+            "L2",
+            "L3",
+            "L4",
+            "L5",
+            "B"
+          ],
+          "description": "layer that raised it"
+        },
+        "message": {
+          "type": "string"
+        },
+        "location": {
+          "type": "string",
+          "description": "op id, statement index or parameter name"
+        },
+        "reduction": {
+          "type": "string",
+          "description": "approximation applied instead, when severity is warning"
+        }
+      },
+      "required": [
+        "code",
+        "severity",
+        "construct",
+        "layer",
+        "message"
+      ],
+      "additionalProperties": false
+    },
+    "Pauli1Probs": {
+      "type": "object",
+      "description": "Single-qubit Pauli channel, PPVM `pauli_error(p=[px,py,pz])`.",
+      "properties": {
+        "px": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0,
+          "description": "X error probability"
+        },
+        "py": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0,
+          "description": "Y error probability"
+        },
+        "pz": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0,
+          "description": "Z error probability"
+        }
+      },
+      "required": [
+        "px",
+        "py",
+        "pz"
+      ],
+      "additionalProperties": false
+    },
+    "Pauli2Probs": {
+      "type": "object",
+      "description": "Two-qubit Pauli channel, PPVM `two_qubit_pauli_error(p=[...15])`.",
+      "properties": {
+        "p": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "minimum": 0.0,
+            "maximum": 1.0
+          },
+          "minItems": 15,
+          "maxItems": 15,
+          "description": "order IX IY IZ XI XX XY XZ YI YX YY YZ ZI ZX ZY ZZ, identity is 1 minus the sum"
+        }
+      },
+      "required": [
+        "p"
+      ],
+      "additionalProperties": false
+    },
+    "ApproximationNote": {
+      "type": "object",
+      "description": "A recorded reduction of a physical effect to Pauli+loss.",
+      "properties": {
+        "kind": {
+          "enum": [
+            "coherent_error",
+            "leakage",
+            "leakage_as_loss",
+            "amplitude_damping_twirl",
+            "crosstalk",
+            "motional_heating",
+            "readout_flip",
+            "state_dependent_loss",
+            "other"
+          ]
+        },
+        "bound": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0,
+          "description": "norm bound on what was discarded, dimensionless"
+        },
+        "note": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "note"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "title": "Shared definitions"
+}

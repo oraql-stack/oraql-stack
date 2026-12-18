@@ -1,0 +1,844 @@
+{
+ "entry": "assumed_sensitivity",
+ "quick": false,
+ "codes": {
+  "css_4_2_2_r1": {
+   "engine": "exact",
+   "settings": {
+    "default": {
+     "params": {},
+     "echo_min_us": null,
+     "key": "502a528327152a86",
+     "program_ref": "d220faa5cbccba9d",
+     "full": {
+      "p_fail_any_observable": 0.0003481814605986812,
+      "p_fail_per_observable": [
+       0.00024077725510307589,
+       0.00021595687340452644
+      ],
+      "acceptance": 0.9096677267330149
+     },
+     "ratio_to_default": 1.0
+    },
+    "t2star_ground_us=5000": {
+     "params": {
+      "t2star_ground_us": 5000.0
+     },
+     "echo_min_us": null,
+     "key": "18ea69e34004ab1b",
+     "program_ref": "f9e26ab1972ed391",
+     "full": {
+      "p_fail_any_observable": 0.0003481567972886181,
+      "p_fail_per_observable": [
+       0.00024074577853208496,
+       0.0002159198333638381
+      ],
+      "acceptance": 0.9095750936266863
+     },
+     "ratio_to_default": 0.99992916535527
+    },
+    "t2star_ground_us=20000": {
+     "params": {
+      "t2star_ground_us": 20000.0
+     },
+     "echo_min_us": null,
+     "key": "0d1cdc54985cc05b",
+     "program_ref": "eb22e440c607d616",
+     "full": {
+      "p_fail_any_observable": 0.00034989038419952213,
+      "p_fail_per_observable": [
+       0.00024251216932188205,
+       0.0002157493086445847
+      ],
+      "acceptance": 0.9096602895009943
+     },
+     "ratio_to_default": 1.0049081407088778
+    },
+    "atom_temperature_uk=10": {
+     "params": {
+      "atom_temperature_uk": 10.0
+     },
+     "echo_min_us": null,
+     "key": "26a9693aacb2d267",
+     "program_ref": "62d51e8a292248fe",
+     "full": {
+      "p_fail_any_observable": 0.0003553363571702227,
+      "p_fail_per_observable": [
+       0.0002458247403742533,
+       0.00022019298789214043
+      ],
+      "acceptance": 0.9069496451693136
+     },
+     "ratio_to_default": 1.020549332406266
+    },
+    "move_heating_quanta=0": {
+     "params": {
+      "move_heating_quanta": 0.0
+     },
+     "echo_min_us": null,
+     "key": "b7ac8bd3cee33a03",
+     "program_ref": "1d30ccf893570b35",
+     "full": {
+      "p_fail_any_observable": 0.00034709042413007637,
+      "p_fail_per_observable": [
+       0.00024001724923278285,
+       0.00021528293506820452
+      ],
+      "acceptance": 0.9119551220704838
+     },
+     "ratio_to_default": 0.9968664716762092
+    },
+    "move_heating_quanta=0.5": {
+     "params": {
+      "move_heating_quanta": 0.5
+     },
+     "echo_min_us": null,
+     "key": "9553a397ccbac749",
+     "program_ref": "66d18a82eb9623ed",
+     "full": {
+      "p_fail_any_observable": 0.0003544327907748319,
+      "p_fail_per_observable": [
+       0.00024542206351804284,
+       0.00021922498497446778
+      ],
+      "acceptance": 0.897849627705619
+     },
+     "ratio_to_default": 1.0179542304331823
+    },
+    "reset_duration_us=1000": {
+     "params": {
+      "reset_duration_us": 1000.0
+     },
+     "echo_min_us": null,
+     "key": "774d77b79673a585",
+     "program_ref": "7cca6497798c3446",
+     "full": {
+      "p_fail_any_observable": 0.00038862926228427864,
+      "p_fail_per_observable": [
+       0.00026774198917353914,
+       0.0002429229466695494
+      ],
+      "acceptance": 0.9079899899721383
+     },
+     "ratio_to_default": 1.1161687403345641
+    },
+    "t2star_ground_us=5000, echo held": {
+     "params": {
+      "t2star_ground_us": 5000.0
+     },
+     "echo_min_us": 479.8918890989942,
+     "key": "e198d8930cfa7133",
+     "program_ref": "df2783a885488a7d",
+     "full": {
+      "p_fail_any_observable": 0.0003513142430360708,
+      "p_fail_per_observable": [
+       0.00024368354992360537,
+       0.0002168672404659489
+      ],
+      "acceptance": 0.9056474180884436
+     },
+     "ratio_to_default": 1.008997556710811
+    },
+    "t2star_ground_us=20000, echo held": {
+     "params": {
+      "t2star_ground_us": 20000.0
+     },
+     "echo_min_us": 479.8918890989942,
+     "key": "56f10d849c28a156",
+     "program_ref": "dcc2df8773a7983d",
+     "full": {
+      "p_fail_any_observable": 0.00035005989400760883,
+      "p_fail_per_observable": [
+       0.00024267963461181003,
+       0.00021580158592753186
+      ],
+      "acceptance": 0.9097256771191915
+     },
+     "ratio_to_default": 1.005394983999716
+    }
+   }
+  },
+  "css_4_2_2_r2": {
+   "engine": "exact",
+   "settings": {
+    "default": {
+     "params": {},
+     "echo_min_us": null,
+     "key": "ce17898bd0083ae4",
+     "program_ref": "59404eaa024ca047",
+     "full": {
+      "p_fail_any_observable": 0.00046810681215768847,
+      "p_fail_per_observable": [
+       0.0003246188118020674,
+       0.0002877091278981503
+      ],
+      "acceptance": 0.78235836265526
+     },
+     "ratio_to_default": 1.0
+    },
+    "t2star_ground_us=5000": {
+     "params": {
+      "t2star_ground_us": 5000.0
+     },
+     "echo_min_us": null,
+     "key": "c91938b38c3f258b",
+     "program_ref": "d23985dd51e5ecda",
+     "full": {
+      "p_fail_any_observable": 0.0004680708904154243,
+      "p_fail_per_observable": [
+       0.00032459069740021086,
+       0.00028767241076290735
+      ],
+      "acceptance": 0.7826259541924193
+     },
+     "ratio_to_default": 0.9999232616545386
+    },
+    "t2star_ground_us=20000": {
+     "params": {
+      "t2star_ground_us": 20000.0
+     },
+     "echo_min_us": null,
+     "key": "64186545efec10a0",
+     "program_ref": "abf6d09697c7bbd5",
+     "full": {
+      "p_fail_any_observable": 0.0004720067255494504,
+      "p_fail_per_observable": [
+       0.0003285586900185306,
+       0.000287553075618897
+      ],
+      "acceptance": 0.7825720690808526
+     },
+     "ratio_to_default": 1.0083312468233172
+    },
+    "atom_temperature_uk=10": {
+     "params": {
+      "atom_temperature_uk": 10.0
+     },
+     "echo_min_us": null,
+     "key": "1310901126bc29db",
+     "program_ref": "369efdf9b9f3cc43",
+     "full": {
+      "p_fail_any_observable": 0.0004865640478907391,
+      "p_fail_per_observable": [
+       0.00033762724843496765,
+       0.0002986126987746303
+      ],
+      "acceptance": 0.7732793821701834
+     },
+     "ratio_to_default": 1.0394295388438677
+    },
+    "move_heating_quanta=0": {
+     "params": {
+      "move_heating_quanta": 0.0
+     },
+     "echo_min_us": null,
+     "key": "64c887e35119a608",
+     "program_ref": "ff27b491323c7887",
+     "full": {
+      "p_fail_any_observable": 0.0004653724112834501,
+      "p_fail_per_observable": [
+       0.0003227290538115493,
+       0.00028600634734173377
+      ],
+      "acceptance": 0.7899164904314333
+     },
+     "ratio_to_default": 0.9941585962792671
+    },
+    "move_heating_quanta=0.5": {
+     "params": {
+      "move_heating_quanta": 0.5
+     },
+     "echo_min_us": null,
+     "key": "73b4f2bccaa62db7",
+     "program_ref": "92308694518d69f3",
+     "full": {
+      "p_fail_any_observable": 0.00048272301274862047,
+      "p_fail_per_observable": [
+       0.0003348462590335495,
+       0.00029655813051665644
+      ],
+      "acceptance": 0.7435796950567598
+     },
+     "ratio_to_default": 1.0312240715394851
+    },
+    "reset_duration_us=1000": {
+     "params": {
+      "reset_duration_us": 1000.0
+     },
+     "echo_min_us": null,
+     "key": "4489abd0a601c928",
+     "program_ref": "897c4897af876bde",
+     "full": {
+      "p_fail_any_observable": 0.0005362335284306295,
+      "p_fail_per_observable": [
+       0.0003700451590818778,
+       0.00033311297939823443
+      ],
+      "acceptance": 0.7780625370410719
+     },
+     "ratio_to_default": 1.145536690566237
+    },
+    "t2star_ground_us=5000, echo held": {
+     "params": {
+      "t2star_ground_us": 5000.0
+     },
+     "echo_min_us": 479.8918890989942,
+     "key": "48c62c7d7a41c835",
+     "program_ref": "5c70865b1ce29434",
+     "full": {
+      "p_fail_any_observable": 0.00047005339351521597,
+      "p_fail_per_observable": [
+       0.00032627699537814305,
+       0.0002884773206081468
+      ],
+      "acceptance": 0.775419581312237
+     },
+     "ratio_to_default": 1.0041584127959065
+    },
+    "t2star_ground_us=20000, echo held": {
+     "params": {
+      "t2star_ground_us": 20000.0
+     },
+     "echo_min_us": 479.8918890989942,
+     "key": "94515acd4b48ffdf",
+     "program_ref": "fc35527c5f8daea2",
+     "full": {
+      "p_fail_any_observable": 0.0004688856788344872,
+      "p_fail_per_observable": [
+       0.0003254519225922626,
+       0.0002875568883807176
+      ],
+      "acceptance": 0.7827514501584382
+     },
+     "ratio_to_default": 1.0016638652900791
+    }
+   }
+  },
+  "five_qubit_r3_unflagged": {
+   "engine": "sampled",
+   "settings": {
+    "default": {
+     "params": {},
+     "echo_min_us": null,
+     "key": "53c703754f95b4e2",
+     "program_ref": "6bf6084b5583873d",
+     "full": {
+      "p_fail_any_observable": 0.0026433333333333335,
+      "p_fail_any_observable_se": 9.374353151145812e-05,
+      "p_fail_per_observable": [
+       0.0026433333333333335
+      ],
+      "p_fail_per_observable_se": [
+       9.374353151145812e-05
+      ],
+      "acceptance": 1.0,
+      "acceptance_se": 0.0,
+      "failures": 793,
+      "accepted": 300000
+     },
+     "ratio_to_default": 1.0
+    },
+    "t2star_ground_us=5000": {
+     "params": {
+      "t2star_ground_us": 5000.0
+     },
+     "echo_min_us": null,
+     "key": "83d17c7abc28b794",
+     "program_ref": "402d6803e334e9e7",
+     "full": {
+      "p_fail_any_observable": 0.0025,
+      "p_fail_any_observable_se": 9.117306459928663e-05,
+      "p_fail_per_observable": [
+       0.0025
+      ],
+      "p_fail_per_observable_se": [
+       9.117306459928663e-05
+      ],
+      "acceptance": 1.0,
+      "acceptance_se": 0.0,
+      "failures": 750,
+      "accepted": 300000
+     },
+     "ratio_to_default": 0.9457755359394704,
+     "ratio_to_default_se": 0.048111159395855474
+    },
+    "t2star_ground_us=20000": {
+     "params": {
+      "t2star_ground_us": 20000.0
+     },
+     "echo_min_us": null,
+     "key": "610f1c84a78e29c6",
+     "program_ref": "57e6f32152efac9f",
+     "full": {
+      "p_fail_any_observable": 0.0026666666666666666,
+      "p_fail_any_observable_se": 9.415526929439993e-05,
+      "p_fail_per_observable": [
+       0.0026666666666666666
+      ],
+      "p_fail_per_observable_se": [
+       9.415526929439993e-05
+      ],
+      "acceptance": 1.0,
+      "acceptance_se": 0.0,
+      "failures": 800,
+      "accepted": 300000
+     },
+     "ratio_to_default": 1.0088272383354349,
+     "ratio_to_default_se": 0.05048548616539678
+    },
+    "atom_temperature_uk=10": {
+     "params": {
+      "atom_temperature_uk": 10.0
+     },
+     "echo_min_us": null,
+     "key": "1b42b395d9fcf448",
+     "program_ref": "693aa5ed3243788c",
+     "full": {
+      "p_fail_any_observable": 0.0028466666666666666,
+      "p_fail_any_observable_se": 9.727234306256296e-05,
+      "p_fail_per_observable": [
+       0.0028466666666666666
+      ],
+      "p_fail_per_observable_se": [
+       9.727234306256296e-05
+      ],
+      "acceptance": 1.0,
+      "acceptance_se": 0.0,
+      "failures": 854,
+      "accepted": 300000
+     },
+     "ratio_to_default": 1.0769230769230769,
+     "ratio_to_default_se": 0.053035981310863206
+    },
+    "move_heating_quanta=0": {
+     "params": {
+      "move_heating_quanta": 0.0
+     },
+     "echo_min_us": null,
+     "key": "ef8fe8ae8c751225",
+     "program_ref": "66745173f040d1c8",
+     "full": {
+      "p_fail_any_observable": 0.002353333333333333,
+      "p_fail_any_observable_se": 8.846473839079416e-05,
+      "p_fail_per_observable": [
+       0.002353333333333333
+      ],
+      "p_fail_per_observable_se": [
+       8.846473839079416e-05
+      ],
+      "acceptance": 1.0,
+      "acceptance_se": 0.0,
+      "failures": 706,
+      "accepted": 300000
+     },
+     "ratio_to_default": 0.8902900378310213,
+     "ratio_to_default_se": 0.04601005546362631
+    },
+    "move_heating_quanta=0.5": {
+     "params": {
+      "move_heating_quanta": 0.5
+     },
+     "echo_min_us": null,
+     "key": "c6dd6758a95de5f3",
+     "program_ref": "f4754fafdc75f877",
+     "full": {
+      "p_fail_any_observable": 0.0031533333333333335,
+      "p_fail_any_observable_se": 0.00010236210725040827,
+      "p_fail_per_observable": [
+       0.0031533333333333335
+      ],
+      "p_fail_per_observable_se": [
+       0.00010236210725040827
+      ],
+      "acceptance": 1.0,
+      "acceptance_se": 0.0,
+      "failures": 946,
+      "accepted": 300000
+     },
+     "ratio_to_default": 1.192938209331652,
+     "ratio_to_default_se": 0.05735362983329424
+    },
+    "reset_duration_us=1000": {
+     "params": {
+      "reset_duration_us": 1000.0
+     },
+     "echo_min_us": null,
+     "key": "d0809c58e7ca6431",
+     "program_ref": "5447bbf84074f587",
+     "full": {
+      "p_fail_any_observable": 0.00271,
+      "p_fail_any_observable_se": 9.491513593526642e-05,
+      "p_fail_per_observable": [
+       0.00271
+      ],
+      "p_fail_per_observable_se": [
+       9.491513593526642e-05
+      ],
+      "acceptance": 1.0,
+      "acceptance_se": 0.0,
+      "failures": 813,
+      "accepted": 300000
+     },
+     "ratio_to_default": 1.025220680958386,
+     "ratio_to_default_se": 0.05110072554629623
+    },
+    "t2star_ground_us=5000, echo held": {
+     "params": {
+      "t2star_ground_us": 5000.0
+     },
+     "echo_min_us": 479.8918890989942,
+     "key": "479f4281615e9c2c",
+     "program_ref": "67e7843690a22607",
+     "full": {
+      "p_fail_any_observable": 0.0025466666666666667,
+      "p_fail_any_observable_se": 9.201792620379826e-05,
+      "p_fail_per_observable": [
+       0.0025466666666666667
+      ],
+      "p_fail_per_observable_se": [
+       9.201792620379826e-05
+      ],
+      "acceptance": 1.0,
+      "acceptance_se": 0.0,
+      "failures": 764,
+      "accepted": 300000
+     },
+     "ratio_to_default": 0.9634300126103404,
+     "ratio_to_default_se": 0.04877731550442534
+    },
+    "t2star_ground_us=20000, echo held": {
+     "params": {
+      "t2star_ground_us": 20000.0
+     },
+     "echo_min_us": 479.8918890989942,
+     "key": "a4c7b9442654ae5f",
+     "program_ref": "043cdaa65f99a69f",
+     "full": {
+      "p_fail_any_observable": 0.0026,
+      "p_fail_any_observable_se": 9.297398640053656e-05,
+      "p_fail_per_observable": [
+       0.0026
+      ],
+      "p_fail_per_observable_se": [
+       9.297398640053656e-05
+      ],
+      "acceptance": 1.0,
+      "acceptance_se": 0.0,
+      "failures": 780,
+      "accepted": 300000
+     },
+     "ratio_to_default": 0.983606557377049,
+     "ratio_to_default_se": 0.04953733163194718
+    }
+   }
+  },
+  "five_qubit_r3_flagged": {
+   "engine": "sampled",
+   "settings": {
+    "default": {
+     "params": {},
+     "echo_min_us": null,
+     "key": "50ed45d1ee2f7993",
+     "program_ref": "b4acea5aca3ece9b",
+     "full": {
+      "p_fail_any_observable": 0.00386,
+      "p_fail_any_observable_se": 0.00011321238473247316,
+      "p_fail_per_observable": [
+       0.00386
+      ],
+      "p_fail_per_observable_se": [
+       0.00011321238473247316
+      ],
+      "acceptance": 1.0,
+      "acceptance_se": 0.0,
+      "failures": 1158,
+      "accepted": 300000
+     },
+     "ratio_to_default": 1.0
+    },
+    "t2star_ground_us=5000": {
+     "params": {
+      "t2star_ground_us": 5000.0
+     },
+     "echo_min_us": null,
+     "key": "bd3a807fbbf14f3e",
+     "program_ref": "b9a0a5f08459e708",
+     "full": {
+      "p_fail_any_observable": 0.0039,
+      "p_fail_any_observable_se": 0.00011379518076121335,
+      "p_fail_per_observable": [
+       0.0039
+      ],
+      "p_fail_per_observable_se": [
+       0.00011379518076121335
+      ],
+      "acceptance": 1.0,
+      "acceptance_se": 0.0,
+      "failures": 1170,
+      "accepted": 300000
+     },
+     "ratio_to_default": 1.010362694300518,
+     "ratio_to_default_se": 0.04180018039358101
+    },
+    "t2star_ground_us=20000": {
+     "params": {
+      "t2star_ground_us": 20000.0
+     },
+     "echo_min_us": null,
+     "key": "f9f3e39d4541496d",
+     "program_ref": "bb062986e0a94a52",
+     "full": {
+      "p_fail_any_observable": 0.0039033333333333333,
+      "p_fail_any_observable_se": 0.00011384361031095583,
+      "p_fail_per_observable": [
+       0.0039033333333333333
+      ],
+      "p_fail_per_observable_se": [
+       0.00011384361031095583
+      ],
+      "acceptance": 1.0,
+      "acceptance_se": 0.0,
+      "failures": 1171,
+      "accepted": 300000
+     },
+     "ratio_to_default": 1.0112262521588946,
+     "ratio_to_default_se": 0.04182698585974063
+    },
+    "atom_temperature_uk=10": {
+     "params": {
+      "atom_temperature_uk": 10.0
+     },
+     "echo_min_us": null,
+     "key": "27eac973e4581cb0",
+     "program_ref": "57294dce0b189017",
+     "full": {
+      "p_fail_any_observable": 0.003923333333333333,
+      "p_fail_any_observable_se": 0.00011413374925062858,
+      "p_fail_per_observable": [
+       0.003923333333333333
+      ],
+      "p_fail_per_observable_se": [
+       0.00011413374925062858
+      ],
+      "acceptance": 1.0,
+      "acceptance_se": 0.0,
+      "failures": 1177,
+      "accepted": 300000
+     },
+     "ratio_to_default": 1.0164075993091537,
+     "ratio_to_default_se": 0.04198777888536756
+    },
+    "move_heating_quanta=0": {
+     "params": {
+      "move_heating_quanta": 0.0
+     },
+     "echo_min_us": null,
+     "key": "d651df2f3cfbf52d",
+     "program_ref": "0842980a4ef61e0a",
+     "full": {
+      "p_fail_any_observable": 0.0036666666666666666,
+      "p_fail_any_observable_se": 0.00011035147483790478,
+      "p_fail_per_observable": [
+       0.0036666666666666666
+      ],
+      "p_fail_per_observable_se": [
+       0.00011035147483790478
+      ],
+      "acceptance": 1.0,
+      "acceptance_se": 0.0,
+      "failures": 1100,
+      "accepted": 300000
+     },
+     "ratio_to_default": 0.9499136442141622,
+     "ratio_to_default_se": 0.03991884787402968
+    },
+    "move_heating_quanta=0.5": {
+     "params": {
+      "move_heating_quanta": 0.5
+     },
+     "echo_min_us": null,
+     "key": "6dfd04f7362208dd",
+     "program_ref": "9e7736f4289f0953",
+     "full": {
+      "p_fail_any_observable": 0.005043333333333334,
+      "p_fail_any_observable_se": 0.00012933051777783738,
+      "p_fail_per_observable": [
+       0.005043333333333334
+      ],
+      "p_fail_per_observable_se": [
+       0.00012933051777783738
+      ],
+      "acceptance": 1.0,
+      "acceptance_se": 0.0,
+      "failures": 1513,
+      "accepted": 300000
+     },
+     "ratio_to_default": 1.3065630397236616,
+     "ratio_to_default_se": 0.05090291100851824
+    },
+    "reset_duration_us=1000": {
+     "params": {
+      "reset_duration_us": 1000.0
+     },
+     "echo_min_us": null,
+     "key": "e310854149d43f78",
+     "program_ref": "6b5a33342be575d6",
+     "full": {
+      "p_fail_any_observable": 0.00431,
+      "p_fail_any_observable_se": 0.00011960265053910828,
+      "p_fail_per_observable": [
+       0.00431
+      ],
+      "p_fail_per_observable_se": [
+       0.00011960265053910828
+      ],
+      "acceptance": 1.0,
+      "acceptance_se": 0.0,
+      "failures": 1293,
+      "accepted": 300000
+     },
+     "ratio_to_default": 1.1165803108808288,
+     "ratio_to_default_se": 0.04508402082195892
+    },
+    "t2star_ground_us=5000, echo held": {
+     "params": {
+      "t2star_ground_us": 5000.0
+     },
+     "echo_min_us": 479.8918890989942,
+     "key": "3e6ec6d34676e318",
+     "program_ref": "fff71c8fe31e30dc",
+     "full": {
+      "p_fail_any_observable": 0.004003333333333334,
+      "p_fail_any_observable_se": 0.0001152868877571953,
+      "p_fail_per_observable": [
+       0.004003333333333334
+      ],
+      "p_fail_per_observable_se": [
+       0.0001152868877571953
+      ],
+      "acceptance": 1.0,
+      "acceptance_se": 0.0,
+      "failures": 1201,
+      "accepted": 300000
+     },
+     "ratio_to_default": 1.03713298791019,
+     "ratio_to_default_se": 0.04263028247480232
+    },
+    "t2star_ground_us=20000, echo held": {
+     "params": {
+      "t2star_ground_us": 20000.0
+     },
+     "echo_min_us": 479.8918890989942,
+     "key": "5e64fb9c34db7172",
+     "program_ref": "b2cb47dc917dadb8",
+     "full": {
+      "p_fail_any_observable": 0.00379,
+      "p_fail_any_observable_se": 0.00011218509237706158,
+      "p_fail_per_observable": [
+       0.00379
+      ],
+      "p_fail_per_observable_se": [
+       0.00011218509237706158
+      ],
+      "acceptance": 1.0,
+      "acceptance_se": 0.0,
+      "failures": 1137,
+      "accepted": 300000
+     },
+     "ratio_to_default": 0.9818652849740932,
+     "ratio_to_default_se": 0.04091450969111453
+    }
+   }
+  }
+ },
+ "profile": "rb87_evered2023",
+ "default": {
+  "t2star_ground_us": 10000.0,
+  "atom_temperature_uk": 5.0,
+  "move_heating_quanta": 0.1,
+  "reset_duration_us": 50.0
+ },
+ "ranges": {
+  "t2star_ground_us": [
+   5000.0,
+   20000.0
+  ],
+  "atom_temperature_uk": [
+   10.0
+  ],
+  "move_heating_quanta": [
+   0.0,
+   0.5
+  ],
+  "reset_duration_us": [
+   1000.0
+  ]
+ },
+ "note": "p_fail_any_observable at each setting, one L1 entry overridden at a time (the record and the program rebuilt from it); ratio_to_default against the default; sampled points are independent samples; 'echo held' rows keep the default point's echo crossover (echo_min_us), the others take the rebuilt record's",
+ "provenance": {
+  "oraql_version": "0.2.0",
+  "schema_versions": {
+   "physical_parameters.json": "0.9.0",
+   "calibration_update.json": "0.1.0",
+   "calibration_record.json": "0.8.0",
+   "native_program.json": "1.3.0",
+   "circuit_lowering.json": "0.1.0",
+   "logical_lowering.json": "0.1.0",
+   "backend_request.json": "0.1.0",
+   "backend_result.json": "0.1.0",
+   "gate_response.json": "0.1.0",
+   "result_document.json": "0.2.0",
+   "program_document.json": "0.2.0"
+  },
+  "record": {
+   "calibration_ref": "a744c6efe8d7c891",
+   "physical_ref": "3531aa60eebb7ace",
+   "cz_protocol": "time_optimal_two_pulse",
+   "generated_at": "2026-12-04T12:00:00Z"
+  },
+  "options": {
+   "params": [
+    {},
+    {
+     "t2star_ground_us": 5000.0
+    },
+    {
+     "t2star_ground_us": 20000.0
+    },
+    {
+     "atom_temperature_uk": 10.0
+    },
+    {
+     "move_heating_quanta": 0.0
+    },
+    {
+     "move_heating_quanta": 0.5
+    },
+    {
+     "reset_duration_us": 1000.0
+    },
+    {
+     "t2star_ground_us": 5000.0
+    },
+    {
+     "t2star_ground_us": 20000.0
+    }
+   ],
+   "echo_held": [
+    "t2star_ground_us=5000, echo held",
+    "t2star_ground_us=20000, echo held"
+   ]
+  },
+  "seeds": "Point.seed(salt): sha256(Point.key() + salt), 60 bits (oraql.testing.sweep); the program is not hashed into it; salt 'ablation'",
+  "ppvm": {
+   "commit": "57c9b135ae94a572d53d0f3902242aad7242db0f",
+   "dirty": false,
+   "patches": [
+    {
+     "name": "0001-feat-stim-I_ERROR-leak_loss_joint-joint-leak-loss-channel.patch",
+     "sha256": "de552f1035b907827b84f1e61ccd26b4f8bc28d28ca9033b1a9cd2dd8d81bfb0"
+    }
+   ]
+  }
+ }
+}

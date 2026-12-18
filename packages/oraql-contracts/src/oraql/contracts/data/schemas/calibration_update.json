@@ -1,0 +1,129 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nadsl.local/schemas/calibration_update.json",
+  "$defs": {
+    "CalibrationUpdate": {
+      "type": "object",
+      "description": "Fitted result of one calibration experiment and the parameter updates it implies. Produced from L1 data, consumed by L2.",
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "pattern": "^0\\.[0-9]+\\.[0-9]+$"
+        },
+        "experiment_id": {
+          "type": "string"
+        },
+        "experiment_kind": {
+          "enum": [
+            "ramsey_t2",
+            "rabi",
+            "t1",
+            "cz_benchmark",
+            "loss_scan",
+            "readout_histogram",
+            "other"
+          ]
+        },
+        "timestamp": {
+          "type": "string",
+          "description": "ISO 8601, UTC"
+        },
+        "data_ref": {
+          "type": "string",
+          "description": "path or URI of raw data or the plot image (QCalEval style)"
+        },
+        "fits": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/FitResult"
+          }
+        },
+        "updates": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ParameterUpdate"
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "experiment_id",
+        "experiment_kind",
+        "timestamp",
+        "fits",
+        "updates"
+      ],
+      "additionalProperties": false
+    },
+    "FitResult": {
+      "type": "object",
+      "description": "One fitted quantity.",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "must match a `ParameterEntry.name`"
+        },
+        "value": {
+          "type": "number",
+          "x-unit": "per `unit`"
+        },
+        "unit": {
+          "type": "string"
+        },
+        "stderr": {
+          "type": "number",
+          "minimum": 0,
+          "x-unit": "per `unit`"
+        },
+        "reduced_chi2": {
+          "type": "number",
+          "minimum": 0,
+          "description": "goodness of fit"
+        }
+      },
+      "required": [
+        "name",
+        "value",
+        "unit",
+        "stderr"
+      ],
+      "additionalProperties": false
+    },
+    "ParameterUpdate": {
+      "type": "object",
+      "description": "Change applied to a `PhysicalParameters` entry.",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "old_value": {
+          "type": "number",
+          "x-unit": "per `unit`"
+        },
+        "new_value": {
+          "type": "number",
+          "x-unit": "per `unit`"
+        },
+        "unit": {
+          "type": "string"
+        },
+        "prior_weight": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0,
+          "description": "weight of the old value in a Bayesian blend"
+        }
+      },
+      "required": [
+        "name",
+        "old_value",
+        "new_value",
+        "unit",
+        "prior_weight"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "title": "CalibrationUpdate",
+  "$ref": "#/$defs/CalibrationUpdate"
+}

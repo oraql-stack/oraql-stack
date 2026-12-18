@@ -1,0 +1,16 @@
+oraql-stack
+Copyright 2026 Jacob M. Taylor
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product includes software from PPVM (https://github.com/QuEraComputing/ppvm),
+licensed under the Apache License, Version 2.0: oraql/logical/ref/ppvm_msd_example.py
+in oraql-qec is a copy of PPVM's docs/notebooks/msd.py at commit
+115c9f31e2844ea5fa8cb34e153efc6535077d9b. PPVM's NOTICE reads:
+
+  PPVM - Pauli Propagation and Virtual Machine
+  Copyright 2026 The PPVM Authors.
+
+  This product was initially developed at QuEra Computing Inc.
+  (https://www.quera.com/). See the AUTHORS file for the full list of
+  copyright holders.

@@ -1,0 +1,385 @@
+{
+ "schema_version": "0.1.0",
+ "blocks": [
+  {
+   "block_id": 0,
+   "code": "five_qubit",
+   "distance": 3,
+   "data_qubits": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "ancilla_qubits": [
+    5,
+    6
+   ],
+   "rounds": 3,
+   "stabilizers": [
+    "XZZXI",
+    "IXZZX",
+    "XIXZZ",
+    "ZXIXZ"
+   ]
+  }
+ ],
+ "detectors": [
+  {
+   "id": 0,
+   "meas_indices": [
+    1
+   ],
+   "coords": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "id": 1,
+   "meas_indices": [
+    3
+   ],
+   "coords": [
+    0.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": 2,
+   "meas_indices": [
+    5
+   ],
+   "coords": [
+    0.0,
+    1.0,
+    2.0
+   ]
+  },
+  {
+   "id": 3,
+   "meas_indices": [
+    7
+   ],
+   "coords": [
+    0.0,
+    1.0,
+    3.0
+   ]
+  },
+  {
+   "id": 4,
+   "meas_indices": [
+    9
+   ],
+   "coords": [
+    0.0,
+    1.0,
+    4.0
+   ]
+  },
+  {
+   "id": 5,
+   "meas_indices": [
+    8
+   ],
+   "coords": [
+    0.0,
+    3.0,
+    0.0
+   ]
+  },
+  {
+   "id": 6,
+   "meas_indices": [
+    11
+   ],
+   "coords": [
+    0.0,
+    1.0,
+    5.0
+   ]
+  },
+  {
+   "id": 7,
+   "meas_indices": [
+    13
+   ],
+   "coords": [
+    1.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "id": 8,
+   "meas_indices": [
+    0,
+    12
+   ],
+   "coords": [
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 9,
+   "meas_indices": [
+    15
+   ],
+   "coords": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": 10,
+   "meas_indices": [
+    2,
+    14
+   ],
+   "coords": [
+    1.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": 11,
+   "meas_indices": [
+    17
+   ],
+   "coords": [
+    1.0,
+    1.0,
+    2.0
+   ]
+  },
+  {
+   "id": 12,
+   "meas_indices": [
+    4,
+    16
+   ],
+   "coords": [
+    1.0,
+    0.0,
+    2.0
+   ]
+  },
+  {
+   "id": 13,
+   "meas_indices": [
+    19
+   ],
+   "coords": [
+    1.0,
+    1.0,
+    3.0
+   ]
+  },
+  {
+   "id": 14,
+   "meas_indices": [
+    6,
+    18
+   ],
+   "coords": [
+    1.0,
+    0.0,
+    3.0
+   ]
+  },
+  {
+   "id": 15,
+   "meas_indices": [
+    21
+   ],
+   "coords": [
+    1.0,
+    1.0,
+    4.0
+   ]
+  },
+  {
+   "id": 16,
+   "meas_indices": [
+    20
+   ],
+   "coords": [
+    1.0,
+    3.0,
+    0.0
+   ]
+  },
+  {
+   "id": 17,
+   "meas_indices": [
+    23
+   ],
+   "coords": [
+    1.0,
+    1.0,
+    5.0
+   ]
+  },
+  {
+   "id": 18,
+   "meas_indices": [
+    10,
+    22
+   ],
+   "coords": [
+    1.0,
+    3.0,
+    1.0
+   ]
+  },
+  {
+   "id": 19,
+   "meas_indices": [
+    25
+   ],
+   "coords": [
+    2.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "id": 20,
+   "meas_indices": [
+    12,
+    24
+   ],
+   "coords": [
+    2.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 21,
+   "meas_indices": [
+    27
+   ],
+   "coords": [
+    2.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": 22,
+   "meas_indices": [
+    14,
+    26
+   ],
+   "coords": [
+    2.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": 23,
+   "meas_indices": [
+    29
+   ],
+   "coords": [
+    2.0,
+    1.0,
+    2.0
+   ]
+  },
+  {
+   "id": 24,
+   "meas_indices": [
+    16,
+    28
+   ],
+   "coords": [
+    2.0,
+    0.0,
+    2.0
+   ]
+  },
+  {
+   "id": 25,
+   "meas_indices": [
+    31
+   ],
+   "coords": [
+    2.0,
+    1.0,
+    3.0
+   ]
+  },
+  {
+   "id": 26,
+   "meas_indices": [
+    18,
+    30
+   ],
+   "coords": [
+    2.0,
+    0.0,
+    3.0
+   ]
+  },
+  {
+   "id": 27,
+   "meas_indices": [
+    33
+   ],
+   "coords": [
+    2.0,
+    1.0,
+    5.0
+   ]
+  },
+  {
+   "id": 28,
+   "meas_indices": [
+    22,
+    32
+   ],
+   "coords": [
+    2.0,
+    3.0,
+    1.0
+   ]
+  },
+  {
+   "id": 29,
+   "meas_indices": [
+    32,
+    34,
+    35,
+    36,
+    37,
+    38
+   ],
+   "coords": [
+    3.0,
+    2.0,
+    4.0
+   ]
+  }
+ ],
+ "observables": [
+  {
+   "id": 0,
+   "meas_indices": [
+    32
+   ]
+  }
+ ],
+ "loss_policy": "erasure_decode",
+ "circuit_ref": "443e468bcdb78976"
+}

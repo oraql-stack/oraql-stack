@@ -1,0 +1,186 @@
+{
+ "machine": {
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "cpu": "Apple M1 Pro",
+  "cpu_count": 10,
+  "load_average_1_5_15": [
+   1.81201171875,
+   1.92626953125,
+   3.06396484375
+  ],
+  "python": "3.12.11",
+  "numpy": "2.2.6",
+  "stim": "1.16.0",
+  "blas": {
+   "blas": {
+    "name": "accelerate",
+    "found": true,
+    "version": "unknown",
+    "detection method": "system",
+    "include directory": "unknown",
+    "lib directory": "unknown",
+    "openblas configuration": "unknown",
+    "pc file directory": "unknown"
+   },
+   "lapack": {
+    "name": "accelerate",
+    "found": true,
+    "version": "unknown",
+    "detection method": "system",
+    "include directory": "unknown",
+    "lib directory": "unknown",
+    "openblas configuration": "unknown",
+    "pc file directory": "unknown"
+   }
+  },
+  "threadpools": null,
+  "thread_env": {
+   "OMP_NUM_THREADS": null,
+   "OPENBLAS_NUM_THREADS": null,
+   "MKL_NUM_THREADS": null,
+   "VECLIB_MAXIMUM_THREADS": null,
+   "RAYON_NUM_THREADS": null
+  },
+  "build": {
+   "ppvm": {
+    "commit": "57c9b135ae94a572d53d0f3902242aad7242db0f",
+    "dirty": false,
+    "patches": [
+     {
+      "name": "0001-feat-stim-I_ERROR-leak_loss_joint-joint-leak-loss-channel.patch",
+      "sha256": "de552f1035b907827b84f1e61ccd26b4f8bc28d28ca9033b1a9cd2dd8d81bfb0"
+     }
+    ]
+   },
+   "versions": {
+    "oraql-contracts": "0.1.1",
+    "oraql-atoms": "0.1.1",
+    "oraql-native": "0.1.1",
+    "oraql-qec": "0.1.1",
+    "oraql-ppvm": "0.1.1",
+    "oraql-lab": "0.1.1",
+    "stim": "1.16.0",
+    "sinter": "1.16.0",
+    "numpy": "2.2.6",
+    "scipy": "1.18.1",
+    "bloqade-circuit": "0.15.3",
+    "pydantic": "2.14.1"
+   },
+   "pydantic_override": {
+    "pydantic": "2.14.1",
+    "required_by_bloqade_circuit": "<2.11.0,>=1.3.0"
+   }
+  }
+ },
+ "per_shot": {
+  "stim_sample": {
+   "workload": "Stim compiled sampler, [[4,2,2]] 1 round, loss-free",
+   "shots": 100000,
+   "repeats": 5,
+   "times_s": [
+    0.004865500144660473,
+    0.004814375191926956,
+    0.004827541299164295,
+    0.004808458965271711,
+    0.0048123751766979694
+   ],
+   "min_s": 0.004808458965271711,
+   "median_s": 0.004814375191926956,
+   "us_per_shot": 0.048084589652717113,
+   "shots_per_s": 20796683.661487646
+  },
+  "ppvm_sample_stim": {
+   "workload": "PPVM Stim-text fast path (stim_extended), [[4,2,2]] 1 round, loss-free",
+   "shots": 20000,
+   "repeats": 3,
+   "times_s": [
+    0.02654929179698229,
+    0.02701829094439745,
+    0.02660329220816493
+   ],
+   "min_s": 0.02654929179698229,
+   "median_s": 0.02660329220816493,
+   "us_per_shot": 1.3274645898491144,
+   "shots_per_s": 753315.7627305633
+  },
+  "ppvm_gt_presampled": {
+   "workload": "PPVM GeneralizedTableau, presampled channels, [[4,2,2]] 1 round, with loss",
+   "shots": 20000,
+   "repeats": 3,
+   "times_s": [
+    2.632530374918133,
+    2.600276832934469,
+    2.5882726251147687
+   ],
+   "min_s": 2.5882726251147687,
+   "median_s": 2.600276832934469,
+   "us_per_shot": 129.41363125573844,
+   "shots_per_s": 7727.16127579998
+  },
+  "ppvm_gt_api": {
+   "workload": "PPVM GeneralizedTableau, one tableau per shot, [[4,2,2]] 1 round, with loss",
+   "shots": 200,
+   "repeats": 3,
+   "times_s": [
+    0.06287674978375435,
+    0.06264775013551116,
+    0.06289616599678993
+   ],
+   "min_s": 0.06264775013551116,
+   "median_s": 0.06287674978375435,
+   "us_per_shot": 313.2387506775558,
+   "shots_per_s": 3192.453034105566
+  },
+  "bposd_decode_513_r4": {
+   "workload": "BP+OSD decoding (oraql.logical.decoders.BpOsd), [[5,1,3]] 4 rounds flagged, loss-free Stim samples",
+   "shots": 20000,
+   "repeats": 3,
+   "times_s": [
+    0.09425604110583663,
+    0.09303908282890916,
+    0.09463216690346599
+   ],
+   "min_s": 0.09303908282890916,
+   "median_s": 0.09425604110583663,
+   "us_per_shot": 4.651954141445458,
+   "shots_per_s": 214963.42603439323
+  }
+ },
+ "per_run": {
+  "cz_record": {
+   "workload": "the CZ's five-level Lindblad map and twirl, uncached (twirl.cz_record)",
+   "repeats": 3,
+   "times_s": [
+    0.3572533749975264,
+    0.35736729204654694,
+    0.35726125026121736
+   ],
+   "min_s": 0.3572533749975264,
+   "median_s": 0.35726125026121736
+  },
+  "full_dm_422_r1_twirled_loss": {
+   "workload": "exact density matrix, [[4,2,2]] 1 round, twirled, with loss (oraql.lab.full_dm)",
+   "repeats": 3,
+   "times_s": [
+    4.936622833367437,
+    4.933091416954994,
+    4.936472040601075
+   ],
+   "min_s": 4.933091416954994,
+   "median_s": 4.936472040601075
+  },
+  "compile_513_r4": {
+   "workload": "L4 -> L3 compilation of [[5,1,3]] 4 rounds flagged (oraql.testing.sweep.build)",
+   "repeats": 3,
+   "times_s": [
+    0.48842341592535377,
+    0.4329969589598477,
+    0.43305274983868003
+   ],
+   "min_s": 0.4329969589598477,
+   "median_s": 0.43305274983868003
+  }
+ },
+ "note": "benchmark sidecar (CLAUDE.md, stored-results exceptions): wall-clock seconds, min and median of repeats after one warm-up; per_shot workloads scale with the shots, per_run ones are one evaluation. Times depend on the machine and its load (load_average_1_5_15), not only on the code"
+}

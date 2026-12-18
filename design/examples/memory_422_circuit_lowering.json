@@ -1,0 +1,936 @@
+{
+ "schema_version": "0.1.0",
+ "circuit_ref": "40cc1a47e9288347",
+ "native_target": "zoned_e1_e2_r",
+ "calibration_ref": "a744c6efe8d7c891",
+ "qubit_map": [
+  {
+   "circuit_qubit": 0,
+   "atom_id": 0
+  },
+  {
+   "circuit_qubit": 1,
+   "atom_id": 1
+  },
+  {
+   "circuit_qubit": 2,
+   "atom_id": 2
+  },
+  {
+   "circuit_qubit": 3,
+   "atom_id": 3
+  },
+  {
+   "circuit_qubit": 4,
+   "atom_id": 4
+  },
+  {
+   "circuit_qubit": 5,
+   "atom_id": 5
+  },
+  {
+   "circuit_qubit": 6,
+   "atom_id": 6
+  },
+  {
+   "circuit_qubit": 7,
+   "atom_id": 7
+  },
+  {
+   "circuit_qubit": 8,
+   "atom_id": 8
+  }
+ ],
+ "lowered": [
+  {
+   "circuit_op": 0,
+   "native_ops": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "rule": "reset",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 1,
+   "native_ops": [],
+   "rule": "tick",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 2,
+   "native_ops": [],
+   "rule": "annotation",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 3,
+   "native_ops": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "rule": "reset",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 4,
+   "native_ops": [],
+   "rule": "tick",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 5,
+   "native_ops": [
+    9,
+    10
+   ],
+   "rule": "h_to_rz_ry",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 6,
+   "native_ops": [],
+   "rule": "tick",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 7,
+   "native_ops": [
+    24,
+    27,
+    28
+   ],
+   "rule": "cx_to_ry_cz_ry",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 8,
+   "native_ops": [],
+   "rule": "tick",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 9,
+   "native_ops": [
+    36,
+    39,
+    40,
+    41,
+    42,
+    43
+   ],
+   "rule": "cx_to_ry_cz_ry",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 10,
+   "native_ops": [],
+   "rule": "tick",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 11,
+   "native_ops": [
+    73,
+    74,
+    75
+   ],
+   "rule": "cx_to_ry_cz_ry",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 12,
+   "native_ops": [],
+   "rule": "tick",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 13,
+   "native_ops": [
+    77,
+    90,
+    91
+   ],
+   "rule": "cx_to_ry_cz_ry",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 14,
+   "native_ops": [],
+   "rule": "tick",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 15,
+   "native_ops": [
+    97
+   ],
+   "rule": "measure",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 16,
+   "native_ops": [],
+   "rule": "annotation",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 17,
+   "native_ops": [],
+   "rule": "tick",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 18,
+   "native_ops": [
+    123,
+    124,
+    125,
+    126
+   ],
+   "rule": "cz",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 19,
+   "native_ops": [],
+   "rule": "tick",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 20,
+   "native_ops": [
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152
+   ],
+   "rule": "mx_to_ry_measure",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 21,
+   "native_ops": [],
+   "rule": "annotation",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 22,
+   "native_ops": [],
+   "rule": "tick",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 23,
+   "native_ops": [
+    115,
+    153,
+    154,
+    155,
+    156
+   ],
+   "rule": "reset",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 24,
+   "native_ops": [],
+   "rule": "tick",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 25,
+   "native_ops": [
+    157,
+    158
+   ],
+   "rule": "h_to_rz_ry",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 26,
+   "native_ops": [],
+   "rule": "tick",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 27,
+   "native_ops": [
+    167,
+    170,
+    171
+   ],
+   "rule": "cx_to_ry_cz_ry",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 28,
+   "native_ops": [],
+   "rule": "tick",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 29,
+   "native_ops": [
+    185,
+    188,
+    189,
+    190,
+    191,
+    192
+   ],
+   "rule": "cx_to_ry_cz_ry",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 30,
+   "native_ops": [],
+   "rule": "tick",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 31,
+   "native_ops": [
+    217,
+    218,
+    219
+   ],
+   "rule": "cx_to_ry_cz_ry",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 32,
+   "native_ops": [],
+   "rule": "tick",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 33,
+   "native_ops": [
+    221,
+    234,
+    235
+   ],
+   "rule": "cx_to_ry_cz_ry",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 34,
+   "native_ops": [],
+   "rule": "tick",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 35,
+   "native_ops": [
+    250
+   ],
+   "rule": "measure",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 36,
+   "native_ops": [],
+   "rule": "annotation",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 37,
+   "native_ops": [],
+   "rule": "tick",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 38,
+   "native_ops": [
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138
+   ],
+   "rule": "h_to_rz_ry",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 39,
+   "native_ops": [],
+   "rule": "tick",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 40,
+   "native_ops": [
+    268,
+    269,
+    270,
+    271
+   ],
+   "rule": "cz",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 41,
+   "native_ops": [],
+   "rule": "tick",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 42,
+   "native_ops": [
+    272,
+    273,
+    274,
+    275,
+    276,
+    277,
+    278,
+    279
+   ],
+   "rule": "h_to_rz_ry",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 43,
+   "native_ops": [],
+   "rule": "tick",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 44,
+   "native_ops": [
+    290,
+    291,
+    292,
+    293,
+    294,
+    295,
+    296,
+    297
+   ],
+   "rule": "mx_to_ry_measure",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 45,
+   "native_ops": [],
+   "rule": "tick",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 46,
+   "native_ops": [],
+   "rule": "annotation",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 47,
+   "native_ops": [
+    262,
+    298,
+    299,
+    300,
+    301
+   ],
+   "rule": "reset",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 48,
+   "native_ops": [],
+   "rule": "tick",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 49,
+   "native_ops": [
+    302,
+    303
+   ],
+   "rule": "h_to_rz_ry",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 50,
+   "native_ops": [],
+   "rule": "tick",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 51,
+   "native_ops": [
+    312,
+    315,
+    316
+   ],
+   "rule": "cx_to_ry_cz_ry",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 52,
+   "native_ops": [],
+   "rule": "tick",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 53,
+   "native_ops": [
+    330,
+    333,
+    334,
+    335,
+    336,
+    337
+   ],
+   "rule": "cx_to_ry_cz_ry",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 54,
+   "native_ops": [],
+   "rule": "tick",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 55,
+   "native_ops": [
+    362,
+    363,
+    364
+   ],
+   "rule": "cx_to_ry_cz_ry",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 56,
+   "native_ops": [],
+   "rule": "tick",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 57,
+   "native_ops": [
+    366,
+    379,
+    380
+   ],
+   "rule": "cx_to_ry_cz_ry",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 58,
+   "native_ops": [],
+   "rule": "tick",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 59,
+   "native_ops": [
+    395
+   ],
+   "rule": "measure",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 60,
+   "native_ops": [],
+   "rule": "annotation",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 61,
+   "native_ops": [],
+   "rule": "tick",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 62,
+   "native_ops": [
+    413,
+    414,
+    415,
+    416
+   ],
+   "rule": "cz",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 63,
+   "native_ops": [],
+   "rule": "tick",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 64,
+   "native_ops": [
+    435,
+    436,
+    437,
+    438,
+    439,
+    440,
+    441,
+    442
+   ],
+   "rule": "mx_to_ry_measure",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 65,
+   "native_ops": [],
+   "rule": "annotation",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 66,
+   "native_ops": [],
+   "rule": "tick",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 67,
+   "native_ops": [
+    407,
+    443,
+    444,
+    445,
+    446
+   ],
+   "rule": "reset",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 68,
+   "native_ops": [],
+   "rule": "tick",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 69,
+   "native_ops": [
+    447,
+    448
+   ],
+   "rule": "h_to_rz_ry",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 70,
+   "native_ops": [],
+   "rule": "tick",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 71,
+   "native_ops": [
+    457,
+    460,
+    461
+   ],
+   "rule": "cx_to_ry_cz_ry",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 72,
+   "native_ops": [],
+   "rule": "tick",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 73,
+   "native_ops": [
+    475,
+    478,
+    479,
+    480,
+    481,
+    482
+   ],
+   "rule": "cx_to_ry_cz_ry",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 74,
+   "native_ops": [],
+   "rule": "tick",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 75,
+   "native_ops": [
+    507,
+    508,
+    509
+   ],
+   "rule": "cx_to_ry_cz_ry",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 76,
+   "native_ops": [],
+   "rule": "tick",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 77,
+   "native_ops": [
+    511,
+    524,
+    525
+   ],
+   "rule": "cx_to_ry_cz_ry",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 78,
+   "native_ops": [],
+   "rule": "tick",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 79,
+   "native_ops": [
+    540
+   ],
+   "rule": "measure",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 80,
+   "native_ops": [],
+   "rule": "annotation",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 81,
+   "native_ops": [],
+   "rule": "tick",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 82,
+   "native_ops": [
+    421,
+    422,
+    423,
+    424,
+    425,
+    426,
+    427,
+    428
+   ],
+   "rule": "h_to_rz_ry",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 83,
+   "native_ops": [],
+   "rule": "tick",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 84,
+   "native_ops": [
+    557,
+    558,
+    559,
+    560
+   ],
+   "rule": "cz",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 85,
+   "native_ops": [],
+   "rule": "tick",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 86,
+   "native_ops": [
+    561,
+    562,
+    563,
+    564,
+    565,
+    566,
+    567,
+    568
+   ],
+   "rule": "h_to_rz_ry",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 87,
+   "native_ops": [],
+   "rule": "tick",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 88,
+   "native_ops": [
+    577,
+    578,
+    579,
+    580,
+    581,
+    582,
+    583,
+    584
+   ],
+   "rule": "mx_to_ry_measure",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 89,
+   "native_ops": [],
+   "rule": "annotation",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 90,
+   "native_ops": [],
+   "rule": "tick",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 91,
+   "native_ops": [
+    573,
+    574,
+    575,
+    576
+   ],
+   "rule": "measure",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 92,
+   "native_ops": [],
+   "rule": "annotation",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 93,
+   "native_ops": [],
+   "rule": "annotation",
+   "exact": true,
+   "feed_forward": "none"
+  },
+  {
+   "circuit_op": 94,
+   "native_ops": [],
+   "rule": "annotation",
+   "exact": true,
+   "feed_forward": "none"
+  }
+ ],
+ "scheduler": "asap",
+ "native_program_ref": "7c5b1682e54627b0",
+ "diagnostics": []
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "0.1.0",
+  "experiment_id": "ramsey-0001",
+  "experiment_kind": "ramsey_t2",
+  "timestamp": "2026-10-08T12:00:00Z",
+  "data_ref": "data/ramsey-0001.csv",
+  "fits": [
+    {
+      "name": "t2_us",
+      "value": 950.0,
+      "unit": "us",
+      "stderr": 30.0,
+      "reduced_chi2": 1.1
+    }
+  ],
+  "updates": [
+    {
+      "name": "t2_us",
+      "old_value": 1000.0,
+      "new_value": 950.0,
+      "unit": "us",
+      "prior_weight": 0.2
+    }
+  ]
+}

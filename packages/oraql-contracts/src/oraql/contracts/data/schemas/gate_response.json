@@ -1,0 +1,123 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nadsl.local/schemas/gate_response.json",
+  "$defs": {
+    "GateResponse": {
+      "type": "object",
+      "description": "How a gate's error depends on L1 inputs, tabulated by L2 so a consumer can price noise in those inputs without running L2.",
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "description": "semver of this schema",
+          "pattern": "^0\\.[0-9]+\\.[0-9]+$"
+        },
+        "physical_ref": {
+          "type": "string",
+          "description": "16 hex digits of the sha256 of the sorted-key JSON of the `PhysicalParameters` document all other inputs are taken from"
+        },
+        "profile_id": {
+          "type": "string",
+          "description": "that document's `profile_id`"
+        },
+        "gate": {
+          "enum": [
+            "cz"
+          ],
+          "description": "the gate whose error is tabulated"
+        },
+        "cz_protocol": {
+          "type": "string",
+          "description": "pulse protocol, as in `CalibrationRecord.cz_protocol`"
+        },
+        "metric": {
+          "enum": [
+            "one_minus_f_avg"
+          ],
+          "description": "error measure: 1 minus the average gate fidelity"
+        },
+        "generator": {
+          "type": "string",
+          "description": "function and package version that computed the values"
+        },
+        "curves": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ResponseCurve"
+          },
+          "description": "one curve per input, the others at the document's values"
+        }
+      },
+      "required": [
+        "schema_version",
+        "physical_ref",
+        "profile_id",
+        "gate",
+        "cz_protocol",
+        "metric",
+        "generator",
+        "curves"
+      ],
+      "additionalProperties": false
+    },
+    "ResponseCurve": {
+      "type": "object",
+      "description": "The error against one input, at nodes, with the interpolation the consumer must use.",
+      "properties": {
+        "input": {
+          "type": "string",
+          "description": "`ParameterEntry.name` of the input, for example `rabi_rel_sigma`"
+        },
+        "unit": {
+          "type": "string",
+          "description": "unit of the input; `1` for dimensionless"
+        },
+        "interpolation": {
+          "enum": [
+            "pchip_in_square"
+          ],
+          "description": "`pchip_in_square`: monotone cubic (PCHIP) in the square of the input, constant beyond the last node"
+        },
+        "nodes": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "x-unit": "per `unit`",
+          "description": "input values, increasing"
+        },
+        "values": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "minimum": 0.0,
+            "maximum": 1.0
+          },
+          "description": "the metric at each node"
+        },
+        "max_interpolation_error": {
+          "type": "number",
+          "minimum": 0,
+          "description": "largest |interpolated - direct| at the probe points"
+        },
+        "probes": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "x-unit": "per `unit`",
+          "description": "input values between nodes where the interpolation was checked"
+        }
+      },
+      "required": [
+        "input",
+        "unit",
+        "interpolation",
+        "nodes",
+        "values"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "title": "GateResponse",
+  "$ref": "#/$defs/GateResponse"
+}

@@ -1,0 +1,76 @@
+{
+ "quanta_per_move": 0.1,
+ "rows": [
+  {
+   "verify": true,
+   "aod_split": false,
+   "passes_round1": 46,
+   "infeasible_round1": 0,
+   "violation_kinds": {},
+   "round_time_us": 15487.476001169409,
+   "moves_per_atom_4_rounds": {
+    "4": 32,
+    "5": 40,
+    "6": 32,
+    "7": 40,
+    "8": 16
+   },
+   "nbar_per_round_max": 1.0000000000000004,
+   "nbar_peak_recool_on_reset": 0.5,
+   "invariants": []
+  },
+  {
+   "verify": true,
+   "aod_split": true,
+   "passes_round1": 38,
+   "infeasible_round1": 0,
+   "violation_kinds": {},
+   "round_time_us": 12977.537665461523,
+   "moves_per_atom_4_rounds": {
+    "4": 32,
+    "5": 40,
+    "7": 40,
+    "6": 32,
+    "8": 16
+   },
+   "nbar_per_round_max": 1.0000000000000004,
+   "nbar_peak_recool_on_reset": 0.5,
+   "invariants": []
+  },
+  {
+   "verify": false,
+   "aod_split": false,
+   "passes_round1": 26,
+   "infeasible_round1": 0,
+   "violation_kinds": {},
+   "round_time_us": 9061.200140127183,
+   "moves_per_atom_4_rounds": {
+    "4": 24,
+    "5": 32,
+    "6": 24,
+    "7": 24
+   },
+   "nbar_per_round_max": 0.8000000000000004,
+   "nbar_peak_recool_on_reset": 0.4,
+   "invariants": []
+  },
+  {
+   "verify": false,
+   "aod_split": true,
+   "passes_round1": 20,
+   "infeasible_round1": 0,
+   "violation_kinds": {},
+   "round_time_us": 7333.009100084689,
+   "moves_per_atom_4_rounds": {
+    "4": 24,
+    "5": 32,
+    "7": 24,
+    "6": 24
+   },
+   "nbar_per_round_max": 0.8000000000000004,
+   "nbar_peak_recool_on_reset": 0.4,
+   "invariants": []
+  }
+ ],
+ "failures": []
+}

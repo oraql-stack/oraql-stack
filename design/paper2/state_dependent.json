@@ -1,0 +1,250 @@
+{
+ "entry": "state_dependent",
+ "quick": false,
+ "codes": {
+  "css_4_2_2": {
+   "rounds": 2,
+   "arms": {
+    "averaged": {
+     "point": {
+      "experiment": "A",
+      "rounds": 2,
+      "basis": "z",
+      "verify": true,
+      "loss": true,
+      "shots": 200000,
+      "scale": 1.0,
+      "keep": null,
+      "samplers": [
+       "ppvm"
+      ],
+      "bare": false,
+      "options": []
+     },
+     "key": "db221d64c8a353e9",
+     "program_ref": "7c5b1682e54627b0",
+     "result": {
+      "shots": 200000,
+      "accepted": 120882,
+      "acceptance": 0.60441,
+      "logical_errors": 59,
+      "erasures_recovered": 0,
+      "acceptance_se": 0.001093385915173595,
+      "rejected_lost": 45171,
+      "rejected_verify": 9315,
+      "rejected_syndrome": 24632,
+      "logical_error": 0.0004880792839297828,
+      "logical_error_se": 6.352700166300966e-05,
+      "logical_error_per_observable": [
+       0.00035571880015221454,
+       0.00028953855826343043
+      ]
+     }
+    },
+    "state_dependent": {
+     "point": {
+      "experiment": "A",
+      "rounds": 2,
+      "basis": "z",
+      "verify": true,
+      "loss": true,
+      "shots": 200000,
+      "scale": 1.0,
+      "keep": null,
+      "samplers": [
+       "ppvm"
+      ],
+      "bare": false,
+      "options": [
+       [
+        "state_dependent",
+        true
+       ]
+      ]
+     },
+     "key": "0ce230e3c0c0e323",
+     "program_ref": "91e8d6c663b6175a",
+     "result": {
+      "shots": 200000,
+      "accepted": 122122,
+      "acceptance": 0.61061,
+      "logical_errors": 56,
+      "erasures_recovered": 0,
+      "acceptance_se": 0.0010903334992102187,
+      "rejected_lost": 44149,
+      "rejected_verify": 9094,
+      "rejected_syndrome": 24635,
+      "logical_error": 0.00045855783560701593,
+      "logical_error_se": 6.126331709679983e-05,
+      "logical_error_per_observable": [
+       0.0003684839750413521,
+       0.00029478718003308167
+      ]
+     }
+    }
+   },
+   "state_dependent_over_averaged": {
+    "ratio": 0.9395150556584287,
+    "difference": -2.952144832276684e-05,
+    "z": -0.33450323487877104
+   }
+  },
+  "five_qubit": {
+   "rounds": 3,
+   "arms": {
+    "averaged": {
+     "point": {
+      "experiment": "A",
+      "rounds": 3,
+      "basis": "z",
+      "verify": true,
+      "loss": true,
+      "shots": 200000,
+      "scale": 1.0,
+      "keep": null,
+      "samplers": [
+       "ppvm"
+      ],
+      "bare": false,
+      "options": [
+       [
+        "code",
+        "five_qubit"
+       ],
+       [
+        "flags",
+        true
+       ]
+      ]
+     },
+     "key": "0cb9a4d2ee420f3b",
+     "program_ref": "be11c6b1cc3e0669",
+     "result": {
+      "shots": 200000,
+      "logical_errors": 10602,
+      "logical_error": 0.05301,
+      "logical_error_se": 0.0005009987020941272,
+      "postselect_logical_errors": 0,
+      "shots_with_loss": 108459,
+      "logical_error_given_loss": 0.0941738352741589,
+      "logical_error_given_loss_se": 0.0008868593752040364,
+      "erasure_patterns": 2530,
+      "logical_error_loss_unaware": 0.079655,
+      "logical_error_loss_unaware_se": 0.0006054340631935075,
+      "paired_loss_unaware_counts": {
+       "both_ok": 180113,
+       "aware_only_err": 3956,
+       "unaware_only_err": 9285,
+       "both_err": 6646
+      },
+      "postselect_accepted": 46012,
+      "postselect_acceptance": 0.23006,
+      "postselect_logical_error": 0.0,
+      "postselect_logical_error_se": 0.0
+     }
+    },
+    "state_dependent": {
+     "point": {
+      "experiment": "A",
+      "rounds": 3,
+      "basis": "z",
+      "verify": true,
+      "loss": true,
+      "shots": 200000,
+      "scale": 1.0,
+      "keep": null,
+      "samplers": [
+       "ppvm"
+      ],
+      "bare": false,
+      "options": [
+       [
+        "code",
+        "five_qubit"
+       ],
+       [
+        "flags",
+        true
+       ],
+       [
+        "state_dependent",
+        true
+       ]
+      ]
+     },
+     "key": "692cbaf31d148cd6",
+     "program_ref": "194bf7cb07bab5b1",
+     "result": {
+      "shots": 200000,
+      "logical_errors": 12476,
+      "logical_error": 0.06238,
+      "logical_error_se": 0.0005407806191053818,
+      "postselect_logical_errors": 0,
+      "shots_with_loss": 107649,
+      "logical_error_given_loss": 0.11247666025694619,
+      "logical_error_given_loss_se": 0.000962977406371667,
+      "erasure_patterns": 2468,
+      "logical_error_loss_unaware": 0.082975,
+      "logical_error_loss_unaware_se": 0.0006168068959366455,
+      "paired_loss_unaware_counts": {
+       "both_ok": 178670,
+       "aware_only_err": 4735,
+       "unaware_only_err": 8854,
+       "both_err": 7741
+      },
+      "postselect_accepted": 46156,
+      "postselect_acceptance": 0.23078,
+      "postselect_logical_error": 0.0,
+      "postselect_logical_error_se": 0.0
+     }
+    }
+   },
+   "state_dependent_over_averaged": {
+    "ratio": 1.1767591020562158,
+    "difference": 0.009369999999999996,
+    "z": 12.710494309003199
+   }
+  }
+ },
+ "shots": 200000,
+ "note": "independent samples (each arm's own seeds); p_fail_any_observable is the result's logical_error (oraql.contracts.estimands)",
+ "provenance": {
+  "oraql_version": "0.2.0",
+  "schema_versions": {
+   "physical_parameters.json": "0.9.0",
+   "calibration_update.json": "0.1.0",
+   "calibration_record.json": "0.8.0",
+   "native_program.json": "1.3.0",
+   "circuit_lowering.json": "0.1.0",
+   "logical_lowering.json": "0.1.0",
+   "backend_request.json": "0.1.0",
+   "backend_result.json": "0.1.0",
+   "gate_response.json": "0.1.0",
+   "result_document.json": "0.2.0",
+   "program_document.json": "0.2.0"
+  },
+  "record": {
+   "calibration_ref": "a744c6efe8d7c891",
+   "physical_ref": "3531aa60eebb7ace",
+   "cz_protocol": "time_optimal_two_pulse",
+   "generated_at": "2026-12-04T12:00:00Z"
+  },
+  "options": {
+   "state_dependent": [
+    false,
+    true
+   ]
+  },
+  "seeds": "Point.seed(salt): sha256(Point.key() + salt), 60 bits (oraql.testing.sweep); the program is not hashed into it",
+  "ppvm": {
+   "commit": "57c9b135ae94a572d53d0f3902242aad7242db0f",
+   "dirty": false,
+   "patches": [
+    {
+     "name": "0001-feat-stim-I_ERROR-leak_loss_joint-joint-leak-loss-channel.patch",
+     "sha256": "de552f1035b907827b84f1e61ccd26b4f8bc28d28ca9033b1a9cd2dd8d81bfb0"
+    }
+   ]
+  }
+ }
+}

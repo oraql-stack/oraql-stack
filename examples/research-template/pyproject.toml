@@ -1,0 +1,26 @@
+# An example research project that uses oraql from outside its repository: its own pulses (a CZProtocol subclass and a
+# Pulser sequence) and a sweep with sinter. Copy this directory to start a new project.
+# The template is under the BSD Zero Clause License (0BSD, LICENSE): copy and relicense it freely, no notice needed.
+[project]
+name = "my-research"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = ["oraql-lab[pulser]==0.2.0"]
+
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/my_research"]
+
+# Inside the oraql-stack checkout, use the packages from the workspace. A project elsewhere deletes this table and
+# installs oraql-lab from PyPI, plus PPVM from source (oraql-stack docs/ppvm.md). Install with `uv sync`, which applies
+# these sources to oraql-lab's own requirements as well; `uv pip install` applies them to direct dependencies only.
+[tool.uv.sources]
+oraql-lab = { path = "../../packages/oraql-lab", editable = true }
+oraql-contracts = { path = "../../packages/oraql-contracts", editable = true }
+oraql-atoms = { path = "../../packages/oraql-atoms", editable = true }
+oraql-native = { path = "../../packages/oraql-native", editable = true }
+oraql-qec = { path = "../../packages/oraql-qec", editable = true }
+oraql-ppvm = { path = "../../packages/oraql-ppvm", editable = true }

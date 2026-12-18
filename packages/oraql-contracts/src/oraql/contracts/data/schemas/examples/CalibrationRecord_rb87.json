@@ -1,0 +1,303 @@
+{
+ "schema_version": "0.8.0",
+ "physical_ref": "3531aa60eebb7ace",
+ "cz_protocol": "time_optimal_two_pulse",
+ "generated_at": "2026-12-04T12:00:00Z",
+ "primitives": [
+  {
+   "primitive": "rz",
+   "arity": 1,
+   "duration_us": 0.0,
+   "pauli1": {
+    "px": 0.0,
+    "py": 0.0,
+    "pz": 0.0
+   },
+   "p_loss": [
+    0.0
+   ],
+   "virtual": true
+  },
+  {
+   "primitive": "rx",
+   "arity": 1,
+   "duration_us": 5.0,
+   "angle_rad": 1.5707963267948966,
+   "pauli1": {
+    "px": 4.255863612135258e-08,
+    "py": 3.876782713384143e-05,
+    "pz": 3.8767827133674876e-05
+   },
+   "p_loss": [
+    0.0001499887505623798
+   ],
+   "p_leak": [
+    0.0001499887505624789
+   ],
+   "twirl_residual": 3.486056469055596e-05
+  },
+  {
+   "primitive": "ry",
+   "arity": 1,
+   "duration_us": 5.0,
+   "angle_rad": 1.5707963267948966,
+   "pauli1": {
+    "px": 3.8767827133758156e-05,
+    "py": 4.255863609359284e-08,
+    "pz": 3.8767827133674876e-05
+   },
+   "p_loss": [
+    0.00014998875056249084
+   ],
+   "p_leak": [
+    0.0001499887505624789
+   ],
+   "twirl_residual": 3.4860564690479735e-05
+  },
+  {
+   "primitive": "r",
+   "arity": 1,
+   "duration_us": 1.0,
+   "angle_rad": 1.5707963267948966,
+   "pauli1": {
+    "px": 9.180588514764733e-09,
+    "py": 3.7751316055982775e-05,
+    "pz": 3.775131605592726e-05
+   },
+   "p_loss": [
+    0.00014998875056249084
+   ],
+   "p_leak": [
+    0.0001499887505624789
+   ],
+   "twirl_residual": 3.397552648570364e-05
+  },
+  {
+   "primitive": "global_r",
+   "arity": 1,
+   "duration_us": 1.0,
+   "angle_rad": 1.5707963267948966,
+   "pauli1": {
+    "px": 9.180588514764733e-09,
+    "py": 3.7751316055982775e-05,
+    "pz": 3.775131605592726e-05
+   },
+   "p_loss": [
+    0.00014998875056249084
+   ],
+   "p_leak": [
+    0.0001499887505624789
+   ],
+   "twirl_residual": 3.397552648570364e-05
+  },
+  {
+   "primitive": "cz",
+   "arity": 2,
+   "duration_us": 0.29704263391863284,
+   "pauli2": {
+    "p": [
+     1.784620009396165e-05,
+     1.784620009396049e-05,
+     0.0005384419953101171,
+     1.7846200093966286e-05,
+     1.7564177927337446e-09,
+     1.756417789255825e-09,
+     1.790624150367669e-05,
+     1.7846200093957013e-05,
+     1.7564177880965192e-09,
+     1.756417789255825e-09,
+     1.790624150367669e-05,
+     0.0005384419953102539,
+     1.790624150367321e-05,
+     1.790624150367669e-05,
+     0.0004897964121096073
+    ]
+   },
+   "p_loss": [
+    0.0012978607757975398,
+    0.0012978607757975398
+   ],
+   "p_loss_corr": [
+    0.00015962702531741485,
+    0.00113823375047837,
+    0.0014526059160269167
+   ],
+   "twirl_residual": 0.012216787232018805,
+   "target_cphase_rad": 3.141592653589793,
+   "p_leak": [
+    0.00044671196293894833,
+    0.00044671196293894833
+   ],
+   "p_out_joint": [
+    0.0003668591741070965,
+    0.0007713745763712717,
+    0.00036685917410709656,
+    1.8341245202533663e-07,
+    7.966937637982647e-05,
+    0.000771374576371275,
+    7.966937637982643e-05,
+    1.0486010573660199e-07
+   ],
+   "p_out_alone": [
+    0.0005459884357939688,
+    0.0009066174802329454
+   ],
+   "p_lone_pauli": [
+    5.203771464529142e-05,
+    5.203771464526826e-05,
+    0.0016638490947878694
+   ],
+   "single_atom_phase_rad": -2.3808155945885185,
+   "position_spread": {
+    "pair_sigma_um": 0.04723473298326138,
+    "spacing_um": [
+     1.918187042591042,
+     2.0,
+     2.081812957408958
+    ],
+    "weights": [
+     0.16666666666666666,
+     0.6666666666666666,
+     0.16666666666666666
+    ]
+   },
+   "heating": {
+    "pauli2_per_quantum": [
+     9.226618977374004e-10,
+     9.226618907815659e-10,
+     6.038971256519532e-06,
+     -1.7734897483074447e-10,
+     2.8072234870306782e-14,
+     2.8065278943306496e-14,
+     4.360925490011036e-10,
+     -1.7734891918406797e-10,
+     2.8072234870306782e-14,
+     2.8065278943306496e-14,
+     4.360925490011036e-10,
+     3.9618047165668885e-05,
+     -2.823015613760444e-10,
+     -2.8230156833187895e-10,
+     6.008236368728031e-06
+    ],
+    "step_quanta": 1.0,
+    "range_quanta": 5.0,
+    "position_pauli2_per_quantum": [
+     -3.345805971020878e-11,
+     -3.345806000004143e-11,
+     2.4174020314162755e-07,
+     -3.3458058550313235e-11,
+     4.7552138043523566e-15,
+     4.754343882156747e-15,
+     1.5049475813109637e-10,
+     -3.345806087010433e-11,
+     4.7540539082524665e-15,
+     4.754343882156747e-15,
+     1.5049475813109637e-10,
+     2.4174020313407943e-07,
+     1.5049475726131593e-10,
+     1.5049475813109637e-10,
+     2.2674409224228485e-07
+    ]
+   }
+  },
+  {
+   "primitive": "move",
+   "arity": 1,
+   "duration_us": 200.0,
+   "pauli1": {
+    "px": 8.333319444459877e-07,
+    "py": 8.333319444459877e-07,
+    "pz": 9.915666872218735e-05
+   },
+   "p_loss": [
+    0.001
+   ],
+   "transport": {
+    "trap_freq_khz": 104.2,
+    "atom_mass_amu": 86.909180527
+   }
+  },
+  {
+   "primitive": "reset",
+   "arity": 1,
+   "duration_us": 50.0,
+   "pauli1": {
+    "px": 0.0025,
+    "py": 0.0,
+    "pz": 0.0
+   },
+   "p_loss": [
+    0.0
+   ]
+  }
+ ],
+ "idle": {
+  "t1_us": 60000000.0,
+  "t2_us": 1000000.0,
+  "loss_rate_per_us": 1e-07,
+  "t2star_us": 10000.0,
+  "thermal": {
+   "shift_rad_us_per_quantum": 7.90766033118634e-05,
+   "cold_quanta": 0.5818273478254004
+  },
+  "echo": {
+   "sequence": "cpmg2",
+   "pulse": "rx",
+   "crossover_us": 479.8918890989942
+  }
+ },
+ "readout": {
+  "p_flip_0to1": 0.00085,
+  "p_flip_1to0": 0.00085,
+  "p_loss_readout": 0.001,
+  "duration_us": 500.0,
+  "p_leak_reads_one": 0.6667
+ },
+ "approximations": [
+  {
+   "kind": "coherent_error",
+   "bound": 0.012216787232018805,
+   "note": "off-diagonal PTM of the CZ error; Pauli twirl turns coherent accumulation into incoherent"
+  },
+  {
+   "kind": "leakage",
+   "note": "black-body transfer to other Rydberg states (rydberg_branch_bbr_fraction of the Rydberg decay outside the qubit) moves the atom to level R', which is not driven and blockades its partner (assumed at least as strongly as |r>|r>); population left in |r> or R' at gate end follows rydberg_fate: lost at once with rydberg_ejection_us = 0, otherwise ejection competes with radiative decay, and an atom that decays back to the qubit is fully depolarized (folded into pauli2, both atoms treated independently); radiative decays to other ground sublevels leave the atom trapped (p_leak, leak_trapped_fraction): dark to later gates, repumped by a reset, read as a classical bit; the leak happens at gate end, the partner's dynamics after a mid-gate decay enter only through p_out_joint; Rydberg decay back to |0>,|1> is kept as Pauli noise; L3 option leakage='as_loss' counts leakage as loss"
+  },
+  {
+   "kind": "amplitude_damping_twirl",
+   "note": "T1 and Rydberg decay into |0>,|1> are twirled to px=py, pz; non-unital part dropped"
+  },
+  {
+   "kind": "state_dependent_loss",
+   "note": "loss is averaged over computational inputs; |0> and |1> lose differently"
+  },
+  {
+   "kind": "crosstalk",
+   "note": "no spectator terms in the primitive records; spectators see only the idle model"
+  },
+  {
+   "kind": "motional_heating",
+   "note": "the quanta an atom's moves add (move_heating_quanta per transfer, pick-up and drop-off, assumed, plus what each move's own distance and duration add in a harmonic trap of trap_freq_radial_khz, oraql.contracts.transport) dephase it while it waits, through the light shift of its trap (idle.thermal, L1 trap_light_shift_ratio: the mean potential energy of a harmonic trap, energy taken as thermal, the moving tweezer shifting the qubit as the static one does); L3 charges it over each stretch between gates that rotate the Z, with the echo pulses' signs, stretches independent. The CZ takes the quanta forward through its atoms' wider Doppler shift and their wider spread of the pair distance, move_pair_share of the motion along the pair (the record's cz `heating`, linear in the quanta, the plain twirl's Doppler slope on an honest record). Not modelled: the beam intensity over the spread, heating by the CZ's own trap release and by imaging, escape; reset recools the motion when flag reset_recools_motion is 1"
+  },
+  {
+   "kind": "readout_flip",
+   "note": "readout error is an X before the measurement with the probability of the atom's state (p_flip_0to1, p_flip_1to0); Stim text takes their mean"
+  },
+  {
+   "kind": "other",
+   "note": "echo: a wait of at least idle.echo.crossover_us = 479.9 us gets a CPMG-2 echo (two rx(pi) pulses, each charged with this record's rx entry at pi) and dephases with t2_us; a shorter wait is not echoed and dephases with t2star_us, a Gaussian free decay (oraql.contracts.idle). The compiler charges the static detuning of t2star_us over each stretch between gates that rotate the Z, with the echo pulses' signs, and places them to balance it; the stretches of one shot share the detuning, which is not charged"
+  },
+  {
+   "kind": "other",
+   "note": "one-qubit pulse entries are the pi/2 pulse (angle_rad); a rotation by theta at the same Rabi frequency lasts |theta|/angle_rad as long, and its probabilities are the entry's times that factor (oraql.contracts.rotation), first order in the pulse's error; the single_qubit_depol_error is counted per pi/2 of rotation"
+  },
+  {
+   "kind": "other",
+   "note": "the CZ entry is averaged over the pair distance: each atom's thermal position along the pair, position_sigma_um = 0.0334 um, spreads the distance by 0.04723 um rms, quasi-static over a gate; a three-node Gauss-Hermite rule (the pulse as calibrated at gate_spacing_um, at it and sqrt(3) sigma either side), exact for a channel quadratic in the distance. Offsets across the pair (second order) and the Rydberg beams' intensity over the spread are left out"
+  },
+  {
+   "kind": "other",
+   "note": "quasi-static detuning of the CZ split by origin (physical.detuning_noise): each atom's Doppler shift, 0.1915 rad/us (doppler_sigma_rad_us from atom_temperature_uk and the Rydberg beams), independent per atom; the rest of the measured t2star_rydberg_us (0.4714 rad/us), 0.4307 rad/us, common to both atoms"
+  }
+ ]
+}

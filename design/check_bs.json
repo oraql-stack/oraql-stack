@@ -1,0 +1,366 @@
+{
+ "study": "bacon_shor",
+ "code": {
+  "stabilizers": [
+   "XXXXXXXXIIIIIIII",
+   "IIIIXXXXXXXXIIII",
+   "IIIIIIIIXXXXXXXX",
+   "ZZIIZZIIZZIIZZII",
+   "IZZIIZZIIZZIIZZI",
+   "IIZZIIZZIIZZIIZZ"
+  ],
+  "logical_z": [
+   "ZIIIZIIIZIIIZIII"
+  ],
+  "logical_x": [
+   "XXXXIIIIIIIIIIII"
+  ],
+  "checks": [
+   "XIIIXIIIIIIIIIII",
+   "IXIIIXIIIIIIIIII",
+   "IIXIIIXIIIIIIIII",
+   "IIIXIIIXIIIIIIII",
+   "IIIIXIIIXIIIIIII",
+   "IIIIIXIIIXIIIIII",
+   "IIIIIIXIIIXIIIII",
+   "IIIIIIIXIIIXIIII",
+   "IIIIIIIIXIIIXIII",
+   "IIIIIIIIIXIIIXII",
+   "IIIIIIIIIIXIIIXI",
+   "IIIIIIIIIIIXIIIX",
+   "ZZIIIIIIIIIIIIII",
+   "IZZIIIIIIIIIIIII",
+   "IIZZIIIIIIIIIIII",
+   "IIIIZZIIIIIIIIII",
+   "IIIIIZZIIIIIIIII",
+   "IIIIIIZZIIIIIIII",
+   "IIIIIIIIZZIIIIII",
+   "IIIIIIIIIZZIIIII",
+   "IIIIIIIIIIZZIIII",
+   "IIIIIIIIIIIIZZII",
+   "IIIIIIIIIIIIIZZI",
+   "IIIIIIIIIIIIIIZZ"
+  ],
+  "distance": 4
+ },
+ "determinism": [
+  {
+   "rounds": 1,
+   "basis": "z",
+   "ok": true,
+   "qubits": 28,
+   "detectors": 6,
+   "measurements": 40
+  },
+  {
+   "rounds": 1,
+   "basis": "x",
+   "ok": true,
+   "qubits": 28,
+   "detectors": 6,
+   "measurements": 40
+  },
+  {
+   "rounds": 2,
+   "basis": "z",
+   "ok": true,
+   "qubits": 28,
+   "detectors": 12,
+   "measurements": 64
+  },
+  {
+   "rounds": 2,
+   "basis": "x",
+   "ok": true,
+   "qubits": 28,
+   "detectors": 12,
+   "measurements": 64
+  },
+  {
+   "rounds": 3,
+   "basis": "z",
+   "ok": true,
+   "qubits": 28,
+   "detectors": 18,
+   "measurements": 88
+  },
+  {
+   "rounds": 3,
+   "basis": "x",
+   "ok": true,
+   "qubits": 28,
+   "detectors": 18,
+   "measurements": 88
+  }
+ ],
+ "distance": [
+  {
+   "basis": "z",
+   "rounds": 3,
+   "expected": 4,
+   "round_structure": {
+    "rounds": 3,
+    "readout": "transversal"
+   },
+   "distance": 4,
+   "distance_exact": false,
+   "d_le_2_exhaustive": true,
+   "undetectable_single_faults": 0,
+   "weight2_syndromes": 0,
+   "search_bound": 4,
+   "dem_faults": 178,
+   "dem_terms": 238,
+   "examples": [
+    {
+     "detectors": [
+      0,
+      1
+     ],
+     "detector_coords": [
+      [
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       1
+      ]
+     ],
+     "observables": [],
+     "fault": "Y17 Y1 from DEPOLARIZE2 (tick 6)",
+     "tick": 6,
+     "instruction": "DEPOLARIZE2(0.001) 17 1"
+    },
+    {
+     "detectors": [
+      0,
+      3,
+      4
+     ],
+     "detector_coords": [
+      [
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       1
+      ]
+     ],
+     "observables": [
+      0
+     ],
+     "fault": "Y19 X4 from DEPOLARIZE2 (tick 6)",
+     "tick": 6,
+     "instruction": "DEPOLARIZE2(0.001) 19 4"
+    },
+    {
+     "detectors": [
+      1,
+      2
+     ],
+     "detector_coords": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     "observables": [],
+     "fault": "Y18 Y2 from DEPOLARIZE2 (tick 6)",
+     "tick": 6,
+     "instruction": "DEPOLARIZE2(0.001) 18 2"
+    },
+    {
+     "detectors": [
+      2,
+      3,
+      4
+     ],
+     "detector_coords": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       0,
+       1
+      ]
+     ],
+     "observables": [],
+     "fault": "Y21 Y7 from DEPOLARIZE2 (tick 7)",
+     "tick": 7,
+     "instruction": "DEPOLARIZE2(0.001) 21 7"
+    }
+   ],
+   "caveats": [
+    "Circuit distance under uniform circuit-level test noise (DEPOLARIZE1/2 after every gate, a flip after every reset and before every measurement), not under the hardware noise model; a fault is one term of the undecomposed detector error model.",
+    "Distance at least 3 is proved: no undetected logical of one or two faults exists (every DEM term checked, grouped by the detectors it fires). The value 4 is an upper bound from Stim's heuristic search (search_for_undetectable_logical_errors, detection-event sets and edge degrees up to 4), which found the logical in `examples`; a shorter one is not excluded.",
+    "Counted for 3 syndrome rounds with a transversal readout; other lengths can differ."
+   ]
+  },
+  {
+   "basis": "x",
+   "rounds": 3,
+   "expected": 4,
+   "round_structure": {
+    "rounds": 3,
+    "readout": "transversal"
+   },
+   "distance": 4,
+   "distance_exact": false,
+   "d_le_2_exhaustive": true,
+   "undetectable_single_faults": 0,
+   "weight2_syndromes": 0,
+   "search_bound": 4,
+   "dem_faults": 178,
+   "dem_terms": 244,
+   "examples": [
+    {
+     "detectors": [
+      0,
+      1
+     ],
+     "detector_coords": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1
+      ]
+     ],
+     "observables": [],
+     "fault": "Y20 Y4 from DEPOLARIZE2 (tick 2)",
+     "tick": 2,
+     "instruction": "DEPOLARIZE2(0.001) 20 4"
+    },
+    {
+     "detectors": [
+      0
+     ],
+     "detector_coords": [
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "observables": [
+      0
+     ],
+     "fault": "Y16 Y0 from DEPOLARIZE2 (tick 2)",
+     "tick": 2,
+     "instruction": "DEPOLARIZE2(0.001) 16 0"
+    },
+    {
+     "detectors": [
+      1,
+      2
+     ],
+     "detector_coords": [
+      [
+       0,
+       0,
+       1
+      ],
+      [
+       0,
+       0,
+       2
+      ]
+     ],
+     "observables": [],
+     "fault": "Y24 Y8 from DEPOLARIZE2 (tick 2)",
+     "tick": 2,
+     "instruction": "DEPOLARIZE2(0.001) 24 8"
+    },
+    {
+     "detectors": [
+      2
+     ],
+     "detector_coords": [
+      [
+       0,
+       0,
+       2
+      ]
+     ],
+     "observables": [],
+     "fault": "Y24 Y12 from DEPOLARIZE2 (tick 3)",
+     "tick": 3,
+     "instruction": "DEPOLARIZE2(0.001) 24 12"
+    }
+   ],
+   "caveats": [
+    "Circuit distance under uniform circuit-level test noise (DEPOLARIZE1/2 after every gate, a flip after every reset and before every measurement), not under the hardware noise model; a fault is one term of the undecomposed detector error model.",
+    "Distance at least 3 is proved: no undetected logical of one or two faults exists (every DEM term checked, grouped by the detectors it fires). The value 4 is an upper bound from Stim's heuristic search (search_for_undetectable_logical_errors, detection-event sets and edge degrees up to 4), which found the logical in `examples`; a shorter one is not excluded.",
+    "Counted for 3 syndrome rounds with a transversal readout; other lengths can differ."
+   ]
+  }
+ ],
+ "compile": [
+  {
+   "rounds": 1,
+   "total_duration_us": 19618.053851024917,
+   "n_ops": 1105,
+   "n_cz": 48,
+   "n_move": 341,
+   "n_move_passes": 69,
+   "move_passes": 69,
+   "n_measure": 40,
+   "diagnostics": []
+  },
+  {
+   "rounds": 2,
+   "total_duration_us": 49192.97576096222,
+   "n_ops": 2203,
+   "n_cz": 96,
+   "n_move": 693,
+   "n_move_passes": 173,
+   "move_passes": 173,
+   "n_measure": 64,
+   "diagnostics": []
+  },
+  {
+   "rounds": 4,
+   "total_duration_us": 108342.81958083656,
+   "n_ops": 4399,
+   "n_cz": 192,
+   "n_move": 1397,
+   "n_move_passes": 381,
+   "move_passes": 381,
+   "n_measure": 112,
+   "diagnostics": [
+    "L3-HEATING-RANGE"
+   ]
+  }
+ ],
+ "round_time_us": {
+  "default": 29574.921909937213
+ }
+}

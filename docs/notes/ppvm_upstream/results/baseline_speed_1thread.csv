@@ -1,0 +1,19 @@
+circuit,backend,threads,shots_timed,shots_per_s,note
+ghz10,stim_loss_free,1,200000,1.124e+07,
+ghz10,ppvm_fast_loss_free,1,20000,5.391e+05,
+ghz10,ppvm_fast_with_loss,1,20000,5.213e+05,I_ERROR[loss] after every CX
+ghz10,ppvm_fast_with_loss_leak,1,20000,4.953e+05,I_ERROR[loss] + I_ERROR[leakage] after every CX
+ghz10,ppvm_python_api_with_loss_leak,1,2000,7.399e+04,"loss_channel + leakage_channel after every CX, one call per op"
+ghz10,ppvm_python_api_loss_free,1,2000,1.252e+05,"same loop, no channels"
+repcode_d5_r4,stim_loss_free,1,200000,1.001e+07,
+repcode_d5_r4,ppvm_fast_loss_free,1,20000,2.611e+05,
+repcode_d5_r4,ppvm_fast_with_loss,1,20000,2.469e+05,I_ERROR[loss] after every CX
+repcode_d5_r4,ppvm_fast_with_loss_leak,1,20000,2.272e+05,I_ERROR[loss] + I_ERROR[leakage] after every CX
+repcode_d5_r4,ppvm_python_api_with_loss_leak,1,2000,2.161e+04,"loss_channel + leakage_channel after every CX, one call per op"
+repcode_d5_r4,ppvm_python_api_loss_free,1,2000,3.753e+04,"same loop, no channels"
+repcode_d9_r4,stim_loss_free,1,200000,5.927e+06,
+repcode_d9_r4,ppvm_fast_loss_free,1,20000,8.702e+04,
+repcode_d9_r4,ppvm_fast_with_loss,1,20000,8.371e+04,I_ERROR[loss] after every CX
+repcode_d9_r4,ppvm_fast_with_loss_leak,1,20000,7.929e+04,I_ERROR[loss] + I_ERROR[leakage] after every CX
+repcode_d9_r4,ppvm_python_api_with_loss_leak,1,2000,1.064e+04,"loss_channel + leakage_channel after every CX, one call per op"
+repcode_d9_r4,ppvm_python_api_loss_free,1,2000,1.8e+04,"same loop, no channels"

@@ -1,0 +1,17 @@
+{
+ "code": "css_4_2_2",
+ "rounds": 2,
+ "shots": 20000,
+ "repeats": 3,
+ "plain": {
+  "seconds": 0.05083412499516271,
+  "shots_per_s": 393436.4956985719,
+  "n_steps": 906
+ },
+ "honest": {
+  "seconds": 0.051512040983652696,
+  "shots_per_s": 388258.73753181286,
+  "n_steps": 906
+ },
+ "ratio_honest_over_plain": 1.0133358445444767
+}

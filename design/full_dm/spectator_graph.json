@@ -1,0 +1,512 @@
+{
+ "experiment": "spectator_graph",
+ "profile": "rb87_evered2023",
+ "record_lone_atom": true,
+ "pitches_um": [
+  15.0,
+  10.0,
+  8.0
+ ],
+ "circuit": "R 0 1 2\nTICK\nH 0 1 2\nTICK\nCZ 1 2\nTICK\nCZ 0 2\nTICK\nH 0 1\nTICK\nM 0 1 2\nOBSERVABLE_INCLUDE(0) rec[-2] rec[-1]\nOBSERVABLE_INCLUDE(1) rec[-3] rec[-1]",
+ "ppvm_shots": 400000,
+ "ppvm_comparison": {
+  "comparisons": 6,
+  "max_abs_z": 1.6832017762474307
+ },
+ "rows": [
+  {
+   "pitch_um": 15.0,
+   "mode": "twirled_no_spectator",
+   "result": {
+    "noise": "twirled",
+    "shot_correlated": {},
+    "crosstalk": false,
+    "n_atoms": 3,
+    "n_detectors": 0,
+    "n_observables": 2,
+    "acceptance": 0.9868276976219005,
+    "logical_error": 0.011811315097350018,
+    "p_observables": {
+     "00": 0.98818868490265,
+     "10": 0.0056118247586487025,
+     "01": 0.005289615178656186,
+     "11": 0.0009098751600451285
+    },
+    "logical_error_per_observable": [
+     0.006521699918693831,
+     0.006199490338701315
+    ],
+    "rejected_by_detectors": 0.0,
+    "branches": 4
+   },
+   "diagnostics": [
+    "L3-ZONE-SPECTATOR"
+   ]
+  },
+  {
+   "pitch_um": 15.0,
+   "mode": "twirled",
+   "result": {
+    "noise": "twirled",
+    "shot_correlated": {},
+    "crosstalk": false,
+    "n_atoms": 3,
+    "n_detectors": 0,
+    "n_observables": 2,
+    "acceptance": 0.9839628363881179,
+    "logical_error": 0.013599946059091459,
+    "p_observables": {
+     "00": 0.9864000539409086,
+     "10": 0.00570584416585908,
+     "01": 0.006975528208544285,
+     "11": 0.0009185736846880934
+    },
+    "logical_error_per_observable": [
+     0.006624417850547173,
+     0.007894101893232378
+    ],
+    "rejected_by_detectors": 0.0,
+    "branches": 4
+   },
+   "diagnostics": [
+    "L3-ZONE-SPECTATOR"
+   ],
+   "ppvm": {
+    "shots": 400000,
+    "acceptance": 0.9840075,
+    "logical_error_per_observable": [
+     0.0065802343986199295,
+     0.008135100596286105
+    ],
+    "logical_error_se_per_observable": [
+     0.00012887179583342105,
+     0.0001431787361768447
+    ],
+    "z_per_observable": [
+     -0.342848112277064,
+     1.6832017762474307
+    ]
+   }
+  },
+  {
+   "pitch_um": 15.0,
+   "mode": "lindblad",
+   "result": {
+    "noise": "lindblad",
+    "shot_correlated": {},
+    "crosstalk": false,
+    "n_atoms": 3,
+    "n_detectors": 0,
+    "n_observables": 2,
+    "acceptance": 0.983957375679651,
+    "logical_error": 0.013597670732787961,
+    "p_observables": {
+     "00": 0.986402329267212,
+     "10": 0.005707362662823786,
+     "01": 0.0069712967705888125,
+     "11": 0.0009190112993753648
+    },
+    "logical_error_per_observable": [
+     0.006626373962199151,
+     0.007890308069964177
+    ],
+    "rejected_by_detectors": 0.0,
+    "branches": 4
+   },
+   "diagnostics": [
+    "L3-ZONE-SPECTATOR"
+   ]
+  },
+  {
+   "pitch_um": 15.0,
+   "mode": "lindblad_xtalk",
+   "result": {
+    "noise": "lindblad",
+    "shot_correlated": {},
+    "crosstalk": true,
+    "n_atoms": 3,
+    "n_detectors": 0,
+    "n_observables": 2,
+    "acceptance": 0.9839529995200864,
+    "logical_error": 0.01360194041235895,
+    "p_observables": {
+     "00": 0.986398059587641,
+     "10": 0.005706779424272303,
+     "01": 0.006976006081836512,
+     "11": 0.0009191549062501338
+    },
+    "logical_error_per_observable": [
+     0.006625934330522437,
+     0.007895160988086646
+    ],
+    "rejected_by_detectors": 0.0,
+    "branches": 4,
+    "crosstalk_layers": [
+     {
+      "op_index": 14,
+      "zone": "E2",
+      "pairs": 1,
+      "spectators": [
+       0
+      ],
+      "max_pair_pair_infidelity": 0.0,
+      "max_pair_spectator_infidelity": 2.6811382402014416e-06,
+      "max_spectator_spectator_infidelity": 0.0,
+      "lone_atoms_in_zone": [
+       0
+      ]
+     },
+     {
+      "op_index": 25,
+      "zone": "E2",
+      "pairs": 1,
+      "spectators": [
+       1
+      ],
+      "max_pair_pair_infidelity": 0.0,
+      "max_pair_spectator_infidelity": 4.749542880433388e-06,
+      "max_spectator_spectator_infidelity": 0.0,
+      "lone_atoms_in_zone": [
+       1
+      ]
+     }
+    ]
+   },
+   "diagnostics": [
+    "L3-ZONE-SPECTATOR"
+   ]
+  },
+  {
+   "pitch_um": 10.0,
+   "mode": "twirled_no_spectator",
+   "result": {
+    "noise": "twirled",
+    "shot_correlated": {},
+    "crosstalk": false,
+    "n_atoms": 3,
+    "n_detectors": 0,
+    "n_observables": 2,
+    "acceptance": 0.9868357222578571,
+    "logical_error": 0.01177974865575503,
+    "p_observables": {
+     "00": 0.988220251344245,
+     "10": 0.005600335591862785,
+     "01": 0.005269684893786989,
+     "11": 0.0009097281701052546
+    },
+    "logical_error_per_observable": [
+     0.00651006376196804,
+     0.006179413063892244
+    ],
+    "rejected_by_detectors": 0.0,
+    "branches": 4
+   },
+   "diagnostics": [
+    "L3-BLOCKADE-VIOLATION",
+    "L3-ZONE-SPECTATOR"
+   ]
+  },
+  {
+   "pitch_um": 10.0,
+   "mode": "twirled",
+   "result": {
+    "noise": "twirled",
+    "shot_correlated": {},
+    "crosstalk": false,
+    "n_atoms": 3,
+    "n_detectors": 0,
+    "n_observables": 2,
+    "acceptance": 0.9839708377277404,
+    "logical_error": 0.013568472449858881,
+    "p_observables": {
+     "00": 0.9864315275501411,
+     "10": 0.00569437893077407,
+     "01": 0.006955688333961144,
+     "11": 0.0009184051851236679
+    },
+    "logical_error_per_observable": [
+     0.006612784115897738,
+     0.007874093519084812
+    ],
+    "rejected_by_detectors": 0.0,
+    "branches": 4
+   },
+   "diagnostics": [
+    "L3-BLOCKADE-VIOLATION",
+    "L3-ZONE-SPECTATOR"
+   ],
+   "ppvm": {
+    "shots": 400000,
+    "acceptance": 0.98401,
+    "logical_error_per_observable": [
+     0.006552270810255993,
+     0.008094429934655136
+    ],
+    "logical_error_se_per_observable": [
+     0.00012859932186920863,
+     0.0001428231301517961
+    ],
+    "z_per_observable": [
+     -0.47055695754981686,
+     1.5427222140849683
+    ]
+   }
+  },
+  {
+   "pitch_um": 10.0,
+   "mode": "lindblad",
+   "result": {
+    "noise": "lindblad",
+    "shot_correlated": {},
+    "crosstalk": false,
+    "n_atoms": 3,
+    "n_detectors": 0,
+    "n_observables": 2,
+    "acceptance": 0.9839653754823087,
+    "logical_error": 0.013566195479497445,
+    "p_observables": {
+     "00": 0.9864338045205026,
+     "10": 0.005695896443730284,
+     "01": 0.006951456401654161,
+     "11": 0.0009188426341130003
+    },
+    "logical_error_per_observable": [
+     0.0066147390778432845,
+     0.007870299035767163
+    ],
+    "rejected_by_detectors": 0.0,
+    "branches": 4
+   },
+   "diagnostics": [
+    "L3-BLOCKADE-VIOLATION",
+    "L3-ZONE-SPECTATOR"
+   ]
+  },
+  {
+   "pitch_um": 10.0,
+   "mode": "lindblad_xtalk",
+   "result": {
+    "noise": "lindblad",
+    "shot_correlated": {},
+    "crosstalk": true,
+    "n_atoms": 3,
+    "n_detectors": 0,
+    "n_observables": 2,
+    "acceptance": 0.9839521939655287,
+    "logical_error": 0.013643315983515517,
+    "p_observables": {
+     "00": 0.9863566840164845,
+     "10": 0.005694802983616084,
+     "01": 0.007014926873401006,
+     "11": 0.0009335861264984267
+    },
+    "logical_error_per_observable": [
+     0.006628389110114511,
+     0.007948512999899432
+    ],
+    "rejected_by_detectors": 0.0,
+    "branches": 4,
+    "crosstalk_layers": [
+     {
+      "op_index": 14,
+      "zone": "E2",
+      "pairs": 1,
+      "spectators": [
+       0
+      ],
+      "max_pair_pair_infidelity": 0.0,
+      "max_pair_spectator_infidelity": 5.7150771600400496e-05,
+      "max_spectator_spectator_infidelity": 0.0,
+      "lone_atoms_in_zone": [
+       0
+      ]
+     },
+     {
+      "op_index": 25,
+      "zone": "E2",
+      "pairs": 1,
+      "spectators": [
+       1
+      ],
+      "max_pair_pair_infidelity": 0.0,
+      "max_pair_spectator_infidelity": 0.0007708383386729745,
+      "max_spectator_spectator_infidelity": 0.0,
+      "lone_atoms_in_zone": [
+       1
+      ]
+     }
+    ]
+   },
+   "diagnostics": [
+    "L3-BLOCKADE-VIOLATION",
+    "L3-ZONE-SPECTATOR"
+   ]
+  },
+  {
+   "pitch_um": 8.0,
+   "mode": "twirled_no_spectator",
+   "result": {
+    "noise": "twirled",
+    "shot_correlated": {},
+    "crosstalk": false,
+    "n_atoms": 3,
+    "n_detectors": 0,
+    "n_observables": 2,
+    "acceptance": 0.9868393787138237,
+    "logical_error": 0.011767558528517953,
+    "p_observables": {
+     "00": 0.988232441471482,
+     "10": 0.005597294699345775,
+     "01": 0.005260592768431402,
+     "11": 0.0009096710607407748
+    },
+    "logical_error_per_observable": [
+     0.006506965760086549,
+     0.006170263829172178
+    ],
+    "rejected_by_detectors": 0.0,
+    "branches": 4
+   },
+   "diagnostics": [
+    "L3-BLOCKADE-VIOLATION",
+    "L3-ZONE-SPECTATOR"
+   ]
+  },
+  {
+   "pitch_um": 8.0,
+   "mode": "twirled",
+   "result": {
+    "noise": "twirled",
+    "shot_correlated": {},
+    "crosstalk": false,
+    "n_atoms": 3,
+    "n_detectors": 0,
+    "n_observables": 2,
+    "acceptance": 0.9839744835686419,
+    "logical_error": 0.013556320421399126,
+    "p_observables": {
+     "00": 0.9864436795786009,
+     "10": 0.0056913447389324474,
+     "01": 0.0069466336625314306,
+     "11": 0.0009183420199352484
+    },
+    "logical_error_per_observable": [
+     0.006609686758867696,
+     0.007864975682466678
+    ],
+    "rejected_by_detectors": 0.0,
+    "branches": 4
+   },
+   "diagnostics": [
+    "L3-BLOCKADE-VIOLATION",
+    "L3-ZONE-SPECTATOR"
+   ],
+   "ppvm": {
+    "shots": 400000,
+    "acceptance": 0.9840125,
+    "logical_error_per_observable": [
+     0.00655987601783514,
+     0.008084246897270105
+    ],
+    "logical_error_se_per_observable": [
+     0.00012867327673350833,
+     0.0001427338153144065
+    ],
+    "z_per_observable": [
+     -0.38711022441526927,
+     1.5362247153586401
+    ]
+   }
+  },
+  {
+   "pitch_um": 8.0,
+   "mode": "lindblad",
+   "result": {
+    "noise": "lindblad",
+    "shot_correlated": {},
+    "crosstalk": false,
+    "n_atoms": 3,
+    "n_detectors": 0,
+    "n_observables": 2,
+    "acceptance": 0.9839690213858813,
+    "logical_error": 0.013554042711804057,
+    "p_observables": {
+     "00": 0.986445957288196,
+     "10": 0.005692861809925043,
+     "01": 0.006942401516957877,
+     "11": 0.000918779384921137
+    },
+    "logical_error_per_observable": [
+     0.00661164119484618,
+     0.007861180901879013
+    ],
+    "rejected_by_detectors": 0.0,
+    "branches": 4
+   },
+   "diagnostics": [
+    "L3-BLOCKADE-VIOLATION",
+    "L3-ZONE-SPECTATOR"
+   ]
+  },
+  {
+   "pitch_um": 8.0,
+   "mode": "lindblad_xtalk",
+   "result": {
+    "noise": "lindblad",
+    "shot_correlated": {},
+    "crosstalk": true,
+    "n_atoms": 3,
+    "n_detectors": 0,
+    "n_observables": 2,
+    "acceptance": 0.9838228456533809,
+    "logical_error": 0.014272832553478616,
+    "p_observables": {
+     "00": 0.9857271674465214,
+     "10": 0.005772575547732954,
+     "01": 0.007361523169684529,
+     "11": 0.0011387338360611344
+    },
+    "logical_error_per_observable": [
+     0.0069113093837940886,
+     0.008500257005745663
+    ],
+    "rejected_by_detectors": 0.0,
+    "branches": 4,
+    "crosstalk_layers": [
+     {
+      "op_index": 14,
+      "zone": "E2",
+      "pairs": 1,
+      "spectators": [
+       0
+      ],
+      "max_pair_pair_infidelity": 0.0,
+      "max_pair_spectator_infidelity": 0.0007708383386731965,
+      "max_spectator_spectator_infidelity": 0.0,
+      "lone_atoms_in_zone": [
+       0
+      ]
+     },
+     {
+      "op_index": 25,
+      "zone": "E2",
+      "pairs": 1,
+      "spectators": [
+       1
+      ],
+      "max_pair_pair_infidelity": 0.0,
+      "max_pair_spectator_infidelity": 0.021395073693821542,
+      "max_spectator_spectator_infidelity": 0.0,
+      "lone_atoms_in_zone": [
+       1
+      ]
+     }
+    ]
+   },
+   "diagnostics": [
+    "L3-BLOCKADE-VIOLATION",
+    "L3-ZONE-SPECTATOR"
+   ]
+  }
+ ]
+}

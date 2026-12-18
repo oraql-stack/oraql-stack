@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.9.0",
+  "profile_id": "example",
+  "species": "Rb87",
+  "sites": [
+    {
+      "id": 0,
+      "x": 0.0,
+      "y": 0.0,
+      "zone": "entangling",
+      "trap": "tweezer_array"
+    },
+    {
+      "id": 1,
+      "x": 4.0,
+      "y": 0.0,
+      "zone": "entangling",
+      "trap": "tweezer_array"
+    }
+  ],
+  "parameters": [
+    {
+      "name": "t2_us",
+      "value": 1000.0,
+      "unit": "us",
+      "source": "assumed",
+      "valid_lo": 1.0,
+      "valid_hi": 1000000.0
+    },
+    {
+      "name": "blockade_radius_um",
+      "value": 8.0,
+      "unit": "um",
+      "source": "assumed"
+    },
+    {
+      "name": "c6_ghz_um6",
+      "value": 30.0,
+      "unit": "GHz*um^6",
+      "source": "computed",
+      "method": "ARC 3.x, PairStateInteractions(Rubidium87, 53,0,0.5, ...).getC6perturbatively",
+      "note": "illustrative value"
+    }
+  ]
+}

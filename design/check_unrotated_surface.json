@@ -1,0 +1,286 @@
+{
+ "study": "unrotated_surface",
+ "code": {
+  "stabilizers": [
+   "XXIXIIIIIIIII",
+   "IXXIXIIIIIIII",
+   "IIIXIXXIXIIII",
+   "IIIIXIXXIXIII",
+   "IIIIIIIIXIXXI",
+   "IIIIIIIIIXIXX",
+   "ZIIZIZIIIIIII",
+   "IZIZZIZIIIIII",
+   "IIZIZIIZIIIII",
+   "IIIIIZIIZIZII",
+   "IIIIIIZIZZIZI",
+   "IIIIIIIZIZIIZ"
+  ],
+  "logical_z": [
+   "ZZZIIIIIIIIII"
+  ],
+  "logical_x": [
+   "XIIIIXIIIIXII"
+  ],
+  "checks": [
+   "XXIXIIIIIIIII",
+   "IXXIXIIIIIIII",
+   "IIIXIXXIXIIII",
+   "IIIIXIXXIXIII",
+   "IIIIIIIIXIXXI",
+   "IIIIIIIIIXIXX",
+   "ZIIZIZIIIIIII",
+   "IZIZZIZIIIIII",
+   "IIZIZIIZIIIII",
+   "IIIIIZIIZIZII",
+   "IIIIIIZIZZIZI",
+   "IIIIIIIZIZIIZ"
+  ],
+  "distance": 3
+ },
+ "determinism": [
+  {
+   "rounds": 1,
+   "basis": "z",
+   "d": 3,
+   "ok": true,
+   "qubits": 19,
+   "detectors": 12,
+   "measurements": 25
+  },
+  {
+   "rounds": 1,
+   "basis": "z",
+   "d": 4,
+   "ok": true,
+   "qubits": 37,
+   "detectors": 24,
+   "measurements": 49
+  },
+  {
+   "rounds": 1,
+   "basis": "x",
+   "d": 3,
+   "ok": true,
+   "qubits": 19,
+   "detectors": 12,
+   "measurements": 25
+  },
+  {
+   "rounds": 1,
+   "basis": "x",
+   "d": 4,
+   "ok": true,
+   "qubits": 37,
+   "detectors": 24,
+   "measurements": 49
+  },
+  {
+   "rounds": 2,
+   "basis": "z",
+   "d": 3,
+   "ok": true,
+   "qubits": 19,
+   "detectors": 24,
+   "measurements": 37
+  },
+  {
+   "rounds": 2,
+   "basis": "z",
+   "d": 4,
+   "ok": true,
+   "qubits": 37,
+   "detectors": 48,
+   "measurements": 73
+  },
+  {
+   "rounds": 2,
+   "basis": "x",
+   "d": 3,
+   "ok": true,
+   "qubits": 19,
+   "detectors": 24,
+   "measurements": 37
+  },
+  {
+   "rounds": 2,
+   "basis": "x",
+   "d": 4,
+   "ok": true,
+   "qubits": 37,
+   "detectors": 48,
+   "measurements": 73
+  },
+  {
+   "rounds": 3,
+   "basis": "z",
+   "d": 3,
+   "ok": true,
+   "qubits": 19,
+   "detectors": 36,
+   "measurements": 49
+  },
+  {
+   "rounds": 3,
+   "basis": "z",
+   "d": 4,
+   "ok": true,
+   "qubits": 37,
+   "detectors": 72,
+   "measurements": 97
+  },
+  {
+   "rounds": 3,
+   "basis": "x",
+   "d": 3,
+   "ok": true,
+   "qubits": 19,
+   "detectors": 36,
+   "measurements": 49
+  },
+  {
+   "rounds": 3,
+   "basis": "x",
+   "d": 4,
+   "ok": true,
+   "qubits": 37,
+   "detectors": 72,
+   "measurements": 97
+  }
+ ],
+ "distance": [
+  {
+   "basis": "z",
+   "d": 3,
+   "rounds": 3,
+   "expected": 3,
+   "undetectable_single_faults": 0,
+   "distance": 3,
+   "dem_terms": 543,
+   "examples": []
+  },
+  {
+   "basis": "z",
+   "d": 4,
+   "rounds": 3,
+   "expected": 4,
+   "undetectable_single_faults": 0,
+   "distance": 4,
+   "dem_terms": 1143,
+   "examples": []
+  },
+  {
+   "basis": "x",
+   "d": 3,
+   "rounds": 3,
+   "expected": 3,
+   "undetectable_single_faults": 0,
+   "distance": 3,
+   "dem_terms": 551,
+   "examples": []
+  },
+  {
+   "basis": "x",
+   "d": 4,
+   "rounds": 3,
+   "expected": 4,
+   "undetectable_single_faults": 0,
+   "distance": 4,
+   "dem_terms": 1153,
+   "examples": []
+  }
+ ],
+ "compile": [
+  {
+   "rounds": 1,
+   "d": 3,
+   "total_duration_us": 14513.97086381415,
+   "n_ops": 873,
+   "n_cz": 40,
+   "n_move": 119,
+   "n_move_passes": 31,
+   "move_passes": 31,
+   "n_measure": 25,
+   "diagnostics": [
+    "L3-MOVE-MIN-DISTANCE"
+   ]
+  },
+  {
+   "rounds": 1,
+   "d": 4,
+   "total_duration_us": 25681.00414217445,
+   "n_ops": 1831,
+   "n_cz": 84,
+   "n_move": 241,
+   "n_move_passes": 40,
+   "move_passes": 40,
+   "n_measure": 49,
+   "diagnostics": [
+    "L3-MOVE-MIN-DISTANCE"
+   ]
+  },
+  {
+   "rounds": 2,
+   "d": 3,
+   "total_duration_us": 27940.896744969512,
+   "n_ops": 1631,
+   "n_cz": 80,
+   "n_move": 225,
+   "n_move_passes": 60,
+   "move_passes": 60,
+   "n_measure": 37,
+   "diagnostics": [
+    "L3-HEATING-RANGE",
+    "L3-MOVE-MIN-DISTANCE"
+   ]
+  },
+  {
+   "rounds": 2,
+   "d": 4,
+   "total_duration_us": 51038.34014510603,
+   "n_ops": 3477,
+   "n_cz": 168,
+   "n_move": 457,
+   "n_move_passes": 79,
+   "move_passes": 79,
+   "n_measure": 73,
+   "diagnostics": [
+    "L3-HEATING-RANGE",
+    "L3-MOVE-MIN-DISTANCE"
+   ]
+  },
+  {
+   "rounds": 4,
+   "d": 3,
+   "total_duration_us": 54794.74850728021,
+   "n_ops": 3147,
+   "n_cz": 160,
+   "n_move": 437,
+   "n_move_passes": 118,
+   "move_passes": 118,
+   "n_measure": 61,
+   "diagnostics": [
+    "L3-HEATING-RANGE",
+    "L3-MOVE-MIN-DISTANCE"
+   ]
+  },
+  {
+   "rounds": 4,
+   "d": 4,
+   "total_duration_us": 101753.01215096907,
+   "n_ops": 6769,
+   "n_cz": 336,
+   "n_move": 889,
+   "n_move_passes": 157,
+   "move_passes": 157,
+   "n_measure": 121,
+   "diagnostics": [
+    "L3-HEATING-RANGE",
+    "L3-MOVE-MIN-DISTANCE"
+   ]
+  }
+ ],
+ "round_time_us": {
+  "3": 13426.925881155354,
+  "4": 25357.336002931537
+ }
+}

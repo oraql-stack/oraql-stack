@@ -1,0 +1,171 @@
+{
+ "profiles": {
+  "rb87_evered2023": {
+   "title": "Rb-87 Gemini-type array, 53S CZ (Evered 2023)",
+   "counts": {
+    "citation": 37,
+    "computed": 3,
+    "assumed": 38,
+    "calibrated": 0,
+    "entries": 78
+   },
+   "cz": {
+    "protocol": "time_optimal_two_pulse",
+    "F_avg_model": 0.9966866986127496,
+    "F_avg_leak": 0.9961994797074947,
+    "F_measured": 0.9948,
+    "pauli_sum": 0.0017096971947916863,
+    "p_loss_mean": 0.0012978607757975398,
+    "duration_us": 0.29704263391863284,
+    "V_over_omega": 97.82608695652175,
+    "blockade_error": 6.379571966075304e-05
+   },
+   "doppler": {
+    "sigma_per_atom_rad_us": 0.191533653660284,
+    "sigma_total_rad_us": 0.47140452079103173,
+    "share": 0.16508313218005924,
+    "F_avg_common": 0.9968666036941191,
+    "F_avg_per_atom": 0.9966889901749056,
+    "p_IZ_common": 0.0004447291417399956,
+    "p_IZ_per_atom": 0.0005374755261811125,
+    "p_ZI_common": 0.00044472914174009296,
+    "p_ZI_per_atom": 0.0005374755261812795,
+    "p_ZZ_common": 0.0005244345233216823,
+    "p_ZZ_per_atom": 0.0004888898969231038,
+    "p_loss_common": 0.0012615737283520057,
+    "p_loss_per_atom": 0.0012978483531964624
+   },
+   "rx": {
+    "pauli_sum": 7.757821290363767e-05,
+    "p_loss": 0.0001499887505623798,
+    "duration_us": 5.0
+   },
+   "global_r": {
+    "pauli_sum": 7.55118127004248e-05,
+    "p_loss": 0.00014998875056249084,
+    "duration_us": 1.0
+   },
+   "move": {
+    "pauli_sum": 0.00010082333261107932,
+    "p_loss": 0.001,
+    "duration_us": 200.0
+   },
+   "idle_loss_per_ms": 9.999999999999999e-05
+  },
+  "rb87_bluvstein2024": {
+   "title": "Rb-87 zoned logical processor (Bluvstein 2024)",
+   "counts": {
+    "citation": 37,
+    "computed": 3,
+    "assumed": 38,
+    "calibrated": 0,
+    "entries": 78
+   },
+   "cz": {
+    "protocol": "time_optimal_two_pulse",
+    "F_avg_model": 0.9966867586411001,
+    "F_avg_leak": 0.9961995412710989,
+    "F_measured": 0.995,
+    "pauli_sum": 0.001709629657974491,
+    "p_loss_mean": 0.0012978569370779198,
+    "duration_us": 0.29704263391863284,
+    "V_over_omega": 97.82608695652175,
+    "blockade_error": 6.379571966075304e-05
+   },
+   "doppler": {
+    "sigma_per_atom_rad_us": 0.191533653660284,
+    "sigma_total_rad_us": 0.47140452079103173,
+    "share": 0.16508313218005924,
+    "F_avg_common": 0.9968666637397765,
+    "F_avg_per_atom": 0.9966890502036627,
+    "p_IZ_common": 0.00044469584764956946,
+    "p_IZ_per_atom": 0.0005374422415841135,
+    "p_ZI_common": 0.00044469584764943035,
+    "p_ZI_per_atom": 0.0005374422415839465,
+    "p_ZZ_common": 0.0005244335621552435,
+    "p_ZZ_per_atom": 0.000488888929826996,
+    "p_loss_common": 0.0012615698886478954,
+    "p_loss_per_atom": 0.0012978445145188644
+   },
+   "rx": {
+    "pauli_sum": 0.00035724825953555776,
+    "p_loss": 0.000349938757145174,
+    "duration_us": 6.5
+   },
+   "global_r": {
+    "pauli_sum": 0.00035532382830875454,
+    "p_loss": 0.000349938757145174,
+    "duration_us": 1.0
+   },
+   "move": {
+    "pauli_sum": 6.749555436419248e-05,
+    "p_loss": 0.001,
+    "duration_us": 200.0
+   },
+   "idle_loss_per_ms": 9.999999999999999e-05
+  },
+  "cs133_radnaev2024": {
+   "title": "Cs-133 individually addressed array, 69S CZ (Radnaev 2024)",
+   "counts": {
+    "citation": 30,
+    "computed": 5,
+    "assumed": 43,
+    "calibrated": 0,
+    "entries": 78
+   },
+   "cz": {
+    "protocol": "sinusoid_v3p43",
+    "F_avg_model": 0.9960832771059166,
+    "F_avg_leak": 0.9953866203131774,
+    "F_measured": 0.9935,
+    "pauli_sum": 0.001417569792697857,
+    "p_loss_mean": 0.0018559306068883599,
+    "duration_us": 0.41887297731921613,
+    "V_over_omega": 3.433333333333333,
+    "blockade_error": -6.661338147750939e-16
+   },
+   "doppler": {
+    "sigma_per_atom_rad_us": 0.0975309252288402,
+    "sigma_total_rad_us": 0.09428090415820635,
+    "share": 1.0701316547992819,
+    "F_avg_common": 0.9963088247705663,
+    "F_avg_per_atom": 0.9962308769609184,
+    "p_IZ_common": 0.0004125133582481775,
+    "p_IZ_per_atom": 0.00045166544983427673,
+    "p_ZI_common": 0.00041251335824805913,
+    "p_ZI_per_atom": 0.00045166544983427673,
+    "p_ZZ_common": 6.472352144306189e-05,
+    "p_ZZ_per_atom": 5.598188561182571e-05,
+    "p_loss_common": 0.0017988018361009273,
+    "p_loss_per_atom": 0.0018128704518195482
+   },
+   "rx": {
+    "pauli_sum": 0.0011804490474563302,
+    "p_loss": 0.0,
+    "duration_us": 2.3
+   },
+   "global_r": {
+    "pauli_sum": 0.00020040023796588074,
+    "p_loss": 0.0,
+    "duration_us": 2.05
+   },
+   "move": {
+    "pauli_sum": 3.654634217889637e-05,
+    "p_loss": 0.001,
+    "duration_us": 200.0
+   },
+   "idle_loss_per_ms": 3.846153846153846e-05
+  }
+ },
+ "bloqade": {
+  "version": "0.15.3",
+  "global_r": 0.00019499999999999997,
+  "rx": 0.0012316,
+  "cz": 0.0044938,
+  "move": 0.00407,
+  "cz_loss": 0.0,
+  "move_loss": 0.0
+ },
+ "tol_cz": 0.005,
+ "finding": "Every profile whose protocol is exact without noise (`rb87_evered2023`, `rb87_bluvstein2024`, `cs133_radnaev2024`) gives a model CZ error of 0.60 to 0.66 of the measured one, with laser noise at its assumed values (1% Rabi, 1 kHz; section 9.2). The missing part is common to the profiles: other Rydberg Zeeman states, calibration error and laser noise above the assumed level. The Cs gate (`sinusoid_v3p43`, from `oraql.pulse.cz_optimize`) is a pure sinusoidal phase profile re-optimised for $V/\\Omega$ = 3.4; its length, 7.90/$\\Omega$, agrees with the 7.85/$\\Omega$ sinusoidal-phase pulse of the experiment. The `F_avg` of the twirl assumes trace preservation and so misses leakage/5; the leak-aware value is in profile_checks.json. "
+}

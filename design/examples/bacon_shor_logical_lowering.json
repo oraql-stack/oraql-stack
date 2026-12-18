@@ -1,0 +1,174 @@
+{
+ "schema_version": "0.1.0",
+ "blocks": [
+  {
+   "block_id": 0,
+   "code": "bacon_shor",
+   "distance": 4,
+   "data_qubits": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "ancilla_qubits": [
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+   ],
+   "rounds": 1,
+   "stabilizers": [
+    "XXXXXXXXIIIIIIII",
+    "IIIIXXXXXXXXIIII",
+    "IIIIIIIIXXXXXXXX",
+    "ZZIIZZIIZZIIZZII",
+    "IZZIIZZIIZZIIZZI",
+    "IIZZIIZZIIZZIIZZ"
+   ]
+  }
+ ],
+ "detectors": [
+  {
+   "id": 0,
+   "meas_indices": [
+    12,
+    15,
+    18,
+    21
+   ],
+   "coords": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "id": 1,
+   "meas_indices": [
+    13,
+    16,
+    19,
+    22
+   ],
+   "coords": [
+    0.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": 2,
+   "meas_indices": [
+    14,
+    17,
+    20,
+    23
+   ],
+   "coords": [
+    0.0,
+    1.0,
+    2.0
+   ]
+  },
+  {
+   "id": 3,
+   "meas_indices": [
+    12,
+    15,
+    18,
+    21,
+    24,
+    25,
+    28,
+    29,
+    32,
+    33,
+    36,
+    37
+   ],
+   "coords": [
+    1.0,
+    2.0,
+    0.0
+   ]
+  },
+  {
+   "id": 4,
+   "meas_indices": [
+    13,
+    16,
+    19,
+    22,
+    25,
+    26,
+    29,
+    30,
+    33,
+    34,
+    37,
+    38
+   ],
+   "coords": [
+    1.0,
+    2.0,
+    1.0
+   ]
+  },
+  {
+   "id": 5,
+   "meas_indices": [
+    14,
+    17,
+    20,
+    23,
+    26,
+    27,
+    30,
+    31,
+    34,
+    35,
+    38,
+    39
+   ],
+   "coords": [
+    1.0,
+    2.0,
+    2.0
+   ]
+  }
+ ],
+ "observables": [
+  {
+   "id": 0,
+   "meas_indices": [
+    24,
+    28,
+    32,
+    36
+   ]
+  }
+ ],
+ "loss_policy": "erasure_decode",
+ "circuit_ref": "005a2855948ae2b6"
+}

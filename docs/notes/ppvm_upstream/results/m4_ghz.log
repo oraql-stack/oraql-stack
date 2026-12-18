@@ -1,0 +1,7 @@
+flags_exact    ghz4    qubits   74 max|z_ref|  1.27 max|z_dm|   2.41  28s
+flags_exact    ghz6    qubits  122 max|z_ref|  2.68 max|z_dm|   2.49  77s
+flags_exact    reset3  qubits   95 max|z_ref|  1.19 max|z_dm|   0.63  33s
+indep_marginals ghz4    qubits    8 max|z_ref| 18.72 max|z_dm|  61.95  5s
+indep_marginals ghz6    qubits   12 max|z_ref| 22.07 max|z_dm|  75.89  22s
+indep_marginals reset3  qubits    7 max|z_ref| 21.86 max|z_dm|  71.56  4s
+no_repump      reset3  qubits   94 max|z_ref| 68.12 max|z_dm| 215.37  23s

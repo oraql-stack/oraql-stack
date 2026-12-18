@@ -1,0 +1,138 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nadsl.local/schemas/circuit_lowering.json",
+  "$defs": {
+    "CircuitLowering": {
+      "type": "object",
+      "description": "Result of lowering a circuit to the native set. Produced by the L3 compiler from an L4 circuit.",
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "pattern": "^0\\.[0-9]+\\.[0-9]+$"
+        },
+        "circuit_ref": {
+          "type": "string",
+          "description": "sha256 of the canonical `ProgramDocument` text"
+        },
+        "native_target": {
+          "type": "string",
+          "description": "native gate set id, for example `gemini_one_zone`"
+        },
+        "calibration_ref": {
+          "type": "string"
+        },
+        "qubit_map": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/QubitPlacement"
+          }
+        },
+        "lowered": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/LoweredOp"
+          }
+        },
+        "scheduler": {
+          "enum": [
+            "asap",
+            "alap",
+            "layered"
+          ]
+        },
+        "native_program_ref": {
+          "type": "string",
+          "description": "sha256 of the resulting `NativeProgram`"
+        },
+        "diagnostics": {
+          "type": "array",
+          "items": {
+            "$ref": "common.json#/$defs/Diagnostic"
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "circuit_ref",
+        "native_target",
+        "calibration_ref",
+        "qubit_map",
+        "lowered",
+        "scheduler",
+        "native_program_ref",
+        "diagnostics"
+      ],
+      "additionalProperties": false
+    },
+    "QubitPlacement": {
+      "type": "object",
+      "description": "Circuit qubit to atom.",
+      "properties": {
+        "circuit_qubit": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "atom_id": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "`Site.id`"
+        }
+      },
+      "required": [
+        "circuit_qubit",
+        "atom_id"
+      ],
+      "additionalProperties": false
+    },
+    "LoweredOp": {
+      "type": "object",
+      "description": "Provenance of one circuit statement.",
+      "properties": {
+        "circuit_op": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "statement index"
+        },
+        "native_ops": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          },
+          "description": "`NativeOpRecord.op_id` list"
+        },
+        "rule": {
+          "type": "string",
+          "description": "rewrite rule id, for example `cx_to_h_cz_h`"
+        },
+        "exact": {
+          "type": "boolean",
+          "description": "equal to the source up to global phase"
+        },
+        "approx_error": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0,
+          "description": "unitary infidelity bound when not exact"
+        },
+        "feed_forward": {
+          "enum": [
+            "none",
+            "outcome",
+            "loss_flag"
+          ],
+          "description": "classical condition kept on the lowered ops"
+        }
+      },
+      "required": [
+        "circuit_op",
+        "native_ops",
+        "rule",
+        "exact",
+        "feed_forward"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "title": "CircuitLowering",
+  "$ref": "#/$defs/CircuitLowering"
+}

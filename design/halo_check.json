@@ -1,0 +1,454 @@
+{
+ "profile": "rb87_evered2023",
+ "light_shift_mhz": 1.1423076923076922,
+ "bluvstein_2023": {
+  "light_shift_mhz": 20.0,
+  "tail_intensity": 0.1,
+  "source": "arXiv:2312.03982, Methods (zone parameter choices)"
+ },
+ "single_atom": [
+  {
+   "h": 0.001,
+   "light_shift_mhz": 0.0,
+   "sign": 1,
+   "pauli": [
+    2.1283497103619098e-08,
+    2.1283497131374673e-08,
+    7.955034095896707e-07
+   ],
+   "departure": 6.5252234653367935e-06
+  },
+  {
+   "h": 0.001,
+   "light_shift_mhz": 1.1423076923076922,
+   "sign": 1,
+   "pauli": [
+    2.1231166352775332e-08,
+    2.1231166352775332e-08,
+    3.064053096524244e-07
+   ],
+   "departure": 3.547461378761163e-06
+  },
+  {
+   "h": 0.001,
+   "light_shift_mhz": 1.1423076923076922,
+   "sign": -1,
+   "pauli": [
+    2.125946205189244e-08,
+    2.125946205189244e-08,
+    4.269505900211801e-07
+   ],
+   "departure": 4.923819859170564e-06
+  },
+  {
+   "h": 0.001,
+   "light_shift_mhz": 20.0,
+   "sign": 1,
+   "pauli": [
+    2.1101123875988392e-08,
+    2.1101123875988392e-08,
+    1.2875597676653694e-06
+   ],
+   "departure": 2.6495214400235056e-07
+  },
+  {
+   "h": 0.001,
+   "light_shift_mhz": 20.0,
+   "sign": -1,
+   "pauli": [
+    2.1099553548786787e-08,
+    2.1099553576542363e-08,
+    3.697094572985282e-07
+   ],
+   "departure": 2.212502213660983e-07
+  },
+  {
+   "h": 0.01,
+   "light_shift_mhz": 0.0,
+   "sign": 1,
+   "pauli": [
+    2.2974620905724663e-07,
+    2.2974620905724663e-07,
+    1.2947247780004112e-06
+   ],
+   "departure": 0.0006350148479177253
+  },
+  {
+   "h": 0.01,
+   "light_shift_mhz": 1.1423076923076922,
+   "sign": 1,
+   "pauli": [
+    2.245033426107046e-07,
+    2.245033426107046e-07,
+    1.2967683593878565e-06
+   ],
+   "departure": 0.0003411978639658031
+  },
+  {
+   "h": 0.01,
+   "light_shift_mhz": 1.1423076923076922,
+   "sign": -1,
+   "pauli": [
+    2.2735749430347063e-07,
+    2.2735749430347063e-07,
+    6.129367334517521e-07
+   ],
+   "departure": 0.0004779385986543039
+  },
+  {
+   "h": 0.01,
+   "light_shift_mhz": 20.0,
+   "sign": 1,
+   "pauli": [
+    2.1135715830289392e-07,
+    2.113571583306495e-07,
+    1.013269945560058e-06
+   ],
+   "departure": 1.0703716667670449e-05
+  },
+  {
+   "h": 0.01,
+   "light_shift_mhz": 20.0,
+   "sign": -1,
+   "pauli": [
+    2.1116388584929702e-07,
+    2.1116388584929702e-07,
+    5.388907722003733e-07
+   ],
+   "departure": 4.143185581062525e-06
+  },
+  {
+   "h": 0.03,
+   "light_shift_mhz": 0.0,
+   "sign": 1,
+   "pauli": [
+    8.057745142231454e-07,
+    8.057745142231454e-07,
+    1.0582972717498862e-05
+   ],
+   "departure": 0.005683452213953943
+  },
+  {
+   "h": 0.03,
+   "light_shift_mhz": 1.1423076923076922,
+   "sign": 1,
+   "pauli": [
+    7.581578215509754e-07,
+    7.581578215509754e-07,
+    4.678953319819934e-06
+   ],
+   "departure": 0.0031237779942739907
+  },
+  {
+   "h": 0.03,
+   "light_shift_mhz": 1.1423076923076922,
+   "sign": -1,
+   "pauli": [
+    7.844189998940099e-07,
+    7.844189999217654e-07,
+    7.339212828583186e-06
+   ],
+   "departure": 0.004333496247889812
+  },
+  {
+   "h": 0.03,
+   "light_shift_mhz": 20.0,
+   "sign": 1,
+   "pauli": [
+    6.367900241555091e-07,
+    6.367900241555091e-07,
+    1.8273404111535108e-06
+   ],
+   "departure": 0.00011004116166701827
+  },
+  {
+   "h": 0.03,
+   "light_shift_mhz": 20.0,
+   "sign": -1,
+   "pauli": [
+    6.343903077854485e-07,
+    6.343903077854485e-07,
+    1.3210252042261672e-06
+   ],
+   "departure": 1.4042337624031731e-05
+  },
+  {
+   "h": 0.1,
+   "light_shift_mhz": 0.0,
+   "sign": 1,
+   "pauli": [
+    4.229729738403076e-06,
+    4.229729738403076e-06,
+    0.0010522338480391524
+   ],
+   "departure": 0.06060685284018952
+  },
+  {
+   "h": 0.1,
+   "light_shift_mhz": 1.1423076923076922,
+   "sign": 1,
+   "pauli": [
+    3.655276602398949e-06,
+    3.655276602398949e-06,
+    0.0003573628408582996
+   ],
+   "departure": 0.03599585335042821
+  },
+  {
+   "h": 0.1,
+   "light_shift_mhz": 1.1423076923076922,
+   "sign": -1,
+   "pauli": [
+    3.980835769190616e-06,
+    3.980835769190616e-06,
+    0.0006531413801803554
+   ],
+   "departure": 0.04829032965979385
+  },
+  {
+   "h": 0.1,
+   "light_shift_mhz": 20.0,
+   "sign": 1,
+   "pauli": [
+    2.1537781001168543e-06,
+    2.1537781001168543e-06,
+    5.061459838334725e-06
+   ],
+   "departure": 0.0009723368266814081
+  },
+  {
+   "h": 0.1,
+   "light_shift_mhz": 20.0,
+   "sign": -1,
+   "pauli": [
+    2.1217418316177294e-06,
+    2.1217418316177294e-06,
+    4.866129543479314e-06
+   ],
+   "departure": 2.1037237886489812e-05
+  }
+ ],
+ "circuits": [
+  {
+   "code": "css_4_2_2",
+   "method": "full_dm twirled (exact)",
+   "rounds": 1,
+   "basis": "z",
+   "h": 0.0,
+   "light_shift_mhz": 0.0,
+   "acceptance": 0.8125399022024463,
+   "logical_error": 0.0002243381995076125
+  },
+  {
+   "code": "css_4_2_2",
+   "method": "full_dm twirled (exact)",
+   "rounds": 1,
+   "basis": "z",
+   "h": 0.001,
+   "light_shift_mhz": 0.0,
+   "acceptance": 0.812243658138398,
+   "logical_error": 0.0002245507628630234
+  },
+  {
+   "code": "css_4_2_2",
+   "method": "full_dm twirled (exact)",
+   "rounds": 1,
+   "basis": "z",
+   "h": 0.001,
+   "light_shift_mhz": 1.1423076923076922,
+   "acceptance": 0.8123190448810578,
+   "logical_error": 0.00022445926756588683
+  },
+  {
+   "code": "css_4_2_2",
+   "method": "full_dm twirled (exact)",
+   "rounds": 1,
+   "basis": "z",
+   "h": 0.01,
+   "light_shift_mhz": 0.0,
+   "acceptance": 0.7856036092937047,
+   "logical_error": 0.00022482318306679656
+  },
+  {
+   "code": "css_4_2_2",
+   "method": "full_dm twirled (exact)",
+   "rounds": 1,
+   "basis": "z",
+   "h": 0.01,
+   "light_shift_mhz": 1.1423076923076922,
+   "acceptance": 0.7921865377178366,
+   "logical_error": 0.00022465216083494187
+  },
+  {
+   "code": "css_4_2_2",
+   "method": "full_dm twirled (exact)",
+   "rounds": 1,
+   "basis": "z",
+   "h": 0.03,
+   "light_shift_mhz": 0.0,
+   "acceptance": 0.6005168920268819,
+   "logical_error": 0.00022755132058567396
+  },
+  {
+   "code": "css_4_2_2",
+   "method": "full_dm twirled (exact)",
+   "rounds": 1,
+   "basis": "z",
+   "h": 0.03,
+   "light_shift_mhz": 1.1423076923076922,
+   "acceptance": 0.6453353496195392,
+   "logical_error": 0.0002267247714377218
+  },
+  {
+   "code": "css_4_2_2",
+   "method": "full_dm twirled (exact)",
+   "rounds": 1,
+   "basis": "z",
+   "h": 0.1,
+   "light_shift_mhz": 0.0,
+   "acceptance": 0.02889588477094299,
+   "logical_error": 0.0005974356161009873
+  },
+  {
+   "code": "css_4_2_2",
+   "method": "full_dm twirled (exact)",
+   "rounds": 1,
+   "basis": "z",
+   "h": 0.1,
+   "light_shift_mhz": 1.1423076923076922,
+   "acceptance": 0.058125048395333896,
+   "logical_error": 0.00043151471959509865
+  },
+  {
+   "code": "css_4_2_2",
+   "method": "full_dm twirled (exact)",
+   "rounds": 1,
+   "basis": "x",
+   "h": 0.0,
+   "light_shift_mhz": 0.0,
+   "acceptance": 0.8125866895663817,
+   "logical_error": 0.00028509672494039876
+  },
+  {
+   "code": "css_4_2_2",
+   "method": "full_dm twirled (exact)",
+   "rounds": 1,
+   "basis": "x",
+   "h": 0.001,
+   "light_shift_mhz": 0.0,
+   "acceptance": 0.8122904974504972,
+   "logical_error": 0.00028537296116600057
+  },
+  {
+   "code": "css_4_2_2",
+   "method": "full_dm twirled (exact)",
+   "rounds": 1,
+   "basis": "x",
+   "h": 0.001,
+   "light_shift_mhz": 1.1423076923076922,
+   "acceptance": 0.8123658616392981,
+   "logical_error": 0.0002852566468231113
+  },
+  {
+   "code": "css_4_2_2",
+   "method": "full_dm twirled (exact)",
+   "rounds": 1,
+   "basis": "x",
+   "h": 0.01,
+   "light_shift_mhz": 0.0,
+   "acceptance": 0.7856490516826605,
+   "logical_error": 0.0002857783019278426
+  },
+  {
+   "code": "css_4_2_2",
+   "method": "full_dm twirled (exact)",
+   "rounds": 1,
+   "basis": "x",
+   "h": 0.01,
+   "light_shift_mhz": 1.1423076923076922,
+   "acceptance": 0.7922323111223785,
+   "logical_error": 0.000285560197795869
+  },
+  {
+   "code": "css_4_2_2",
+   "method": "full_dm twirled (exact)",
+   "rounds": 1,
+   "basis": "x",
+   "h": 0.03,
+   "light_shift_mhz": 0.0,
+   "acceptance": 0.6005523514660718,
+   "logical_error": 0.0002894090200329053
+  },
+  {
+   "code": "css_4_2_2",
+   "method": "full_dm twirled (exact)",
+   "rounds": 1,
+   "basis": "x",
+   "h": 0.03,
+   "light_shift_mhz": 1.1423076923076922,
+   "acceptance": 0.6453732578916493,
+   "logical_error": 0.00028835297453446655
+  },
+  {
+   "code": "css_4_2_2",
+   "method": "full_dm twirled (exact)",
+   "rounds": 1,
+   "basis": "x",
+   "h": 0.1,
+   "light_shift_mhz": 0.0,
+   "acceptance": 0.028900400504868504,
+   "logical_error": 0.0007321080917877
+  },
+  {
+   "code": "css_4_2_2",
+   "method": "full_dm twirled (exact)",
+   "rounds": 1,
+   "basis": "x",
+   "h": 0.1,
+   "light_shift_mhz": 1.1423076923076922,
+   "acceptance": 0.05813201143160002,
+   "logical_error": 0.0005388795057113814
+  },
+  {
+   "code": "five_qubit",
+   "method": "PPVM GT",
+   "rounds": 3,
+   "basis": "z",
+   "h": 0.0,
+   "light_shift_mhz": 0.0,
+   "shots": 100000,
+   "logical_error": 0.04567,
+   "logical_error_se": 0.0006601836948910508,
+   "shots_with_loss": 50648
+  },
+  {
+   "code": "five_qubit",
+   "method": "PPVM GT",
+   "rounds": 3,
+   "basis": "z",
+   "h": 0.01,
+   "light_shift_mhz": 1.1423076923076922,
+   "shots": 100000,
+   "logical_error": 0.06068,
+   "logical_error_se": 0.0007549697848258564,
+   "shots_with_loss": 61866
+  },
+  {
+   "code": "five_qubit",
+   "method": "PPVM GT",
+   "rounds": 3,
+   "basis": "z",
+   "h": 0.03,
+   "light_shift_mhz": 1.1423076923076922,
+   "shots": 100000,
+   "logical_error": 0.1439,
+   "logical_error_se": 0.0011099224747701977,
+   "shots_with_loss": 95295
+  }
+ ],
+ "notes": [
+  "both beams SLM top-hats (Evered 2023), so the halo Rabi scale equals the intensity fraction h",
+  "light-shift sign not tracked; circuit rows use the sign with the larger departure",
+  "no halo channel is in any compiled program: this sizes the gap only"
+ ]
+}

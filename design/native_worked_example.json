@@ -1,0 +1,125 @@
+{
+ "total_duration_us": 901.5940852678373,
+ "ops": [
+  {
+   "op_id": 0,
+   "name": "global_r",
+   "targets": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "start_us": 0.0,
+   "duration_us": 1.0,
+   "slack_us": 0.0
+  },
+  {
+   "op_id": 1,
+   "name": "rx",
+   "targets": [
+    0
+   ],
+   "start_us": 1.0,
+   "duration_us": 5.0,
+   "slack_us": 195.0
+  },
+  {
+   "op_id": 2,
+   "name": "move",
+   "targets": [
+    1
+   ],
+   "start_us": 1.0,
+   "duration_us": 200.0,
+   "slack_us": 0.0
+  },
+  {
+   "op_id": 3,
+   "name": "move",
+   "targets": [
+    3
+   ],
+   "start_us": 1.0,
+   "duration_us": 200.0,
+   "slack_us": 0.0
+  },
+  {
+   "op_id": 4,
+   "name": "cz",
+   "targets": [
+    0,
+    1
+   ],
+   "start_us": 201.0,
+   "duration_us": 0.29704263391863284,
+   "slack_us": 0.0
+  },
+  {
+   "op_id": 5,
+   "name": "cz",
+   "targets": [
+    2,
+    3
+   ],
+   "start_us": 201.0,
+   "duration_us": 0.29704263391863284,
+   "slack_us": 0.0
+  },
+  {
+   "op_id": 6,
+   "name": "move",
+   "targets": [
+    1
+   ],
+   "start_us": 201.29704263391864,
+   "duration_us": 200.0,
+   "slack_us": 0.0
+  },
+  {
+   "op_id": 7,
+   "name": "move",
+   "targets": [
+    2
+   ],
+   "start_us": 201.29704263391864,
+   "duration_us": 200.0,
+   "slack_us": 0.0
+  },
+  {
+   "op_id": 8,
+   "name": "cz",
+   "targets": [
+    1,
+    2
+   ],
+   "start_us": 401.29704263391864,
+   "duration_us": 0.29704263391863284,
+   "slack_us": 0.0
+  },
+  {
+   "op_id": 9,
+   "name": "rx",
+   "targets": [
+    0,
+    3
+   ],
+   "start_us": 201.29704263391864,
+   "duration_us": 5.0,
+   "slack_us": 195.297042634
+  },
+  {
+   "op_id": 10,
+   "name": "measure",
+   "targets": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "start_us": 401.5940852678373,
+   "duration_us": 500.0,
+   "slack_us": 0.0
+  }
+ ]
+}

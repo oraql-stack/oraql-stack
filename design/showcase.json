@@ -1,0 +1,10173 @@
+{
+ "dec": {
+  "compare": {
+   "a": {
+    "acceptance": 0.61081,
+    "acceptance_se": 0.0010902319567413165,
+    "basis": "z",
+    "classes": {
+     "clean": {
+      "errors": 86,
+      "fraction": 0.82906,
+      "kept": 120375,
+      "logical_error": 0.0007144340602284528,
+      "logical_error_ci": [
+       0.0005785880253254978,
+       0.0008821470811336095
+      ],
+      "shots": 165812
+     },
+     "loss": {
+      "errors": 60,
+      "fraction": 0.17094,
+      "kept": 1787,
+      "logical_error": 0.03357582540570789,
+      "logical_error_ci": [
+       0.026173540191568638,
+       0.04297919782836567
+      ],
+      "shots": 34188
+     }
+    },
+    "code": "css_4_2_2",
+    "decoder": "postselect_erasure",
+    "discards": 77838,
+    "distance": null,
+    "errors": 146,
+    "label": "default",
+    "level": "full",
+    "logical_error": 0.0011951343298243317,
+    "logical_error_ci": [
+     0.0010164410301305299,
+     0.0014051982441983428
+    ],
+    "logical_error_se": 9.885089785229538e-05,
+    "loss": true,
+    "profile": "rb87_evered2023",
+    "rounds": 2,
+    "scale": 1.0,
+    "shots": 200000
+   },
+   "acceptance_diff": 0.008934999999999915,
+   "acceptance_z": 5.7835493362360575,
+   "b": {
+    "acceptance": 0.601875,
+    "acceptance_se": 0.0010945809343648372,
+    "basis": "z",
+    "classes": {
+     "clean": {
+      "errors": 86,
+      "fraction": 0.82906,
+      "kept": 120375,
+      "logical_error": 0.0007144340602284528,
+      "logical_error_ci": [
+       0.0005785880253254978,
+       0.0008821470811336095
+      ],
+      "shots": 165812
+     },
+     "loss": {
+      "errors": 0,
+      "fraction": 0.17094,
+      "kept": 0,
+      "logical_error": null,
+      "logical_error_ci": [
+       0.0,
+       1.0
+      ],
+      "shots": 34188
+     }
+    },
+    "code": "css_4_2_2",
+    "decoder": "postselect",
+    "discards": 79625,
+    "distance": null,
+    "errors": 86,
+    "label": "default",
+    "level": "full",
+    "logical_error": 0.0007144340602284528,
+    "logical_error_ci": [
+     0.0005785880253254978,
+     0.0008821470811336095
+    ],
+    "logical_error_se": 7.701188128059349e-05,
+    "loss": true,
+    "profile": "rb87_evered2023",
+    "rounds": 2,
+    "scale": 1.0,
+    "shots": 200000
+   },
+   "logical_error_diff": 0.00048070026959587896,
+   "logical_error_z": 3.8361211774967794,
+   "same_samples": true,
+   "sigma": 3.0,
+   "significant": true
+  },
+  "compile": {
+   "atoms": 9,
+   "basis": "z",
+   "code": "css_4_2_2",
+   "dem_errors": 46,
+   "dem_max_detectors_per_error": 4,
+   "detectors": 8,
+   "diagnostics": [],
+   "graphlike": false,
+   "layout": "code default",
+   "move_passes": 78,
+   "native_ops": {
+    "cz": 36,
+    "idle": 201,
+    "measure": 24,
+    "move": 110,
+    "reset": 24,
+    "rx": 128,
+    "ry": 76,
+    "rz": 20
+   },
+   "observables": 2,
+   "physics_note": "Physics options (compile; see list_options): leakage=\"track\" (a leaked atom stays dark until a reset, and reads as 1 with leak_reads_one); move_timing=\"distance\" (each move pass lasts as long as its longest move takes at L1's move_max_accel_um_us2 (sine profile), at least move_min_duration_us); motion=\"lane\" (the lane-routing motion compiler: atoms keep r_move_min_um apart on the way, routed through the lanes between zone rows when a straight pass would not; a routed transfer pays L1's per-move loss and heating once); echo=true (waits at least the record's echo crossover (derived by L2 from T1, T2, T2* and the rx(pi) pulse) are echoed and pay the pulses' errors; shorter waits dephase with T2*); echo_min_us=null (the record's echo crossover); state_dependent=false (leakage and loss are averaged over the qubit states); lone_atom=true (an atom whose partner is gone, or that sits unpaired in the zone, gets the pulse's own error on a lone atom (p_lone_pauli), with its single-atom phase corrected); honest=false (each channel is the Pauli twirl of the actual gate, which can claim a better fidelity than the gate has for some inputs); recalibrate=false (the CZ keeps the calibration of the noiseless pulse); doppler=\"per_atom\" (the Doppler part of T2* (from atom_temperature_uk and the Rydberg beams) is independent per atom, the rest common to the pair); lone_phase=null (the frame correction removes the lone atom's single-atom phase, as for a pair).",
+   "physics_options": {
+    "doppler": "per_atom",
+    "echo": true,
+    "echo_min_us": null,
+    "honest": false,
+    "leakage": "track",
+    "lone_atom": true,
+    "lone_phase": null,
+    "motion": "lane",
+    "move_timing": "distance",
+    "recalibrate": false,
+    "state_dependent": false
+   },
+   "round_time_us": 12640.338199300284,
+   "rounds": 2,
+   "total_duration_us": 25280.676398600568
+  },
+  "experiment": {
+   "axes": {
+    "rounds": [
+     1,
+     2,
+     3
+    ]
+   },
+   "base": {
+    "basis": "z",
+    "code": "css_4_2_2",
+    "code_options": {
+     "verify": true
+    },
+    "loss": true,
+    "profile": "rb87_evered2023",
+    "rounds": 2
+   },
+   "decoders": [
+    "postselect",
+    "postselect_erasure"
+   ],
+   "level": "full",
+   "max_shots": 200000,
+   "target_rse": 0.1
+  },
+  "export": {
+   "detectors": 8,
+   "dir": "ORAQL_LAB_DATA/exports/20261113T153926Z-020982d5",
+   "export_id": "20261113T153926Z-020982d5",
+   "files": [
+    "README.md",
+    "circuit_ideal.stim",
+    "circuit_noisy.stim",
+    "detection_events.b8",
+    "erased_detectors.b8",
+    "measurements_lost.b8",
+    "metadata.json",
+    "model.dem",
+    "observable_flips.b8"
+   ],
+   "format": "b8",
+   "measurements": 24,
+   "observables": 2,
+   "postselection": {
+    "acceptance": 0.6035,
+    "errors": 21,
+    "kept": 30175,
+    "logical_error": 0.000695940347970174,
+    "shots": 50000
+   },
+   "shots": 50000
+  },
+  "fit": [
+   {
+    "basis": "z",
+    "decoder": "postselect",
+    "distance": null,
+    "error_per_round": 0.00026080711872994086,
+    "error_per_round_se": 5.7337977758369824e-05,
+    "intercept": 0.00025028170356050866,
+    "label": "default",
+    "points": 3,
+    "x": "rounds"
+   },
+   {
+    "basis": "z",
+    "decoder": "postselect_erasure",
+    "distance": null,
+    "error_per_round": 0.000353812812829622,
+    "error_per_round_se": 7.21851208938712e-05,
+    "intercept": 0.0005447363782197252,
+    "label": "default",
+    "points": 3,
+    "x": "rounds"
+   }
+  ],
+  "notes": [
+   "Physics options (compile; see list_options): leakage=\"track\" (a leaked atom stays dark until a reset, and reads as 1 with leak_reads_one); move_timing=\"distance\" (each move pass lasts as long as its longest move takes at L1's move_max_accel_um_us2 (sine profile), at least move_min_duration_us); motion=\"lane\" (the lane-routing motion compiler: atoms keep r_move_min_um apart on the way, routed through the lanes between zone rows when a straight pass would not; a routed transfer pays L1's per-move loss and heating once); echo=true (waits at least the record's echo crossover (derived by L2 from T1, T2, T2* and the rx(pi) pulse) are echoed and pay the pulses' errors; shorter waits dephase with T2*); echo_min_us=null (the record's echo crossover); state_dependent=false (leakage and loss are averaged over the qubit states); lone_atom=true (an atom whose partner is gone, or that sits unpaired in the zone, gets the pulse's own error on a lone atom (p_lone_pauli), with its single-atom phase corrected); honest=false (each channel is the Pauli twirl of the actual gate, which can claim a better fidelity than the gate has for some inputs); recalibrate=false (the CZ keeps the calibration of the noiseless pulse); doppler=\"per_atom\" (the Doppler part of T2* (from atom_temperature_uk and the Rydberg beams) is independent per atom, the rest common to the pair); lone_phase=null (the frame correction removes the lone atom's single-atom phase, as for a pair).",
+   "coherent_error: off-diagonal PTM of the CZ error; Pauli twirl turns coherent accumulation into incoherent",
+   "leakage: black-body transfer to other Rydberg states (rydberg_branch_bbr_fraction of the Rydberg decay outside the qubit) moves the atom to level R', which is not driven and blockades its partner (assumed at least as strongly as |r>|r>); population left in |r> or R' at gate end follows rydberg_fate: lost at once with rydberg_ejection_us = 0, otherwise ejection competes with radiative decay, and an atom that decays back to the qubit is fully depolarized (folded into pauli2, both atoms treated independently); radiative decays to other ground sublevels leave the atom trapped (p_leak, leak_trapped_fraction): dark to later gates, repumped by a reset, read as a classical bit; the leak happens at gate end, the partner's dynamics after a mid-gate decay enter only through p_out_joint; Rydberg decay back to |0>,|1> is kept as Pauli noise; L3 option leakage='as_loss' counts leakage as loss",
+   "amplitude_damping_twirl: T1 and Rydberg decay into |0>,|1> are twirled to px=py, pz; non-unital part dropped",
+   "state_dependent_loss: loss is averaged over computational inputs; |0> and |1> lose differently",
+   "crosstalk: no spectator terms in the primitive records; spectators see only the idle model",
+   "motional_heating: move heating enters the move channel as Z error, move_heating_kappa per added quantum; the dependence of later gate error on phonon number is discarded; assumes reset recools the motion (flag reset_recools_motion)",
+   "readout_flip: readout error is an X before the measurement with the probability of the atom's state (p_flip_0to1, p_flip_1to0); Stim text takes their mean",
+   "other: echo: a wait of at least idle.echo.crossover_us = 479.9 us gets a CPMG-2 echo (two rx(pi) pulses, each charged with this record's rx entry at pi) and dephases with t2_us; a shorter wait is not echoed and dephases with t2star_us, a Gaussian free decay (oraql.contracts.idle). Each unechoed wait is charged on its own: the quasi-static detuning of one shot is common to all of them, so several short waits add coherently, which this undercounts",
+   "other: one-qubit pulse entries are the pi/2 pulse (angle_rad); a rotation by theta at the same Rabi frequency lasts |theta|/angle_rad as long, and its probabilities are the entry's times that factor (oraql.contracts.rotation), first order in the pulse's error; the single_qubit_depol_error is counted per pi/2 of rotation",
+   "other: quasi-static detuning of the CZ split by origin (physical.detuning_noise): each atom's Doppler shift, 0.2709 rad/us (doppler_sigma_rad_us from atom_temperature_uk and the Rydberg beams), independent per atom; the rest of the measured t2star_rydberg_us (0.4714 rad/us), 0.3858 rad/us, common to both atoms",
+   "Noise is drawn independently for every gate, idle and atom: each use of a twirled channel is a fresh draw. Control noise that a device shares (a laser intensity or detuning error common to all atoms in a shot, slow drift from gate to gate) is averaged into each gate's channel, so its correlations across atoms and gates, and the logical errors they cause, are not in these results. full_dm's shot_correlated modes include them for programs of at most 11 atoms (scripts/full_dm.py).",
+   "Leakage is tracked: an atom that decays outside the qubit stays dark (its later CZs act on the partner as if it were absent), is not flagged as lost, reads as 1 with leak_reads_one, and returns at the next reset; population left in |r> is lost. Sensitivity: leak_trapped_fraction, leak_reads_one."
+  ],
+  "rows": [
+   {
+    "acceptance": 0.8066,
+    "acceptance_se": 0.0008831660093096881,
+    "basis": "z",
+    "classes": {
+     "clean": {
+      "errors": 85,
+      "fraction": 0.910055,
+      "kept": 161320,
+      "logical_error": 0.0005269030498388297,
+      "logical_error_ci": [
+       0.0004261826827374694,
+       0.0006514112939236963
+      ],
+      "shots": 182011
+     },
+     "loss": {
+      "errors": 0,
+      "fraction": 0.089945,
+      "kept": 0,
+      "logical_error": null,
+      "logical_error_ci": [
+       0.0,
+       1.0
+      ],
+      "shots": 17989
+     }
+    },
+    "code": "css_4_2_2",
+    "decoder": "postselect",
+    "discards": 38680,
+    "distance": null,
+    "errors": 85,
+    "label": "default",
+    "level": "full",
+    "logical_error": 0.0005269030498388297,
+    "logical_error_ci": [
+     0.0004261826827374694,
+     0.0006514112939236963
+    ],
+    "logical_error_se": 5.7135601501445116e-05,
+    "loss": true,
+    "profile": "rb87_evered2023",
+    "rounds": 1,
+    "scale": 1.0,
+    "shots": 200000
+   },
+   {
+    "acceptance": 0.601875,
+    "acceptance_se": 0.0010945809343648372,
+    "basis": "z",
+    "classes": {
+     "clean": {
+      "errors": 86,
+      "fraction": 0.82906,
+      "kept": 120375,
+      "logical_error": 0.0007144340602284528,
+      "logical_error_ci": [
+       0.0005785880253254978,
+       0.0008821470811336095
+      ],
+      "shots": 165812
+     },
+     "loss": {
+      "errors": 0,
+      "fraction": 0.17094,
+      "kept": 0,
+      "logical_error": null,
+      "logical_error_ci": [
+       0.0,
+       1.0
+      ],
+      "shots": 34188
+     }
+    },
+    "code": "css_4_2_2",
+    "decoder": "postselect",
+    "discards": 79625,
+    "distance": null,
+    "errors": 86,
+    "label": "default",
+    "level": "full",
+    "logical_error": 0.0007144340602284528,
+    "logical_error_ci": [
+     0.0005785880253254978,
+     0.0008821470811336095
+    ],
+    "logical_error_se": 7.701188128059349e-05,
+    "loss": true,
+    "profile": "rb87_evered2023",
+    "rounds": 2,
+    "scale": 1.0,
+    "shots": 200000
+   },
+   {
+    "acceptance": 0.46375129450728675,
+    "acceptance_se": 0.0011154183023306455,
+    "basis": "z",
+    "classes": {
+     "clean": {
+      "errors": 101,
+      "fraction": 0.7582135549296338,
+      "kept": 92696,
+      "logical_error": 0.001089583153534133,
+      "logical_error_ci": [
+       0.0008968763615848207,
+       0.0013236409170552755
+      ],
+      "shots": 151554
+     },
+     "loss": {
+      "errors": 0,
+      "fraction": 0.24178644507036617,
+      "kept": 0,
+      "logical_error": null,
+      "logical_error_ci": [
+       0.0,
+       1.0
+      ],
+      "shots": 48329
+     }
+    },
+    "code": "css_4_2_2",
+    "decoder": "postselect",
+    "discards": 107187,
+    "distance": null,
+    "errors": 101,
+    "label": "default",
+    "level": "full",
+    "logical_error": 0.001089583153534133,
+    "logical_error_ci": [
+     0.0008968763615848207,
+     0.0013236409170552755
+    ],
+    "logical_error_se": 0.00010835849487929464,
+    "loss": true,
+    "profile": "rb87_evered2023",
+    "rounds": 3,
+    "scale": 1.0,
+    "shots": 199883
+   },
+   {
+    "acceptance": 0.819785,
+    "acceptance_se": 0.0008594694694257615,
+    "basis": "z",
+    "classes": {
+     "clean": {
+      "errors": 85,
+      "fraction": 0.910055,
+      "kept": 161320,
+      "logical_error": 0.0005269030498388297,
+      "logical_error_ci": [
+       0.0004261826827374694,
+       0.0006514112939236963
+      ],
+      "shots": 182011
+     },
+     "loss": {
+      "errors": 65,
+      "fraction": 0.089945,
+      "kept": 2637,
+      "logical_error": 0.02464922260144103,
+      "logical_error_ci": [
+       0.019386615865543508,
+       0.03129480326993209
+      ],
+      "shots": 17989
+     }
+    },
+    "code": "css_4_2_2",
+    "decoder": "postselect_erasure",
+    "discards": 36043,
+    "distance": null,
+    "errors": 150,
+    "label": "default",
+    "level": "full",
+    "logical_error": 0.0009148740218471917,
+    "logical_error_ci": [
+     0.0007797594972228425,
+     0.0010733756601414633
+    ],
+    "logical_error_se": 7.466497310646942e-05,
+    "loss": true,
+    "profile": "rb87_evered2023",
+    "rounds": 1,
+    "scale": 1.0,
+    "shots": 200000
+   },
+   {
+    "acceptance": 0.61081,
+    "acceptance_se": 0.0010902319567413165,
+    "basis": "z",
+    "classes": {
+     "clean": {
+      "errors": 86,
+      "fraction": 0.82906,
+      "kept": 120375,
+      "logical_error": 0.0007144340602284528,
+      "logical_error_ci": [
+       0.0005785880253254978,
+       0.0008821470811336095
+      ],
+      "shots": 165812
+     },
+     "loss": {
+      "errors": 60,
+      "fraction": 0.17094,
+      "kept": 1787,
+      "logical_error": 0.03357582540570789,
+      "logical_error_ci": [
+       0.026173540191568638,
+       0.04297919782836567
+      ],
+      "shots": 34188
+     }
+    },
+    "code": "css_4_2_2",
+    "decoder": "postselect_erasure",
+    "discards": 77838,
+    "distance": null,
+    "errors": 146,
+    "label": "default",
+    "level": "full",
+    "logical_error": 0.0011951343298243317,
+    "logical_error_ci": [
+     0.0010164410301305299,
+     0.0014051982441983428
+    ],
+    "logical_error_se": 9.885089785229538e-05,
+    "loss": true,
+    "profile": "rb87_evered2023",
+    "rounds": 2,
+    "scale": 1.0,
+    "shots": 200000
+   },
+   {
+    "acceptance": 0.4708154270248095,
+    "acceptance_se": 0.001116454427523663,
+    "basis": "z",
+    "classes": {
+     "clean": {
+      "errors": 101,
+      "fraction": 0.7582135549296338,
+      "kept": 92696,
+      "logical_error": 0.001089583153534133,
+      "logical_error_ci": [
+       0.0008968763615848207,
+       0.0013236409170552755
+      ],
+      "shots": 151554
+     },
+     "loss": {
+      "errors": 55,
+      "fraction": 0.24178644507036617,
+      "kept": 1412,
+      "logical_error": 0.03895184135977337,
+      "logical_error_ci": [
+       0.03004720726585184,
+       0.050358397428910635
+      ],
+      "shots": 48329
+     }
+    },
+    "code": "css_4_2_2",
+    "decoder": "postselect_erasure",
+    "discards": 105775,
+    "distance": null,
+    "errors": 156,
+    "label": "default",
+    "level": "full",
+    "logical_error": 0.0016576699111658945,
+    "logical_error_ci": [
+     0.0014173073431254979,
+     0.0019387166665034885
+    ],
+    "logical_error_se": 0.00013260976280284506,
+    "loss": true,
+    "profile": "rb87_evered2023",
+    "rounds": 3,
+    "scale": 1.0,
+    "shots": 199883
+   }
+  ]
+ },
+ "exp": {
+  "budget": [
+   {
+    "acceptance": 0.7638445092182844,
+    "basis": "z",
+    "classes": [
+     {
+      "acceptance": 0.8180306943518342,
+      "acceptance_gain": 0.05418618513354978,
+      "cls": "idle",
+      "logical_error": 0.00015485747847339803,
+      "logical_error_se": 4.4588709190871324e-06,
+      "share_of_logical_error": 0.6906795898106624
+     },
+     {
+      "acceptance": 0.8114333010675757,
+      "acceptance_gain": 0.04758879184929132,
+      "cls": "cz",
+      "logical_error": 0.00031598341459444405,
+      "logical_error_se": 9.166160168328289e-06,
+      "share_of_logical_error": 0.3688382351377942
+     },
+     {
+      "acceptance": 0.8080410328958894,
+      "acceptance_gain": 0.04419652367760496,
+      "cls": "reset",
+      "logical_error": 0.0003339213774410937,
+      "logical_error_se": 9.259766275270108e-06,
+      "share_of_logical_error": 0.3330080118874529
+     },
+     {
+      "acceptance": 0.7788970334296595,
+      "acceptance_gain": 0.015052524211375151,
+      "cls": "readout",
+      "logical_error": 0.0004200231104955965,
+      "logical_error_se": 1.1362047775951009e-05,
+      "share_of_logical_error": 0.1610239162597641
+     },
+     {
+      "acceptance": 0.7794806891676204,
+      "acceptance_gain": 0.01563617994933597,
+      "cls": "1q",
+      "logical_error": 0.00042889155737937425,
+      "logical_error_se": 1.2733500728173241e-05,
+      "share_of_logical_error": 0.1433096175712205
+     },
+     {
+      "acceptance": 0.7942032832009653,
+      "acceptance_gain": 0.030358773982680942,
+      "cls": "move",
+      "logical_error": 0.00047887976586569143,
+      "logical_error_se": 1.4357210940338188e-05,
+      "share_of_logical_error": 0.0434605608382327
+     }
+    ],
+    "decoder": "postselect",
+    "logical_error": 0.0005006377638598387,
+    "logical_error_se": 1.4011658034271538e-05,
+    "note": "share = (P_all - P_without) / P_all; shares need not add to 1",
+    "rounds": 2
+   }
+  ],
+  "budget_experiment": {
+   "base": {
+    "basis": "z",
+    "code": "css_4_2_2",
+    "code_options": {
+     "verify": true
+    },
+    "profile": "rb87_evered2023",
+    "rounds": 2
+   },
+   "decoders": null,
+   "level": "fast",
+   "max_shots": 10000000,
+   "target_rse": 0.03,
+   "variants": [
+    {
+     "label": "all"
+    },
+    {
+     "classes": {
+      "cz": 0.0
+     },
+     "label": "no cz"
+    },
+    {
+     "classes": {
+      "1q": 0.0
+     },
+     "label": "no 1q"
+    },
+    {
+     "classes": {
+      "move": 0.0
+     },
+     "label": "no move"
+    },
+    {
+     "classes": {
+      "idle": 0.0
+     },
+     "label": "no idle"
+    },
+    {
+     "classes": {
+      "reset": 0.0
+     },
+     "label": "no reset"
+    },
+    {
+     "classes": {
+      "readout": 0.0
+     },
+     "label": "no readout"
+    }
+   ]
+  },
+  "compare_bad": {
+   "chi2": 1953.053627319075,
+   "config": {
+    "basis": "z",
+    "classes": {},
+    "code": "css_4_2_2",
+    "code_options": {
+     "verify": true
+    },
+    "compile": {
+     "leakage": "track"
+    },
+    "decoders": [
+     "postselect"
+    ],
+    "label": "default",
+    "level": "fast",
+    "loss": false,
+    "overrides": {},
+    "profile": "rb87_evered2023",
+    "pulse": null,
+    "pulse_params": {},
+    "rounds": 2,
+    "scale": 1.0
+   },
+   "consistent": false,
+   "detectors": 8,
+   "dof": 8,
+   "largest_deviations": [
+    {
+     "coords": [
+      1.0,
+      1.0
+     ],
+     "detector": 6,
+     "measured": 0.115525,
+     "predicted": 0.093795,
+     "role": "stab",
+     "z": 22.46203476838605
+    },
+    {
+     "coords": [
+      1.0,
+      0.0
+     ],
+     "detector": 4,
+     "measured": 0.11445,
+     "predicted": 0.09308,
+     "role": "stab",
+     "z": 22.173531773895444
+    },
+    {
+     "coords": [
+      2.0,
+      4.0
+     ],
+     "detector": 7,
+     "measured": 0.079735,
+     "predicted": 0.065395,
+     "role": "final",
+     "z": 17.48677610710085
+    },
+    {
+     "coords": [
+      0.0,
+      0.0
+     ],
+     "detector": 1,
+     "measured": 0.05334,
+     "predicted": 0.044245,
+     "role": "stab",
+     "z": 13.353198689599484
+    },
+    {
+     "coords": [
+      1.0,
+      3.0
+     ],
+     "detector": 5,
+     "measured": 0.0202,
+     "predicted": 0.015295,
+     "role": "gadget",
+     "z": 11.749889524023182
+    },
+    {
+     "coords": [
+      0.0,
+      3.0
+     ],
+     "detector": 2,
+     "measured": 0.02012,
+     "predicted": 0.015625,
+     "role": "gadget",
+     "z": 10.730392423457996
+    },
+    {
+     "coords": [
+      0.0,
+      2.0
+     ],
+     "detector": 0,
+     "measured": 0.01977,
+     "predicted": 0.01532,
+     "role": "gadget",
+     "z": 10.719866233506215
+    },
+    {
+     "coords": [
+      1.0,
+      2.0
+     ],
+     "detector": 3,
+     "measured": 0.01988,
+     "predicted": 0.01561,
+     "role": "gadget",
+     "z": 10.229032150635003
+    }
+   ],
+   "level": "fast",
+   "measured_shots": 200000,
+   "model_notes": [
+    "Physics options (compile; see list_options): leakage=\"track\" (a leaked atom stays dark until a reset, and reads as 1 with leak_reads_one); move_timing=\"distance\" (each move pass lasts as long as its longest move takes at L1's move_max_accel_um_us2 (sine profile), at least move_min_duration_us); motion=\"lane\" (the lane-routing motion compiler: atoms keep r_move_min_um apart on the way, routed through the lanes between zone rows when a straight pass would not; a routed transfer pays L1's per-move loss and heating once); echo=true (waits at least the record's echo crossover (derived by L2 from T1, T2, T2* and the rx(pi) pulse) are echoed and pay the pulses' errors; shorter waits dephase with T2*); echo_min_us=null (the record's echo crossover); state_dependent=false (leakage and loss are averaged over the qubit states); lone_atom=true (an atom whose partner is gone, or that sits unpaired in the zone, gets the pulse's own error on a lone atom (p_lone_pauli), with its single-atom phase corrected); honest=false (each channel is the Pauli twirl of the actual gate, which can claim a better fidelity than the gate has for some inputs); recalibrate=false (the CZ keeps the calibration of the noiseless pulse); doppler=\"per_atom\" (the Doppler part of T2* (from atom_temperature_uk and the Rydberg beams) is independent per atom, the rest common to the pair); lone_phase=null (the frame correction removes the lone atom's single-atom phase, as for a pair).",
+    "coherent_error: off-diagonal PTM of the CZ error; Pauli twirl turns coherent accumulation into incoherent",
+    "leakage: black-body transfer to other Rydberg states (rydberg_branch_bbr_fraction of the Rydberg decay outside the qubit) moves the atom to level R', which is not driven and blockades its partner (assumed at least as strongly as |r>|r>); population left in |r> or R' at gate end follows rydberg_fate: lost at once with rydberg_ejection_us = 0, otherwise ejection competes with radiative decay, and an atom that decays back to the qubit is fully depolarized (folded into pauli2, both atoms treated independently); radiative decays to other ground sublevels leave the atom trapped (p_leak, leak_trapped_fraction): dark to later gates, repumped by a reset, read as a classical bit; the leak happens at gate end, the partner's dynamics after a mid-gate decay enter only through p_out_joint; Rydberg decay back to |0>,|1> is kept as Pauli noise; L3 option leakage='as_loss' counts leakage as loss",
+    "amplitude_damping_twirl: T1 and Rydberg decay into |0>,|1> are twirled to px=py, pz; non-unital part dropped",
+    "state_dependent_loss: loss is averaged over computational inputs; |0> and |1> lose differently",
+    "crosstalk: no spectator terms in the primitive records; spectators see only the idle model",
+    "motional_heating: move heating enters the move channel as Z error, move_heating_kappa per added quantum; the dependence of later gate error on phonon number is discarded; assumes reset recools the motion (flag reset_recools_motion)",
+    "readout_flip: readout error is an X before the measurement with the probability of the atom's state (p_flip_0to1, p_flip_1to0); Stim text takes their mean",
+    "other: echo: a wait of at least idle.echo.crossover_us = 479.9 us gets a CPMG-2 echo (two rx(pi) pulses, each charged with this record's rx entry at pi) and dephases with t2_us; a shorter wait is not echoed and dephases with t2star_us, a Gaussian free decay (oraql.contracts.idle). Each unechoed wait is charged on its own: the quasi-static detuning of one shot is common to all of them, so several short waits add coherently, which this undercounts",
+    "other: one-qubit pulse entries are the pi/2 pulse (angle_rad); a rotation by theta at the same Rabi frequency lasts |theta|/angle_rad as long, and its probabilities are the entry's times that factor (oraql.contracts.rotation), first order in the pulse's error; the single_qubit_depol_error is counted per pi/2 of rotation",
+    "other: quasi-static detuning of the CZ split by origin (physical.detuning_noise): each atom's Doppler shift, 0.2709 rad/us (doppler_sigma_rad_us from atom_temperature_uk and the Rydberg beams), independent per atom; the rest of the measured t2star_rydberg_us (0.4714 rad/us), 0.3858 rad/us, common to both atoms",
+    "Noise is drawn independently for every gate, idle and atom: each use of a twirled channel is a fresh draw. Control noise that a device shares (a laser intensity or detuning error common to all atoms in a shot, slow drift from gate to gate) is averaged into each gate's channel, so its correlations across atoms and gates, and the logical errors they cause, are not in these results. full_dm's shot_correlated modes include them for programs of at most 11 atoms (scripts/full_dm.py).",
+    "Loss and leakage are sampled only with loss=True at level 'full' (PPVM); configurations with loss=False or level 'fast' drop both, so leakage that spreads across gates (Jandura and Pupillo, arXiv:2405.16621) is missing from them."
+   ],
+   "p_value": 0.0,
+   "simulated_shots": 200000,
+   "two_point": {
+    "largest": [
+     {
+      "i": 4,
+      "j": 7,
+      "measured": 0.045515232894284496,
+      "predicted": 0.03640764816583175
+     },
+     {
+      "i": 1,
+      "j": 4,
+      "measured": 0.04323096769453211,
+      "predicted": 0.03416601219949894
+     },
+     {
+      "i": 6,
+      "j": 7,
+      "measured": 0.01451114533322212,
+      "predicted": 0.008812248150361413
+     },
+     {
+      "i": 4,
+      "j": 6,
+      "measured": 0.014564175865653062,
+      "predicted": 0.009056430042215347
+     },
+     {
+      "i": 2,
+      "j": 6,
+      "measured": 0.004690086801849347,
+      "predicted": 0.002615164191883068
+     },
+     {
+      "i": 0,
+      "j": 4,
+      "measured": 0.0048400523849641,
+      "predicted": 0.002888955511384461
+     },
+     {
+      "i": 0,
+      "j": 1,
+      "measured": 0.004745647225310179,
+      "predicted": 0.0028302676238595725
+     },
+     {
+      "i": 5,
+      "j": 6,
+      "measured": 0.004810382733564711,
+      "predicted": 0.002939252172337481
+     },
+     {
+      "i": 3,
+      "j": 4,
+      "measured": 0.004509491726672976,
+      "predicted": 0.0029068819151312764
+     },
+     {
+      "i": 3,
+      "j": 7,
+      "measured": 0.004467733266586449,
+      "predicted": 0.002918391597244774
+     }
+    ],
+    "max_abs_difference": 0.009107584728452744,
+    "note": "p_ij differences have no standard error here; compare them with the predicted values and with the per-detector z-scores"
+   }
+  },
+  "compare_ok": {
+   "chi2": 5.571569401618721,
+   "config": {
+    "basis": "z",
+    "classes": {},
+    "code": "css_4_2_2",
+    "code_options": {
+     "verify": true
+    },
+    "compile": {
+     "leakage": "track"
+    },
+    "decoders": [
+     "postselect"
+    ],
+    "label": "default",
+    "level": "fast",
+    "loss": false,
+    "overrides": {},
+    "profile": "rb87_evered2023",
+    "pulse": null,
+    "pulse_params": {},
+    "rounds": 2,
+    "scale": 1.0
+   },
+   "consistent": true,
+   "detectors": 8,
+   "dof": 8,
+   "largest_deviations": [
+    {
+     "coords": [
+      0.0,
+      3.0
+     ],
+     "detector": 2,
+     "measured": 0.014975,
+     "predicted": 0.015625,
+     "role": "gadget",
+     "z": -1.6746235512730492
+    },
+    {
+     "coords": [
+      0.0,
+      2.0
+     ],
+     "detector": 0,
+     "measured": 0.01495,
+     "predicted": 0.01532,
+     "role": "gadget",
+     "z": -0.9583467140472939
+    },
+    {
+     "coords": [
+      1.0,
+      3.0
+     ],
+     "detector": 5,
+     "measured": 0.01565,
+     "predicted": 0.015295,
+     "role": "gadget",
+     "z": 0.909566864805448
+    },
+    {
+     "coords": [
+      0.0,
+      0.0
+     ],
+     "detector": 1,
+     "measured": 0.044735,
+     "predicted": 0.044245,
+     "role": "stab",
+     "z": 0.7515321523473873
+    },
+    {
+     "coords": [
+      1.0,
+      2.0
+     ],
+     "detector": 3,
+     "measured": 0.015405,
+     "predicted": 0.01561,
+     "role": "gadget",
+     "z": -0.5246587371664951
+    },
+    {
+     "coords": [
+      1.0,
+      1.0
+     ],
+     "detector": 6,
+     "measured": 0.093425,
+     "predicted": 0.093795,
+     "role": "stab",
+     "z": -0.4016827080927906
+    },
+    {
+     "coords": [
+      2.0,
+      4.0
+     ],
+     "detector": 7,
+     "measured": 0.065505,
+     "predicted": 0.065395,
+     "role": "final",
+     "z": 0.14064898407258342
+    },
+    {
+     "coords": [
+      1.0,
+      0.0
+     ],
+     "detector": 4,
+     "measured": 0.093065,
+     "predicted": 0.09308,
+     "role": "stab",
+     "z": -0.016326544786252933
+    }
+   ],
+   "level": "fast",
+   "measured_shots": 200000,
+   "model_notes": [
+    "Physics options (compile; see list_options): leakage=\"track\" (a leaked atom stays dark until a reset, and reads as 1 with leak_reads_one); move_timing=\"distance\" (each move pass lasts as long as its longest move takes at L1's move_max_accel_um_us2 (sine profile), at least move_min_duration_us); motion=\"lane\" (the lane-routing motion compiler: atoms keep r_move_min_um apart on the way, routed through the lanes between zone rows when a straight pass would not; a routed transfer pays L1's per-move loss and heating once); echo=true (waits at least the record's echo crossover (derived by L2 from T1, T2, T2* and the rx(pi) pulse) are echoed and pay the pulses' errors; shorter waits dephase with T2*); echo_min_us=null (the record's echo crossover); state_dependent=false (leakage and loss are averaged over the qubit states); lone_atom=true (an atom whose partner is gone, or that sits unpaired in the zone, gets the pulse's own error on a lone atom (p_lone_pauli), with its single-atom phase corrected); honest=false (each channel is the Pauli twirl of the actual gate, which can claim a better fidelity than the gate has for some inputs); recalibrate=false (the CZ keeps the calibration of the noiseless pulse); doppler=\"per_atom\" (the Doppler part of T2* (from atom_temperature_uk and the Rydberg beams) is independent per atom, the rest common to the pair); lone_phase=null (the frame correction removes the lone atom's single-atom phase, as for a pair).",
+    "coherent_error: off-diagonal PTM of the CZ error; Pauli twirl turns coherent accumulation into incoherent",
+    "leakage: black-body transfer to other Rydberg states (rydberg_branch_bbr_fraction of the Rydberg decay outside the qubit) moves the atom to level R', which is not driven and blockades its partner (assumed at least as strongly as |r>|r>); population left in |r> or R' at gate end follows rydberg_fate: lost at once with rydberg_ejection_us = 0, otherwise ejection competes with radiative decay, and an atom that decays back to the qubit is fully depolarized (folded into pauli2, both atoms treated independently); radiative decays to other ground sublevels leave the atom trapped (p_leak, leak_trapped_fraction): dark to later gates, repumped by a reset, read as a classical bit; the leak happens at gate end, the partner's dynamics after a mid-gate decay enter only through p_out_joint; Rydberg decay back to |0>,|1> is kept as Pauli noise; L3 option leakage='as_loss' counts leakage as loss",
+    "amplitude_damping_twirl: T1 and Rydberg decay into |0>,|1> are twirled to px=py, pz; non-unital part dropped",
+    "state_dependent_loss: loss is averaged over computational inputs; |0> and |1> lose differently",
+    "crosstalk: no spectator terms in the primitive records; spectators see only the idle model",
+    "motional_heating: move heating enters the move channel as Z error, move_heating_kappa per added quantum; the dependence of later gate error on phonon number is discarded; assumes reset recools the motion (flag reset_recools_motion)",
+    "readout_flip: readout error is an X before the measurement with the probability of the atom's state (p_flip_0to1, p_flip_1to0); Stim text takes their mean",
+    "other: echo: a wait of at least idle.echo.crossover_us = 479.9 us gets a CPMG-2 echo (two rx(pi) pulses, each charged with this record's rx entry at pi) and dephases with t2_us; a shorter wait is not echoed and dephases with t2star_us, a Gaussian free decay (oraql.contracts.idle). Each unechoed wait is charged on its own: the quasi-static detuning of one shot is common to all of them, so several short waits add coherently, which this undercounts",
+    "other: one-qubit pulse entries are the pi/2 pulse (angle_rad); a rotation by theta at the same Rabi frequency lasts |theta|/angle_rad as long, and its probabilities are the entry's times that factor (oraql.contracts.rotation), first order in the pulse's error; the single_qubit_depol_error is counted per pi/2 of rotation",
+    "other: quasi-static detuning of the CZ split by origin (physical.detuning_noise): each atom's Doppler shift, 0.2709 rad/us (doppler_sigma_rad_us from atom_temperature_uk and the Rydberg beams), independent per atom; the rest of the measured t2star_rydberg_us (0.4714 rad/us), 0.3858 rad/us, common to both atoms",
+    "Noise is drawn independently for every gate, idle and atom: each use of a twirled channel is a fresh draw. Control noise that a device shares (a laser intensity or detuning error common to all atoms in a shot, slow drift from gate to gate) is averaged into each gate's channel, so its correlations across atoms and gates, and the logical errors they cause, are not in these results. full_dm's shot_correlated modes include them for programs of at most 11 atoms (scripts/full_dm.py).",
+    "Loss and leakage are sampled only with loss=True at level 'full' (PPVM); configurations with loss=False or level 'fast' drop both, so leakage that spreads across gates (Jandura and Pupillo, arXiv:2405.16621) is missing from them."
+   ],
+   "p_value": 0.6950984597076337,
+   "simulated_shots": 200000,
+   "two_point": {
+    "largest": [
+     {
+      "i": 1,
+      "j": 4,
+      "measured": 0.03467735249299403,
+      "predicted": 0.03416601219949894
+     },
+     {
+      "i": 4,
+      "j": 7,
+      "measured": 0.03593582215201563,
+      "predicted": 0.03640764816583175
+     },
+     {
+      "i": 2,
+      "j": 6,
+      "measured": 0.0029602811732211687,
+      "predicted": 0.002615164191883068
+     },
+     {
+      "i": 4,
+      "j": 6,
+      "measured": 0.009356550945668729,
+      "predicted": 0.009056430042215347
+     },
+     {
+      "i": 3,
+      "j": 6,
+      "measured": 0.004649227997821415,
+      "predicted": 0.004920835132370349
+     },
+     {
+      "i": 6,
+      "j": 7,
+      "measured": 0.008590341768122622,
+      "predicted": 0.008812248150361413
+     },
+     {
+      "i": 1,
+      "j": 6,
+      "measured": 0.00036512309882291705,
+      "predicted": 0.0001755142136922183
+     },
+     {
+      "i": 0,
+      "j": 4,
+      "measured": 0.002718119011991149,
+      "predicted": 0.002888955511384461
+     },
+     {
+      "i": 4,
+      "j": 5,
+      "measured": 6.788702200799523e-05,
+      "predicted": 0.0002296947620391565
+     },
+     {
+      "i": 0,
+      "j": 1,
+      "measured": 0.0026964689040311907,
+      "predicted": 0.0028302676238595725
+     }
+    ],
+    "max_abs_difference": 0.0005113402934950884,
+    "note": "p_ij differences have no standard error here; compare them with the predicted values and with the per-detector z-scores"
+   }
+  },
+  "device": {
+   "cz": {
+    "F_avg": 0.9965115445680123,
+    "F_avg_leak": 0.9960098431474542,
+    "duration_us": 0.29704263391863284,
+    "name": "time_optimal_two_pulse",
+    "noiseless_infidelity": 7.97446495759413e-05,
+    "p_leak": [
+     0.00044672570492788075,
+     0.00044672570492788064
+    ],
+    "p_loss": [
+     0.0013340771724646983,
+     0.0013340771724646983
+    ],
+    "p_loss_corr": [
+     0.00015964724213613182,
+     0.0011744299303254283,
+     0.0014526059160269167
+    ],
+    "p_out_alone": {
+     "k": 0.0005459884357939688,
+     "l": 0.0009066174802329454
+    },
+    "p_out_joint": {
+     "kk": 1.8341975842137486e-07,
+     "kl": 7.96805006490516e-05,
+     "kq": 0.00036686178452040774,
+     "lk": 7.968050064905159e-05,
+     "ll": 1.0282107960726501e-07,
+     "lq": 0.0008075681458050224,
+     "qk": 0.0003668617845204077,
+     "ql": 0.0008075681458050187
+    },
+    "pauli2": {
+     "IX": 1.784667962164032e-05,
+     "IY": 1.784667962164728e-05,
+     "IZ": 0.0006301473972281766,
+     "XI": 1.784667962164032e-05,
+     "XX": 1.7566098715442997e-09,
+     "XY": 1.7566098645879558e-09,
+     "XZ": 1.7908472485707496e-05,
+     "YI": 1.7846679621695975e-05,
+     "YX": 1.7566098715442997e-09,
+     "YY": 1.7566098645879558e-09,
+     "YZ": 1.7908472485707496e-05,
+     "ZI": 0.0006301473972281976,
+     "ZX": 1.7908472485686625e-05,
+     "ZY": 1.790847248569358e-05,
+     "ZZ": 0.00045339735263016516
+    },
+    "pauli_sum": 0.0018567197819554307,
+    "profile": "rb87_evered2023",
+    "segments": 2,
+    "top_paulis": [
+     {
+      "p": 0.0006301473972281976,
+      "pauli": "ZI"
+     },
+     {
+      "p": 0.0006301473972281766,
+      "pauli": "IZ"
+     },
+     {
+      "p": 0.00045339735263016516,
+      "pauli": "ZZ"
+     },
+     {
+      "p": 1.7908472485707496e-05,
+      "pauli": "XZ"
+     },
+     {
+      "p": 1.7908472485707496e-05,
+      "pauli": "YZ"
+     }
+    ],
+    "twirl_residual": 0.012213191244140654
+   },
+   "warnings": []
+  },
+  "fit": {
+   "current_value": 3.0,
+   "fitted_value": 1.6839748327267288,
+   "interval": [
+    1.5367040875247955,
+    1.8833377149721793
+   ],
+   "measured": 0.9948,
+   "measured_se": 0.0005,
+   "model_value_at_current": 0.9965115445680123,
+   "parameter": "t2star_rydberg_us",
+   "quantity": "cz_fidelity",
+   "warning": "One measured number fixes one parameter only if all others are right: this is the value t2star_rydberg_us would need, not a measurement of it. Several parameters can explain the same CZ fidelity."
+  }
+ },
+ "layers": {
+  "config": {
+   "basis": "z",
+   "code": "bacon_shor",
+   "profile": "rb87_evered2023",
+   "rounds": 1
+  },
+  "l1": {
+   "parameters": [
+    {
+     "name": "rydberg_n",
+     "note": "|r> = 53S1/2",
+     "reference": "arXiv:2304.05420",
+     "source": "citation",
+     "unit": "1",
+     "value": 53
+    },
+    {
+     "name": "c6_ghz_um6",
+     "note": "C6/2pi, derived: V(2 um)/2pi = 450 MHz => 450 MHz x 2^6 um^6; ARC 3.10.2 gives 31.27 (ratio 1.086, design/atomic_data.log)",
+     "reference": "arXiv:2304.05420",
+     "source": "citation",
+     "unit": "GHz*um^6",
+     "value": 28.8
+    },
+    {
+     "name": "gate_spacing_um",
+     "note": "atom separation at the gate site",
+     "reference": "arXiv:2304.05420",
+     "source": "citation",
+     "unit": "um",
+     "value": 2.0
+    },
+    {
+     "name": "rabi_two_photon_mhz",
+     "note": "Omega/2pi, two-photon ground-Rydberg",
+     "reference": "arXiv:2304.05420",
+     "source": "citation",
+     "unit": "MHz",
+     "value": 4.6
+    },
+    {
+     "name": "t2star_rydberg_us",
+     "note": "ground-Rydberg T2*, quasi-static Gaussian detuning noise",
+     "reference": "arXiv:2304.05420",
+     "source": "citation",
+     "unit": "us",
+     "value": 3.0
+    },
+    {
+     "name": "rydberg_lifetime_us",
+     "note": "measured T1 of 53S with the 1013-nm scattering lifetime subtracted; ARC 3.10.2 at 300 K gives 72.6 us",
+     "reference": "arXiv:2304.05420",
+     "source": "citation",
+     "unit": "us",
+     "value": 88.0
+    },
+    {
+     "name": "rabi_rel_sigma",
+     "note": "shot-to-shot relative 1 sigma of the two-photon Rabi frequency, constant during a gate; Evered name 1013-nm intensity fluctuations (p.15) but give no number; typical stabilised Rydberg lasers give ~1% (Omega ~ sqrt(I_lower I_upper), so 1% of Omega is ~1.4% rms intensity per beam)",
+     "reference": "",
+     "source": "assumed",
+     "unit": "1",
+     "value": 0.01
+    },
+    {
+     "name": "move_duration_us",
+     "note": "free-space AOD move between gates, ~200 us, cubic profile",
+     "reference": "arXiv:2312.03982",
+     "source": "citation",
+     "unit": "us",
+     "value": 200.0
+    },
+    {
+     "name": "move_loss_prob",
+     "note": "upper bound: SLM-AOD transfer infidelity (dephasing plus loss) <~ 0.1%; free shuttling 'essentially no fidelity cost'",
+     "reference": "arXiv:2312.03982",
+     "source": "citation",
+     "unit": "1",
+     "value": 0.001
+    },
+    {
+     "name": "readout_fidelity",
+     "note": "combined pushout and imaging fidelity ~99.83%",
+     "reference": "arXiv:2304.05420",
+     "source": "citation",
+     "unit": "1",
+     "value": 0.9983
+    },
+    {
+     "name": "reset_error",
+     "note": "optical pumping fidelity ~99.7-99.8%, X-type error after reset",
+     "reference": "arXiv:2304.05420",
+     "source": "citation",
+     "unit": "1",
+     "value": 0.0025
+    },
+    {
+     "name": "cz_fidelity_measured",
+     "note": "time-optimal CZ, 99.48(2)%. Validation target for the twirl, not a model input",
+     "reference": "arXiv:2304.05420",
+     "source": "citation",
+     "unit": "1",
+     "value": 0.9948
+    }
+   ],
+   "v_over_omega": 97.82608695652175
+  },
+  "l2": {
+   "F_avg": 0.9965115445680123,
+   "F_avg_leak": 0.9960098431474542,
+   "duration_us": 0.29704263391863284,
+   "name": "time_optimal_two_pulse",
+   "noiseless_infidelity": 7.97446495759413e-05,
+   "p_leak": [
+    0.00044672570492788075,
+    0.00044672570492788064
+   ],
+   "p_loss": [
+    0.0013340771724646983,
+    0.0013340771724646983
+   ],
+   "p_loss_corr": [
+    0.00015964724213613182,
+    0.0011744299303254283,
+    0.0014526059160269167
+   ],
+   "p_out_alone": {
+    "k": 0.0005459884357939688,
+    "l": 0.0009066174802329454
+   },
+   "p_out_joint": {
+    "kk": 1.8341975842137486e-07,
+    "kl": 7.96805006490516e-05,
+    "kq": 0.00036686178452040774,
+    "lk": 7.968050064905159e-05,
+    "ll": 1.0282107960726501e-07,
+    "lq": 0.0008075681458050224,
+    "qk": 0.0003668617845204077,
+    "ql": 0.0008075681458050187
+   },
+   "pauli2": {
+    "IX": 1.784667962164032e-05,
+    "IY": 1.784667962164728e-05,
+    "IZ": 0.0006301473972281766,
+    "XI": 1.784667962164032e-05,
+    "XX": 1.7566098715442997e-09,
+    "XY": 1.7566098645879558e-09,
+    "XZ": 1.7908472485707496e-05,
+    "YI": 1.7846679621695975e-05,
+    "YX": 1.7566098715442997e-09,
+    "YY": 1.7566098645879558e-09,
+    "YZ": 1.7908472485707496e-05,
+    "ZI": 0.0006301473972281976,
+    "ZX": 1.7908472485686625e-05,
+    "ZY": 1.790847248569358e-05,
+    "ZZ": 0.00045339735263016516
+   },
+   "pauli_sum": 0.0018567197819554307,
+   "profile": "rb87_evered2023",
+   "segments": 2,
+   "top_paulis": [
+    {
+     "p": 0.0006301473972281976,
+     "pauli": "ZI"
+    },
+    {
+     "p": 0.0006301473972281766,
+     "pauli": "IZ"
+    },
+    {
+     "p": 0.00045339735263016516,
+     "pauli": "ZZ"
+    },
+    {
+     "p": 1.7908472485707496e-05,
+     "pauli": "XZ"
+    },
+    {
+     "p": 1.7908472485707496e-05,
+     "pauli": "YZ"
+    }
+   ],
+   "twirl_residual": 0.012213191244140654
+  },
+  "l3": {
+   "frames": [
+    {
+     "label": "start",
+     "pos": [
+      [
+       5.0,
+       -20.0
+      ],
+      [
+       15.0,
+       -20.0
+      ],
+      [
+       25.0,
+       -20.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       45.0,
+       -20.0
+      ],
+      [
+       55.0,
+       -20.0
+      ],
+      [
+       65.0,
+       -20.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       85.0,
+       -20.0
+      ],
+      [
+       95.0,
+       -20.0
+      ],
+      [
+       105.0,
+       -20.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       125.0,
+       -20.0
+      ],
+      [
+       135.0,
+       -20.0
+      ],
+      [
+       145.0,
+       -20.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       165.0,
+       -20.0
+      ],
+      [
+       175.0,
+       -20.0
+      ],
+      [
+       185.0,
+       -20.0
+      ],
+      [
+       195.0,
+       -20.0
+      ],
+      [
+       205.0,
+       -20.0
+      ],
+      [
+       215.0,
+       -20.0
+      ],
+      [
+       225.0,
+       -20.0
+      ],
+      [
+       235.0,
+       -20.0
+      ],
+      [
+       245.0,
+       -20.0
+      ],
+      [
+       255.0,
+       -20.0
+      ],
+      [
+       265.0,
+       -20.0
+      ],
+      [
+       275.0,
+       -20.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 2: CZ in E1 (1/4)",
+     "pos": [
+      [
+       2.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       125.0,
+       -20.0
+      ],
+      [
+       135.0,
+       -20.0
+      ],
+      [
+       145.0,
+       -20.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       165.0,
+       -20.0
+      ],
+      [
+       175.0,
+       -20.0
+      ],
+      [
+       185.0,
+       -20.0
+      ],
+      [
+       195.0,
+       -20.0
+      ],
+      [
+       205.0,
+       -20.0
+      ],
+      [
+       215.0,
+       -20.0
+      ],
+      [
+       225.0,
+       -20.0
+      ],
+      [
+       235.0,
+       -20.0
+      ],
+      [
+       245.0,
+       -20.0
+      ],
+      [
+       255.0,
+       -20.0
+      ],
+      [
+       265.0,
+       -20.0
+      ],
+      [
+       275.0,
+       -20.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 2: CZ in E1 (2/4)",
+     "pos": [
+      [
+       2.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       125.0,
+       -20.0
+      ],
+      [
+       135.0,
+       -20.0
+      ],
+      [
+       145.0,
+       -20.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       165.0,
+       -10.0
+      ],
+      [
+       175.0,
+       -10.0
+      ],
+      [
+       185.0,
+       -10.0
+      ],
+      [
+       195.0,
+       -10.0
+      ],
+      [
+       205.0,
+       -10.0
+      ],
+      [
+       215.0,
+       -10.0
+      ],
+      [
+       225.0,
+       -10.0
+      ],
+      [
+       235.0,
+       -10.0
+      ],
+      [
+       245.0,
+       -10.0
+      ],
+      [
+       255.0,
+       -10.0
+      ],
+      [
+       265.0,
+       -10.0
+      ],
+      [
+       275.0,
+       -10.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 2: CZ in E1 (3/4)",
+     "pos": [
+      [
+       2.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       125.0,
+       -20.0
+      ],
+      [
+       135.0,
+       -20.0
+      ],
+      [
+       145.0,
+       -20.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       0.0,
+       -10.0
+      ],
+      [
+       15.0,
+       -10.0
+      ],
+      [
+       30.0,
+       -10.0
+      ],
+      [
+       45.0,
+       -10.0
+      ],
+      [
+       60.0,
+       -10.0
+      ],
+      [
+       75.0,
+       -10.0
+      ],
+      [
+       90.0,
+       -10.0
+      ],
+      [
+       105.0,
+       -10.0
+      ],
+      [
+       120.0,
+       -10.0
+      ],
+      [
+       135.0,
+       -10.0
+      ],
+      [
+       150.0,
+       -10.0
+      ],
+      [
+       165.0,
+       -10.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 2: CZ in E1 (4/4)",
+     "pos": [
+      [
+       2.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       125.0,
+       -20.0
+      ],
+      [
+       135.0,
+       -20.0
+      ],
+      [
+       145.0,
+       -20.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       15.0,
+       0.0
+      ],
+      [
+       30.0,
+       0.0
+      ],
+      [
+       45.0,
+       0.0
+      ],
+      [
+       60.0,
+       0.0
+      ],
+      [
+       75.0,
+       0.0
+      ],
+      [
+       90.0,
+       0.0
+      ],
+      [
+       105.0,
+       0.0
+      ],
+      [
+       120.0,
+       0.0
+      ],
+      [
+       135.0,
+       0.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 3: CZ in E1 (1/9)",
+     "pos": [
+      [
+       2.0,
+       -10.0
+      ],
+      [
+       17.0,
+       -10.0
+      ],
+      [
+       32.0,
+       -10.0
+      ],
+      [
+       47.0,
+       -10.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       125.0,
+       -20.0
+      ],
+      [
+       135.0,
+       -20.0
+      ],
+      [
+       145.0,
+       -20.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       15.0,
+       0.0
+      ],
+      [
+       30.0,
+       0.0
+      ],
+      [
+       45.0,
+       0.0
+      ],
+      [
+       60.0,
+       0.0
+      ],
+      [
+       75.0,
+       0.0
+      ],
+      [
+       90.0,
+       0.0
+      ],
+      [
+       105.0,
+       0.0
+      ],
+      [
+       120.0,
+       0.0
+      ],
+      [
+       135.0,
+       0.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 3: CZ in E1 (2/9)",
+     "pos": [
+      [
+       5.0,
+       -10.0
+      ],
+      [
+       15.0,
+       -10.0
+      ],
+      [
+       25.0,
+       -10.0
+      ],
+      [
+       35.0,
+       -10.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       125.0,
+       -20.0
+      ],
+      [
+       135.0,
+       -20.0
+      ],
+      [
+       145.0,
+       -20.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       15.0,
+       0.0
+      ],
+      [
+       30.0,
+       0.0
+      ],
+      [
+       45.0,
+       0.0
+      ],
+      [
+       60.0,
+       0.0
+      ],
+      [
+       75.0,
+       0.0
+      ],
+      [
+       90.0,
+       0.0
+      ],
+      [
+       105.0,
+       0.0
+      ],
+      [
+       120.0,
+       0.0
+      ],
+      [
+       135.0,
+       0.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 3: CZ in E1 (3/9)",
+     "pos": [
+      [
+       5.0,
+       -20.0
+      ],
+      [
+       15.0,
+       -20.0
+      ],
+      [
+       25.0,
+       -20.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       125.0,
+       -20.0
+      ],
+      [
+       135.0,
+       -20.0
+      ],
+      [
+       145.0,
+       -20.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       15.0,
+       0.0
+      ],
+      [
+       30.0,
+       0.0
+      ],
+      [
+       45.0,
+       0.0
+      ],
+      [
+       60.0,
+       0.0
+      ],
+      [
+       75.0,
+       0.0
+      ],
+      [
+       90.0,
+       0.0
+      ],
+      [
+       105.0,
+       0.0
+      ],
+      [
+       120.0,
+       0.0
+      ],
+      [
+       135.0,
+       0.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 3: CZ in E1 (4/9)",
+     "pos": [
+      [
+       5.0,
+       -20.0
+      ],
+      [
+       15.0,
+       -20.0
+      ],
+      [
+       25.0,
+       -20.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       62.0,
+       -10.0
+      ],
+      [
+       77.0,
+       -10.0
+      ],
+      [
+       92.0,
+       -10.0
+      ],
+      [
+       107.0,
+       -10.0
+      ],
+      [
+       122.0,
+       -10.0
+      ],
+      [
+       137.0,
+       -10.0
+      ],
+      [
+       152.0,
+       -10.0
+      ],
+      [
+       167.0,
+       -10.0
+      ],
+      [
+       125.0,
+       -20.0
+      ],
+      [
+       135.0,
+       -20.0
+      ],
+      [
+       145.0,
+       -20.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       15.0,
+       0.0
+      ],
+      [
+       30.0,
+       0.0
+      ],
+      [
+       45.0,
+       0.0
+      ],
+      [
+       60.0,
+       0.0
+      ],
+      [
+       75.0,
+       0.0
+      ],
+      [
+       90.0,
+       0.0
+      ],
+      [
+       105.0,
+       0.0
+      ],
+      [
+       120.0,
+       0.0
+      ],
+      [
+       135.0,
+       0.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 3: CZ in E1 (5/9)",
+     "pos": [
+      [
+       5.0,
+       -20.0
+      ],
+      [
+       15.0,
+       -20.0
+      ],
+      [
+       25.0,
+       -20.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       2.0,
+       -10.0
+      ],
+      [
+       17.0,
+       -10.0
+      ],
+      [
+       32.0,
+       -10.0
+      ],
+      [
+       47.0,
+       -10.0
+      ],
+      [
+       62.0,
+       -10.0
+      ],
+      [
+       77.0,
+       -10.0
+      ],
+      [
+       92.0,
+       -10.0
+      ],
+      [
+       107.0,
+       -10.0
+      ],
+      [
+       125.0,
+       -20.0
+      ],
+      [
+       135.0,
+       -20.0
+      ],
+      [
+       145.0,
+       -20.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       15.0,
+       0.0
+      ],
+      [
+       30.0,
+       0.0
+      ],
+      [
+       45.0,
+       0.0
+      ],
+      [
+       60.0,
+       0.0
+      ],
+      [
+       75.0,
+       0.0
+      ],
+      [
+       90.0,
+       0.0
+      ],
+      [
+       105.0,
+       0.0
+      ],
+      [
+       120.0,
+       0.0
+      ],
+      [
+       135.0,
+       0.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 3: CZ in E1 (6/9)",
+     "pos": [
+      [
+       5.0,
+       -20.0
+      ],
+      [
+       15.0,
+       -20.0
+      ],
+      [
+       25.0,
+       -20.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       2.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       125.0,
+       -20.0
+      ],
+      [
+       135.0,
+       -20.0
+      ],
+      [
+       145.0,
+       -20.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       15.0,
+       0.0
+      ],
+      [
+       30.0,
+       0.0
+      ],
+      [
+       45.0,
+       0.0
+      ],
+      [
+       60.0,
+       0.0
+      ],
+      [
+       75.0,
+       0.0
+      ],
+      [
+       90.0,
+       0.0
+      ],
+      [
+       105.0,
+       0.0
+      ],
+      [
+       120.0,
+       0.0
+      ],
+      [
+       135.0,
+       0.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 3: CZ in E1 (7/9)",
+     "pos": [
+      [
+       5.0,
+       -20.0
+      ],
+      [
+       15.0,
+       -20.0
+      ],
+      [
+       25.0,
+       -20.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       2.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       125.0,
+       -10.0
+      ],
+      [
+       135.0,
+       -10.0
+      ],
+      [
+       145.0,
+       -10.0
+      ],
+      [
+       155.0,
+       -10.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       15.0,
+       0.0
+      ],
+      [
+       30.0,
+       0.0
+      ],
+      [
+       45.0,
+       0.0
+      ],
+      [
+       60.0,
+       0.0
+      ],
+      [
+       75.0,
+       0.0
+      ],
+      [
+       90.0,
+       0.0
+      ],
+      [
+       105.0,
+       0.0
+      ],
+      [
+       120.0,
+       0.0
+      ],
+      [
+       135.0,
+       0.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 3: CZ in E1 (8/9)",
+     "pos": [
+      [
+       5.0,
+       -20.0
+      ],
+      [
+       15.0,
+       -20.0
+      ],
+      [
+       25.0,
+       -20.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       2.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       -10.0
+      ],
+      [
+       137.0,
+       -10.0
+      ],
+      [
+       152.0,
+       -10.0
+      ],
+      [
+       167.0,
+       -10.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       15.0,
+       0.0
+      ],
+      [
+       30.0,
+       0.0
+      ],
+      [
+       45.0,
+       0.0
+      ],
+      [
+       60.0,
+       0.0
+      ],
+      [
+       75.0,
+       0.0
+      ],
+      [
+       90.0,
+       0.0
+      ],
+      [
+       105.0,
+       0.0
+      ],
+      [
+       120.0,
+       0.0
+      ],
+      [
+       135.0,
+       0.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 3: CZ in E1 (9/9)",
+     "pos": [
+      [
+       5.0,
+       -20.0
+      ],
+      [
+       15.0,
+       -20.0
+      ],
+      [
+       25.0,
+       -20.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       2.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       15.0,
+       0.0
+      ],
+      [
+       30.0,
+       0.0
+      ],
+      [
+       45.0,
+       0.0
+      ],
+      [
+       60.0,
+       0.0
+      ],
+      [
+       75.0,
+       0.0
+      ],
+      [
+       90.0,
+       0.0
+      ],
+      [
+       105.0,
+       0.0
+      ],
+      [
+       120.0,
+       0.0
+      ],
+      [
+       135.0,
+       0.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 4: to readout (1/4)",
+     "pos": [
+      [
+       5.0,
+       -20.0
+      ],
+      [
+       15.0,
+       -20.0
+      ],
+      [
+       25.0,
+       -20.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       2.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       0.0,
+       -10.0
+      ],
+      [
+       15.0,
+       -10.0
+      ],
+      [
+       30.0,
+       -10.0
+      ],
+      [
+       45.0,
+       -10.0
+      ],
+      [
+       60.0,
+       -10.0
+      ],
+      [
+       75.0,
+       -10.0
+      ],
+      [
+       90.0,
+       -10.0
+      ],
+      [
+       105.0,
+       -10.0
+      ],
+      [
+       120.0,
+       -10.0
+      ],
+      [
+       135.0,
+       -10.0
+      ],
+      [
+       150.0,
+       -10.0
+      ],
+      [
+       165.0,
+       -10.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 4: to readout (2/4)",
+     "pos": [
+      [
+       5.0,
+       -20.0
+      ],
+      [
+       15.0,
+       -20.0
+      ],
+      [
+       25.0,
+       -20.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       2.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       165.0,
+       -10.0
+      ],
+      [
+       175.0,
+       -10.0
+      ],
+      [
+       185.0,
+       -10.0
+      ],
+      [
+       195.0,
+       -10.0
+      ],
+      [
+       205.0,
+       -10.0
+      ],
+      [
+       215.0,
+       -10.0
+      ],
+      [
+       225.0,
+       -10.0
+      ],
+      [
+       235.0,
+       -10.0
+      ],
+      [
+       245.0,
+       -10.0
+      ],
+      [
+       255.0,
+       -10.0
+      ],
+      [
+       265.0,
+       -10.0
+      ],
+      [
+       275.0,
+       -10.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 4: to readout (3/4)",
+     "pos": [
+      [
+       5.0,
+       -20.0
+      ],
+      [
+       15.0,
+       -20.0
+      ],
+      [
+       25.0,
+       -20.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       2.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       165.0,
+       -30.0
+      ],
+      [
+       175.0,
+       -30.0
+      ],
+      [
+       185.0,
+       -30.0
+      ],
+      [
+       195.0,
+       -30.0
+      ],
+      [
+       205.0,
+       -30.0
+      ],
+      [
+       215.0,
+       -30.0
+      ],
+      [
+       225.0,
+       -30.0
+      ],
+      [
+       235.0,
+       -30.0
+      ],
+      [
+       245.0,
+       -30.0
+      ],
+      [
+       255.0,
+       -30.0
+      ],
+      [
+       265.0,
+       -30.0
+      ],
+      [
+       275.0,
+       -30.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 4: to readout (4/4)",
+     "pos": [
+      [
+       5.0,
+       -20.0
+      ],
+      [
+       15.0,
+       -20.0
+      ],
+      [
+       25.0,
+       -20.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       2.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       165.0,
+       -40.0
+      ],
+      [
+       175.0,
+       -40.0
+      ],
+      [
+       185.0,
+       -40.0
+      ],
+      [
+       195.0,
+       -40.0
+      ],
+      [
+       205.0,
+       -40.0
+      ],
+      [
+       215.0,
+       -40.0
+      ],
+      [
+       225.0,
+       -40.0
+      ],
+      [
+       235.0,
+       -40.0
+      ],
+      [
+       245.0,
+       -40.0
+      ],
+      [
+       255.0,
+       -40.0
+      ],
+      [
+       265.0,
+       -40.0
+      ],
+      [
+       275.0,
+       -40.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 6: CZ in E1 (1/37)",
+     "pos": [
+      [
+       5.0,
+       -20.0
+      ],
+      [
+       15.0,
+       -20.0
+      ],
+      [
+       25.0,
+       -20.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       2.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       165.0,
+       -40.0
+      ],
+      [
+       175.0,
+       -40.0
+      ],
+      [
+       185.0,
+       -40.0
+      ],
+      [
+       195.0,
+       -40.0
+      ],
+      [
+       205.0,
+       -40.0
+      ],
+      [
+       215.0,
+       -40.0
+      ],
+      [
+       225.0,
+       -40.0
+      ],
+      [
+       235.0,
+       -40.0
+      ],
+      [
+       245.0,
+       -40.0
+      ],
+      [
+       255.0,
+       -40.0
+      ],
+      [
+       265.0,
+       -40.0
+      ],
+      [
+       275.0,
+       -40.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 6: CZ in E1 (2/37)",
+     "pos": [
+      [
+       5.0,
+       -20.0
+      ],
+      [
+       15.0,
+       -20.0
+      ],
+      [
+       25.0,
+       -20.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       2.0,
+       -10.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       77.0,
+       -10.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       -10.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       165.0,
+       -40.0
+      ],
+      [
+       175.0,
+       -40.0
+      ],
+      [
+       185.0,
+       -40.0
+      ],
+      [
+       195.0,
+       -40.0
+      ],
+      [
+       205.0,
+       -40.0
+      ],
+      [
+       215.0,
+       -40.0
+      ],
+      [
+       225.0,
+       -40.0
+      ],
+      [
+       235.0,
+       -40.0
+      ],
+      [
+       245.0,
+       -40.0
+      ],
+      [
+       255.0,
+       -40.0
+      ],
+      [
+       265.0,
+       -40.0
+      ],
+      [
+       275.0,
+       -40.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 6: CZ in E1 (3/37)",
+     "pos": [
+      [
+       5.0,
+       -20.0
+      ],
+      [
+       15.0,
+       -20.0
+      ],
+      [
+       25.0,
+       -20.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       47.0,
+       -10.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       107.0,
+       -10.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       167.0,
+       -10.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       165.0,
+       -40.0
+      ],
+      [
+       175.0,
+       -40.0
+      ],
+      [
+       185.0,
+       -40.0
+      ],
+      [
+       195.0,
+       -40.0
+      ],
+      [
+       205.0,
+       -40.0
+      ],
+      [
+       215.0,
+       -40.0
+      ],
+      [
+       225.0,
+       -40.0
+      ],
+      [
+       235.0,
+       -40.0
+      ],
+      [
+       245.0,
+       -40.0
+      ],
+      [
+       255.0,
+       -40.0
+      ],
+      [
+       265.0,
+       -40.0
+      ],
+      [
+       275.0,
+       -40.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 6: CZ in E1 (4/37)",
+     "pos": [
+      [
+       5.0,
+       -20.0
+      ],
+      [
+       15.0,
+       -20.0
+      ],
+      [
+       25.0,
+       -20.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       165.0,
+       -40.0
+      ],
+      [
+       175.0,
+       -40.0
+      ],
+      [
+       185.0,
+       -40.0
+      ],
+      [
+       195.0,
+       -40.0
+      ],
+      [
+       205.0,
+       -40.0
+      ],
+      [
+       215.0,
+       -40.0
+      ],
+      [
+       225.0,
+       -40.0
+      ],
+      [
+       235.0,
+       -40.0
+      ],
+      [
+       245.0,
+       -40.0
+      ],
+      [
+       255.0,
+       -40.0
+      ],
+      [
+       265.0,
+       -40.0
+      ],
+      [
+       275.0,
+       -40.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 6: CZ in E1 (5/37)",
+     "pos": [
+      [
+       5.0,
+       -10.0
+      ],
+      [
+       15.0,
+       -20.0
+      ],
+      [
+       25.0,
+       -20.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       32.0,
+       -10.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       137.0,
+       -10.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       165.0,
+       -40.0
+      ],
+      [
+       175.0,
+       -40.0
+      ],
+      [
+       185.0,
+       -40.0
+      ],
+      [
+       195.0,
+       -40.0
+      ],
+      [
+       205.0,
+       -40.0
+      ],
+      [
+       215.0,
+       -40.0
+      ],
+      [
+       225.0,
+       -40.0
+      ],
+      [
+       235.0,
+       -40.0
+      ],
+      [
+       245.0,
+       -40.0
+      ],
+      [
+       255.0,
+       -40.0
+      ],
+      [
+       265.0,
+       -40.0
+      ],
+      [
+       275.0,
+       -30.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 6: CZ in E1 (6/37)",
+     "pos": [
+      [
+       2.0,
+       -10.0
+      ],
+      [
+       15.0,
+       -20.0
+      ],
+      [
+       25.0,
+       -20.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       77.0,
+       -10.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       152.0,
+       -10.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       165.0,
+       -40.0
+      ],
+      [
+       175.0,
+       -40.0
+      ],
+      [
+       185.0,
+       -40.0
+      ],
+      [
+       195.0,
+       -40.0
+      ],
+      [
+       205.0,
+       -40.0
+      ],
+      [
+       215.0,
+       -40.0
+      ],
+      [
+       225.0,
+       -40.0
+      ],
+      [
+       235.0,
+       -40.0
+      ],
+      [
+       245.0,
+       -40.0
+      ],
+      [
+       255.0,
+       -40.0
+      ],
+      [
+       265.0,
+       -40.0
+      ],
+      [
+       165.0,
+       -30.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 6: CZ in E1 (7/37)",
+     "pos": [
+      [
+       2.0,
+       -10.0
+      ],
+      [
+       15.0,
+       -20.0
+      ],
+      [
+       25.0,
+       -20.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       77.0,
+       -10.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       152.0,
+       -10.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       165.0,
+       -40.0
+      ],
+      [
+       175.0,
+       -40.0
+      ],
+      [
+       185.0,
+       -40.0
+      ],
+      [
+       195.0,
+       -40.0
+      ],
+      [
+       205.0,
+       -40.0
+      ],
+      [
+       215.0,
+       -40.0
+      ],
+      [
+       225.0,
+       -40.0
+      ],
+      [
+       235.0,
+       -40.0
+      ],
+      [
+       245.0,
+       -40.0
+      ],
+      [
+       255.0,
+       -40.0
+      ],
+      [
+       265.0,
+       -40.0
+      ],
+      [
+       165.0,
+       -10.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 6: CZ in E1 (8/37)",
+     "pos": [
+      [
+       2.0,
+       0.0
+      ],
+      [
+       15.0,
+       -20.0
+      ],
+      [
+       25.0,
+       -20.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       165.0,
+       -40.0
+      ],
+      [
+       175.0,
+       -40.0
+      ],
+      [
+       185.0,
+       -40.0
+      ],
+      [
+       195.0,
+       -40.0
+      ],
+      [
+       205.0,
+       -40.0
+      ],
+      [
+       215.0,
+       -40.0
+      ],
+      [
+       225.0,
+       -40.0
+      ],
+      [
+       235.0,
+       -40.0
+      ],
+      [
+       245.0,
+       -40.0
+      ],
+      [
+       255.0,
+       -40.0
+      ],
+      [
+       265.0,
+       -40.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 6: CZ in E1 (9/37)",
+     "pos": [
+      [
+       2.0,
+       0.0
+      ],
+      [
+       15.0,
+       -20.0
+      ],
+      [
+       25.0,
+       -10.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       122.0,
+       -10.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       165.0,
+       -40.0
+      ],
+      [
+       175.0,
+       -40.0
+      ],
+      [
+       185.0,
+       -40.0
+      ],
+      [
+       195.0,
+       -40.0
+      ],
+      [
+       205.0,
+       -40.0
+      ],
+      [
+       215.0,
+       -40.0
+      ],
+      [
+       225.0,
+       -40.0
+      ],
+      [
+       235.0,
+       -40.0
+      ],
+      [
+       245.0,
+       -40.0
+      ],
+      [
+       255.0,
+       -40.0
+      ],
+      [
+       265.0,
+       -30.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 6: CZ in E1 (10/37)",
+     "pos": [
+      [
+       2.0,
+       0.0
+      ],
+      [
+       15.0,
+       -20.0
+      ],
+      [
+       32.0,
+       -10.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       137.0,
+       -10.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       165.0,
+       -40.0
+      ],
+      [
+       175.0,
+       -40.0
+      ],
+      [
+       185.0,
+       -40.0
+      ],
+      [
+       195.0,
+       -40.0
+      ],
+      [
+       205.0,
+       -40.0
+      ],
+      [
+       215.0,
+       -40.0
+      ],
+      [
+       225.0,
+       -40.0
+      ],
+      [
+       235.0,
+       -40.0
+      ],
+      [
+       245.0,
+       -40.0
+      ],
+      [
+       255.0,
+       -40.0
+      ],
+      [
+       150.0,
+       -30.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 6: CZ in E1 (11/37)",
+     "pos": [
+      [
+       2.0,
+       0.0
+      ],
+      [
+       15.0,
+       -20.0
+      ],
+      [
+       32.0,
+       -10.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       137.0,
+       -10.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       165.0,
+       -40.0
+      ],
+      [
+       175.0,
+       -40.0
+      ],
+      [
+       185.0,
+       -40.0
+      ],
+      [
+       195.0,
+       -40.0
+      ],
+      [
+       205.0,
+       -40.0
+      ],
+      [
+       215.0,
+       -40.0
+      ],
+      [
+       225.0,
+       -40.0
+      ],
+      [
+       235.0,
+       -40.0
+      ],
+      [
+       245.0,
+       -40.0
+      ],
+      [
+       255.0,
+       -40.0
+      ],
+      [
+       150.0,
+       -10.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 6: CZ in E1 (12/37)",
+     "pos": [
+      [
+       2.0,
+       0.0
+      ],
+      [
+       15.0,
+       -20.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       165.0,
+       -40.0
+      ],
+      [
+       175.0,
+       -40.0
+      ],
+      [
+       185.0,
+       -40.0
+      ],
+      [
+       195.0,
+       -40.0
+      ],
+      [
+       205.0,
+       -40.0
+      ],
+      [
+       215.0,
+       -40.0
+      ],
+      [
+       225.0,
+       -40.0
+      ],
+      [
+       235.0,
+       -40.0
+      ],
+      [
+       245.0,
+       -40.0
+      ],
+      [
+       255.0,
+       -40.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 6: CZ in E1 (13/37)",
+     "pos": [
+      [
+       2.0,
+       0.0
+      ],
+      [
+       15.0,
+       -20.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       92.0,
+       -10.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       165.0,
+       -40.0
+      ],
+      [
+       175.0,
+       -40.0
+      ],
+      [
+       185.0,
+       -40.0
+      ],
+      [
+       195.0,
+       -40.0
+      ],
+      [
+       205.0,
+       -40.0
+      ],
+      [
+       215.0,
+       -40.0
+      ],
+      [
+       225.0,
+       -40.0
+      ],
+      [
+       235.0,
+       -40.0
+      ],
+      [
+       245.0,
+       -40.0
+      ],
+      [
+       255.0,
+       -30.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 6: CZ in E1 (14/37)",
+     "pos": [
+      [
+       2.0,
+       0.0
+      ],
+      [
+       15.0,
+       -20.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       -10.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       165.0,
+       -40.0
+      ],
+      [
+       175.0,
+       -40.0
+      ],
+      [
+       185.0,
+       -40.0
+      ],
+      [
+       195.0,
+       -40.0
+      ],
+      [
+       205.0,
+       -40.0
+      ],
+      [
+       215.0,
+       -40.0
+      ],
+      [
+       225.0,
+       -40.0
+      ],
+      [
+       235.0,
+       -40.0
+      ],
+      [
+       245.0,
+       -40.0
+      ],
+      [
+       135.0,
+       -30.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 6: CZ in E1 (15/37)",
+     "pos": [
+      [
+       2.0,
+       0.0
+      ],
+      [
+       15.0,
+       -20.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       -10.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       165.0,
+       -40.0
+      ],
+      [
+       175.0,
+       -40.0
+      ],
+      [
+       185.0,
+       -40.0
+      ],
+      [
+       195.0,
+       -40.0
+      ],
+      [
+       205.0,
+       -40.0
+      ],
+      [
+       215.0,
+       -40.0
+      ],
+      [
+       225.0,
+       -40.0
+      ],
+      [
+       235.0,
+       -40.0
+      ],
+      [
+       245.0,
+       -40.0
+      ],
+      [
+       135.0,
+       -10.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 6: CZ in E1 (16/37)",
+     "pos": [
+      [
+       2.0,
+       0.0
+      ],
+      [
+       15.0,
+       -20.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       165.0,
+       -40.0
+      ],
+      [
+       175.0,
+       -40.0
+      ],
+      [
+       185.0,
+       -40.0
+      ],
+      [
+       195.0,
+       -40.0
+      ],
+      [
+       205.0,
+       -40.0
+      ],
+      [
+       215.0,
+       -40.0
+      ],
+      [
+       225.0,
+       -40.0
+      ],
+      [
+       235.0,
+       -40.0
+      ],
+      [
+       245.0,
+       -40.0
+      ],
+      [
+       135.0,
+       0.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 6: CZ in E1 (17/37)",
+     "pos": [
+      [
+       2.0,
+       0.0
+      ],
+      [
+       15.0,
+       -20.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       62.0,
+       -10.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       165.0,
+       -40.0
+      ],
+      [
+       175.0,
+       -40.0
+      ],
+      [
+       185.0,
+       -40.0
+      ],
+      [
+       195.0,
+       -40.0
+      ],
+      [
+       205.0,
+       -40.0
+      ],
+      [
+       215.0,
+       -40.0
+      ],
+      [
+       225.0,
+       -40.0
+      ],
+      [
+       235.0,
+       -30.0
+      ],
+      [
+       245.0,
+       -30.0
+      ],
+      [
+       135.0,
+       0.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 6: CZ in E1 (18/37)",
+     "pos": [
+      [
+       2.0,
+       0.0
+      ],
+      [
+       15.0,
+       -20.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       92.0,
+       -10.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       165.0,
+       -40.0
+      ],
+      [
+       175.0,
+       -40.0
+      ],
+      [
+       185.0,
+       -40.0
+      ],
+      [
+       195.0,
+       -40.0
+      ],
+      [
+       205.0,
+       -40.0
+      ],
+      [
+       215.0,
+       -40.0
+      ],
+      [
+       225.0,
+       -40.0
+      ],
+      [
+       105.0,
+       -30.0
+      ],
+      [
+       120.0,
+       -30.0
+      ],
+      [
+       135.0,
+       0.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 6: CZ in E1 (19/37)",
+     "pos": [
+      [
+       2.0,
+       0.0
+      ],
+      [
+       15.0,
+       -20.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       92.0,
+       -10.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       165.0,
+       -40.0
+      ],
+      [
+       175.0,
+       -40.0
+      ],
+      [
+       185.0,
+       -40.0
+      ],
+      [
+       195.0,
+       -40.0
+      ],
+      [
+       205.0,
+       -40.0
+      ],
+      [
+       215.0,
+       -40.0
+      ],
+      [
+       225.0,
+       -40.0
+      ],
+      [
+       105.0,
+       -10.0
+      ],
+      [
+       120.0,
+       -10.0
+      ],
+      [
+       135.0,
+       0.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 6: CZ in E1 (20/37)",
+     "pos": [
+      [
+       2.0,
+       0.0
+      ],
+      [
+       15.0,
+       -20.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       165.0,
+       -40.0
+      ],
+      [
+       175.0,
+       -40.0
+      ],
+      [
+       185.0,
+       -40.0
+      ],
+      [
+       195.0,
+       -40.0
+      ],
+      [
+       205.0,
+       -40.0
+      ],
+      [
+       215.0,
+       -40.0
+      ],
+      [
+       225.0,
+       -40.0
+      ],
+      [
+       105.0,
+       0.0
+      ],
+      [
+       120.0,
+       0.0
+      ],
+      [
+       135.0,
+       0.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 6: CZ in E1 (21/37)",
+     "pos": [
+      [
+       2.0,
+       0.0
+      ],
+      [
+       15.0,
+       -20.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       17.0,
+       -10.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       165.0,
+       -40.0
+      ],
+      [
+       175.0,
+       -40.0
+      ],
+      [
+       185.0,
+       -40.0
+      ],
+      [
+       195.0,
+       -40.0
+      ],
+      [
+       205.0,
+       -40.0
+      ],
+      [
+       215.0,
+       -40.0
+      ],
+      [
+       225.0,
+       -40.0
+      ],
+      [
+       105.0,
+       0.0
+      ],
+      [
+       120.0,
+       0.0
+      ],
+      [
+       135.0,
+       0.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 6: CZ in E1 (22/37)",
+     "pos": [
+      [
+       2.0,
+       0.0
+      ],
+      [
+       15.0,
+       -20.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       62.0,
+       -10.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       165.0,
+       -40.0
+      ],
+      [
+       175.0,
+       -40.0
+      ],
+      [
+       185.0,
+       -40.0
+      ],
+      [
+       195.0,
+       -40.0
+      ],
+      [
+       205.0,
+       -40.0
+      ],
+      [
+       215.0,
+       -40.0
+      ],
+      [
+       225.0,
+       -40.0
+      ],
+      [
+       105.0,
+       0.0
+      ],
+      [
+       120.0,
+       0.0
+      ],
+      [
+       135.0,
+       0.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 6: CZ in E1 (23/37)",
+     "pos": [
+      [
+       2.0,
+       0.0
+      ],
+      [
+       15.0,
+       -20.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       165.0,
+       -40.0
+      ],
+      [
+       175.0,
+       -40.0
+      ],
+      [
+       185.0,
+       -40.0
+      ],
+      [
+       195.0,
+       -40.0
+      ],
+      [
+       205.0,
+       -40.0
+      ],
+      [
+       215.0,
+       -40.0
+      ],
+      [
+       225.0,
+       -40.0
+      ],
+      [
+       105.0,
+       0.0
+      ],
+      [
+       120.0,
+       0.0
+      ],
+      [
+       135.0,
+       0.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 6: CZ in E1 (24/37)",
+     "pos": [
+      [
+       2.0,
+       0.0
+      ],
+      [
+       15.0,
+       -20.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       165.0,
+       -40.0
+      ],
+      [
+       175.0,
+       -40.0
+      ],
+      [
+       185.0,
+       -40.0
+      ],
+      [
+       195.0,
+       -40.0
+      ],
+      [
+       205.0,
+       -40.0
+      ],
+      [
+       215.0,
+       -10.0
+      ],
+      [
+       225.0,
+       -40.0
+      ],
+      [
+       105.0,
+       0.0
+      ],
+      [
+       120.0,
+       0.0
+      ],
+      [
+       135.0,
+       0.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 6: CZ in E1 (25/37)",
+     "pos": [
+      [
+       2.0,
+       0.0
+      ],
+      [
+       15.0,
+       -20.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       165.0,
+       -40.0
+      ],
+      [
+       175.0,
+       -40.0
+      ],
+      [
+       185.0,
+       -40.0
+      ],
+      [
+       195.0,
+       -40.0
+      ],
+      [
+       205.0,
+       -40.0
+      ],
+      [
+       75.0,
+       -10.0
+      ],
+      [
+       225.0,
+       -40.0
+      ],
+      [
+       105.0,
+       0.0
+      ],
+      [
+       120.0,
+       0.0
+      ],
+      [
+       135.0,
+       0.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 6: CZ in E1 (26/37)",
+     "pos": [
+      [
+       2.0,
+       0.0
+      ],
+      [
+       15.0,
+       -20.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       165.0,
+       -40.0
+      ],
+      [
+       175.0,
+       -40.0
+      ],
+      [
+       185.0,
+       -40.0
+      ],
+      [
+       195.0,
+       -40.0
+      ],
+      [
+       205.0,
+       -40.0
+      ],
+      [
+       75.0,
+       0.0
+      ],
+      [
+       225.0,
+       -40.0
+      ],
+      [
+       105.0,
+       0.0
+      ],
+      [
+       120.0,
+       0.0
+      ],
+      [
+       135.0,
+       0.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 6: CZ in E1 (27/37)",
+     "pos": [
+      [
+       2.0,
+       0.0
+      ],
+      [
+       15.0,
+       -20.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       165.0,
+       -40.0
+      ],
+      [
+       175.0,
+       -40.0
+      ],
+      [
+       185.0,
+       -40.0
+      ],
+      [
+       195.0,
+       -40.0
+      ],
+      [
+       205.0,
+       -40.0
+      ],
+      [
+       75.0,
+       0.0
+      ],
+      [
+       225.0,
+       -30.0
+      ],
+      [
+       105.0,
+       0.0
+      ],
+      [
+       120.0,
+       0.0
+      ],
+      [
+       135.0,
+       0.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 6: CZ in E1 (28/37)",
+     "pos": [
+      [
+       2.0,
+       0.0
+      ],
+      [
+       15.0,
+       -20.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       165.0,
+       -40.0
+      ],
+      [
+       175.0,
+       -40.0
+      ],
+      [
+       185.0,
+       -40.0
+      ],
+      [
+       195.0,
+       -40.0
+      ],
+      [
+       205.0,
+       -40.0
+      ],
+      [
+       75.0,
+       0.0
+      ],
+      [
+       90.0,
+       -30.0
+      ],
+      [
+       105.0,
+       0.0
+      ],
+      [
+       120.0,
+       0.0
+      ],
+      [
+       135.0,
+       0.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 6: CZ in E1 (29/37)",
+     "pos": [
+      [
+       2.0,
+       0.0
+      ],
+      [
+       15.0,
+       -20.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       165.0,
+       -40.0
+      ],
+      [
+       175.0,
+       -40.0
+      ],
+      [
+       185.0,
+       -40.0
+      ],
+      [
+       195.0,
+       -40.0
+      ],
+      [
+       205.0,
+       -40.0
+      ],
+      [
+       75.0,
+       0.0
+      ],
+      [
+       90.0,
+       0.0
+      ],
+      [
+       105.0,
+       0.0
+      ],
+      [
+       120.0,
+       0.0
+      ],
+      [
+       135.0,
+       0.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 6: CZ in E1 (30/37)",
+     "pos": [
+      [
+       2.0,
+       0.0
+      ],
+      [
+       15.0,
+       -10.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       165.0,
+       -40.0
+      ],
+      [
+       175.0,
+       -40.0
+      ],
+      [
+       185.0,
+       -30.0
+      ],
+      [
+       195.0,
+       -30.0
+      ],
+      [
+       205.0,
+       -30.0
+      ],
+      [
+       75.0,
+       0.0
+      ],
+      [
+       90.0,
+       0.0
+      ],
+      [
+       105.0,
+       0.0
+      ],
+      [
+       120.0,
+       0.0
+      ],
+      [
+       135.0,
+       0.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 6: CZ in E1 (31/37)",
+     "pos": [
+      [
+       2.0,
+       0.0
+      ],
+      [
+       17.0,
+       -10.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       165.0,
+       -40.0
+      ],
+      [
+       175.0,
+       -40.0
+      ],
+      [
+       30.0,
+       -30.0
+      ],
+      [
+       45.0,
+       -30.0
+      ],
+      [
+       60.0,
+       -30.0
+      ],
+      [
+       75.0,
+       0.0
+      ],
+      [
+       90.0,
+       0.0
+      ],
+      [
+       105.0,
+       0.0
+      ],
+      [
+       120.0,
+       0.0
+      ],
+      [
+       135.0,
+       0.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 6: CZ in E1 (32/37)",
+     "pos": [
+      [
+       2.0,
+       0.0
+      ],
+      [
+       17.0,
+       -10.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       165.0,
+       -40.0
+      ],
+      [
+       175.0,
+       -40.0
+      ],
+      [
+       30.0,
+       -10.0
+      ],
+      [
+       45.0,
+       -10.0
+      ],
+      [
+       60.0,
+       -10.0
+      ],
+      [
+       75.0,
+       0.0
+      ],
+      [
+       90.0,
+       0.0
+      ],
+      [
+       105.0,
+       0.0
+      ],
+      [
+       120.0,
+       0.0
+      ],
+      [
+       135.0,
+       0.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 6: CZ in E1 (33/37)",
+     "pos": [
+      [
+       2.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       165.0,
+       -40.0
+      ],
+      [
+       175.0,
+       -40.0
+      ],
+      [
+       30.0,
+       0.0
+      ],
+      [
+       45.0,
+       0.0
+      ],
+      [
+       60.0,
+       0.0
+      ],
+      [
+       75.0,
+       0.0
+      ],
+      [
+       90.0,
+       0.0
+      ],
+      [
+       105.0,
+       0.0
+      ],
+      [
+       120.0,
+       0.0
+      ],
+      [
+       135.0,
+       0.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 6: CZ in E1 (34/37)",
+     "pos": [
+      [
+       2.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       165.0,
+       -30.0
+      ],
+      [
+       175.0,
+       -30.0
+      ],
+      [
+       30.0,
+       0.0
+      ],
+      [
+       45.0,
+       0.0
+      ],
+      [
+       60.0,
+       0.0
+      ],
+      [
+       75.0,
+       0.0
+      ],
+      [
+       90.0,
+       0.0
+      ],
+      [
+       105.0,
+       0.0
+      ],
+      [
+       120.0,
+       0.0
+      ],
+      [
+       135.0,
+       0.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 6: CZ in E1 (35/37)",
+     "pos": [
+      [
+       2.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       0.0,
+       -30.0
+      ],
+      [
+       15.0,
+       -30.0
+      ],
+      [
+       30.0,
+       0.0
+      ],
+      [
+       45.0,
+       0.0
+      ],
+      [
+       60.0,
+       0.0
+      ],
+      [
+       75.0,
+       0.0
+      ],
+      [
+       90.0,
+       0.0
+      ],
+      [
+       105.0,
+       0.0
+      ],
+      [
+       120.0,
+       0.0
+      ],
+      [
+       135.0,
+       0.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 6: CZ in E1 (36/37)",
+     "pos": [
+      [
+       2.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       0.0,
+       -10.0
+      ],
+      [
+       15.0,
+       -10.0
+      ],
+      [
+       30.0,
+       0.0
+      ],
+      [
+       45.0,
+       0.0
+      ],
+      [
+       60.0,
+       0.0
+      ],
+      [
+       75.0,
+       0.0
+      ],
+      [
+       90.0,
+       0.0
+      ],
+      [
+       105.0,
+       0.0
+      ],
+      [
+       120.0,
+       0.0
+      ],
+      [
+       135.0,
+       0.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 6: CZ in E1 (37/37)",
+     "pos": [
+      [
+       2.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       15.0,
+       0.0
+      ],
+      [
+       30.0,
+       0.0
+      ],
+      [
+       45.0,
+       0.0
+      ],
+      [
+       60.0,
+       0.0
+      ],
+      [
+       75.0,
+       0.0
+      ],
+      [
+       90.0,
+       0.0
+      ],
+      [
+       105.0,
+       0.0
+      ],
+      [
+       120.0,
+       0.0
+      ],
+      [
+       135.0,
+       0.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 7: CZ in E1 (1/9)",
+     "pos": [
+      [
+       2.0,
+       -10.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       47.0,
+       -10.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       92.0,
+       -10.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       137.0,
+       -10.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       15.0,
+       0.0
+      ],
+      [
+       30.0,
+       0.0
+      ],
+      [
+       45.0,
+       0.0
+      ],
+      [
+       60.0,
+       0.0
+      ],
+      [
+       75.0,
+       0.0
+      ],
+      [
+       90.0,
+       0.0
+      ],
+      [
+       105.0,
+       0.0
+      ],
+      [
+       120.0,
+       0.0
+      ],
+      [
+       135.0,
+       0.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 7: CZ in E1 (2/9)",
+     "pos": [
+      [
+       5.0,
+       -10.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       45.0,
+       -10.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       85.0,
+       -10.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       125.0,
+       -10.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       15.0,
+       0.0
+      ],
+      [
+       30.0,
+       0.0
+      ],
+      [
+       45.0,
+       0.0
+      ],
+      [
+       60.0,
+       0.0
+      ],
+      [
+       75.0,
+       0.0
+      ],
+      [
+       90.0,
+       0.0
+      ],
+      [
+       105.0,
+       0.0
+      ],
+      [
+       120.0,
+       0.0
+      ],
+      [
+       135.0,
+       0.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 7: CZ in E1 (3/9)",
+     "pos": [
+      [
+       5.0,
+       -20.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       35.0,
+       -20.0
+      ],
+      [
+       45.0,
+       -20.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       85.0,
+       -20.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       125.0,
+       -20.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       15.0,
+       0.0
+      ],
+      [
+       30.0,
+       0.0
+      ],
+      [
+       45.0,
+       0.0
+      ],
+      [
+       60.0,
+       0.0
+      ],
+      [
+       75.0,
+       0.0
+      ],
+      [
+       90.0,
+       0.0
+      ],
+      [
+       105.0,
+       0.0
+      ],
+      [
+       120.0,
+       0.0
+      ],
+      [
+       135.0,
+       0.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 7: CZ in E1 (4/9)",
+     "pos": [
+      [
+       5.0,
+       -20.0
+      ],
+      [
+       17.0,
+       -10.0
+      ],
+      [
+       32.0,
+       -10.0
+      ],
+      [
+       35.0,
+       -10.0
+      ],
+      [
+       45.0,
+       -20.0
+      ],
+      [
+       62.0,
+       -10.0
+      ],
+      [
+       77.0,
+       -10.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       85.0,
+       -20.0
+      ],
+      [
+       107.0,
+       -10.0
+      ],
+      [
+       122.0,
+       -10.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       125.0,
+       -20.0
+      ],
+      [
+       152.0,
+       -10.0
+      ],
+      [
+       167.0,
+       -10.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       15.0,
+       0.0
+      ],
+      [
+       30.0,
+       0.0
+      ],
+      [
+       45.0,
+       0.0
+      ],
+      [
+       60.0,
+       0.0
+      ],
+      [
+       75.0,
+       0.0
+      ],
+      [
+       90.0,
+       0.0
+      ],
+      [
+       105.0,
+       0.0
+      ],
+      [
+       120.0,
+       0.0
+      ],
+      [
+       135.0,
+       0.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 7: CZ in E1 (5/9)",
+     "pos": [
+      [
+       5.0,
+       -20.0
+      ],
+      [
+       2.0,
+       -10.0
+      ],
+      [
+       17.0,
+       -10.0
+      ],
+      [
+       32.0,
+       -10.0
+      ],
+      [
+       45.0,
+       -20.0
+      ],
+      [
+       47.0,
+       -10.0
+      ],
+      [
+       62.0,
+       -10.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       85.0,
+       -20.0
+      ],
+      [
+       92.0,
+       -10.0
+      ],
+      [
+       107.0,
+       -10.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       125.0,
+       -20.0
+      ],
+      [
+       137.0,
+       -10.0
+      ],
+      [
+       152.0,
+       -10.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       15.0,
+       0.0
+      ],
+      [
+       30.0,
+       0.0
+      ],
+      [
+       45.0,
+       0.0
+      ],
+      [
+       60.0,
+       0.0
+      ],
+      [
+       75.0,
+       0.0
+      ],
+      [
+       90.0,
+       0.0
+      ],
+      [
+       105.0,
+       0.0
+      ],
+      [
+       120.0,
+       0.0
+      ],
+      [
+       135.0,
+       0.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 7: CZ in E1 (6/9)",
+     "pos": [
+      [
+       5.0,
+       -20.0
+      ],
+      [
+       2.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       45.0,
+       -20.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       75.0,
+       -20.0
+      ],
+      [
+       85.0,
+       -20.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       115.0,
+       -20.0
+      ],
+      [
+       125.0,
+       -20.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       155.0,
+       -20.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       15.0,
+       0.0
+      ],
+      [
+       30.0,
+       0.0
+      ],
+      [
+       45.0,
+       0.0
+      ],
+      [
+       60.0,
+       0.0
+      ],
+      [
+       75.0,
+       0.0
+      ],
+      [
+       90.0,
+       0.0
+      ],
+      [
+       105.0,
+       0.0
+      ],
+      [
+       120.0,
+       0.0
+      ],
+      [
+       135.0,
+       0.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 7: CZ in E1 (7/9)",
+     "pos": [
+      [
+       5.0,
+       -20.0
+      ],
+      [
+       2.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       45.0,
+       -20.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       75.0,
+       -10.0
+      ],
+      [
+       85.0,
+       -20.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       115.0,
+       -10.0
+      ],
+      [
+       125.0,
+       -20.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       155.0,
+       -10.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       15.0,
+       0.0
+      ],
+      [
+       30.0,
+       0.0
+      ],
+      [
+       45.0,
+       0.0
+      ],
+      [
+       60.0,
+       0.0
+      ],
+      [
+       75.0,
+       0.0
+      ],
+      [
+       90.0,
+       0.0
+      ],
+      [
+       105.0,
+       0.0
+      ],
+      [
+       120.0,
+       0.0
+      ],
+      [
+       135.0,
+       0.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 7: CZ in E1 (8/9)",
+     "pos": [
+      [
+       5.0,
+       -20.0
+      ],
+      [
+       2.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       45.0,
+       -20.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       77.0,
+       -10.0
+      ],
+      [
+       85.0,
+       -20.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       -10.0
+      ],
+      [
+       125.0,
+       -20.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       -10.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       15.0,
+       0.0
+      ],
+      [
+       30.0,
+       0.0
+      ],
+      [
+       45.0,
+       0.0
+      ],
+      [
+       60.0,
+       0.0
+      ],
+      [
+       75.0,
+       0.0
+      ],
+      [
+       90.0,
+       0.0
+      ],
+      [
+       105.0,
+       0.0
+      ],
+      [
+       120.0,
+       0.0
+      ],
+      [
+       135.0,
+       0.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 7: CZ in E1 (9/9)",
+     "pos": [
+      [
+       5.0,
+       -20.0
+      ],
+      [
+       2.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       45.0,
+       -20.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       85.0,
+       -20.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       125.0,
+       -20.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       15.0,
+       0.0
+      ],
+      [
+       30.0,
+       0.0
+      ],
+      [
+       45.0,
+       0.0
+      ],
+      [
+       60.0,
+       0.0
+      ],
+      [
+       75.0,
+       0.0
+      ],
+      [
+       90.0,
+       0.0
+      ],
+      [
+       105.0,
+       0.0
+      ],
+      [
+       120.0,
+       0.0
+      ],
+      [
+       135.0,
+       0.0
+      ],
+      [
+       150.0,
+       0.0
+      ],
+      [
+       165.0,
+       0.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 8: to readout (1/4)",
+     "pos": [
+      [
+       5.0,
+       -20.0
+      ],
+      [
+       2.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       45.0,
+       -20.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       85.0,
+       -20.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       125.0,
+       -20.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       0.0,
+       -10.0
+      ],
+      [
+       15.0,
+       -10.0
+      ],
+      [
+       30.0,
+       -10.0
+      ],
+      [
+       45.0,
+       -10.0
+      ],
+      [
+       60.0,
+       -10.0
+      ],
+      [
+       75.0,
+       -10.0
+      ],
+      [
+       90.0,
+       -10.0
+      ],
+      [
+       105.0,
+       -10.0
+      ],
+      [
+       120.0,
+       -10.0
+      ],
+      [
+       135.0,
+       -10.0
+      ],
+      [
+       150.0,
+       -10.0
+      ],
+      [
+       165.0,
+       -10.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 8: to readout (2/4)",
+     "pos": [
+      [
+       5.0,
+       -20.0
+      ],
+      [
+       2.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       45.0,
+       -20.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       85.0,
+       -20.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       125.0,
+       -20.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       165.0,
+       -10.0
+      ],
+      [
+       175.0,
+       -10.0
+      ],
+      [
+       185.0,
+       -10.0
+      ],
+      [
+       195.0,
+       -10.0
+      ],
+      [
+       205.0,
+       -10.0
+      ],
+      [
+       215.0,
+       -10.0
+      ],
+      [
+       225.0,
+       -10.0
+      ],
+      [
+       235.0,
+       -10.0
+      ],
+      [
+       245.0,
+       -10.0
+      ],
+      [
+       255.0,
+       -10.0
+      ],
+      [
+       265.0,
+       -10.0
+      ],
+      [
+       275.0,
+       -10.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 8: to readout (3/4)",
+     "pos": [
+      [
+       5.0,
+       -20.0
+      ],
+      [
+       2.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       45.0,
+       -20.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       85.0,
+       -20.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       125.0,
+       -20.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       165.0,
+       -30.0
+      ],
+      [
+       175.0,
+       -30.0
+      ],
+      [
+       185.0,
+       -30.0
+      ],
+      [
+       195.0,
+       -30.0
+      ],
+      [
+       205.0,
+       -30.0
+      ],
+      [
+       215.0,
+       -30.0
+      ],
+      [
+       225.0,
+       -30.0
+      ],
+      [
+       235.0,
+       -30.0
+      ],
+      [
+       245.0,
+       -30.0
+      ],
+      [
+       255.0,
+       -30.0
+      ],
+      [
+       265.0,
+       -30.0
+      ],
+      [
+       275.0,
+       -30.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 8: to readout (4/4)",
+     "pos": [
+      [
+       5.0,
+       -20.0
+      ],
+      [
+       2.0,
+       0.0
+      ],
+      [
+       17.0,
+       0.0
+      ],
+      [
+       32.0,
+       0.0
+      ],
+      [
+       45.0,
+       -20.0
+      ],
+      [
+       47.0,
+       0.0
+      ],
+      [
+       62.0,
+       0.0
+      ],
+      [
+       77.0,
+       0.0
+      ],
+      [
+       85.0,
+       -20.0
+      ],
+      [
+       92.0,
+       0.0
+      ],
+      [
+       107.0,
+       0.0
+      ],
+      [
+       122.0,
+       0.0
+      ],
+      [
+       125.0,
+       -20.0
+      ],
+      [
+       137.0,
+       0.0
+      ],
+      [
+       152.0,
+       0.0
+      ],
+      [
+       167.0,
+       0.0
+      ],
+      [
+       165.0,
+       -40.0
+      ],
+      [
+       175.0,
+       -40.0
+      ],
+      [
+       185.0,
+       -40.0
+      ],
+      [
+       195.0,
+       -40.0
+      ],
+      [
+       205.0,
+       -40.0
+      ],
+      [
+       215.0,
+       -40.0
+      ],
+      [
+       225.0,
+       -40.0
+      ],
+      [
+       235.0,
+       -40.0
+      ],
+      [
+       245.0,
+       -40.0
+      ],
+      [
+       255.0,
+       -40.0
+      ],
+      [
+       265.0,
+       -40.0
+      ],
+      [
+       275.0,
+       -40.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 9: to readout (1/2)",
+     "pos": [
+      [
+       5.0,
+       -40.0
+      ],
+      [
+       2.0,
+       0.0
+      ],
+      [
+       25.0,
+       -40.0
+      ],
+      [
+       35.0,
+       -40.0
+      ],
+      [
+       45.0,
+       -40.0
+      ],
+      [
+       55.0,
+       -40.0
+      ],
+      [
+       65.0,
+       -40.0
+      ],
+      [
+       75.0,
+       -40.0
+      ],
+      [
+       85.0,
+       -40.0
+      ],
+      [
+       95.0,
+       -40.0
+      ],
+      [
+       105.0,
+       -40.0
+      ],
+      [
+       115.0,
+       -40.0
+      ],
+      [
+       125.0,
+       -40.0
+      ],
+      [
+       135.0,
+       -40.0
+      ],
+      [
+       145.0,
+       -40.0
+      ],
+      [
+       155.0,
+       -40.0
+      ],
+      [
+       165.0,
+       -40.0
+      ],
+      [
+       175.0,
+       -40.0
+      ],
+      [
+       185.0,
+       -40.0
+      ],
+      [
+       195.0,
+       -40.0
+      ],
+      [
+       205.0,
+       -40.0
+      ],
+      [
+       215.0,
+       -40.0
+      ],
+      [
+       225.0,
+       -40.0
+      ],
+      [
+       235.0,
+       -40.0
+      ],
+      [
+       245.0,
+       -40.0
+      ],
+      [
+       255.0,
+       -40.0
+      ],
+      [
+       265.0,
+       -40.0
+      ],
+      [
+       275.0,
+       -40.0
+      ]
+     ]
+    },
+    {
+     "label": "layer 9: to readout (2/2)",
+     "pos": [
+      [
+       5.0,
+       -40.0
+      ],
+      [
+       15.0,
+       -40.0
+      ],
+      [
+       25.0,
+       -40.0
+      ],
+      [
+       35.0,
+       -40.0
+      ],
+      [
+       45.0,
+       -40.0
+      ],
+      [
+       55.0,
+       -40.0
+      ],
+      [
+       65.0,
+       -40.0
+      ],
+      [
+       75.0,
+       -40.0
+      ],
+      [
+       85.0,
+       -40.0
+      ],
+      [
+       95.0,
+       -40.0
+      ],
+      [
+       105.0,
+       -40.0
+      ],
+      [
+       115.0,
+       -40.0
+      ],
+      [
+       125.0,
+       -40.0
+      ],
+      [
+       135.0,
+       -40.0
+      ],
+      [
+       145.0,
+       -40.0
+      ],
+      [
+       155.0,
+       -40.0
+      ],
+      [
+       165.0,
+       -40.0
+      ],
+      [
+       175.0,
+       -40.0
+      ],
+      [
+       185.0,
+       -40.0
+      ],
+      [
+       195.0,
+       -40.0
+      ],
+      [
+       205.0,
+       -40.0
+      ],
+      [
+       215.0,
+       -40.0
+      ],
+      [
+       225.0,
+       -40.0
+      ],
+      [
+       235.0,
+       -40.0
+      ],
+      [
+       245.0,
+       -40.0
+      ],
+      [
+       255.0,
+       -40.0
+      ],
+      [
+       265.0,
+       -40.0
+      ],
+      [
+       275.0,
+       -40.0
+      ]
+     ]
+    }
+   ],
+   "report": {
+    "atoms": 28,
+    "basis": "z",
+    "code": "bacon_shor",
+    "dem_errors": 13,
+    "dem_max_detectors_per_error": 2,
+    "detectors": 6,
+    "diagnostics": [],
+    "graphlike": true,
+    "layout": "code default",
+    "move_passes": 69,
+    "native_ops": {
+     "cz": 48,
+     "idle": 396,
+     "measure": 40,
+     "move": 341,
+     "reset": 40,
+     "rx": 240,
+     "ry": 96
+    },
+    "observables": 1,
+    "physics_note": "Physics options (compile; see list_options): leakage=\"track\" (a leaked atom stays dark until a reset, and reads as 1 with leak_reads_one); move_timing=\"distance\" (each move pass lasts as long as its longest move takes at L1's move_max_accel_um_us2 (sine profile), at least move_min_duration_us); motion=\"lane\" (the lane-routing motion compiler: atoms keep r_move_min_um apart on the way, routed through the lanes between zone rows when a straight pass would not; a routed transfer pays L1's per-move loss and heating once); echo=true (waits at least the record's echo crossover (derived by L2 from T1, T2, T2* and the rx(pi) pulse) are echoed and pay the pulses' errors; shorter waits dephase with T2*); echo_min_us=null (the record's echo crossover); state_dependent=false (leakage and loss are averaged over the qubit states); lone_atom=true (an atom whose partner is gone, or that sits unpaired in the zone, gets the pulse's own error on a lone atom (p_lone_pauli), with its single-atom phase corrected); honest=false (each channel is the Pauli twirl of the actual gate, which can claim a better fidelity than the gate has for some inputs); recalibrate=false (the CZ keeps the calibration of the noiseless pulse); doppler=\"per_atom\" (the Doppler part of T2* (from atom_temperature_uk and the Rydberg beams) is independent per atom, the rest common to the pair); lone_phase=null (the frame correction removes the lone atom's single-atom phase, as for a pair).",
+    "physics_options": {
+     "doppler": "per_atom",
+     "echo": true,
+     "echo_min_us": null,
+     "honest": false,
+     "leakage": "track",
+     "lone_atom": true,
+     "lone_phase": null,
+     "motion": "lane",
+     "move_timing": "distance",
+     "recalibrate": false,
+     "state_dependent": false
+    },
+    "round_time_us": 19618.053851024917,
+    "rounds": 1,
+    "total_duration_us": 19618.053851024917
+   }
+  },
+  "l4": {
+   "circuit": "R 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15\nTICK\nRX 16 17 18 19 20 21 22 23 24 25 26 27\nTICK\nCX 16 0 17 1 18 2 19 3 20 4 21 5 22 6 23 7 24 8 25 9 26 10 27 11\nTICK\nCX 16 4 17 5 18 6 19 7 20 8 21 9 22 10 23 11 24 12 25 13 26 14 27 15\nTICK\nMX 16 17 18 19 20 21 22 23 24 25 26 27\nTICK\nRX 16 17 18 19 20 21 22 23 24 25 26 27\nTICK\nCZ 16 0 17 1 18 2 19 4 20 5 21 6 22 8 23 9 24 10 25 12 26 13 27 14\nTICK\nCZ 16 1 17 2 18 3 19 5 20 6 21 7 22 9 23 10 24 11 25 13 26 14 27 15\nTICK\nMX 16 17 18 19 20 21 22 23 24 25 26 27\nDETECTOR(0, 1, 0) rec[-12] rec[-9] rec[-6] rec[-3]\nDETECTOR(0, 1, 1) rec[-11] rec[-8] rec[-5] rec[-2]\nDETECTOR(0, 1, 2) rec[-10] rec[-7] rec[-4] rec[-1]\nTICK\nM 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15\nDETECTOR(1, 2, 0) rec[-16] rec[-15] rec[-12] rec[-11] rec[-8] rec[-7] rec[-4] rec[-3] rec[-28] rec[-25] rec[-22] rec[-19]\nDETECTOR(1, 2, 1) rec[-15] rec[-14] rec[-11] rec[-10] rec[-7] rec[-6] rec[-3] rec[-2] rec[-27] rec[-24] rec[-21] rec[-18]\nDETECTOR(1, 2, 2) rec[-14] rec[-13] rec[-10] rec[-9] rec[-6] rec[-5] rec[-2] rec[-1] rec[-26] rec[-23] rec[-20] rec[-17]\nOBSERVABLE_INCLUDE(0) rec[-16] rec[-12] rec[-8] rec[-4]",
+   "qubits": 28
+  }
+ },
+ "provenance": {
+  "oraql_lab": "0.1.0",
+  "ppvm_commit": "864fd4786d5d",
+  "profile": "rb87_evered2023",
+  "workers": 8
+ },
+ "pulse": {
+  "compare": {
+   "a": {
+    "acceptance": 0.6720534892534243,
+    "acceptance_se": 0.0009231966191620721,
+    "basis": "z",
+    "classes": {
+     "clean": {
+      "errors": 102,
+      "fraction": 1.0,
+      "kept": 173789,
+      "logical_error": 0.000586918619705505,
+      "logical_error_ci": [
+       0.000483556047028434,
+       0.000712359723071961
+      ],
+      "shots": 258594
+     },
+     "loss": {
+      "errors": 0,
+      "fraction": 0.0,
+      "kept": 0,
+      "logical_error": null,
+      "logical_error_ci": [
+       0.0,
+       1.0
+      ],
+      "shots": 0
+     }
+    },
+    "code": "css_4_2_2",
+    "decoder": "postselect",
+    "discards": 84805,
+    "distance": null,
+    "errors": 102,
+    "label": "smooth_phase_sinusoid",
+    "level": "fast",
+    "logical_error": 0.000586918619705505,
+    "logical_error_ci": [
+     0.000483556047028434,
+     0.000712359723071961
+    ],
+    "logical_error_se": 5.8096546442001004e-05,
+    "loss": false,
+    "profile": "rb87_evered2023",
+    "rounds": 3,
+    "scale": 1.0,
+    "shots": 258594
+   },
+   "acceptance_diff": 0.00792791971447493,
+   "acceptance_z": 5.996802167206181,
+   "b": {
+    "acceptance": 0.6641255695389494,
+    "acceptance_se": 0.000946285858230644,
+    "basis": "z",
+    "classes": {
+     "clean": {
+      "errors": 100,
+      "fraction": 1.0,
+      "kept": 165437,
+      "logical_error": 0.0006044597036938532,
+      "logical_error_ci": [
+       0.0004970526095711449,
+       0.0007350591110210694
+      ],
+      "shots": 249105
+     },
+     "loss": {
+      "errors": 0,
+      "fraction": 0.0,
+      "kept": 0,
+      "logical_error": null,
+      "logical_error_ci": [
+       0.0,
+       1.0
+      ],
+      "shots": 0
+     }
+    },
+    "code": "css_4_2_2",
+    "decoder": "postselect",
+    "discards": 83668,
+    "distance": null,
+    "errors": 100,
+    "label": "time_optimal_two_pulse",
+    "level": "fast",
+    "logical_error": 0.0006044597036938532,
+    "logical_error_ci": [
+     0.0004970526095711449,
+     0.0007350591110210694
+    ],
+    "logical_error_se": 6.042769903122656e-05,
+    "loss": false,
+    "profile": "rb87_evered2023",
+    "rounds": 3,
+    "scale": 1.0,
+    "shots": 249105
+   },
+   "logical_error_diff": -1.7541083988348218e-05,
+   "logical_error_z": -0.20925711931029148,
+   "same_samples": false,
+   "sigma": 3.0,
+   "significant": true
+  },
+  "describe": [
+   {
+    "F_avg": 0.9965115445680123,
+    "F_avg_leak": 0.9960098431474542,
+    "duration_us": 0.29704263391863284,
+    "name": "time_optimal_two_pulse",
+    "noiseless_infidelity": 7.97446495759413e-05,
+    "p_leak": [
+     0.00044672570492788075,
+     0.00044672570492788064
+    ],
+    "p_loss": [
+     0.0013340771724646983,
+     0.0013340771724646983
+    ],
+    "p_loss_corr": [
+     0.00015964724213613182,
+     0.0011744299303254283,
+     0.0014526059160269167
+    ],
+    "p_out_alone": {
+     "k": 0.0005459884357939688,
+     "l": 0.0009066174802329454
+    },
+    "p_out_joint": {
+     "kk": 1.8341975842137486e-07,
+     "kl": 7.96805006490516e-05,
+     "kq": 0.00036686178452040774,
+     "lk": 7.968050064905159e-05,
+     "ll": 1.0282107960726501e-07,
+     "lq": 0.0008075681458050224,
+     "qk": 0.0003668617845204077,
+     "ql": 0.0008075681458050187
+    },
+    "pauli2": {
+     "IX": 1.784667962164032e-05,
+     "IY": 1.784667962164728e-05,
+     "IZ": 0.0006301473972281766,
+     "XI": 1.784667962164032e-05,
+     "XX": 1.7566098715442997e-09,
+     "XY": 1.7566098645879558e-09,
+     "XZ": 1.7908472485707496e-05,
+     "YI": 1.7846679621695975e-05,
+     "YX": 1.7566098715442997e-09,
+     "YY": 1.7566098645879558e-09,
+     "YZ": 1.7908472485707496e-05,
+     "ZI": 0.0006301473972281976,
+     "ZX": 1.7908472485686625e-05,
+     "ZY": 1.790847248569358e-05,
+     "ZZ": 0.00045339735263016516
+    },
+    "pauli_sum": 0.0018567197819554307,
+    "profile": "rb87_evered2023",
+    "segments": 2,
+    "top_paulis": [
+     {
+      "p": 0.0006301473972281976,
+      "pauli": "ZI"
+     },
+     {
+      "p": 0.0006301473972281766,
+      "pauli": "IZ"
+     },
+     {
+      "p": 0.00045339735263016516,
+      "pauli": "ZZ"
+     },
+     {
+      "p": 1.7908472485707496e-05,
+      "pauli": "XZ"
+     },
+     {
+      "p": 1.7908472485707496e-05,
+      "pauli": "YZ"
+     }
+    ],
+    "twirl_residual": 0.012213191244140654
+   },
+   {
+    "F_avg": 0.9967597152979824,
+    "F_avg_leak": 0.9962644374388263,
+    "duration_us": 0.2641304347826087,
+    "name": "smooth_phase_sinusoid",
+    "noiseless_infidelity": 7.63302543308475e-05,
+    "p_leak": [
+     0.00039811523838604126,
+     0.00039811523838604126
+    ],
+    "p_loss": [
+     0.0013082753336103314,
+     0.0013082753336103314
+    ],
+    "p_loss_corr": [
+     0.00014016137143972235,
+     0.0011681139621699886,
+     0.001409064010439609
+    ],
+    "p_out_alone": {
+     "k": 0.00047309886745719855,
+     "l": 0.0009359651429809658
+    },
+    "p_out_joint": {
+     "kk": 1.5102732181573783e-07,
+     "kl": 6.998838037321786e-05,
+     "kq": 0.00032797583069100767,
+     "lk": 6.998838037321782e-05,
+     "ll": 3.3583371470917827e-08,
+     "lq": 0.0008401381314789691,
+     "qk": 0.00032797583069100767,
+     "ql": 0.0008401381314789927
+    },
+    "pauli2": {
+     "IX": 1.6065629825196123e-05,
+     "IY": 1.6065629825210035e-05,
+     "IZ": 0.0005913534286225185,
+     "XI": 1.6065629825196123e-05,
+     "XX": 1.4424460988278161e-09,
+     "XY": 1.442446112740056e-09,
+     "XZ": 1.598766170301965e-05,
+     "YI": 1.6065629825196123e-05,
+     "YX": 1.4424461266522959e-09,
+     "YY": 1.442446112740056e-09,
+     "YZ": 1.598766170301965e-05,
+     "ZI": 0.0005913534286226159,
+     "ZX": 1.5987661703005738e-05,
+     "ZY": 1.5987661702991826e-05,
+     "ZZ": 0.00026694821891268353
+    },
+    "pauli_sum": 0.0015778740120551043,
+    "profile": "rb87_evered2023",
+    "segments": 240,
+    "top_paulis": [
+     {
+      "p": 0.0005913534286226159,
+      "pauli": "ZI"
+     },
+     {
+      "p": 0.0005913534286225185,
+      "pauli": "IZ"
+     },
+     {
+      "p": 0.00026694821891268353,
+      "pauli": "ZZ"
+     },
+     {
+      "p": 1.6065629825210035e-05,
+      "pauli": "IY"
+     },
+     {
+      "p": 1.6065629825196123e-05,
+      "pauli": "IX"
+     }
+    ],
+    "twirl_residual": 0.012253362626529117
+   }
+  ],
+  "experiment": {
+   "axes": {
+    "rounds": [
+     1,
+     2,
+     3
+    ]
+   },
+   "base": {
+    "basis": "z",
+    "code": "css_4_2_2",
+    "code_options": {
+     "verify": true
+    },
+    "profile": "rb87_evered2023",
+    "rounds": 2
+   },
+   "level": "fast",
+   "max_shots": 2000000,
+   "target_rse": 0.1,
+   "variants": [
+    {
+     "label": "time_optimal_two_pulse",
+     "pulse": "time_optimal_two_pulse"
+    },
+    {
+     "label": "smooth_phase_sinusoid",
+     "pulse": "smooth_phase_sinusoid"
+    }
+   ]
+  },
+  "fit": [
+   {
+    "basis": "z",
+    "decoder": "postselect",
+    "distance": null,
+    "error_per_round": 0.0001283355537709135,
+    "error_per_round_se": 2.9983697608651293e-05,
+    "intercept": 0.00020482523637191993,
+    "label": "smooth_phase_sinusoid",
+    "points": 3,
+    "x": "rounds"
+   },
+   {
+    "basis": "z",
+    "decoder": "postselect",
+    "distance": null,
+    "error_per_round": 7.548212445317149e-05,
+    "error_per_round_se": 3.5038877127475136e-05,
+    "intercept": 0.0002940966249821318,
+    "label": "time_optimal_two_pulse",
+    "points": 3,
+    "x": "rounds"
+   }
+  ],
+  "rows": [
+   {
+    "acceptance": 0.9074409713252389,
+    "acceptance_se": 0.0004166313961394724,
+    "basis": "z",
+    "classes": {
+     "clean": {
+      "errors": 146,
+      "fraction": 1.0,
+      "kept": 439088,
+      "logical_error": 0.0003325073789308749,
+      "logical_error_ci": [
+       0.0002827749846107418,
+       0.0003909829219857172
+      ],
+      "shots": 483875
+     },
+     "loss": {
+      "errors": 0,
+      "fraction": 0.0,
+      "kept": 0,
+      "logical_error": null,
+      "logical_error_ci": [
+       0.0,
+       1.0
+      ],
+      "shots": 0
+     }
+    },
+    "code": "css_4_2_2",
+    "decoder": "postselect",
+    "discards": 44787,
+    "distance": null,
+    "errors": 146,
+    "label": "smooth_phase_sinusoid",
+    "level": "fast",
+    "logical_error": 0.0003325073789308749,
+    "logical_error_ci": [
+     0.0002827749846107418,
+     0.0003909829219857172
+    ],
+    "logical_error_se": 2.7513931047089125e-05,
+    "loss": false,
+    "profile": "rb87_evered2023",
+    "rounds": 1,
+    "scale": 1.0,
+    "shots": 483875
+   },
+   {
+    "acceptance": 0.7709664923494093,
+    "acceptance_se": 0.0007958281947521745,
+    "basis": "z",
+    "classes": {
+     "clean": {
+      "errors": 100,
+      "fraction": 1.0,
+      "kept": 214947,
+      "logical_error": 0.00046523096391203414,
+      "logical_error_ci": [
+       0.0003825593011805785,
+       0.0005657579907299455
+      ],
+      "shots": 278802
+     },
+     "loss": {
+      "errors": 0,
+      "fraction": 0.0,
+      "kept": 0,
+      "logical_error": null,
+      "logical_error_ci": [
+       0.0,
+       1.0
+      ],
+      "shots": 0
+     }
+    },
+    "code": "css_4_2_2",
+    "decoder": "postselect",
+    "discards": 63855,
+    "distance": null,
+    "errors": 100,
+    "label": "smooth_phase_sinusoid",
+    "level": "fast",
+    "logical_error": 0.00046523096391203414,
+    "logical_error_ci": [
+     0.0003825593011805785,
+     0.0005657579907299455
+    ],
+    "logical_error_se": 4.6512273139739916e-05,
+    "loss": false,
+    "profile": "rb87_evered2023",
+    "rounds": 2,
+    "scale": 1.0,
+    "shots": 278802
+   },
+   {
+    "acceptance": 0.6720534892534243,
+    "acceptance_se": 0.0009231966191620721,
+    "basis": "z",
+    "classes": {
+     "clean": {
+      "errors": 102,
+      "fraction": 1.0,
+      "kept": 173789,
+      "logical_error": 0.000586918619705505,
+      "logical_error_ci": [
+       0.000483556047028434,
+       0.000712359723071961
+      ],
+      "shots": 258594
+     },
+     "loss": {
+      "errors": 0,
+      "fraction": 0.0,
+      "kept": 0,
+      "logical_error": null,
+      "logical_error_ci": [
+       0.0,
+       1.0
+      ],
+      "shots": 0
+     }
+    },
+    "code": "css_4_2_2",
+    "decoder": "postselect",
+    "discards": 84805,
+    "distance": null,
+    "errors": 102,
+    "label": "smooth_phase_sinusoid",
+    "level": "fast",
+    "logical_error": 0.000586918619705505,
+    "logical_error_ci": [
+     0.000483556047028434,
+     0.000712359723071961
+    ],
+    "logical_error_se": 5.8096546442001004e-05,
+    "loss": false,
+    "profile": "rb87_evered2023",
+    "rounds": 3,
+    "scale": 1.0,
+    "shots": 258594
+   },
+   {
+    "acceptance": 0.9028063600519819,
+    "acceptance_se": 0.000568361907802252,
+    "basis": "z",
+    "classes": {
+     "clean": {
+      "errors": 100,
+      "fraction": 1.0,
+      "kept": 245232,
+      "logical_error": 0.0004077771253343772,
+      "logical_error_ci": [
+       0.0003353134791791091,
+       0.0004958929165502826
+      ],
+      "shots": 271633
+     },
+     "loss": {
+      "errors": 0,
+      "fraction": 0.0,
+      "kept": 0,
+      "logical_error": null,
+      "logical_error_ci": [
+       0.0,
+       1.0
+      ],
+      "shots": 0
+     }
+    },
+    "code": "css_4_2_2",
+    "decoder": "postselect",
+    "discards": 26401,
+    "distance": null,
+    "errors": 100,
+    "label": "time_optimal_two_pulse",
+    "level": "fast",
+    "logical_error": 0.0004077771253343772,
+    "logical_error_ci": [
+     0.0003353134791791091,
+     0.0004958929165502826
+    ],
+    "logical_error_se": 4.076939757649168e-05,
+    "loss": false,
+    "profile": "rb87_evered2023",
+    "rounds": 1,
+    "scale": 1.0,
+    "shots": 271633
+   },
+   {
+    "acceptance": 0.7636894872278213,
+    "acceptance_se": 0.0006289410067567929,
+    "basis": "z",
+    "classes": {
+     "clean": {
+      "errors": 137,
+      "fraction": 1.0,
+      "kept": 348415,
+      "logical_error": 0.00039320924759266967,
+      "logical_error_ci": [
+       0.00033265655691206054,
+       0.0004647790775217806
+      ],
+      "shots": 456226
+     },
+     "loss": {
+      "errors": 0,
+      "fraction": 0.0,
+      "kept": 0,
+      "logical_error": null,
+      "logical_error_ci": [
+       0.0,
+       1.0
+      ],
+      "shots": 0
+     }
+    },
+    "code": "css_4_2_2",
+    "decoder": "postselect",
+    "discards": 107811,
+    "distance": null,
+    "errors": 137,
+    "label": "time_optimal_two_pulse",
+    "level": "fast",
+    "logical_error": 0.00039320924759266967,
+    "logical_error_ci": [
+     0.00033265655691206054,
+     0.0004647790775217806
+    ],
+    "logical_error_se": 3.358752776527833e-05,
+    "loss": false,
+    "profile": "rb87_evered2023",
+    "rounds": 2,
+    "scale": 1.0,
+    "shots": 456226
+   },
+   {
+    "acceptance": 0.6641255695389494,
+    "acceptance_se": 0.000946285858230644,
+    "basis": "z",
+    "classes": {
+     "clean": {
+      "errors": 100,
+      "fraction": 1.0,
+      "kept": 165437,
+      "logical_error": 0.0006044597036938532,
+      "logical_error_ci": [
+       0.0004970526095711449,
+       0.0007350591110210694
+      ],
+      "shots": 249105
+     },
+     "loss": {
+      "errors": 0,
+      "fraction": 0.0,
+      "kept": 0,
+      "logical_error": null,
+      "logical_error_ci": [
+       0.0,
+       1.0
+      ],
+      "shots": 0
+     }
+    },
+    "code": "css_4_2_2",
+    "decoder": "postselect",
+    "discards": 83668,
+    "distance": null,
+    "errors": 100,
+    "label": "time_optimal_two_pulse",
+    "level": "fast",
+    "logical_error": 0.0006044597036938532,
+    "logical_error_ci": [
+     0.0004970526095711449,
+     0.0007350591110210694
+    ],
+    "logical_error_se": 6.042769903122656e-05,
+    "loss": false,
+    "profile": "rb87_evered2023",
+    "rounds": 3,
+    "scale": 1.0,
+    "shots": 249105
+   }
+  ]
+ }
+}

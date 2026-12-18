@@ -1,0 +1,49 @@
+{
+  "schema_version": "0.1.0",
+  "circuit_ref": "029acd7665ce5879",
+  "native_target": "gemini_one_zone",
+  "calibration_ref": "ffa3f39da99c7bd9",
+  "qubit_map": [
+    {
+      "circuit_qubit": 0,
+      "atom_id": 0
+    },
+    {
+      "circuit_qubit": 1,
+      "atom_id": 1
+    }
+  ],
+  "lowered": [
+    {
+      "circuit_op": 0,
+      "native_ops": [
+        0
+      ],
+      "rule": "identity",
+      "exact": true,
+      "feed_forward": "none"
+    },
+    {
+      "circuit_op": 1,
+      "native_ops": [
+        1
+      ],
+      "rule": "identity",
+      "exact": true,
+      "feed_forward": "none"
+    },
+    {
+      "circuit_op": 2,
+      "native_ops": [
+        2,
+        3
+      ],
+      "rule": "measure_all",
+      "exact": true,
+      "feed_forward": "none"
+    }
+  ],
+  "scheduler": "asap",
+  "native_program_ref": "0e354d94580c185a",
+  "diagnostics": []
+}

@@ -1,0 +1,54 @@
+0 cached, 49 to run, 6 workers
+[1/49 1s] A r=1 z v=False loss=False x1 all : acc=0.9567 pL=3.789e-03
+[2/49 1s] A r=1 z v=True loss=False x1 all : acc=0.9327 pL=1.287e-04
+[3/49 2s] A r=1 x v=True loss=False x1 all : acc=0.9338 pL=1.874e-04
+[4/49 2s] A r=1 x v=False loss=False x1 all : acc=0.9577 pL=4.051e-03
+[5/49 2s] A r=2 z v=True loss=False x1 all : acc=0.8479 pL=1.474e-04
+[6/49 3s] A r=2 z v=False loss=False x1 all : acc=0.8937 pL=6.104e-03
+[7/49 17s] A r=1 z v=False loss=True x1 all : acc=0.8822 pL=3.967e-03
+[8/49 18s] A r=2 x v=True loss=False x1 all : acc=0.8473 pL=2.183e-04
+[9/49 19s] A r=1 x v=False loss=True x1 all : acc=0.8824 pL=3.468e-03
+[10/49 20s] A r=2 x v=False loss=False x1 all : acc=0.8958 pL=6.492e-03
+[11/49 23s] A r=1 z v=True loss=True x1 all : acc=0.8360 pL=1.316e-04
+[12/49 24s] A r=3 z v=True loss=False x1 all : acc=0.7801 pL=2.243e-04
+[13/49 24s] A r=1 x v=True loss=True x1 all : acc=0.8349 pL=2.755e-04
+[14/49 25s] A r=3 z v=False loss=False x1 all : acc=0.8459 pL=9.901e-03
+[15/49 33s] A r=2 z v=False loss=True x1 all : acc=0.7641 pL=6.242e-03
+[16/49 34s] A r=3 x v=True loss=False x1 all : acc=0.7805 pL=2.755e-04
+[17/49 44s] A r=2 z v=True loss=True x1 all : acc=0.6817 pL=1.614e-04
+[18/49 45s] A r=3 x v=False loss=False x1 all : acc=0.8466 pL=9.349e-03
+[19/49 56s] A r=2 x v=False loss=True x1 all : acc=0.7643 pL=6.411e-03
+[20/49 57s] A r=4 z v=True loss=False x1 all : acc=0.7174 pL=2.300e-04
+[21/49 63s] A r=2 x v=True loss=True x1 all : acc=0.6809 pL=1.616e-04
+[22/49 64s] A r=4 z v=False loss=False x1 all : acc=0.7987 pL=1.246e-02
+[23/49 73s] A r=3 z v=False loss=True x1 all : acc=0.6690 pL=9.268e-03
+[24/49 75s] A r=4 x v=True loss=False x1 all : acc=0.7204 pL=2.776e-04
+[25/49 89s] A r=3 z v=True loss=True x1 all : acc=0.5641 pL=1.595e-04
+[26/49 90s] A r=4 x v=False loss=False x1 all : acc=0.8009 pL=1.234e-02
+[27/49 92s] A r=3 x v=False loss=True x1 all : acc=0.6705 pL=9.440e-03
+[28/49 95s] B r=2 z v=True loss=False x0.1 all : acc=0.9728 pL=0.000e+00
+[29/49 97s] B r=2 z v=False loss=False x0.1 all : acc=0.9820 pL=6.518e-04
+[30/49 100s] A r=3 x v=True loss=True x1 all : acc=0.5643 pL=1.595e-04
+[31/49 100s] B r=2 z v=True loss=False x0.3 all : acc=0.9429 pL=1.061e-05
+[32/49 102s] B r=2 z v=False loss=False x0.3 all : acc=0.9611 pL=1.847e-03
+[33/49 103s] B r=2 z v=True loss=False x1 all : acc=0.8470 pL=1.299e-04
+[34/49 103s] B r=2 z v=True loss=False x3 all : acc=0.6228 pL=1.598e-03
+[35/49 104s] B r=2 z v=False loss=False x3 all : acc=0.7288 pL=1.994e-02
+[36/49 105s] B r=2 z v=True loss=False x10 all : acc=0.2331 pL=2.304e-02
+[37/49 105s] B r=2 z v=False loss=False x1 all : acc=0.8946 pL=6.232e-03
+[38/49 105s] B r=2 z v=False loss=False x10 all : acc=0.3799 pL=8.432e-02
+[39/49 105s] C r=2 z v=True loss=False x1 ['cz'] : acc=0.9497 pL=1.579e-05
+[40/49 106s] C r=2 z v=True loss=False x1 ['1q'] : acc=0.9959 pL=5.021e-06
+[41/49 106s] C r=2 z v=True loss=False x1 ['move'] : acc=0.9820 pL=0.000e+00
+[42/49 107s] C r=2 z v=True loss=False x1 ['idle'] : acc=0.9850 pL=5.076e-06
+[43/49 107s] C r=2 z v=True loss=False x1 ['reset'] : acc=0.9450 pL=6.878e-05
+[44/49 107s] C r=2 z v=True loss=False x1 ['readout'] : acc=0.9797 pL=5.103e-06
+[45/49 125s] C r=2 z v=True loss=True x1 ['loss'] : acc=0.8054 pL=0.000e+00
+[46/49 125s] A r=4 z v=False loss=True x1 all : acc=0.5827 pL=1.272e-02
+[47/49 136s] A r=4 z v=True loss=True x1 all : acc=0.4685 pL=1.708e-04
+[48/49 153s] A r=4 x v=False loss=True x1 all : acc=0.5860 pL=1.188e-02
+[49/49 153s] A r=4 x v=True loss=True x1 all : acc=0.4673 pL=2.782e-04
+PPVM vs Stim: 64 of 64 within 3 SE, max |z| 2.28
+low-noise slope of log pL vs log scale: verifier 2.31, no verifier 1.01
+ALL OK (154 s)
+exit 0

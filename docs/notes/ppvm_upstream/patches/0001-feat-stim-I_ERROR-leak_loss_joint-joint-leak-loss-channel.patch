@@ -1,0 +1,735 @@
+From 0a874bf59110a0f0188c62948a53141e3e0eee99 Mon Sep 17 00:00:00 2001
+From: proto <p@x>
+Date: Thu, 22 Oct 2026 09:41:17 -0400
+Subject: [PATCH] feat(stim): add I_ERROR[leak_loss_joint] joint leak/loss
+ channel
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Add LeakLossJointChannel and the Stim tag I_ERROR[leak_loss_joint](p0..p12)
+on qubit pairs. One uniform draw picks the joint fate of both qubits
+(stay, leaked or lost) from eight cells when both are in the qubit
+subspace, or from the lone qubit's own leak and loss rates when its
+partner is already leaked or lost. p[12] is the probability that a
+qubit leaking here is pinned to |1⟩. Fates are applied through
+leakage_channel and loss_channel, so collapse, pinning and the
+measurement record behave exactly as in those channels.
+
+Independent per-qubit channels cannot express a two-qubit gate whose
+leakage and loss are correlated, or the different rates of a qubit
+whose partner is gone.
+
+---
+ crates/ppvm-stim/benches/stim-circuits.rs  |   3 +-
+ crates/ppvm-stim/src/executor.rs           |   6 +
+ crates/ppvm-stim/src/validate.rs           |  11 +
+ crates/ppvm-stim/tests/executor.rs         |  18 ++
+ crates/ppvm-stim/tests/validate.rs         |  41 ++++
+ crates/ppvm-tableau/src/noise.rs           | 241 +++++++++++++++++++++
+ crates/ppvm-traits/src/traits/mod.rs       |   4 +-
+ crates/ppvm-traits/src/traits/noise.rs     |  28 +++
+ crates/stim-parser/src/ast/extended.rs     |  10 +-
+ crates/stim-parser/src/instructions/mod.rs |   2 +-
+ crates/stim-parser/src/pipeline/lower.rs   |  35 ++-
+ crates/stim-parser/src/print/mod.rs        |  14 ++
+ crates/stim-parser/tests/extended.rs       |  34 +++
+ crates/stim-parser/tests/proptest_ast.rs   |  10 +
+ crates/stim-parser/tests/proptest_parse.rs |   1 +
+ crates/stim-parser/tests/roundtrip.rs      |   4 +
+ skills/ppvm-usage/SKILL.md                 |   3 +
+ 17 files changed, 457 insertions(+), 8 deletions(-)
+
+diff --git a/crates/ppvm-stim/benches/stim-circuits.rs b/crates/ppvm-stim/benches/stim-circuits.rs
+index aa48df8a..2341b9b3 100644
+--- a/crates/ppvm-stim/benches/stim-circuits.rs
++++ b/crates/ppvm-stim/benches/stim-circuits.rs
+@@ -85,7 +85,8 @@ fn required_qubits(program: &ExtendedProgram) -> usize {
+                         bump(q);
+                     }
+                 }
+-                ExtendedInstruction::CorrelatedLoss { targets, .. } => {
++                ExtendedInstruction::CorrelatedLoss { targets, .. }
++                | ExtendedInstruction::LeakLossJoint { targets, .. } => {
+                     for &(a, b) in targets {
+                         bump(a);
+                         bump(b);
+diff --git a/crates/ppvm-stim/src/executor.rs b/crates/ppvm-stim/src/executor.rs
+index 042ddbcc..a38eff86 100644
+--- a/crates/ppvm-stim/src/executor.rs
++++ b/crates/ppvm-stim/src/executor.rs
+@@ -756,6 +756,12 @@ pub fn execute_validated<T, I, C>(
+                     tab.reset_leakage_channel(q);
+                 }
+             }
++            ExtendedInstruction::LeakLossJoint { ps, targets, .. } => {
++                let ps: [T::Coeff; 13] = (**ps).map(Into::into);
++                for &(a, b) in targets {
++                    tab.leak_loss_joint_channel(a, b, ps.clone());
++                }
++            }
+             ExtendedInstruction::Measure(MeasureOp {
+                 name,
+                 args,
+diff --git a/crates/ppvm-stim/src/validate.rs b/crates/ppvm-stim/src/validate.rs
+index 1c282960..73b24584 100644
+--- a/crates/ppvm-stim/src/validate.rs
++++ b/crates/ppvm-stim/src/validate.rs
+@@ -115,6 +115,17 @@ fn validate_slice(
+                 // p0 + p1 is the total leak probability, so it must be in [0, 1] too.
+                 check_probability(*p0 + *p1, "I_ERROR[leakage]", line)?;
+             }
++            ExtendedInstruction::LeakLossJoint { ps, span, .. } => {
++                let line = span.line(line_map);
++                for &p in ps.iter() {
++                    check_probability(p, "I_ERROR[leak_loss_joint]", line)?;
++                }
++                // The joint cells, and each lone qubit's leak + loss, are events
++                // of one draw, so their sums must be in [0, 1] too.
++                check_probability(ps[..8].iter().sum(), "I_ERROR[leak_loss_joint]", line)?;
++                check_probability(ps[8] + ps[9], "I_ERROR[leak_loss_joint]", line)?;
++                check_probability(ps[10] + ps[11], "I_ERROR[leak_loss_joint]", line)?;
++            }
+             ExtendedInstruction::MPad {
+                 prob, bits, span, ..
+             } => {
+diff --git a/crates/ppvm-stim/tests/executor.rs b/crates/ppvm-stim/tests/executor.rs
+index 1e7c6749..c259aec7 100644
+--- a/crates/ppvm-stim/tests/executor.rs
++++ b/crates/ppvm-stim/tests/executor.rs
+@@ -558,3 +558,21 @@ fn sample_parallel_matches_sample_serial_for_seeded_factory() {
+     let parallel = sample_parallel::<_, _, _, _>(&prog, n, factory).unwrap();
+     assert_eq!(serial, parallel);
+ }
++
++#[test]
++fn leak_loss_joint_applies_cells_and_lone_rates_per_pair() {
++    // Cell kl on pairs (0, 1) and (2, 3), pinned to |1⟩.
++    let (_, mut tab) = run(
++        "I_ERROR[leak_loss_joint](0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1) 0 1 2 3",
++        4,
++    );
++    assert!(tab.is_leaked(0) && tab.is_lost(1) && tab.is_leaked(2) && tab.is_lost(3));
++    assert_eq!(tab.measure(0), Some(true));
++
++    // Lone rates: p[8] (first qubit leaks) and p[11] (second qubit is lost).
++    let (_, tab) = run(
++        "I_ERROR[loss](1) 1 2\nI_ERROR[leak_loss_joint](0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0) 0 1 2 3",
++        4,
++    );
++    assert!(tab.is_leaked(0) && tab.is_lost(3));
++}
+diff --git a/crates/ppvm-stim/tests/validate.rs b/crates/ppvm-stim/tests/validate.rs
+index 66b6ac81..957d0bf5 100644
+--- a/crates/ppvm-stim/tests/validate.rs
++++ b/crates/ppvm-stim/tests/validate.rs
+@@ -214,3 +214,44 @@ fn valid_leakage_accepted() {
+     let prog = parse_extended("I_ERROR[leakage](0.5, 0.5) 0").expect("parse_extended");
+     assert_eq!(validate(&prog), Ok(()));
+ }
++
++#[test]
++fn invalid_leak_loss_joint_probability_rejected() {
++    let ExecError::InvalidProbability { name, line, value } =
++        err_from_src("I_ERROR[leak_loss_joint](0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1.5) 0 1")
++    else {
++        panic!("expected ExecError::InvalidProbability");
++    };
++    assert_eq!(name, "I_ERROR[leak_loss_joint]");
++    assert_eq!(line, 1);
++    assert_eq!(value, 1.5);
++}
++
++#[test]
++fn leak_loss_joint_cell_sum_above_one_rejected() {
++    let ExecError::InvalidProbability { value, .. } =
++        err_from_src("I_ERROR[leak_loss_joint](0.6, 0.6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0) 0 1")
++    else {
++        panic!("expected ExecError::InvalidProbability");
++    };
++    assert_eq!(value, 1.2);
++}
++
++#[test]
++fn leak_loss_joint_lone_sum_above_one_rejected() {
++    let ExecError::InvalidProbability { value, .. } =
++        err_from_src("I_ERROR[leak_loss_joint](0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0.7, 0.7, 0) 0 1")
++    else {
++        panic!("expected ExecError::InvalidProbability");
++    };
++    assert_eq!(value, 1.4);
++}
++
++#[test]
++fn valid_leak_loss_joint_accepted() {
++    let prog = parse_extended(
++        "I_ERROR[leak_loss_joint](0.1, 0, 0, 0, 0.1, 0, 0, 0.1, 0.5, 0.5, 0.5, 0.5, 0.5) 0 1",
++    )
++    .expect("parse_extended");
++    assert_eq!(validate(&prog), Ok(()));
++}
+diff --git a/crates/ppvm-tableau/src/noise.rs b/crates/ppvm-tableau/src/noise.rs
+index f0984722..eb65bb48 100644
+--- a/crates/ppvm-tableau/src/noise.rs
++++ b/crates/ppvm-tableau/src/noise.rs
+@@ -442,6 +442,106 @@ where
+     }
+ }
+ 
++impl<T: Config, I: TableauIndex + Send + Sync, C: SparseVector<Complex<T::Coeff>, I>>
++    LeakLossJointChannel<T> for GeneralizedTableau<T, I, C>
++where
++    <<T as Config>::Storage as BitView>::Store: PrimInt,
++    C: std::fmt::Debug,
++    T::Coeff: PartialOrd<f64>
++        + PartialOrd
++        + One
++        + Zero
++        + Clone
++        + num::Num
++        + ToPrimitive
++        + std::fmt::Debug
++        + Send
++        + Sync,
++    Complex<T::Coeff>: std::ops::Mul<Output = Complex<T::Coeff>>
++        + From<Complex64>
++        + std::ops::MulAssign
++        + std::ops::AddAssign
++        + One
++        + ComplexFloat
++        + Copy,
++    I: Debug,
++{
++    fn leak_loss_joint_channel(&mut self, addr0: usize, addr1: usize, p: [T::Coeff; 13]) {
++        use QubitStatus::{Leaked, Live, Lost};
++        // Joint outcomes of `p[0..8]`, in the order `{qk, ql, kq, kk, kl, lq, lk, ll}`.
++        const CELLS: [(QubitStatus, QubitStatus); 8] = [
++            (Live, Leaked),
++            (Live, Lost),
++            (Leaked, Live),
++            (Leaked, Leaked),
++            (Leaked, Lost),
++            (Lost, Live),
++            (Lost, Leaked),
++            (Lost, Lost),
++        ];
++
++        debug_assert_ne!(addr0, addr1, "joint leak/loss needs two distinct qubits");
++        debug_assert!(
++            p.iter().all(|p_i| *p_i >= 0.0 && *p_i <= 1.0)
++                && p[..8]
++                    .iter()
++                    .fold(T::Coeff::zero(), |s, p_i| s + p_i.clone())
++                    <= 1.0
++                && p[8].clone() + p[9].clone() <= 1.0
++                && p[10].clone() + p[11].clone() <= 1.0,
++            "joint leak/loss needs every p in [0, 1], sum(p[0..8]) <= 1, \
++             p[8] + p[9] <= 1 and p[10] + p[11] <= 1; got {p:?}"
++        );
++
++        let gone0 = self.is_inactive(addr0);
++        let gone1 = self.is_inactive(addr1);
++        if gone0 && gone1 {
++            return;
++        }
++
++        // One draw picks the fate of both qubits.
++        let r = self.tableau.rng.random::<f64>();
++        let alone = |leak: &T::Coeff, loss: &T::Coeff| {
++            if *leak > r {
++                Leaked
++            } else if leak.clone() + loss.clone() > r {
++                Lost
++            } else {
++                Live
++            }
++        };
++        let fates = if gone1 {
++            (alone(&p[8], &p[9]), Live)
++        } else if gone0 {
++            (Live, alone(&p[10], &p[11]))
++        } else {
++            let mut cumulative = T::Coeff::zero();
++            let mut fates = (Live, Live);
++            for (p_i, cell) in p[..8].iter().zip(CELLS) {
++                cumulative += p_i.clone();
++                if cumulative > r {
++                    fates = cell;
++                    break;
++                }
++            }
++            fates
++        };
++
++        // Apply each fate with certainty through the single-qubit channels, so
++        // the collapse, pinning and measurement-record handling are theirs.
++        let p_one = p[12].clone();
++        for (addr, fate) in [(addr0, fates.0), (addr1, fates.1)] {
++            match fate {
++                Leaked => {
++                    self.leakage_channel(addr, T::Coeff::one() - p_one.clone(), p_one.clone())
++                }
++                Lost => self.loss_channel(addr, T::Coeff::one()),
++                Live => {}
++            }
++        }
++    }
++}
++
+ impl<T, I, C> ResetLeakageChannel<T> for GeneralizedTableau<T, I, C>
+ where
+     T: Config,
+@@ -1544,4 +1644,145 @@ mod tests {
+         assert!(!t.is_leaked(0));
+         assert_eq!(t.measure(0), Some(true)); // unchanged, still |1⟩
+     }
++
++    // === LeakLossJointChannel ===
++
++    /// Joint parameters with only `p[i]` set to 1 and the pin probability `p_one`.
++    fn joint_only(i: usize, p_one: f64) -> [f64; 13] {
++        let mut p = [0.0; 13];
++        p[i] = 1.0;
++        p[12] = p_one;
++        p
++    }
++
++    #[test]
++    fn leak_loss_joint_cells_set_both_qubits() {
++        let status = |c| match c {
++            'q' => QubitStatus::Live,
++            'k' => QubitStatus::Leaked,
++            _ => QubitStatus::Lost,
++        };
++        for (i, cell) in ["qk", "ql", "kq", "kk", "kl", "lq", "lk", "ll"]
++            .iter()
++            .enumerate()
++        {
++            let mut t = tab(2);
++            t.leak_loss_joint_channel(0, 1, joint_only(i, 0.0));
++            let mut expected = cell.chars().map(status);
++            assert_eq!(Some(t.qubit_status[0]), expected.next(), "cell {cell}");
++            assert_eq!(Some(t.qubit_status[1]), expected.next(), "cell {cell}");
++        }
++    }
++
++    #[test]
++    fn leak_loss_joint_pins_leaked_qubits_with_p_one() {
++        // Cell kk; start in |10⟩ so each pin must overwrite the collapsed bit.
++        for (p_one, bit) in [(0.0, false), (1.0, true)] {
++            let mut t = tab(2);
++            t.x(0);
++            t.leak_loss_joint_channel(0, 1, joint_only(3, p_one));
++            assert_eq!(t.measure(0), Some(bit));
++            assert_eq!(t.measure(1), Some(bit));
++        }
++    }
++
++    #[test]
++    fn leak_loss_joint_lone_qubit_takes_its_own_rates() {
++        // `addr1` lost or leaked: `addr0` leaks with p[8] = 1 and the cells
++        // (here ll = 1) are ignored.
++        for gone in [QubitStatus::Lost, QubitStatus::Leaked] {
++            let mut p = joint_only(7, 0.0);
++            p[8] = 1.0;
++            let mut t = tab(2);
++            t.qubit_status[1] = gone;
++            t.leak_loss_joint_channel(0, 1, p);
++            assert!(t.is_leaked(0));
++            assert_eq!(t.qubit_status[1], gone);
++        }
++        // `addr0` lost: `addr1` is lost with p[11] = 1.
++        let mut p = joint_only(7, 0.0);
++        p[11] = 1.0;
++        let mut t = tab(2);
++        t.qubit_status[0] = QubitStatus::Lost;
++        t.leak_loss_joint_channel(0, 1, p);
++        assert!(t.is_lost(1));
++    }
++
++    #[test]
++    fn leak_loss_joint_both_gone_is_noop_without_rng() {
++        let seed = 42u64;
++        let mut t = tab(2);
++        t.tableau.rng = rand::SeedableRng::seed_from_u64(seed);
++        t.qubit_status[0] = QubitStatus::Lost;
++        t.qubit_status[1] = QubitStatus::Leaked;
++        let mut p = joint_only(3, 0.5);
++        p[8] = 1.0;
++        p[10] = 1.0;
++        t.leak_loss_joint_channel(0, 1, p);
++        let next: f64 = t.tableau.rng.random();
++
++        let mut fresh = tab(2);
++        fresh.tableau.rng = rand::SeedableRng::seed_from_u64(seed);
++        let expected: f64 = fresh.tableau.rng.random();
++
++        assert_eq!(next, expected);
++        assert!(t.is_lost(0) && t.is_leaked(1));
++    }
++
++    #[test]
++    fn leak_loss_joint_statistics() {
++        // Both present: P(kl) = p[4]. `addr0` lost: P(`addr1` lost) = p[11],
++        // which differs from p[9] so swapped lone rates would fail.
++        let mut p = [0.0; 13];
++        p[0] = 0.1;
++        p[4] = 0.3;
++        p[7] = 0.2;
++        p[9] = 0.1;
++        p[11] = 0.4;
++        let trials = 1000u64;
++        let (mut kl, mut lone_lost) = (0u64, 0u64);
++        for seed in 0..trials {
++            let mut t = tab(2);
++            t.tableau.rng = rand::SeedableRng::seed_from_u64(seed);
++            t.leak_loss_joint_channel(0, 1, p);
++            if t.is_leaked(0) && t.is_lost(1) {
++                kl += 1;
++            }
++
++            let mut t = tab(2);
++            t.tableau.rng = rand::SeedableRng::seed_from_u64(seed);
++            t.qubit_status[0] = QubitStatus::Lost;
++            t.leak_loss_joint_channel(0, 1, p);
++            if t.is_lost(1) {
++                lone_lost += 1;
++            }
++        }
++        // 5σ tolerance: σ = sqrt(0.3*0.7/1000) ≈ 0.014, sqrt(0.4*0.6/1000) ≈ 0.015
++        for (count, expected) in [(kl, p[4]), (lone_lost, p[11])] {
++            let fraction = count as f64 / trials as f64;
++            assert!(
++                (fraction - expected).abs() < 0.075,
++                "Expected ~{expected:.2}, got {fraction:.3}"
++            );
++        }
++    }
++
++    #[test]
++    #[cfg(debug_assertions)]
++    #[should_panic(expected = "sum(p[0..8]) <= 1")]
++    fn leak_loss_joint_rejects_inadmissible_probabilities() {
++        let mut p = [0.0; 13];
++        p[0] = 0.6;
++        p[1] = 0.6;
++        let mut t = tab(2);
++        t.leak_loss_joint_channel(0, 1, p);
++    }
++
++    #[test]
++    #[cfg(debug_assertions)]
++    #[should_panic(expected = "two distinct qubits")]
++    fn leak_loss_joint_rejects_same_qubit() {
++        let mut t = tab(2);
++        t.leak_loss_joint_channel(1, 1, [0.0; 13]);
++    }
+ }
+diff --git a/crates/ppvm-traits/src/traits/mod.rs b/crates/ppvm-traits/src/traits/mod.rs
+index f986dc2e..d8867f85 100644
+--- a/crates/ppvm-traits/src/traits/mod.rs
++++ b/crates/ppvm-traits/src/traits/mod.rs
+@@ -25,8 +25,8 @@ pub use map::{
+ pub use measure::{LossyMeasure, Measure};
+ pub use noise::{
+     AmplitudeDamping, AsymmetricLossChannel, CorrelatedLossChannel, Depolarizing, Depolarizing2,
+-    LeakageChannel, LossChannel, PauliError, ResetLeakageChannel, ResetLossChannel,
+-    TwoQubitPauliError,
++    LeakLossJointChannel, LeakageChannel, LossChannel, PauliError, ResetLeakageChannel,
++    ResetLossChannel, TwoQubitPauliError,
+ };
+ pub use reset::Reset;
+ pub use storage::PauliStorage;
+diff --git a/crates/ppvm-traits/src/traits/noise.rs b/crates/ppvm-traits/src/traits/noise.rs
+index af4c8318..9adc7168 100644
+--- a/crates/ppvm-traits/src/traits/noise.rs
++++ b/crates/ppvm-traits/src/traits/noise.rs
+@@ -182,3 +182,31 @@ pub trait ResetLeakageChannel<T: Config> {
+     /// No-op if the qubit is live. A lost qubit cannot be recovered this way.
+     fn reset_leakage_channel(&mut self, addr0: usize);
+ }
++
++/// Joint leak/loss channel on a qubit pair, for two-qubit gates whose
++/// leakage and loss events are correlated.
++///
++/// Each qubit ends the channel in the qubit subspace (`q`), leaked (`k`) or
++/// lost (`l`). A qubit that leaks is handled as by [`LeakageChannel`] and one
++/// that is lost as by [`LossChannel`]. Unlike [`CorrelatedLossChannel`], a
++/// leaked partner counts as gone, the same as a lost one. If neither qubit is
++/// in the qubit subspace the channel is a no-op and draws no random number.
++///
++/// The channel is admissible when every `p[i]` is in `[0, 1]`,
++/// `p[0] + … + p[7] <= 1`, `p[8] + p[9] <= 1` and `p[10] + p[11] <= 1`; the
++/// tableau backend `debug_assert`s that region and that `addr0 != addr1`.
++pub trait LeakLossJointChannel<T: Config> {
++    /// Apply a joint leak/loss channel to qubits at `addr0` and `addr1`.
++    ///
++    /// The thirteen probabilities are:
++    /// * `p[0..8]`: when both qubits are in the qubit subspace, the probability
++    ///   of each joint outcome, in the order `{qk, ql, kq, kk, kl, lq, lk, ll}`
++    ///   (first letter for `addr0`). Both stay with probability
++    ///   `1 − p[0] − … − p[7]`.
++    /// * `p[8]`, `p[9]`: the probabilities that `addr0` leaks or is lost when
++    ///   `addr1` is already leaked or lost.
++    /// * `p[10]`, `p[11]`: the same for `addr1` when `addr0` is gone.
++    /// * `p[12]`: the probability that a qubit leaking here is pinned to `|1⟩`
++    ///   rather than `|0⟩`.
++    fn leak_loss_joint_channel(&mut self, addr0: usize, addr1: usize, p: [T::Coeff; 13]);
++}
+diff --git a/crates/stim-parser/src/ast/extended.rs b/crates/stim-parser/src/ast/extended.rs
+index afa4d9a2..9b9b4b8a 100644
+--- a/crates/stim-parser/src/ast/extended.rs
++++ b/crates/stim-parser/src/ast/extended.rs
+@@ -64,6 +64,12 @@ pub enum ExtendedInstruction {
+         targets: Vec<usize>,
+         span: Span,
+     },
++    LeakLossJoint {
++        // Boxed so the 13 probabilities do not grow every instruction.
++        ps: Box<[f64; 13]>,
++        targets: Vec<(usize, usize)>,
++        span: Span,
++    },
+     MPad {
+         tag: String,
+         prob: Option<f64>,
+@@ -127,7 +133,8 @@ fn max_qubit_in_slice(instructions: &[ExtendedInstruction]) -> Option<usize> {
+             | ExtendedInstruction::Leakage { targets, .. }
+             | ExtendedInstruction::ResetLoss { targets, .. }
+             | ExtendedInstruction::ResetLeakage { targets, .. } => targets.iter().copied().max(),
+-            ExtendedInstruction::CorrelatedLoss { targets, .. } => {
++            ExtendedInstruction::CorrelatedLoss { targets, .. }
++            | ExtendedInstruction::LeakLossJoint { targets, .. } => {
+                 targets.iter().flat_map(|&(a, b)| [a, b]).max()
+             }
+             ExtendedInstruction::Repeat { body, .. } => max_qubit_in_slice(body),
+@@ -164,6 +171,7 @@ fn count_in_slice(instructions: &[ExtendedInstruction], factor: u64) -> usize {
+             | ExtendedInstruction::U3 { .. }
+             | ExtendedInstruction::Loss { .. }
+             | ExtendedInstruction::CorrelatedLoss { .. }
++            | ExtendedInstruction::LeakLossJoint { .. }
+             | ExtendedInstruction::Leakage { .. }
+             | ExtendedInstruction::ResetLoss { .. }
+             | ExtendedInstruction::ResetLeakage { .. } => {}
+diff --git a/crates/stim-parser/src/instructions/mod.rs b/crates/stim-parser/src/instructions/mod.rs
+index fa855456..1e42c086 100644
+--- a/crates/stim-parser/src/instructions/mod.rs
++++ b/crates/stim-parser/src/instructions/mod.rs
+@@ -75,7 +75,7 @@ pub enum NoiseName {
+     /// `I_ERROR` — accepted at the raw-parse layer regardless of tag (its
+     /// arg count is [`ArgCount::Deferred`]). The lowering pass then promotes
+     /// `I_ERROR[loss]` / `[correlated_loss]` / `[leakage]` / `[reset_loss]` /
+-    /// `[reset_leakage]` to typed loss and leakage instructions
++    /// `[reset_leakage]` / `[leak_loss_joint]` to typed loss and leakage instructions
+     /// and rejects every other tag combination (including untagged) by emitting
+     /// an `"invalid-tag"` diagnostic.
+     IError,
+diff --git a/crates/stim-parser/src/pipeline/lower.rs b/crates/stim-parser/src/pipeline/lower.rs
+index 3aa578f5..0a5e562d 100644
+--- a/crates/stim-parser/src/pipeline/lower.rs
++++ b/crates/stim-parser/src/pipeline/lower.rs
+@@ -369,19 +369,48 @@ fn lower_noise(
+                 ExtendedInstruction::ResetLeakage { targets, span }
+             }))
+         }
++        (IError, "leak_loss_joint") => {
++            if targets.is_empty() || !targets.len().is_multiple_of(2) {
++                return invalid_tag(
++                    "leak_loss_joint",
++                    name.canonical_name(),
++                    span,
++                    format!(
++                        "[leak_loss_joint] expects a nonzero even target count, got {}",
++                        targets.len()
++                    ),
++                    sink,
++                );
++            }
++            let Ok(ps) = <[f64; 13]>::try_from(args.as_slice()) else {
++                return invalid_tag(
++                    "leak_loss_joint",
++                    name.canonical_name(),
++                    span,
++                    format!("[leak_loss_joint] expects 13 args, got {}", args.len()),
++                    sink,
++                );
++            };
++            Ok(Some(ExtendedInstruction::LeakLossJoint {
++                ps: Box::new(ps),
++                targets: pair_targets(&targets),
++                span,
++            }))
++        }
+         (IError, "") => invalid_tag(
+             "<missing>",
+             name.canonical_name(),
+             span,
+-            "I_ERROR requires a [loss], [correlated_loss], [leakage], [reset_loss], or \
+-             [reset_leakage] tag",
++            "I_ERROR requires a [loss], [correlated_loss], [leakage], [reset_loss], \
++             [reset_leakage], or [leak_loss_joint] tag",
+             sink,
+         ),
+         (IError, other) => invalid_tag(
+             other,
+             name.canonical_name(),
+             span,
+-            "expected [loss], [correlated_loss], [leakage], [reset_loss], or [reset_leakage]",
++            "expected [loss], [correlated_loss], [leakage], [reset_loss], [reset_leakage], or \
++             [leak_loss_joint]",
+             sink,
+         ),
+         _ => Ok(Some(ExtendedInstruction::Noise(NoiseOp {
+diff --git a/crates/stim-parser/src/print/mod.rs b/crates/stim-parser/src/print/mod.rs
+index 12c74982..faa6c8c6 100644
+--- a/crates/stim-parser/src/print/mod.rs
++++ b/crates/stim-parser/src/print/mod.rs
+@@ -377,6 +377,13 @@ impl StimPrint for ExtendedInstruction {
+                 write!(out, "I_ERROR[reset_leakage]")?;
+                 write_usize_targets(out, targets)?;
+             }
++            ExtendedInstruction::LeakLossJoint { ps, targets, .. } => {
++                out.write_str("I_ERROR[leak_loss_joint]")?;
++                write_args(out, &ps[..])?;
++                for &(a, b) in targets {
++                    write!(out, " {a} {b}")?;
++                }
++            }
+             ExtendedInstruction::MPad {
+                 tag, prob, bits, ..
+             } => {
+@@ -453,6 +460,13 @@ mod tests {
+         assert_eq!(ast.to_stim(), src);
+     }
+ 
++    #[test]
++    fn leak_loss_joint_prints_canonically() {
++        let src = "I_ERROR[leak_loss_joint](0.1, 0.2, 0.3, 0.0, 0.0, 0.0, 0.0, 0.0, 0.01, 0.02, 0.03, 0.04, 0.5) 0 1 2 3\n";
++        let ast = parse_extended(src).unwrap();
++        assert_eq!(ast.to_stim(), src);
++    }
++
+     #[test]
+     fn rec_and_mpp_targets_round_trip() {
+         // rec[-k] feed-forward control and MPP Pauli products print canonically.
+diff --git a/crates/stim-parser/tests/extended.rs b/crates/stim-parser/tests/extended.rs
+index 28a8456f..55262cf3 100644
+--- a/crates/stim-parser/tests/extended.rs
++++ b/crates/stim-parser/tests/extended.rs
+@@ -640,3 +640,37 @@ fn rec_target_on_tagged_identity_rotation_is_rejected() {
+         Some("record-target-not-allowed")
+     );
+ }
++
++#[test]
++fn i_error_leak_loss_joint_promotes_and_pairs_targets() {
++    let p = parse_ok(
++        "I_ERROR[leak_loss_joint](0.1,0.2,0.3,0,0,0,0,0,0.01,0.02,0.03,0.04,0.5) 0 1 2 3\n",
++    );
++    match &p.instructions[0] {
++        ExtendedInstruction::LeakLossJoint { ps, targets, .. } => {
++            approx_eq(ps[0], 0.1);
++            approx_eq(ps[8], 0.01);
++            approx_eq(ps[11], 0.04);
++            approx_eq(ps[12], 0.5);
++            assert_eq!(targets, &vec![(0, 1), (2, 3)]);
++        }
++        other => panic!("{other:?}"),
++    }
++}
++
++#[test]
++fn i_error_leak_loss_joint_wrong_arg_count_errors() {
++    assert_eq!(
++        err_code("I_ERROR[leak_loss_joint](0.1, 0.2) 0 1\n"),
++        Some("invalid-tag")
++    );
++}
++
++#[test]
++fn i_error_leak_loss_joint_odd_targets_errors() {
++    let ps = ["0"; 13].join(", ");
++    assert_eq!(
++        err_code(&format!("I_ERROR[leak_loss_joint]({ps}) 0 1 2\n")),
++        Some("invalid-tag")
++    );
++}
+diff --git a/crates/stim-parser/tests/proptest_ast.rs b/crates/stim-parser/tests/proptest_ast.rs
+index 24ba75c2..fd24cec9 100644
+--- a/crates/stim-parser/tests/proptest_ast.rs
++++ b/crates/stim-parser/tests/proptest_ast.rs
+@@ -427,6 +427,15 @@ fn ext_flat() -> impl Strategy<Value = ExtendedInstruction> {
+             targets,
+             span: span0(),
+         }),
++        (
++            prop::array::uniform13(prob_lit()),
++            prop::collection::vec((qubit(), qubit()), 1..3),
++        )
++            .prop_map(|(ps, targets)| ExtendedInstruction::LeakLossJoint {
++                ps: Box::new(ps),
++                targets,
++                span: span0(),
++            }),
+         one_q_targets().prop_map(|targets| ExtendedInstruction::ResetLeakage {
+             targets,
+             span: span0(),
+@@ -520,6 +529,7 @@ fn zero_spans_ext(instrs: &mut [ExtendedInstruction]) {
+             | ExtendedInstruction::CorrelatedLoss { span, .. }
+             | ExtendedInstruction::Leakage { span, .. }
+             | ExtendedInstruction::ResetLoss { span, .. }
++            | ExtendedInstruction::LeakLossJoint { span, .. }
+             | ExtendedInstruction::ResetLeakage { span, .. }
+             | ExtendedInstruction::MPad { span, .. } => *span = span0(),
+             ExtendedInstruction::Repeat { body, span, .. } => {
+diff --git a/crates/stim-parser/tests/proptest_parse.rs b/crates/stim-parser/tests/proptest_parse.rs
+index 22f91f3b..fee8043f 100644
+--- a/crates/stim-parser/tests/proptest_parse.rs
++++ b/crates/stim-parser/tests/proptest_parse.rs
+@@ -49,6 +49,7 @@ fn stim_token() -> impl Strategy<Value = &'static str> {
+         Just("[loss]"),
+         Just("[correlated_loss]"),
+         Just("[leakage]"),
++        Just("[leak_loss_joint]"),
+         Just("[R_X(theta=0.5)]"),
+         Just("[U3(theta=0.5,phi=1,lambda=0.25)]"),
+         Just("(0.1)"),
+diff --git a/crates/stim-parser/tests/roundtrip.rs b/crates/stim-parser/tests/roundtrip.rs
+index 2d879fff..067b7818 100644
+--- a/crates/stim-parser/tests/roundtrip.rs
++++ b/crates/stim-parser/tests/roundtrip.rs
+@@ -86,6 +86,10 @@ const EXTENDED_CORPUS: &[(&str, &str)] = &[
+         "I_ERROR[correlated_loss](0.1, 0.05, 0.05) 0 1 2 3\n",
+     ),
+     ("leakage", "I_ERROR[leakage](0.1, 0.2) 0 1\n"),
++    (
++        "leak_loss_joint",
++        "I_ERROR[leak_loss_joint](0.1, 0.2, 0.3, 0, 0, 0, 0, 0, 0.01, 0.02, 0.03, 0.04, 0.5) 0 1 2 3\n",
++    ),
+     ("mpad_bits", "MPAD 0 1 0\nMPAD(0.01) 1 1 0 0\n"),
+     (
+         "extended_in_repeat",
+diff --git a/skills/ppvm-usage/SKILL.md b/skills/ppvm-usage/SKILL.md
+index c2621e9a..4c8b43d6 100644
+--- a/skills/ppvm-usage/SKILL.md
++++ b/skills/ppvm-usage/SKILL.md
+@@ -280,6 +280,7 @@ Important: the six off-diagonal two-qubit rotations (`rxy`, `rxz`, `ryx`, `ryz`,
+ | `reset_loss_channel(q)`                                                     | ✓ | ✓\* | ✓   |
+ | `leakage_channel(q, p0, p1)` (pin to 0/1; total `p0+p1`)                     | † | —   | ✓   |
+ | `reset_leakage_channel(q)`                                                  | † | —   | ✓   |
++| `leak_loss_joint_channel(q0, q1, p[13])` (Stim: `I_ERROR[leak_loss_joint]`) | † | —   | —   |
+ | `is_leaked(q)`, `leakage_values()`                                          | † | —   | ✓   |
+ 
+ \* Python side: loss methods live on `LossyPauliSum`, not the plain `PauliSum`.
+@@ -290,6 +291,8 @@ Do not confuse with `asymmetric_loss_channel(q, p0, p1)`, whose `p0`/`p1` are
+ loss *from* `|0⟩`/`|1⟩` and whose total depends on `⟨Z⟩`. Stim:
+ `I_ERROR[leakage](p0, p1)`; reset with `I_ERROR[reset_leakage]`. A leaked
+ qubit measures the pinned `ZERO`/`ONE`, not `LOST`.
++`LeakLossJointChannel` draws the joint leak/loss fate of a qubit pair in one draw
++(13 probabilities, see its docs).
+ 
+ ### Naming traps
+ 
+-- 
+2.54.0 (Apple Git-157)
+

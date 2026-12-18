@@ -1,0 +1,98 @@
+{
+  "schema_version": "0.8.0",
+  "physical_ref": "46acad893295d764",
+  "cz_protocol": "time_optimal_two_pulse",
+  "generated_at": "2026-10-08T12:05:00Z",
+  "primitives": [
+    {
+      "primitive": "rz",
+      "arity": 1,
+      "duration_us": 0.0,
+      "pauli1": {
+        "px": 0.0,
+        "py": 0.0,
+        "pz": 0.0
+      },
+      "p_loss": [
+        0.0
+      ],
+      "virtual": true
+    },
+    {
+      "primitive": "rx",
+      "arity": 1,
+      "duration_us": 0.5,
+      "angle_rad": 1.5707963267948966,
+      "pauli1": {
+        "px": 0.0,
+        "py": 0.0,
+        "pz": 1e-05
+      },
+      "p_loss": [
+        0.0
+      ]
+    },
+    {
+      "primitive": "cz",
+      "arity": 2,
+      "duration_us": 0.4,
+      "pauli2": {
+        "p": [
+          0.0,
+          0.0,
+          0.001,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.001,
+          0.0,
+          0.0,
+          0.002
+        ]
+      },
+      "p_loss": [
+        0.002,
+        0.002
+      ],
+      "p_loss_corr": [
+        0.0001,
+        0.001,
+        0.05
+      ],
+      "twirl_residual": 0.0003
+    }
+  ],
+  "idle": {
+    "t1_us": 5000000.0,
+    "t2_us": 1000.0,
+    "loss_rate_per_us": 1e-07,
+    "t2star_us": 100.0,
+    "echo": {
+      "sequence": "cpmg2",
+      "pulse": "rx",
+      "crossover_us": 10.080171026363015
+    }
+  },
+  "readout": {
+    "p_flip_0to1": 0.002,
+    "p_flip_1to0": 0.01,
+    "p_loss_readout": 0.003,
+    "duration_us": 5000.0
+  },
+  "approximations": [
+    {
+      "kind": "coherent_error",
+      "bound": 0.0003,
+      "note": "twirled, coherent part dropped"
+    },
+    {
+      "kind": "leakage_as_loss",
+      "note": "Rydberg decay treated as loss"
+    }
+  ]
+}

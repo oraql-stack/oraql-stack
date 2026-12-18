@@ -1,0 +1,7 @@
+d=3 rounds=1: qubits=5 CZ=4 H=4 M=5 detectors=4 formula CZ=2(d-1)r=4
+d=3 rounds=3: qubits=5 CZ=12 H=12 M=9 detectors=8 formula CZ=2(d-1)r=12
+d=5 rounds=3: qubits=9 CZ=24 H=24 M=17 detectors=16 formula CZ=2(d-1)r=24
+surface patch d=3: qubits used=17 CX=24 (formula 4d(d-1)=24, qubits 2d^2-1=17)
+surface patch d=5: qubits used=49 CX=80 (formula 4d(d-1)=80, qubits 2d^2-1=49)
+round time estimate 960.594 us; data-qubit idle pz = 4.801e-04 (T2 = 1e6 us)
+msd example:  {'h': 5, 't': 5, 'sqrt_y': 199, 'cz': 222, 'sqrt_y_dag': 65, 'sqrt_x': 51, 'sqrt_x_dag': 102} CZ total 222 qubits 85

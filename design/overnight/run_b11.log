@@ -1,0 +1,31 @@
+B11 0 cached, 28 to run, 8 workers
+B11 [1/28 7s] B11 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[0, 3]], [[0, 2], [3, 1]]], 'verify': [2, 3]}}: acc=0.8456 pL=1.608e-04
+B11 [2/28 7s] B11 r=2 x v=True loss=False x1 all {'cat': {'layers': [[[0, 3]], [[0, 2], [3, 1]]], 'verify': [2, 3]}}: acc=0.8462 pL=1.820e-04
+B11 [3/28 7s] B11 r=2 z v=True loss=False x1 all : acc=0.8459 pL=1.631e-04
+B11 [4/28 7s] B11 r=2 x v=True loss=False x1 all : acc=0.8469 pL=1.972e-04
+B11 [5/28 11s] B11 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[1, 3]], [[1, 2], [3, 0]]], 'verify': [0, 2]}}: acc=0.8424 pL=1.603e-04
+B11 [6/28 11s] B11 r=2 x v=True loss=False x1 all {'cat': {'layers': [[[1, 3]], [[1, 2], [3, 0]]], 'verify': [0, 2]}}: acc=0.8445 pL=1.634e-04
+B11 [7/28 14s] B11 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[0, 1]], [[0, 3], [1, 2]]], 'verify': [1, 3]}}: acc=0.8453 pL=1.491e-04
+B11 [8/28 17s] B11 r=2 x v=True loss=False x1 all {'cat': {'layers': [[[0, 1]], [[0, 3], [1, 2]]], 'verify': [1, 3]}}: acc=0.8467 pL=1.925e-04
+B11 [9/28 209s] B11 r=2 z v=True loss=True x1 all : acc=0.6819 pL=2.347e-04
+B11 [10/28 211s] B11 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[0, 3]], [[0, 1], [3, 2]]], 'verify': [0, 3]}}: acc=0.8491 pL=2.391e-04
+B11 [11/28 211s] B11 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[0, 3]], [[0, 2], [3, 1]]], 'verify': [2, 3]}}: acc=0.6792 pL=1.590e-04
+B11 [12/28 213s] B11 r=2 x v=True loss=True x1 all : acc=0.6823 pL=2.169e-04
+B11 [13/28 214s] B11 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[1, 3]], [[1, 2], [3, 0]]], 'verify': [0, 2]}}: acc=0.6758 pL=1.361e-04
+B11 [14/28 214s] B11 r=2 x v=True loss=False x1 all {'cat': {'layers': [[[0, 3]], [[0, 1], [3, 2]]], 'verify': [0, 3]}}: acc=0.8505 pL=2.587e-04
+B11 [15/28 217s] B11 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[0, 2]], [[0, 1], [2, 3]]], 'verify': [0, 3]}}: acc=0.8454 pL=1.514e-04
+B11 [16/28 217s] B11 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[0, 1]], [[0, 3], [1, 2]]], 'verify': [1, 3]}}: acc=0.6790 pL=1.532e-04
+B11 [17/28 219s] B11 r=2 x v=True loss=False x1 all {'cat': {'layers': [[[0, 2]], [[0, 1], [2, 3]]], 'verify': [0, 3]}}: acc=0.8473 pL=1.735e-04
+B11 [18/28 222s] B11 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[1, 2]], [[1, 0], [2, 3]]], 'verify': [1, 2]}}: acc=0.8490 pL=2.250e-04
+B11 [19/28 223s] B11 r=2 x v=True loss=True x1 all {'cat': {'layers': [[[1, 3]], [[1, 2], [3, 0]]], 'verify': [0, 2]}}: acc=0.6775 pL=1.594e-04
+B11 [20/28 223s] B11 r=2 x v=True loss=True x1 all {'cat': {'layers': [[[0, 3]], [[0, 2], [3, 1]]], 'verify': [2, 3]}}: acc=0.6792 pL=2.149e-04
+B11 [21/28 226s] B11 r=2 x v=True loss=False x1 all {'cat': {'layers': [[[1, 2]], [[1, 0], [2, 3]]], 'verify': [1, 2]}}: acc=0.8498 pL=2.754e-04
+B11 [22/28 228s] B11 r=2 x v=True loss=True x1 all {'cat': {'layers': [[[0, 1]], [[0, 3], [1, 2]]], 'verify': [1, 3]}}: acc=0.6780 pL=2.065e-04
+B11 [23/28 398s] B11 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[0, 3]], [[0, 1], [3, 2]]], 'verify': [0, 3]}}: acc=0.6839 pL=2.105e-04
+B11 [24/28 400s] B11 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[0, 2]], [[0, 1], [2, 3]]], 'verify': [0, 3]}}: acc=0.6815 pL=1.673e-04
+B11 [25/28 403s] B11 r=2 x v=True loss=True x1 all {'cat': {'layers': [[[0, 3]], [[0, 1], [3, 2]]], 'verify': [0, 3]}}: acc=0.6838 pL=2.632e-04
+B11 [26/28 403s] B11 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[1, 2]], [[1, 0], [2, 3]]], 'verify': [1, 2]}}: acc=0.6840 pL=2.047e-04
+B11 [27/28 405s] B11 r=2 x v=True loss=True x1 all {'cat': {'layers': [[[0, 2]], [[0, 1], [2, 3]]], 'verify': [0, 3]}}: acc=0.6813 pL=1.703e-04
+B11 [28/28 409s] B11 r=2 x v=True loss=True x1 all {'cat': {'layers': [[[1, 2]], [[1, 0], [2, 3]]], 'verify': [1, 2]}}: acc=0.6837 pL=2.838e-04
+B11 done in 409 s: [{"cat": {"layers": [[[0, 1]], [[0, 2], [1, 3]]], "verify": [0, 3]}, "basis": "z", "loss": false, "chosen_by": "default", "acceptance": 0.845935, "acceptance_se": 0.00036101104661076506, "logical_error": 0.0001631331012430033, "logical_error_se": 1.3885679036068356e-05}, {"cat": {"layers": [[[0, 1]], [[0, 2], [1, 3]]], "verify": [0, 3]}, "basis": "z", "loss": true, "chosen_by": "default", "acceptance": 0.681864, "acceptance_se": 0.0006586736452963637, "logical_error": 0.0002346508981263126, "logical_error_se": 2.623168977307332e-05}, {"cat": {"layers": [[[0, 1]], [[0, 2], [1, 3]]], "verify": [
+exit 0

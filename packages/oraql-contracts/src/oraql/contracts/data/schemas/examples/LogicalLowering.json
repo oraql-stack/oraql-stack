@@ -1,0 +1,48 @@
+{
+  "schema_version": "0.1.0",
+  "blocks": [
+    {
+      "block_id": 0,
+      "code": "repetition",
+      "distance": 3,
+      "data_qubits": [
+        0,
+        1,
+        2
+      ],
+      "ancilla_qubits": [
+        3,
+        4
+      ],
+      "rounds": 1,
+      "stabilizers": [
+        "ZZI",
+        "IZZ"
+      ]
+    }
+  ],
+  "detectors": [
+    {
+      "id": 0,
+      "meas_indices": [
+        0
+      ]
+    },
+    {
+      "id": 1,
+      "meas_indices": [
+        1
+      ]
+    }
+  ],
+  "observables": [
+    {
+      "id": 0,
+      "meas_indices": [
+        2
+      ]
+    }
+  ],
+  "loss_policy": "erasure_decode",
+  "circuit_ref": "029acd7665ce5879"
+}

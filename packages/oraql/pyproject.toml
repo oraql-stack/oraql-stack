@@ -1,0 +1,42 @@
+[project]
+name = "oraql"
+version = "0.2.0"     # one version for every oraql package (docs/releasing.md)
+description = "The oraql neutral-atom stack in one install: contracts, atom physics, native compiler, QEC, PPVM backend and research runner"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+requires-python = ">=3.12"
+authors = [{ name = "Jacob M. Taylor" }]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+# Umbrella: no code of its own, every other oraql package at the shared version, and oraql-lab's extras forwarded
+# (docs/releasing.md). PPVM is not declared: it is built from source (docs/ppvm.md).
+dependencies = [
+    "oraql-contracts==0.2.0",
+    "oraql-atoms==0.2.0",
+    "oraql-native==0.2.0",
+    "oraql-qec==0.2.0",
+    "oraql-ppvm==0.2.0",
+    "oraql-lab==0.2.0",
+]
+
+[project.optional-dependencies]
+mcp = ["oraql-lab[mcp]==0.2.0"]
+pulser = ["oraql-lab[pulser]==0.2.0"]
+validate = ["oraql-lab[validate]==0.2.0"]
+viz = ["oraql-lab[viz]==0.2.0"]
+
+[project.urls]
+Repository = "https://github.com/oraql-stack/oraql-stack"
+Documentation = "https://github.com/oraql-stack/oraql-stack/blob/main/docs/releasing.md"
+
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+bypass-selection = true        # metadata only; never an oraql/__init__.py, which would hide the namespace

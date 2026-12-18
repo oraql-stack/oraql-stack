@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[[4,2,2]] Memory Inspector</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+{{COMMON_CSS}}</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="eyebrow">oraql-stack · neutral-atom stack · PPVM target</div>
+    <h1>[[4,2,2]] Memory Inspector</h1>
+    <p>Two quantum memories traced through every layer of the stack, from the twirled gate channels of L2 to logical error rates from PPVM sampling. This page follows the [[4,2,2]] code with Shor-style syndrome extraction (four cat-state ancillas and one verifier): one tab per layer, plus the overnight checks and sweeps. The [[16,1,4]] Bacon–Shor memory has its own inspector.</p>
+    <div class="meta" id="meta"></div>
+    <div class="jump" aria-label="Go to"><a href="#L5" data-tab="L5">[[4,2,2]] by layer</a><a href="#N" data-tab="N">Overnight checks</a>{{LINKS}}</div>
+  </header>
+  <div class="eyebrow summary-label">[[4,2,2]] memory at a glance</div>
+  <div class="summary" id="summary"></div>
+  <div class="shell">
+    <nav class="stack" id="nav" role="tablist" aria-label="Layers"></nav>
+    <main id="panels"></main>
+  </div>
+</div>
+<div id="tip"></div>
+<script id="data" type="application/json">{{DATA}}</script>
+<script>
+{{COMMON_JS}}
+const R = D.results, CK = D.check;
+const main_s = r => r.samplers.ppvm_gt_api || r.samplers.ppvm_sample_stim;
+const bare_s = r => r.bare && (r.bare.ppvm_gt_api || r.bare.ppvm_sample_stim);
+const rowsA = (basis, verify, loss) => R.rows.filter(r => r.experiment === "A" && r.basis === basis && r.verify === verify && r.loss === loss).sort((a, b) => a.rounds - b.rounds);
+
+/* ------------------------------------------------------------ header and summary */
+const cal = D.calibration;
+$("#meta").innerHTML = [
+  ["profile", "rb87_evered2023"], ["CZ protocol", cal.cz_protocol], ["physical_ref", cal.physical_ref],
+  ["shots", `${R.shots.toLocaleString()} (${R.loss_shots.toLocaleString()} with loss)`], ["atoms", "4 data · 4 cat · 1 verifier"]
+].map(([k, v]) => `<span>${k} <b class="mono">${v}</b></span>`).join("");
+const r1 = rowsA("z", true, true).find(r => r.rounds === 1);
+const checksOk = R.checks.filter(c => c.passed).length;
+const dist = CK.distance;
+const r4 = (basis, v, loss) => rowsA(basis, v, loss).find(r => r.rounds === 4);
+const a4 = main_s(r4("z", true, true)), b4 = bare_s(r4("z", true, true));
+const hook = main_s(r4("z", false, false)).logical_error / main_s(r4("z", true, false)).logical_error;
+const stats = [
+  ["P(logical) at 4 rounds", `${fmt(a4.logical_error, 1)} <small>± ${fmt(a4.logical_error_se, 0)}</small>`, `verifier on, Z basis, with loss, among accepted shots; two bare atoms over the same ${fmt(r4("z", true, true).total_duration_us / 1000, 1)} ms: ${fmt(b4.logical_error, 1)}`],
+  ["Acceptance / round", pct(PR(R, "z", true, true).acceptance_per_round), `${pct(PR(R, "z", true, false).acceptance_per_round)} without loss; atom loss is the largest rejection cause`],
+  ["Hook penalty", fmt(hook, 0) + "×", "P(logical) at 4 rounds without the verifier, relative to with it (loss-free)"],
+  ["Fault order", `${fmt(SL(R, true).slope, 2)} <small>± ${fmt(SL(R, true).se, 2)} vs ${fmt(SL(R, false).slope, 2)}</small>`, "weighted slope of log P(logical) against log noise scale, with and without the verifier"],
+  ["Round time", fmt(CK.round_time_us["True"] / 1000, 2) + " <small>ms</small>", `${fmt(CK.round_time_us["False"] / 1000, 2)} ms without the verifier; AOD moves dominate`],
+  ["PPVM vs Stim", `${checksOk}/${R.checks.length}`, `loss-free rows within 3 SE; max |z| ${fmt(Math.max(...R.checks.map(c => Math.abs(c.z))), 2)}`],
+];
+$("#summary").innerHTML = stats.map(([k, v, d]) => `<div class="stat"><div class="eyebrow">${k}</div><div class="v">${v}</div><div class="d">${d}</div></div>`).join("");
+
+/* ------------------------------------------------------------ panels */
+const LAYERS = [
+  ["L5", "Logical", "[[4,2,2]] code, detectors, decoding"],
+  ["L4", "Circuit", "Stim circuit, rewrite rules"],
+  ["L3", "Native", "zones, moves, schedule, noise"],
+  ["L2", "Pulse", "twirled gate channels"],
+  ["B", "Backend", "PPVM sampling, cross-checks"],
+  ["N", "Overnight", "checks and sweeps"],
+];
+initTabs(LAYERS);
+/* ---------- L5 */
+(() => {
+  const p = $("#p-L5"), code = CK.code;
+  p.appendChild(el("div", { class: "lede" }, `<h2>Logical layer</h2><p>The code has distance 2, so the decoder postselects. A shot is kept when no detector fires and no atom reads LOST (outcome code 2). Detectors and observables are Stim <code>DETECTOR</code> and <code>OBSERVABLE_INCLUDE</code> instructions, so a real decoder can take over from postselection without changing the circuit.</p>`));
+  const g = el("div", { class: "grid2" });
+  g.appendChild(el("div", { class: "card" }, `<h3>Code</h3><table><tr><th>Role</th><th>Pauli words on d0 d1 d2 d3</th></tr>
+    <tr><td>Stabilizers</td><td class="mono">${code.stabilizers.join(" · ")}</td></tr>
+    <tr><td>Logical Z̄₁ Z̄₂</td><td class="mono">${code.logical_z.join(" · ")}</td></tr>
+    <tr><td>Logical X̄₁ X̄₂</td><td class="mono">${code.logical_x.join(" · ")}</td></tr></table>
+    <p class="note">Every weight-2 Pauli of one type is a logical operator. A single fault that spreads through the cat state onto two data atoms is therefore an undetected logical error. The verifier is there to catch exactly that case.</p>`));
+  g.appendChild(el("div", { class: "card" }, `<h3>Circuit distance under postselection</h3><table><tr><th>Basis</th><th>Verifier</th><th class="num">Undetectable single faults</th><th class="num">Distance</th></tr>${dist.map(d => `<tr><td class="mono">${d.basis.toUpperCase()}</td><td>${d.verify ? "on" : "off"}</td><td class="num">${d.undetectable_single_faults}</td><td class="num">${d.distance} <span class="pill ${d.distance === 2 ? "ok" : "no"}">${d.distance === 2 ? "d=2" : "hook"}</span></td></tr>`).join("")}</table><p class="note">This is exact: each single circuit fault is one term of the detector error model under uniform test noise. ${dist.filter(d => !d.verify).map(d => d.examples.map(x => x.fault).join(", ")).join("; ")}</p>`));
+  p.appendChild(g);
+  const g2 = el("div", { class: "grid2" });
+  for (const basis of ["z", "x"]) {
+    const c = el("div", { class: "card" }, `<h3>${basis === "z" ? "|00⟩ₗ, Z basis" : "|++⟩ₗ, X basis"}: logical error against rounds</h3>`);
+    c.appendChild(chart({
+      xlabel: "syndrome rounds", ylabel: "P(logical error | accepted)", logy: true, series: [
+        { name: "verifier on", color: css("--accent"), pts: rowsA(basis, true, true).map(r => [r.rounds, main_s(r).logical_error, main_s(r).logical_error_se]) },
+        { name: "verifier off", color: css("--raman"), pts: rowsA(basis, false, true).map(r => [r.rounds, main_s(r).logical_error, main_s(r).logical_error_se]) },
+        { name: "2 bare atoms, same duration as verifier on", color: css("--bare"), dash: true, pts: rowsA(basis, true, true).map(r => [r.rounds, bare_s(r).logical_error, bare_s(r).logical_error_se]) },
+      ]
+    }));
+    c.appendChild(el("p", { class: "note" }, "Full model with loss, PPVM GeneralizedTableau. The bare baseline is postselected on loss too, and errs when either of its two bits flips."));
+    g2.appendChild(c);
+  }
+  p.appendChild(g2);
+  const g3 = el("div", { class: "grid2" });
+  const acc = el("div", { class: "card" }, "<h3>Acceptance against rounds</h3>");
+  acc.appendChild(chart({
+    xlabel: "syndrome rounds", ylabel: "accepted fraction", yfmt: v => v.toFixed(2), series: [
+      { name: "verifier on, with loss", color: css("--accent"), pts: rowsA("z", true, true).map(r => [r.rounds, main_s(r).acceptance]) },
+      { name: "verifier on, no loss", color: css("--accent"), dash: true, pts: rowsA("z", true, false).map(r => [r.rounds, main_s(r).acceptance]) },
+      { name: "verifier off, with loss", color: css("--raman"), pts: rowsA("z", false, true).map(r => [r.rounds, main_s(r).acceptance]) },
+    ]
+  }));
+  const rz = rowsA("z", true, true);
+  const last = rz[rz.length - 1], ms = main_s(last);
+  acc.appendChild(el("p", { class: "note" }, `Rejections at ${last.rounds} rounds (verifier on, Z, with loss), out of ${ms.shots.toLocaleString()} shots: ${ms.rejected_lost.toLocaleString()} for loss, ${ms.rejected_verify.toLocaleString()} by the verifier, ${ms.rejected_syndrome.toLocaleString()} for a syndrome.`));
+  g3.appendChild(acc);
+  const sw = el("div", { class: "card" }, "<h3>Noise sweep, 2 rounds, loss-free</h3>");
+  const B = (v) => R.rows.filter(r => r.experiment === "B" && r.verify === v).sort((a, b) => a.noise_scale - b.noise_scale);
+  const hs = r => r.samplers.stim_high_stat || r.samplers.ppvm_sample_stim;
+  sw.appendChild(chart({
+    xlabel: "noise scale (× calibrated record)", ylabel: "P(logical error | accepted)", logx: true, logy: true, xticks: B(true).map(r => r.noise_scale), series: [
+      { name: `verifier on, slope ${fmt(SL(R, true).slope, 2)} ± ${fmt(SL(R, true).se, 2)}`, color: css("--accent"), pts: B(true).map(r => [r.noise_scale, hs(r).logical_error, hs(r).logical_error_se]) },
+      { name: `verifier off, slope ${fmt(SL(R, false).slope, 3)} ± ${fmt(SL(R, false).se, 3)}`, color: css("--raman"), pts: B(false).map(r => [r.noise_scale, hs(r).logical_error, hs(r).logical_error_se]) },
+      { name: "2 bare atoms", color: css("--bare"), dash: true, pts: B(true).map(r => [r.noise_scale, bare_s(r).logical_error, bare_s(r).logical_error_se]) },
+    ]
+  }));
+  sw.appendChild(el("p", { class: "note" }, "Every error probability and idle rate in the CalibrationRecord is scaled together. The slopes are fitted at scales 0.1 to 1. A slope of 2 means two faults are needed, and 1 means a single fault suffices."));
+  g3.appendChild(sw);
+  p.appendChild(g3);
+  const dc = el("div", { class: "card" }, `<h3>Detector slices, 1 round, Z basis</h3><p class="note">Stim <code>detslice-svg</code> of the noiseless circuit. Detector coordinates are (round, kind), with kinds 0 ZZZZ, 1 XXXX, 2 and 3 verifiers, 4 final.</p>`);
+  dc.appendChild(el("div", { class: "stimfig" }, D.detslice_svg));
+  p.appendChild(dc);
+  const ll = D.logical_lowering;
+  const kinds = { 0: "ZZZZ round compare", 1: "XXXX round compare", 2: "verifier (ZZZZ)", 3: "verifier (XXXX)", 4: "final data parity" };
+  p.appendChild(el("div", { class: "card" }, `<h3>LogicalLowering, 2 rounds, Z basis</h3><div class="scroll"><table><tr><th>Detector</th><th>Round</th><th>Kind</th><th>Measurement records</th></tr>${ll.detectors.map(d => `<tr><td class="mono">D${d.id}</td><td class="mono">${d.coords[0]}</td><td>${kinds[d.coords[1]]}</td><td class="mono">${d.meas_indices.join(" ")}</td></tr>`).join("")}${ll.observables.map(o => `<tr><td class="mono">L${o.id}</td><td></td><td>observable</td><td class="mono">${o.meas_indices.join(" ")}</td></tr>`).join("")}</table></div><p class="note">loss_policy <code>${ll.loss_policy}</code> · circuit_ref <code>${ll.circuit_ref}</code></p>`));
+})();
+
+/* ---------- L4, L3, L2 (shared panels) */
+panelL4($("#p-L4"), D, { timelineCaption: "1 round, Z basis, verifier on", docCaption: "2 rounds" });
+panelL3($("#p-L3"), D, { lede: "Data atoms sit fixed in the SLM array of zone E2. The cat ancillas and the verifier ride the AOD between storage S, cat-prep zone E1, E2 for the transversal CZ, and readout R.",
+  scheduleCaption: "2 rounds, Z basis", timeNote: "Data atoms spend most of the memory idle while the ancillas are moved and imaged." });
+panelL2($("#p-L2"), D);
+
+/* ---------- B */
+(() => {
+  const p = $("#p-B");
+  p.appendChild(el("div", { class: "lede" }, `<h2>Backend</h2><p>The <code>NativeProgram</code> is lowered to PPVM. Loss-free runs go through Stim text and <code>sample_stim</code>, and the same text is also sampled by Stim as an independent check. Runs with loss use PPVM's GeneralizedTableau, which reports LOST outcomes. Sampler columns are put back into Stim measurement order with <code>measure_slot</code> before decoding.</p>`));
+  const ck = R.checks;
+  const W = 560, H = 40 + ck.length * 9, m = { l: 20, r: 20 };
+  const X = z => m.l + (z + 4) / 8 * (W - m.l - m.r);
+  let s = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="PPVM minus Stim, in standard errors">`;
+  s += `<rect x="${X(-3)}" y="0" width="${X(3) - X(-3)}" height="${H - 24}" fill="${css("--accent-soft")}"/>`;
+  for (const z of [-4, -3, -2, -1, 0, 1, 2, 3, 4]) s += `<line x1="${X(z)}" x2="${X(z)}" y1="0" y2="${H - 24}" stroke="${css("--rule")}"/><text x="${X(z)}" y="${H - 8}" text-anchor="middle">${z}</text>`;
+  ck.forEach((c, i) => { s += `<circle cx="${X(Math.max(-4, Math.min(4, c.z)))}" cy="${8 + i * 9}" r="3.2" fill="${c.passed ? (c.quantity === "acceptance" ? css("--move") : css("--accent")) : css("--bad")}"><title>${c.experiment} r=${c.rounds} ${c.basis} verify=${c.variant} x${c.noise_scale} ${c.quantity}: z=${c.z.toFixed(2)}</title></circle>`; });
+  s += "</svg>";
+  const g = el("div", { class: "grid2" });
+  const c1 = el("div", { class: "card" }, `<h3>PPVM against Stim, (PPVM − Stim)/SE</h3>`);
+  c1.appendChild(el("div", { class: "scroll" }, s));
+  c1.appendChild(el("div", { class: "legend" }, `<span><i style="background:var(--accent)"></i>logical error</span><span><i style="background:var(--move)"></i>acceptance</span><span><i style="background:var(--accent-soft)"></i>±3 SE</span>`));
+  c1.appendChild(el("p", { class: "note" }, `${ck.filter(c => c.passed).length} of ${ck.length} rows within 3 SE, across experiments A, B and C, loss-free.`));
+  g.appendChild(c1);
+  const C = R.rows.filter(r => r.experiment === "C");
+  const allr = R.rows.find(r => r.experiment === "A" && r.rounds === 2 && r.basis === "z" && r.verify && r.loss);
+  const sumC = C.reduce((t, r) => t + main_s(r).logical_error, 0);
+  const worst = C.slice().sort((a, b) => main_s(a).acceptance - main_s(b).acceptance)[0];
+  const budgetNote = `An accepted logical error needs two faults. Single classes alone sum to ${fmt(sumC, 1)}, against ${fmt(main_s(allr).logical_error, 1)} with every class on, so most accepted errors pair faults from two different classes. The largest source of rejections is ${worst.classes.join(",")} (${pct(1 - main_s(worst).acceptance)} of shots).`;
+  g.appendChild(el("div", { class: "card" }, `<h3>Error budget, 2 rounds, Z, verifier on</h3><table><tr><th>Only this class on</th><th class="num">Rejected</th><th class="num">P(logical | accepted)</th></tr>${C.map(r => { const s = main_s(r); return `<tr><td class="mono">${r.classes.join(",")}</td><td class="num">${pct(1 - s.acceptance)}</td><td class="num">${s.logical_error === 0 ? "0 of " + s.accepted.toLocaleString() : fmt(s.logical_error, 1) + " ± " + fmt(s.logical_error_se, 0)}</td></tr>`; }).join("")}<tr><td><b>all</b></td><td class="num">${pct(1 - main_s(allr).acceptance)}</td><td class="num">${fmt(main_s(allr).logical_error, 1)} ± ${fmt(main_s(allr).logical_error_se, 0)}</td></tr></table><p class="note">${budgetNote}</p>`));
+  p.appendChild(g);
+  const dr = R.decoder_ready;
+  p.appendChild(el("div", { class: "card" }, `<h3>Ready for a decoder</h3><p><code>${dr.file}</code> is the lowered noisy Stim circuit with the L5 detectors and observables attached: ${dr.num_detectors} detectors, ${dr.num_observables} observables, ${dr.dem_errors} detector-error-model terms (PAULI_CHANNEL_2 is approximated as disjoint terms). It loads directly into sinter or PyMatching, ready for when postselection gives way to correction.</p>`));
+})();
+
+/* ---------- N: overnight checks and sweeps */
+(() => {
+  const p = $("#p-N"), O = D.overnight || {};
+  p.appendChild(el("div", { class: "lede" }, `<h2>Overnight checks and sweeps</h2><p>An unattended run on 2026-10-14. It added correctness checks the proof of concept lacked, fixed the bugs they found, and swept the physics knobs. The tables are in section 6 of <code>design/08_memory_422.md</code>.</p>`));
+  const ck = [];
+  if (O.check_random_circuits) ck.push(["Random Clifford circuits through L4 → L3 → backend, noiseless, exact", `${O.check_random_circuits.n} circuits, ${O.check_random_circuits.failures} failures`, O.check_random_circuits.failures === 0]);
+  if (O.check_422_backend) {
+    const b = O.check_422_backend;
+    ck.push(["PPVM Python-API path against sample_stim", `${b.a3_n} comparisons, max |z| ${fmt(b.a3_max_z, 2)}`, b.a3_max_z < 3]);
+    ck.push(["Loss-only acceptance against the exact survival product", `max |z| ${fmt(b.a4_max_z, 2)}`, b.a4_max_z < 3]);
+    ck.push(["Per-atom lost fraction against analytic survival; LOST persists", `max |z| ${fmt(b.a4_atom_max_z, 2)}; ${b.persistence ? "persists" : "violated"}`, b.a4_atom_max_z < 4 && b.persistence]);
+  }
+  if (O.check_dem) {
+    const lo = O.check_dem.leading_order;
+    ck.push(["Detector error model against the circuit", `z ${fmt(O.check_dem.dem_vs_circuit.z.acceptance, 2)} / ${fmt(O.check_dem.dem_vs_circuit.z.logical_error, 2)}`, O.check_dem.failures.length === 0]);
+    ck.push(["Weight-2 pair formula for P(logical), measured / predicted", lo.map(r => `×${r.scale}: ${fmt(r.ratio, 2)}`).join(", "), O.check_dem.failures.length === 0]);
+  }
+  if (O.check_sinter) ck.push(["L5 decoding against sinter's postselection (decoder-ready circuit)", `z ${fmt(O.check_sinter.z.acceptance, 2)} / ${fmt(O.check_sinter.z.logical_error, 2)} on ${(O.check_sinter.shots / 1e6).toFixed(0)}M shots`, O.check_sinter.passed]);
+  if (O.check_pauli_order) ck.push(["Asymmetric Pauli channels (15-entry order) against the density-matrix reference", `${O.check_pauli_order.n} programs: |PS − DM| ≤ ${fmt(O.check_pauli_order.max_exact_diff, 1)}, sampled max |z| ${fmt(O.check_pauli_order.max_abs_z, 2)}`, O.check_pauli_order.passed]);
+  if (O.check_correlated_loss) ck.push(["Correlated loss with p2 > 0 (partner already lost)", `chi2 p ${fmt(O.check_correlated_loss.both_alive.p_value, 2)}; z ${fmt(O.check_correlated_loss.atom0_lost_first.z, 2)}, ${fmt(O.check_correlated_loss.atom1_lost_first.z, 2)}`, O.check_correlated_loss.failures.length === 0]);
+  if (O.check_ghz_compiled) ck.push(["Compiled GHZ against the density-matrix reference", `LPS − DM ≤ ${fmt(Math.max(...O.check_ghz_compiled.rows.map(r => Math.abs(r.lps_minus_dm))), 1)}, sampled max |z| ${fmt(Math.max(...O.check_ghz_compiled.rows.map(r => Math.abs(r.z))), 2)}`, O.check_ghz_compiled.failures === 0]);
+  if (O.check_feasibility) for (const r of O.check_feasibility.rows) ck.push([`AOD passes, verifier ${r.verify ? "on" : "off"}, ${r.aod_split ? "aod_split on (default)" : "aod_split off"}`, `${r.infeasible_round1} of ${r.passes_round1} infeasible, round ${fmt(r.round_time_us / 1000, 2)} ms`, r.infeasible_round1 === 0]);
+  p.appendChild(el("div", { class: "card" }, `<h3>Correctness checks</h3><div class="scroll"><table><tr><th>Check</th><th>Result</th><th></th></tr>${ck.map(([a, b, ok]) => `<tr><td>${a}</td><td class="mono">${b}</td><td><span class="pill ${ok ? "ok" : "no"}">${ok ? "pass" : "flag"}</span></td></tr>`).join("")}</table></div><p class="note">Passes are counted with aod_split on (the default) and off; the lane-routing motion compiler keeps both feasible, and splitting gives the shorter round. Bugs found and fixed overnight: X-basis measurement left the atom in the wrong basis for later gates; the compiler modified its input layout; a program with no native ops crashed.</p>`));
+  const g = el("div", { class: "grid2" });
+  if (O.B1) {
+    const pts = (b, loss) => O.B1.points.filter(q => q.basis === b && q.loss === loss).sort((x, y) => x.rounds - y.rounds);
+    const c = el("div", { class: "card" }, "<h3>Long memories, loss-free</h3>");
+    c.appendChild(chart({ xlabel: "syndrome rounds", ylabel: "P(logical error | accepted)", logy: true, series: [
+      { name: "encoded, Z basis", color: css("--accent"), pts: pts("z", false).map(q => [q.rounds, q.enc.logical_error, q.enc.logical_error_se]) },
+      { name: "encoded, X basis", color: css("--move"), pts: pts("x", false).map(q => [q.rounds, q.enc.logical_error, q.enc.logical_error_se]) },
+      { name: "2 bare atoms, X basis", color: css("--raman"), dash: true, pts: pts("x", false).map(q => [q.rounds, q.bare.logical_error, q.bare.logical_error_se]) },
+      { name: "2 bare atoms, Z basis", color: css("--bare"), dash: true, pts: pts("z", false).map(q => [q.rounds, q.bare.logical_error, q.bare.logical_error_se]) },
+    ] }));
+    const sm = O.B1.summary;
+    c.appendChild(el("p", { class: "note" }, `Per round: encoded ${fmt(sm.z_lossFalse.logical_error_per_round, 1)} (Z) and ${fmt(sm.x_lossFalse.logical_error_per_round, 1)} (X); bare ${fmt(sm.x_lossFalse_bare.logical_error_per_round, 1)} in X. These runs predate T₁ in L3's idle (2026-11), when the idle was pure dephasing, so the bare Z memory does not decay; with T₁ it decays only through T₁. The X basis is the fair comparison.`));
+    g.appendChild(c);
+  }
+  if (O.B2) {
+    const rows = O.B2.summary.filter(r => r.rounds === 6 && r.factor === 2);
+    const c = el("div", { class: "card" }, "<h3>Sensitivity at 6 rounds (one class ×2)</h3>");
+    c.appendChild(el("div", { class: "scroll" }, `<table><tr><th>Class</th><th class="num">Elasticity of rejection</th><th class="num">Elasticity of P(logical)</th></tr>${rows.map(r => `<tr><td class="mono">${r.cls}</td><td class="num">${fmt(r.elasticity_rejection, 2)}</td><td class="num">${fmt(r.elasticity_logical_error, 2)}</td></tr>`).join("")}</table>`));
+    c.appendChild(el("p", { class: "note" }, "Elasticity is d log(quantity) / d log(scale of that class alone). A value of 1 for rejection means that class causes all rejections; for P(logical), 2 means the class pairs with itself, and 1 means it pairs with other classes."));
+    g.appendChild(c);
+  }
+  p.appendChild(g);
+  const g2 = el("div", { class: "grid2" });
+  if (O.B9) {
+    const b = O.B9.summary;
+    const c = el("div", { class: "card" }, "<h3>Feasible AOD passes</h3>");
+    const rowsB = [["aod_split off (lane routing only)", O.check_feasibility ? O.check_feasibility.rows.find(r => r.verify && !r.aod_split).round_time_us : null],
+                   ["default cat tree, split passes", b.default.round_us], ["fastest cat variant, split passes", b.screen_best[0].round_us]];
+    c.appendChild(el("div", { class: "scroll" }, `<table><tr><th>Schedule</th><th class="num">Round (ms)</th></tr>${rowsB.map(([k, v]) => `<tr><td>${k}</td><td class="num">${v == null ? "–" : fmt(v / 1000, 2)}</td></tr>`).join("")}</table>`));
+    c.appendChild(el("div", { class: "scroll" }, `<table><tr><th>Variant, loss</th><th class="num">P(logical)/round</th><th class="num">Acceptance/round</th></tr>${b.rows.map(r => `<tr><td class="mono">${JSON.stringify(r.cat.layers)} v${JSON.stringify(r.cat.verify)}, ${r.loss ? "loss" : "no loss"}</td><td class="num">${fmt(r.logical_error_per_round, 1)} ± ${fmt(r.logical_error_per_round_se, 0)}</td><td class="num">${pct(r.acceptance_per_round)}</td></tr>`).join("")}</table>`));
+    g2.appendChild(c);
+  }
+  if (O.B7) {
+    const c = el("div", { class: "card" }, "<h3>Erasure decoding of a final data loss</h3>");
+    c.appendChild(el("div", { class: "scroll" }, `<table><tr><th>Basis, rounds</th><th class="num">Accepted</th><th class="num">P(logical)</th></tr>${O.B7.summary.map(r => `<tr><td class="mono">${r.basis.toUpperCase()}, ${r.rounds}</td><td class="num">${pct(r.acceptance_postselect)} → ${pct(r.acceptance_erasure)}</td><td class="num">${fmt(r.logical_error_postselect, 1)} → ${fmt(r.logical_error_erasure, 1)}</td></tr>`).join("")}</table>`));
+    c.appendChild(el("p", { class: "note" }, "Postselection → erasure decoding, on the same shots. Recovering a lost final data atom spends the final check, so one fault in the last round goes undetected on those shots."));
+    g2.appendChild(c);
+  }
+  p.appendChild(g2);
+  if (O.B8 && O.B8.rows) {
+    const c = el("div", { class: "card" }, "<h3>Repeat-until-success cat preparation</h3>");
+    const sel = (k, loss) => O.B8.rows.filter(r => r.k === k && r.loss === loss).sort((a, b) => a.rounds - b.rounds).map(r => [r.rounds, r.acceptance]);
+    c.appendChild(chart({ xlabel: "syndrome rounds", ylabel: "accepted fraction", yfmt: v => v.toFixed(2), series: [
+      { name: "one attempt, no loss", color: css("--accent"), dash: true, pts: sel(1, false) },
+      { name: "up to 2 attempts, no loss", color: css("--accent"), pts: sel(2, false) },
+      { name: "one attempt, with loss", color: css("--raman"), dash: true, pts: sel(1, true) },
+      { name: "up to 2 attempts, with loss", color: css("--raman"), pts: sel(2, true) },
+    ] }));
+    c.appendChild(el("p", { class: "note" }, `Each coupling waits for its verifier result (round ${fmt(O.B8.round_time_us.feedforward_wait / 1000, 2)} ms). A failed verifier triggers another ${fmt(O.B8.round_time_us.block_us / 1000, 2)} ms cat attempt. P(logical) is unchanged within errors.`));
+    p.appendChild(c);
+  }
+  if (O.B6) {
+    const c = el("div", { class: "card" }, "<h3>Device profiles</h3>");
+    c.appendChild(el("div", { class: "scroll" }, `<table><tr><th>Profile, verifier, loss</th><th class="num">Round (ms)</th><th class="num">P(logical)/round</th><th class="num">Acceptance/round</th><th class="num">P(logical), 4 rounds</th></tr>${Object.entries(O.B6.summary).map(([k, v]) => `<tr><td class="mono">${k}</td><td class="num">${fmt(v.round_time_us / 1000, 2)}</td><td class="num">${fmt(v.logical_error_per_round, 1)} ± ${fmt(v.logical_error_per_round_se, 0)}</td><td class="num">${pct(v.acceptance_per_round)}</td><td class="num">${fmt(v.rounds_4.logical_error, 1)}</td></tr>`).join("")}</table>`));
+    p.appendChild(c);
+  }
+})();
+
+finishTabs(LAYERS);
+</script>
+</body>
+</html>

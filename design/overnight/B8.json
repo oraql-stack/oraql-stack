@@ -1,0 +1,624 @@
+{
+ "shots": 100000,
+ "hook_check": {
+  "z_k1": {
+   "detector_events": 20,
+   "verifier_fired": 20,
+   "logical_flips": 0
+  },
+  "z_k2": {
+   "detector_events": 0,
+   "verifier_fired": 0,
+   "logical_flips": 0
+  },
+  "x_k1": {
+   "detector_events": 20,
+   "verifier_fired": 20,
+   "logical_flips": 20
+  },
+  "x_k2": {
+   "detector_events": 0,
+   "verifier_fired": 0,
+   "logical_flips": 0
+  },
+  "ok": true
+ },
+ "k1_check": {
+  "runner": {
+   "shots": 100000,
+   "accepted": 58287,
+   "acceptance": 0.58287,
+   "logical_errors": 39,
+   "erasures_recovered": 0,
+   "acceptance_se": 0.0015592708651802612,
+   "rejected_lost": 23139,
+   "rejected_verify": 4687,
+   "rejected_syndrome": 13887,
+   "logical_error": 0.0006691028874363066,
+   "logical_error_se": 0.0001071063594918315,
+   "logical_error_per_observable": [
+    0.0004117556230377271,
+    0.0003431296858647726
+   ]
+  },
+  "run_gt_api": {
+   "shots": 100000,
+   "accepted": 57928,
+   "acceptance": 0.57928,
+   "logical_errors": 35,
+   "erasures_recovered": 0,
+   "acceptance_se": 0.0015611363860982806,
+   "rejected_lost": 23371,
+   "rejected_verify": 4651,
+   "rejected_syndrome": 14050,
+   "logical_error": 0.0006041983151498411,
+   "logical_error_se": 0.00010209729785832672,
+   "logical_error_per_observable": [
+    0.0003797817980941859,
+    0.0003797817980941859
+   ]
+  },
+  "z": {
+   "acceptance": 1.6270394768267433,
+   "logical_error": 0.43862821534850494
+  }
+ },
+ "round_time_us": {
+  "feedforward_wait": 14267.537665461525,
+  "block_us": 4068.6820838630683
+ },
+ "rows": [
+  {
+   "shots": 100000,
+   "accepted": 90029,
+   "acceptance": 0.90029,
+   "logical_errors": 32,
+   "erasures_recovered": 0,
+   "acceptance_se": 0.0009474593178601389,
+   "rejected_lost": 0,
+   "rejected_verify": 3151,
+   "rejected_syndrome": 6820,
+   "logical_error": 0.00035544102455875327,
+   "logical_error_se": 6.282252186636202e-05,
+   "logical_error_per_observable": [
+    0.00027768830043652603,
+    0.0002221506403492208
+   ],
+   "rounds": 1,
+   "k": 1,
+   "loss": false,
+   "mean_retries": 0.0,
+   "round_us": null,
+   "verifier_blocks": 2
+  },
+  {
+   "shots": 100000,
+   "accepted": 91519,
+   "acceptance": 0.91519,
+   "logical_errors": 38,
+   "erasures_recovered": 0,
+   "acceptance_se": 0.0008810066055370984,
+   "rejected_lost": 7,
+   "rejected_verify": 1623,
+   "rejected_syndrome": 6851,
+   "logical_error": 0.0004152143270796228,
+   "logical_error_se": 6.734267303609046e-05,
+   "logical_error_per_observable": [
+    0.00028409401326500507,
+    0.0002622406276292355
+   ],
+   "rounds": 1,
+   "k": 2,
+   "loss": false,
+   "mean_retries": 0.03166,
+   "round_us": null,
+   "verifier_blocks": 2
+  },
+  {
+   "shots": 100000,
+   "accepted": 91646,
+   "acceptance": 0.91646,
+   "logical_errors": 48,
+   "erasures_recovered": 0,
+   "acceptance_se": 0.0008749918193903299,
+   "rejected_lost": 10,
+   "rejected_verify": 1476,
+   "rejected_syndrome": 6868,
+   "logical_error": 0.0005237544464570194,
+   "logical_error_se": 7.55776428215349e-05,
+   "logical_error_per_observable": [
+    0.00043646203871418283,
+    0.00022914257032494598
+   ],
+   "rounds": 1,
+   "k": 3,
+   "loss": false,
+   "mean_retries": 0.04538,
+   "round_us": null,
+   "verifier_blocks": 2
+  },
+  {
+   "shots": 100000,
+   "accepted": 75915,
+   "acceptance": 0.75915,
+   "logical_errors": 44,
+   "erasures_recovered": 0,
+   "acceptance_se": 0.0013521881433439652,
+   "rejected_lost": 0,
+   "rejected_verify": 6037,
+   "rejected_syndrome": 18048,
+   "logical_error": 0.0005795956003424883,
+   "logical_error_se": 8.735199895875984e-05,
+   "logical_error_per_observable": [
+    0.00040835144569584405,
+    0.0003424883092932885
+   ],
+   "rounds": 2,
+   "k": 1,
+   "loss": false,
+   "mean_retries": 0.0,
+   "round_us": null,
+   "verifier_blocks": 4
+  },
+  {
+   "shots": 100000,
+   "accepted": 76701,
+   "acceptance": 0.76701,
+   "logical_errors": 51,
+   "erasures_recovered": 0,
+   "acceptance_se": 0.0013368083628553496,
+   "rejected_lost": 15,
+   "rejected_verify": 4727,
+   "rejected_syndrome": 18557,
+   "logical_error": 0.0006649196229514609,
+   "logical_error_se": 9.307641094370624e-05,
+   "logical_error_per_observable": [
+    0.00046935502796573706,
+    0.0003650539106400177
+   ],
+   "rounds": 2,
+   "k": 2,
+   "loss": false,
+   "mean_retries": 0.06423,
+   "round_us": null,
+   "verifier_blocks": 4
+  },
+  {
+   "shots": 100000,
+   "accepted": 77105,
+   "acceptance": 0.77105,
+   "logical_errors": 48,
+   "erasures_recovered": 0,
+   "acceptance_se": 0.0013286530679601804,
+   "rejected_lost": 26,
+   "rejected_verify": 4352,
+   "rejected_syndrome": 18517,
+   "logical_error": 0.0006225277219376175,
+   "logical_error_se": 8.98261642599549e-05,
+   "logical_error_per_observable": [
+    0.0004798651189935802,
+    0.0002593865508073406
+   ],
+   "rounds": 2,
+   "k": 3,
+   "loss": false,
+   "mean_retries": 0.10628,
+   "round_us": null,
+   "verifier_blocks": 4
+  },
+  {
+   "shots": 100000,
+   "accepted": 65298,
+   "acceptance": 0.65298,
+   "logical_errors": 43,
+   "erasures_recovered": 0,
+   "acceptance_se": 0.0015053143180080366,
+   "rejected_lost": 0,
+   "rejected_verify": 8951,
+   "rejected_syndrome": 25751,
+   "logical_error": 0.0006585194033507918,
+   "logical_error_se": 0.00010039019676682743,
+   "logical_error_per_observable": [
+    0.0005513185702471745,
+    0.0003062880945817636
+   ],
+   "rounds": 3,
+   "k": 1,
+   "loss": false,
+   "mean_retries": 0.0,
+   "round_us": null,
+   "verifier_blocks": 6
+  },
+  {
+   "shots": 100000,
+   "accepted": 66387,
+   "acceptance": 0.66387,
+   "logical_errors": 53,
+   "erasures_recovered": 0,
+   "acceptance_se": 0.0014938093020864477,
+   "rejected_lost": 21,
+   "rejected_verify": 7270,
+   "rejected_syndrome": 26322,
+   "logical_error": 0.0007983490743669695,
+   "logical_error_se": 0.00010961789619271382,
+   "logical_error_per_observable": [
+    0.0006175907933782216,
+    0.0004518957024718695
+   ],
+   "rounds": 3,
+   "k": 2,
+   "loss": false,
+   "mean_retries": 0.09218,
+   "round_us": null,
+   "verifier_blocks": 6
+  },
+  {
+   "shots": 100000,
+   "accepted": 66616,
+   "acceptance": 0.66616,
+   "logical_errors": 62,
+   "erasures_recovered": 0,
+   "acceptance_se": 0.0014912774872571503,
+   "rejected_lost": 37,
+   "rejected_verify": 7432,
+   "rejected_syndrome": 25915,
+   "logical_error": 0.0009307073375765582,
+   "logical_error_se": 0.00011814493248751795,
+   "logical_error_per_observable": [
+    0.000765581842200072,
+    0.00036027380809415153
+   ],
+   "rounds": 3,
+   "k": 3,
+   "loss": false,
+   "mean_retries": 0.17243,
+   "round_us": null,
+   "verifier_blocks": 6
+  },
+  {
+   "shots": 100000,
+   "accepted": 56540,
+   "acceptance": 0.5654,
+   "logical_errors": 45,
+   "erasures_recovered": 0,
+   "acceptance_se": 0.0015675549113188987,
+   "rejected_lost": 0,
+   "rejected_verify": 11842,
+   "rejected_syndrome": 31618,
+   "logical_error": 0.0007958967102935974,
+   "logical_error_se": 0.00011859805239479428,
+   "logical_error_per_observable": [
+    0.0005836575875486381,
+    0.0004598514326140785
+   ],
+   "rounds": 4,
+   "k": 1,
+   "loss": false,
+   "mean_retries": 0.0,
+   "round_us": null,
+   "verifier_blocks": 8
+  },
+  {
+   "shots": 100000,
+   "accepted": 57546,
+   "acceptance": 0.57546,
+   "logical_errors": 72,
+   "erasures_recovered": 0,
+   "acceptance_se": 0.001563028433522564,
+   "rejected_lost": 44,
+   "rejected_verify": 10191,
+   "rejected_syndrome": 32219,
+   "logical_error": 0.0012511729746637473,
+   "logical_error_se": 0.00014735987619359832,
+   "logical_error_per_observable": [
+    0.0009905119382754666,
+    0.0005908316824801029
+   ],
+   "rounds": 4,
+   "k": 2,
+   "loss": false,
+   "mean_retries": 0.12383,
+   "round_us": null,
+   "verifier_blocks": 8
+  },
+  {
+   "shots": 100000,
+   "accepted": 57439,
+   "acceptance": 0.57439,
+   "logical_errors": 85,
+   "erasures_recovered": 0,
+   "acceptance_se": 0.001563541262327285,
+   "rejected_lost": 73,
+   "rejected_verify": 10065,
+   "rejected_syndrome": 32423,
+   "logical_error": 0.0014798307769982068,
+   "logical_error_se": 0.00016039137604886679,
+   "logical_error_per_observable": [
+    0.001218684169292641,
+    0.0005919323107992827
+   ],
+   "rounds": 4,
+   "k": 3,
+   "loss": false,
+   "mean_retries": 0.23256,
+   "round_us": null,
+   "verifier_blocks": 8
+  },
+  {
+   "shots": 100000,
+   "accepted": 78891,
+   "acceptance": 0.78891,
+   "logical_errors": 35,
+   "erasures_recovered": 0,
+   "acceptance_se": 0.00129046895313293,
+   "rejected_lost": 12366,
+   "rejected_verify": 2738,
+   "rejected_syndrome": 6005,
+   "logical_error": 0.0004436500995043795,
+   "logical_error_se": 7.49739172126192e-05,
+   "logical_error_per_observable": [
+    0.000342244362474807,
+    0.00024083862544523456
+   ],
+   "rounds": 1,
+   "k": 1,
+   "loss": true,
+   "mean_retries": 0.0,
+   "round_us": null,
+   "verifier_blocks": 2
+  },
+  {
+   "shots": 100000,
+   "accepted": 80107,
+   "acceptance": 0.80107,
+   "logical_errors": 34,
+   "erasures_recovered": 0,
+   "acceptance_se": 0.0012623662507370832,
+   "rejected_lost": 12637,
+   "rejected_verify": 1280,
+   "rejected_syndrome": 5976,
+   "logical_error": 0.0004244323217696331,
+   "logical_error_se": 7.277409391553177e-05,
+   "logical_error_per_observable": [
+    0.00033704919669941453,
+    0.00019973285730335677
+   ],
+   "rounds": 1,
+   "k": 2,
+   "loss": true,
+   "mean_retries": 0.05408,
+   "round_us": null,
+   "verifier_blocks": 2
+  },
+  {
+   "shots": 100000,
+   "accepted": 80171,
+   "acceptance": 0.80171,
+   "logical_errors": 38,
+   "erasures_recovered": 0,
+   "acceptance_se": 0.0012608373245585648,
+   "rejected_lost": 12581,
+   "rejected_verify": 1160,
+   "rejected_syndrome": 6088,
+   "logical_error": 0.00047398685310149556,
+   "logical_error_se": 7.687259612847307e-05,
+   "logical_error_per_observable": [
+    0.00038667348542490424,
+    0.00018710007359269563
+   ],
+   "rounds": 1,
+   "k": 3,
+   "loss": true,
+   "mean_retries": 0.08031,
+   "round_us": null,
+   "verifier_blocks": 2
+  },
+  {
+   "shots": 100000,
+   "accepted": 58321,
+   "acceptance": 0.58321,
+   "logical_errors": 27,
+   "erasures_recovered": 0,
+   "acceptance_se": 0.0015590897854196853,
+   "rejected_lost": 23159,
+   "rejected_verify": 4628,
+   "rejected_syndrome": 13892,
+   "logical_error": 0.0004629550247766671,
+   "logical_error_se": 8.907511001230945e-05,
+   "logical_error_per_observable": [
+    0.00032578316558358055,
+    0.00027434371838617306
+   ],
+   "rounds": 2,
+   "k": 1,
+   "loss": true,
+   "mean_retries": 0.0,
+   "round_us": null,
+   "verifier_blocks": 4
+  },
+  {
+   "shots": 100000,
+   "accepted": 59042,
+   "acceptance": 0.59042,
+   "logical_errors": 42,
+   "erasures_recovered": 0,
+   "acceptance_se": 0.0015550698492350753,
+   "rejected_lost": 23177,
+   "rejected_verify": 3286,
+   "rejected_syndrome": 14495,
+   "logical_error": 0.0007113580163273602,
+   "logical_error_se": 0.00010972587691654888,
+   "logical_error_per_observable": [
+    0.0005419870600589411,
+    0.00042342739067104774
+   ],
+   "rounds": 2,
+   "k": 2,
+   "loss": true,
+   "mean_retries": 0.14839,
+   "round_us": null,
+   "verifier_blocks": 4
+  },
+  {
+   "shots": 100000,
+   "accepted": 59416,
+   "acceptance": 0.59416,
+   "logical_errors": 47,
+   "erasures_recovered": 0,
+   "acceptance_se": 0.0015528486545700454,
+   "rejected_lost": 23360,
+   "rejected_verify": 3152,
+   "rejected_syndrome": 14072,
+   "logical_error": 0.0007910327184596741,
+   "logical_error_se": 0.00011533833547218265,
+   "logical_error_per_observable": [
+    0.0005722364346304026,
+    0.0003366096674296486
+   ],
+   "rounds": 2,
+   "k": 3,
+   "loss": true,
+   "mean_retries": 0.24022,
+   "round_us": null,
+   "verifier_blocks": 4
+  },
+  {
+   "shots": 100000,
+   "accepted": 43781,
+   "acceptance": 0.43781,
+   "logical_errors": 38,
+   "erasures_recovered": 0,
+   "acceptance_se": 0.0015688607455730415,
+   "rejected_lost": 32718,
+   "rejected_verify": 6061,
+   "rejected_syndrome": 17440,
+   "logical_error": 0.0008679564194513602,
+   "logical_error_se": 0.00014074000595852115,
+   "logical_error_per_observable": [
+    0.0006395468353852128,
+    0.0005025010849455243
+   ],
+   "rounds": 3,
+   "k": 1,
+   "loss": true,
+   "mean_retries": 0.0,
+   "round_us": null,
+   "verifier_blocks": 6
+  },
+  {
+   "shots": 100000,
+   "accepted": 44807,
+   "acceptance": 0.44807,
+   "logical_errors": 40,
+   "erasures_recovered": 0,
+   "acceptance_se": 0.0015725879151894816,
+   "rejected_lost": 32823,
+   "rejected_verify": 4825,
+   "rejected_syndrome": 17545,
+   "logical_error": 0.0008927176557234361,
+   "logical_error_se": 0.00014108803688967463,
+   "logical_error_per_observable": [
+    0.0006695382417925771,
+    0.0003570870622893744
+   ],
+   "rounds": 3,
+   "k": 2,
+   "loss": true,
+   "mean_retries": 0.28099,
+   "round_us": null,
+   "verifier_blocks": 6
+  },
+  {
+   "shots": 100000,
+   "accepted": 44755,
+   "acceptance": 0.44755,
+   "logical_errors": 51,
+   "erasures_recovered": 0,
+   "acceptance_se": 0.0015724153315838662,
+   "rejected_lost": 33090,
+   "rejected_verify": 4581,
+   "rejected_syndrome": 17574,
+   "logical_error": 0.001139537481845604,
+   "logical_error_se": 0.00015947622178558637,
+   "logical_error_per_observable": [
+    0.0010278181208803485,
+    0.00042453357166797006
+   ],
+   "rounds": 3,
+   "k": 3,
+   "loss": true,
+   "mean_retries": 0.45156,
+   "round_us": null,
+   "verifier_blocks": 6
+  },
+  {
+   "shots": 100000,
+   "accepted": 33491,
+   "acceptance": 0.33491,
+   "logical_errors": 25,
+   "erasures_recovered": 0,
+   "acceptance_se": 0.0014924653828481248,
+   "rejected_lost": 40707,
+   "rejected_verify": 6901,
+   "rejected_syndrome": 18901,
+   "logical_error": 0.0007464692006807799,
+   "logical_error_se": 0.000149238108106897,
+   "logical_error_per_observable": [
+    0.0005075990564629303,
+    0.00047774028843569914
+   ],
+   "rounds": 4,
+   "k": 1,
+   "loss": true,
+   "mean_retries": 0.0,
+   "round_us": null,
+   "verifier_blocks": 8
+  },
+  {
+   "shots": 100000,
+   "accepted": 34065,
+   "acceptance": 0.34065,
+   "logical_errors": 33,
+   "erasures_recovered": 0,
+   "acceptance_se": 0.0014986913541486786,
+   "rejected_lost": 41082,
+   "rejected_verify": 5820,
+   "rejected_syndrome": 19033,
+   "logical_error": 0.000968736239542052,
+   "logical_error_se": 0.0001685536324476849,
+   "logical_error_per_observable": [
+    0.0007926023778071334,
+    0.0005577572288272421
+   ],
+   "rounds": 4,
+   "k": 2,
+   "loss": true,
+   "mean_retries": 0.44,
+   "round_us": null,
+   "verifier_blocks": 8
+  },
+  {
+   "shots": 100000,
+   "accepted": 34265,
+   "acceptance": 0.34265,
+   "logical_errors": 41,
+   "erasures_recovered": 0,
+   "acceptance_se": 0.0015008030433737798,
+   "rejected_lost": 40920,
+   "rejected_verify": 5648,
+   "rejected_syndrome": 19167,
+   "logical_error": 0.001196556252736028,
+   "logical_error_se": 0.00018675885719008985,
+   "logical_error_per_observable": [
+    0.0009338975631110462,
+    0.0004961330804027433
+   ],
+   "rounds": 4,
+   "k": 3,
+   "loss": true,
+   "mean_retries": 0.69082,
+   "round_us": null,
+   "verifier_blocks": 8
+  }
+ ]
+}

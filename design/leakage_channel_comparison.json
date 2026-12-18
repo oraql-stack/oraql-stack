@@ -1,0 +1,132 @@
+{
+ "theta_rad": -2.3808155945885185,
+ "status": {
+  "qq": {
+   "base_exact": 0.00031643567611874384,
+   "patch_exact": 0.0,
+   "ppvm_base": 0.00031202056517779485,
+   "ppvm_patch": 1.684816255549561e-05,
+   "sampling_noise": 0.00014433756729740645
+  },
+  "qk": {
+   "base_exact": 0.00011852874356221718,
+   "patch_exact": 0.0,
+   "ppvm_base": 0.0008650000000000114,
+   "ppvm_patch": 1.4894083973062008e-05,
+   "sampling_noise": 0.00025
+  },
+  "ql": {
+   "base_exact": 0.00011852874356221718,
+   "patch_exact": 0.0,
+   "ppvm_base": 0.00012935591602691645,
+   "ppvm_patch": 7.3825197670679865e-06,
+   "sampling_noise": 0.00025
+  },
+  "kq": {
+   "base_exact": 0.00011852874356221718,
+   "patch_exact": 0.0,
+   "ppvm_base": 0.000887499999999977,
+   "ppvm_patch": 1.3117480232933867e-05,
+   "sampling_noise": 0.00025
+  },
+  "kk": {
+   "base_exact": 0.0,
+   "patch_exact": 0.0,
+   "ppvm_base": 0.0017567499999999868,
+   "ppvm_patch": 0.0,
+   "sampling_noise": 0.00025
+  },
+  "kl": {
+   "base_exact": 0.0,
+   "patch_exact": 0.0,
+   "ppvm_base": 0.0008782499999999847,
+   "ppvm_patch": 0.0,
+   "sampling_noise": 0.00025
+  },
+  "lq": {
+   "base_exact": 0.00011852874356221718,
+   "patch_exact": 0.0,
+   "ppvm_base": 0.0001533559160269284,
+   "ppvm_patch": 3.985591602693409e-05,
+   "sampling_noise": 0.00025
+  },
+  "lk": {
+   "base_exact": 0.0,
+   "patch_exact": 0.0,
+   "ppvm_base": 0.0008635000000000086,
+   "ppvm_patch": 0.0,
+   "sampling_noise": 0.00025
+  },
+  "ll": {
+   "base_exact": 0.0,
+   "patch_exact": 0.0,
+   "ppvm_base": 0.0,
+   "ppvm_patch": 0.0,
+   "sampling_noise": 0.00025
+  }
+ },
+ "lone": {
+  "dark": {
+   "pauli_xyz_model": [
+    5.2037714645486455e-05,
+    5.2037714645486455e-05,
+    0.0016638490871850597
+   ],
+   "pauli_total_model": 0.0017679245164760327,
+   "non_pauli_part": 0.0023400350709894767,
+   "infidelity_vs_skip_corrected": 0.001767924516476005,
+   "infidelity_vs_skip_uncorrected": 0.8607715067252626,
+   "survival": 0.9985473940811793,
+   "ppvm_pauli_xyz": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "lost": {
+   "pauli_xyz_model": [
+    5.20377146452089e-05,
+    5.2037714645236655e-05,
+    0.0016638490958736374
+   ],
+   "pauli_total_model": 0.001767924525164083,
+   "non_pauli_part": 0.002340035075476609,
+   "infidelity_vs_skip_corrected": 0.0017679245251640552,
+   "infidelity_vs_skip_uncorrected": 0.8607715067128867,
+   "survival": 0.9985473940839731,
+   "ppvm_pauli_xyz": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "r": {
+   "pauli_xyz_model": [
+    6.262691109931717e-05,
+    6.262691109931717e-05,
+    0.18570857033023702
+   ],
+   "pauli_total_model": 0.18583382415243566,
+   "non_pauli_part": 1.0910198567983207,
+   "infidelity_vs_skip_corrected": 0.18583382415243577,
+   "infidelity_vs_skip_uncorrected": 0.4935768553841846,
+   "survival": 0.7320160322688911
+  },
+  "control_both_live": [
+   3.6549999999999994e-05,
+   3.275000000000001e-05,
+   0.0011145
+  ],
+  "pair_marginal_xyz": [
+   3.5758665327070034e-05,
+   3.575866532707004e-05,
+   0.0011193616948297568
+  ]
+ },
+ "qq": {
+  "survival": 0.9974914928972098,
+  "process_infidelity": 0.004360569289984628,
+  "twirl_residual": 0.012213191244140654,
+  "pauli_total": 0.0018567197819554307
+ }
+}

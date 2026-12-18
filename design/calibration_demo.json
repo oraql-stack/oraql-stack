@@ -1,0 +1,19 @@
+{
+ "ramsey_update": {
+  "update": {
+   "name": "t2star_rydberg_us",
+   "old_value": 3.0,
+   "new_value": 2.482758620689655,
+   "unit": "us",
+   "prior_weight": 0.13793103448275862
+  },
+  "F_before": 0.9966889901749056,
+  "F_after": 0.996325869069332
+ },
+ "inverse": {
+  "t2star_rydberg_us": 1.627059933008236,
+  "rydberg_lifetime_us": 30.888731167614846,
+  "F_target": 0.9948
+ },
+ "bounds": "enforced: update of t2star_rydberg_us to 51.5 leaves [0.5,20]"
+}

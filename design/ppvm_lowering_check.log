@@ -1,0 +1,19 @@
+== 1. conventions between NativeProgram, Stim text, GT and PS ==
+PASS two-qubit entry 1 is IY: <Z0>,<Z1> analytic 1.0,0.8; PS exact 1.0000,0.8000; GT sampled 1.0000,0.7964
+PASS two-qubit entry 3 is XI: <Z0>,<Z1> analytic 0.8,1.0; PS exact 0.8000,1.0000; GT sampled 0.7964,1.0000
+PASS two-qubit entry 14 is ZZ: <Z0>,<Z1> analytic 1.0,1.0; PS exact 1.0000,1.0000; GT sampled 1.0000,1.0000
+PASS explicit 15-key order starts IX IY IZ XI (helper `two_qubit_pauli_error_probabilities` is not used)
+PASS rotation chain rx,r,ry,rz,rx: matrix <Z> 0.29689, PS 0.29689 (reverse order), GT 0.29330+-0.00478
+PASS amplitude damping gamma=0.2, state ry(1.0): X-type readout exact -0.752635 equals twirl -0.752635
+PASS amplitude damping gamma=0.2, state ry(1.0): Z readout exact 0.632242, twirl 0.432242, difference 0.200000 = gamma (non-unital part dropped, as stated in the spec)
+PASS amplitude damping gamma=0.2, state ry(0.4): X-type readout exact -0.348306 equals twirl -0.348306
+PASS amplitude damping gamma=0.2, state ry(0.4): Z readout exact 0.936849, twirl 0.736849, difference 0.200000 = gamma (non-unital part dropped, as stated in the spec)
+PASS correlated_loss [p0,p1,p2]=[0.02, 0.03, 0.5]: GT survival 0.92071+-0.00085, LPS 0.92000, formula 1-2*p1-p0 = 0.92000
+PASS LPS <Z0> with loss 0.3 on atom 1 only = 0.7000: expectation is survival weighted over ALL atoms
+PASS noiseless GHZ basis z: emit_mode auto -> stim_text, Z^4 parity = 1.0
+PASS noiseless GHZ basis x: emit_mode auto -> stim_text, Z^4 parity = 1.0
+PASS auto emit mode picks python_api when the program has loss
+PASS auto emit mode picks python_api for a non-Clifford angle
+PASS ry(pi/2) is written as SQRT_Y in Stim text
+
+ALL PASS

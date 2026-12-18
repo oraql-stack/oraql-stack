@@ -1,0 +1,36 @@
+B9 screen: fastest feasible round 5583 us, default 5983 us; 0 variants need no split
+B9 0 cached, 32 to run, 3 workers
+B9 [1/32 1s] B9 r=1 z v=True loss=False x1 all {'aod_split': True, 'cat': {'layers': [[[0, 1]], [[0, 2], [1, 3]]], 'verify': [2, 3]}}: acc=0.9261 pL=1.404e-04
+B9 [2/32 1s] B9 r=2 z v=True loss=False x1 all {'aod_split': True, 'cat': {'layers': [[[0, 1]], [[0, 2], [1, 3]]], 'verify': [2, 3]}}: acc=0.8335 pL=2.280e-04
+B9 [3/32 2s] B9 r=3 z v=True loss=False x1 all {'aod_split': True, 'cat': {'layers': [[[0, 1]], [[0, 2], [1, 3]]], 'verify': [2, 3]}}: acc=0.7654 pL=1.699e-04
+B9 [4/32 21s] B9 r=1 z v=True loss=True x1 all {'aod_split': True, 'cat': {'layers': [[[0, 1]], [[0, 2], [1, 3]]], 'verify': [2, 3]}}: acc=0.8284 pL=2.052e-04
+B9 [5/32 22s] B9 r=4 z v=True loss=False x1 all {'aod_split': True, 'cat': {'layers': [[[0, 1]], [[0, 2], [1, 3]]], 'verify': [2, 3]}}: acc=0.6970 pL=2.798e-04
+B9 [6/32 39s] B9 r=2 z v=True loss=True x1 all {'aod_split': True, 'cat': {'layers': [[[0, 1]], [[0, 2], [1, 3]]], 'verify': [2, 3]}}: acc=0.6679 pL=1.797e-04
+B9 [7/32 39s] B9 r=1 z v=True loss=False x1 all {'aod_split': True, 'cat': {'layers': [[[0, 2]], [[0, 1], [2, 3]]], 'verify': [0, 2]}}: acc=0.9318 pL=2.576e-04
+B9 [8/32 58s] B9 r=3 z v=True loss=True x1 all {'aod_split': True, 'cat': {'layers': [[[0, 1]], [[0, 2], [1, 3]]], 'verify': [2, 3]}}: acc=0.5437 pL=2.575e-04
+B9 [9/32 58s] B9 r=2 z v=True loss=False x1 all {'aod_split': True, 'cat': {'layers': [[[0, 2]], [[0, 1], [2, 3]]], 'verify': [0, 2]}}: acc=0.8408 pL=2.200e-04
+B9 [10/32 59s] B9 r=1 z v=True loss=True x1 all {'aod_split': True, 'cat': {'layers': [[[0, 2]], [[0, 1], [2, 3]]], 'verify': [0, 2]}}: acc=0.8339 pL=1.199e-04
+B9 [11/32 60s] B9 r=3 z v=True loss=False x1 all {'aod_split': True, 'cat': {'layers': [[[0, 2]], [[0, 1], [2, 3]]], 'verify': [0, 2]}}: acc=0.7698 pL=3.378e-04
+B9 [12/32 168s] B9 r=2 z v=True loss=True x1 all {'aod_split': True, 'cat': {'layers': [[[0, 2]], [[0, 1], [2, 3]]], 'verify': [0, 2]}}: acc=0.6714 pL=3.277e-04
+B9 [13/32 170s] B9 r=4 z v=True loss=False x1 all {'aod_split': True, 'cat': {'layers': [[[0, 2]], [[0, 1], [2, 3]]], 'verify': [0, 2]}}: acc=0.7034 pL=4.336e-04
+B9 [14/32 171s] B9 r=4 z v=True loss=True x1 all {'aod_split': True, 'cat': {'layers': [[[0, 1]], [[0, 2], [1, 3]]], 'verify': [2, 3]}}: acc=0.4489 pL=2.896e-04
+B9 [15/32 172s] B9 r=1 z v=True loss=False x1 all {'aod_split': True, 'cat': {'layers': [[[0, 2]], [[0, 1], [2, 3]]], 'verify': [0, 3]}}: acc=0.9291 pL=1.722e-04
+B9 [16/32 193s] B9 r=3 z v=True loss=True x1 all {'aod_split': True, 'cat': {'layers': [[[0, 2]], [[0, 1], [2, 3]]], 'verify': [0, 2]}}: acc=0.5574 pL=1.973e-04
+B9 [17/32 193s] B9 r=2 z v=True loss=False x1 all {'aod_split': True, 'cat': {'layers': [[[0, 2]], [[0, 1], [2, 3]]], 'verify': [0, 3]}}: acc=0.8363 pL=1.794e-04
+B9 [18/32 195s] B9 r=1 z v=True loss=True x1 all {'aod_split': True, 'cat': {'layers': [[[0, 2]], [[0, 1], [2, 3]]], 'verify': [0, 3]}}: acc=0.8314 pL=1.804e-04
+B9 [19/32 196s] B9 r=3 z v=True loss=False x1 all {'aod_split': True, 'cat': {'layers': [[[0, 2]], [[0, 1], [2, 3]]], 'verify': [0, 3]}}: acc=0.7655 pL=1.633e-04
+B9 [20/32 235s] B9 r=2 z v=True loss=True x1 all {'aod_split': True, 'cat': {'layers': [[[0, 2]], [[0, 1], [2, 3]]], 'verify': [0, 3]}}: acc=0.6733 pL=2.673e-04
+B9 [21/32 236s] B9 r=4 z v=True loss=False x1 all {'aod_split': True, 'cat': {'layers': [[[0, 2]], [[0, 1], [2, 3]]], 'verify': [0, 3]}}: acc=0.7029 pL=3.201e-04
+B9 [22/32 252s] B9 r=4 z v=True loss=True x1 all {'aod_split': True, 'cat': {'layers': [[[0, 2]], [[0, 1], [2, 3]]], 'verify': [0, 2]}}: acc=0.4557 pL=5.706e-04
+B9 [23/32 253s] B9 r=1 z v=True loss=False x1 all {'aod_split': True}: acc=0.9287 pL=1.938e-04
+B9 [24/32 256s] B9 r=3 z v=True loss=True x1 all {'aod_split': True, 'cat': {'layers': [[[0, 2]], [[0, 1], [2, 3]]], 'verify': [0, 3]}}: acc=0.5525 pL=3.258e-04
+B9 [25/32 256s] B9 r=2 z v=True loss=False x1 all {'aod_split': True}: acc=0.8342 pL=1.978e-04
+B9 [26/32 272s] B9 r=1 z v=True loss=True x1 all {'aod_split': True}: acc=0.8299 pL=1.687e-04
+B9 [27/32 273s] B9 r=3 z v=True loss=False x1 all {'aod_split': True}: acc=0.7617 pL=2.560e-04
+B9 [28/32 294s] B9 r=2 z v=True loss=True x1 all {'aod_split': True}: acc=0.6721 pL=1.637e-04
+B9 [29/32 295s] B9 r=4 z v=True loss=False x1 all {'aod_split': True}: acc=0.6989 pL=3.005e-04
+B9 [30/32 310s] B9 r=4 z v=True loss=True x1 all {'aod_split': True, 'cat': {'layers': [[[0, 2]], [[0, 1], [2, 3]]], 'verify': [0, 3]}}: acc=0.4561 pL=3.727e-04
+B9 [31/32 329s] B9 r=3 z v=True loss=True x1 all {'aod_split': True}: acc=0.5526 pL=1.629e-04
+B9 [32/32 367s] B9 r=4 z v=True loss=True x1 all {'aod_split': True}: acc=0.4514 pL=1.994e-04
+B9 done in 367 s: {"screen_best": [{"cat": {"layers": [[[0, 1]], [[0, 2], [1, 3]]], "verify": [2, 3]}, "round_us": 5582.970426339187, "passes_per_round": 22, "infeasible_unsplit": 8}, {"cat": {"layers": [[[0, 2]], [[0, 1], [2, 3]]], "verify": [0, 2]}, "round_us": 5582.970426339187, "passes_per_round": 22, "infeasible_unsplit": 8}, {"cat": {"layers": [[[0, 2]], [[0, 1], [2, 3]]], "verify": [0, 3]}, "round_us": 5582.970426339187, "passes_per_round": 22, "infeasible_unsplit": 8}, {"cat": {"layers": [[[0, 2]], [[0, 1], [2, 3]]], "verify": [1, 2]}, "round_us": 5582.970426339187, "passes_per_round": 22, "infeasible_u
+exit 0

@@ -1,0 +1,122 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nadsl.local/schemas/program_document.json",
+  "$defs": {
+    "ProgramDocument": {
+      "type": "object",
+      "description": "Structured form of a DSL program. The builder produces it, the printer renders it, the parser reads it back. Lives at L4.",
+      "properties": {
+        "format_version": {
+          "type": "string",
+          "description": "semver of this schema (`versions.py`, `program_document.json`)",
+          "pattern": "^0\\.[0-9]+\\.[0-9]+$"
+        },
+        "dialect": {
+          "enum": [
+            "nadsl",
+            "stim",
+            "bloqade_squin",
+            "openqasm3"
+          ],
+          "description": "dialect of `text`"
+        },
+        "n_qubits": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 2048
+        },
+        "statements": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Statement"
+          }
+        },
+        "text": {
+          "type": "string",
+          "description": "canonical printed form, `parse(text)` reproduces `statements`"
+        },
+        "echo": {
+          "type": "boolean",
+          "description": "optional (format 0.2): echo long waits; absent means true when the CalibrationRecord has an echo model"
+        },
+        "echo_min_us": {
+          "type": "number",
+          "minimum": 0,
+          "x-unit": "us",
+          "description": "optional (format 0.2): the circuit layer's echo crossover, overruling the record's `idle.echo.crossover_us`"
+        }
+      },
+      "required": [
+        "format_version",
+        "dialect",
+        "n_qubits",
+        "statements",
+        "text"
+      ],
+      "additionalProperties": false
+    },
+    "Statement": {
+      "type": "object",
+      "description": "One statement of the program. An `annotation` named `round` with `args` [r] (format 0.2) starts syndrome round r: the compiler tags the ops of the statements after it with `round_index` r.",
+      "properties": {
+        "kind": {
+          "enum": [
+            "gate",
+            "noise",
+            "loss",
+            "measure",
+            "reset",
+            "feed_forward",
+            "detector",
+            "observable",
+            "tick",
+            "repeat",
+            "annotation"
+          ]
+        },
+        "name": {
+          "type": "string",
+          "description": "lower case op name, PPVM or Stim spelling"
+        },
+        "targets": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          },
+          "description": "circuit qubit ids, or measurement offsets for detectors"
+        },
+        "args": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "x-unit": "rad for angles, 1 for probabilities",
+          "description": "arguments"
+        },
+        "condition": {
+          "type": "string",
+          "description": "feed-forward predicate, for example `rec[-1]` or `lost(3)`"
+        },
+        "body": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          },
+          "description": "statement indices inside a `repeat`"
+        },
+        "repeat_count": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "kind",
+        "name",
+        "targets"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "title": "ProgramDocument",
+  "$ref": "#/$defs/ProgramDocument"
+}

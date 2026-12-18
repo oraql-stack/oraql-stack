@@ -1,0 +1,6 @@
+PASS A3 Python-API path against sample_stim, loss-free: 32 comparisons, max |z| 1.70
+PASS A4 loss-only acceptance equals the exact survival product: max |z| 1.55
+PASS A4 per-atom lost fraction against analytic survival: 136 atom-configs, max |z| 3.22 (bound 4: many comparisons)
+PASS A4 LOST persists: no later measurement of a lost atom reads 0 or 1
+ALL OK
+exit 0

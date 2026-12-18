@@ -1,0 +1,150 @@
+{
+ "code": "css_4_2_2",
+ "pulse": "time_optimal_two_pulse",
+ "rows": [
+  {
+   "params": {},
+   "rounds": 1,
+   "twirled": 0.0001762776425904476,
+   "lindblad": 0.00017774328524734268,
+   "ratio": 1.0083143990091827,
+   "verdict": "adequate"
+  },
+  {
+   "params": {},
+   "rounds": 2,
+   "twirled": 0.00020832758271941107,
+   "lindblad": 0.0002114894066690783,
+   "ratio": 1.0151771738931268,
+   "verdict": "adequate"
+  },
+  {
+   "params": {},
+   "rounds": 4,
+   "twirled": 0.000338226603501573,
+   "lindblad": 0.000346508676331651,
+   "ratio": 1.024486757529821,
+   "verdict": "adequate"
+  },
+  {
+   "params": {
+    "omega_rel": 0.02
+   },
+   "rounds": 1,
+   "twirled": 0.00017708172337615048,
+   "lindblad": 0.0001782322446244918,
+   "ratio": 1.0064971202358213,
+   "verdict": "adequate"
+  },
+  {
+   "params": {
+    "omega_rel": 0.02
+   },
+   "rounds": 2,
+   "twirled": 0.000208446487200553,
+   "lindblad": 0.00021166446326992548,
+   "ratio": 1.0154379002140552,
+   "verdict": "adequate"
+  },
+  {
+   "params": {
+    "omega_rel": 0.02
+   },
+   "rounds": 4,
+   "twirled": 0.0003384097615510109,
+   "lindblad": 0.00034691985956039503,
+   "ratio": 1.0251473183586086,
+   "verdict": "adequate"
+  },
+  {
+   "params": {
+    "omega_rel": 0.05
+   },
+   "rounds": 1,
+   "twirled": 0.00029574420732921393,
+   "lindblad": 0.0002971227504547508,
+   "ratio": 1.0046612683913105,
+   "verdict": "adequate"
+  },
+  {
+   "params": {
+    "omega_rel": 0.05
+   },
+   "rounds": 2,
+   "twirled": 0.0003285099331354737,
+   "lindblad": 0.0004167553067636284,
+   "ratio": 1.2686231517747235,
+   "verdict": "marginal"
+  },
+  {
+   "params": {
+    "omega_rel": 0.05
+   },
+   "rounds": 4,
+   "twirled": 0.0005598610214919075,
+   "lindblad": 0.000816793661702631,
+   "ratio": 1.4589221795188636,
+   "verdict": "inadequate"
+  },
+  {
+   "params": {
+    "phase_rad": 0.05
+   },
+   "rounds": 1,
+   "twirled": 0.0002210904528745646,
+   "lindblad": 0.00021967816361856505,
+   "ratio": 0.9936121653484477,
+   "verdict": "adequate"
+  },
+  {
+   "params": {
+    "phase_rad": 0.05
+   },
+   "rounds": 2,
+   "twirled": 0.0002541819119083837,
+   "lindblad": 0.0002757546323863919,
+   "ratio": 1.0848711866082108,
+   "verdict": "adequate"
+  },
+  {
+   "params": {
+    "phase_rad": 0.05
+   },
+   "rounds": 4,
+   "twirled": 0.0004228858902356285,
+   "lindblad": 0.0004799787085635468,
+   "ratio": 1.1350076217868292,
+   "verdict": "marginal"
+  },
+  {
+   "params": {
+    "phase_rad": 0.15
+   },
+   "rounds": 1,
+   "twirled": 0.0005773328324116243,
+   "lindblad": 0.0006473777100429067,
+   "ratio": 1.1213249510489336,
+   "verdict": "marginal"
+  },
+  {
+   "params": {
+    "phase_rad": 0.15
+   },
+   "rounds": 2,
+   "twirled": 0.000640088292638653,
+   "lindblad": 0.0013508782120248955,
+   "ratio": 2.1104560535799433,
+   "verdict": "inadequate"
+  },
+  {
+   "params": {
+    "phase_rad": 0.15
+   },
+   "rounds": 4,
+   "twirled": 0.0011332667464450785,
+   "lindblad": 0.003215836384785945,
+   "ratio": 2.83766941443719,
+   "verdict": "inadequate"
+  }
+ ]
+}

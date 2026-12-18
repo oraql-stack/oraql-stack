@@ -1,0 +1,5146 @@
+{
+"422_r1_z_v1": {
+"schema_version": "0.1.0",
+"blocks": [
+{
+"block_id": 0,
+"code": "css_4_2_2",
+"distance": 2,
+"data_qubits": [
+0,
+1,
+2,
+3
+],
+"ancilla_qubits": [
+4,
+5,
+6,
+7,
+8
+],
+"rounds": 1,
+"stabilizers": [
+"XXXX",
+"ZZZZ"
+]
+}
+],
+"detectors": [
+{
+"id": 0,
+"meas_indices": [
+0
+],
+"coords": [
+0.0,
+2.0
+]
+},
+{
+"id": 1,
+"meas_indices": [
+1,
+2,
+3,
+4
+],
+"coords": [
+0.0,
+0.0
+]
+},
+{
+"id": 2,
+"meas_indices": [
+5
+],
+"coords": [
+0.0,
+3.0
+]
+},
+{
+"id": 3,
+"meas_indices": [
+1,
+2,
+3,
+4,
+10,
+11,
+12,
+13
+],
+"coords": [
+1.0,
+4.0
+]
+}
+],
+"observables": [
+{
+"id": 0,
+"meas_indices": [
+10,
+11
+]
+},
+{
+"id": 1,
+"meas_indices": [
+10,
+12
+]
+}
+],
+"loss_policy": "postselect",
+"circuit_ref": "0a15de14a7fdaeb6"
+},
+"422_r1_z_v0": {
+"schema_version": "0.1.0",
+"blocks": [
+{
+"block_id": 0,
+"code": "css_4_2_2",
+"distance": 2,
+"data_qubits": [
+0,
+1,
+2,
+3
+],
+"ancilla_qubits": [
+4,
+5,
+6,
+7
+],
+"rounds": 1,
+"stabilizers": [
+"XXXX",
+"ZZZZ"
+]
+}
+],
+"detectors": [
+{
+"id": 0,
+"meas_indices": [
+0,
+1,
+2,
+3
+],
+"coords": [
+0.0,
+0.0
+]
+},
+{
+"id": 1,
+"meas_indices": [
+0,
+1,
+2,
+3,
+8,
+9,
+10,
+11
+],
+"coords": [
+1.0,
+4.0
+]
+}
+],
+"observables": [
+{
+"id": 0,
+"meas_indices": [
+8,
+9
+]
+},
+{
+"id": 1,
+"meas_indices": [
+8,
+10
+]
+}
+],
+"loss_policy": "postselect",
+"circuit_ref": "026cfe388b45a2f8"
+},
+"bs_r1_z": {
+"schema_version": "0.1.0",
+"blocks": [
+{
+"block_id": 0,
+"code": "bacon_shor",
+"distance": 4,
+"data_qubits": [
+0,
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15
+],
+"ancilla_qubits": [
+16,
+17,
+18,
+19,
+20,
+21,
+22,
+23,
+24,
+25,
+26,
+27
+],
+"rounds": 1,
+"stabilizers": [
+"XXXXXXXXIIIIIIII",
+"IIIIXXXXXXXXIIII",
+"IIIIIIIIXXXXXXXX",
+"ZZIIZZIIZZIIZZII",
+"IZZIIZZIIZZIIZZI",
+"IIZZIIZZIIZZIIZZ"
+]
+}
+],
+"detectors": [
+{
+"id": 0,
+"meas_indices": [
+12,
+15,
+18,
+21
+],
+"coords": [
+0.0,
+1.0,
+0.0
+]
+},
+{
+"id": 1,
+"meas_indices": [
+13,
+16,
+19,
+22
+],
+"coords": [
+0.0,
+1.0,
+1.0
+]
+},
+{
+"id": 2,
+"meas_indices": [
+14,
+17,
+20,
+23
+],
+"coords": [
+0.0,
+1.0,
+2.0
+]
+},
+{
+"id": 3,
+"meas_indices": [
+12,
+15,
+18,
+21,
+24,
+25,
+28,
+29,
+32,
+33,
+36,
+37
+],
+"coords": [
+1.0,
+2.0,
+0.0
+]
+},
+{
+"id": 4,
+"meas_indices": [
+13,
+16,
+19,
+22,
+25,
+26,
+29,
+30,
+33,
+34,
+37,
+38
+],
+"coords": [
+1.0,
+2.0,
+1.0
+]
+},
+{
+"id": 5,
+"meas_indices": [
+14,
+17,
+20,
+23,
+26,
+27,
+30,
+31,
+34,
+35,
+38,
+39
+],
+"coords": [
+1.0,
+2.0,
+2.0
+]
+}
+],
+"observables": [
+{
+"id": 0,
+"meas_indices": [
+24,
+28,
+32,
+36
+]
+}
+],
+"loss_policy": "erasure_decode",
+"circuit_ref": "1204f1fb062a420d"
+},
+"422_r1_x_v1": {
+"schema_version": "0.1.0",
+"blocks": [
+{
+"block_id": 0,
+"code": "css_4_2_2",
+"distance": 2,
+"data_qubits": [
+0,
+1,
+2,
+3
+],
+"ancilla_qubits": [
+4,
+5,
+6,
+7,
+8
+],
+"rounds": 1,
+"stabilizers": [
+"XXXX",
+"ZZZZ"
+]
+}
+],
+"detectors": [
+{
+"id": 0,
+"meas_indices": [
+0
+],
+"coords": [
+0.0,
+2.0
+]
+},
+{
+"id": 1,
+"meas_indices": [
+5
+],
+"coords": [
+0.0,
+3.0
+]
+},
+{
+"id": 2,
+"meas_indices": [
+6,
+7,
+8,
+9
+],
+"coords": [
+0.0,
+1.0
+]
+},
+{
+"id": 3,
+"meas_indices": [
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13
+],
+"coords": [
+1.0,
+4.0
+]
+}
+],
+"observables": [
+{
+"id": 0,
+"meas_indices": [
+10,
+12
+]
+},
+{
+"id": 1,
+"meas_indices": [
+10,
+11
+]
+}
+],
+"loss_policy": "postselect",
+"circuit_ref": "d5a8d996bf770984"
+},
+"422_r1_x_v0": {
+"schema_version": "0.1.0",
+"blocks": [
+{
+"block_id": 0,
+"code": "css_4_2_2",
+"distance": 2,
+"data_qubits": [
+0,
+1,
+2,
+3
+],
+"ancilla_qubits": [
+4,
+5,
+6,
+7
+],
+"rounds": 1,
+"stabilizers": [
+"XXXX",
+"ZZZZ"
+]
+}
+],
+"detectors": [
+{
+"id": 0,
+"meas_indices": [
+4,
+5,
+6,
+7
+],
+"coords": [
+0.0,
+1.0
+]
+},
+{
+"id": 1,
+"meas_indices": [
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11
+],
+"coords": [
+1.0,
+4.0
+]
+}
+],
+"observables": [
+{
+"id": 0,
+"meas_indices": [
+8,
+10
+]
+},
+{
+"id": 1,
+"meas_indices": [
+8,
+9
+]
+}
+],
+"loss_policy": "postselect",
+"circuit_ref": "01d1c537fc4bf9d6"
+},
+"bs_r1_x": {
+"schema_version": "0.1.0",
+"blocks": [
+{
+"block_id": 0,
+"code": "bacon_shor",
+"distance": 4,
+"data_qubits": [
+0,
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15
+],
+"ancilla_qubits": [
+16,
+17,
+18,
+19,
+20,
+21,
+22,
+23,
+24,
+25,
+26,
+27
+],
+"rounds": 1,
+"stabilizers": [
+"XXXXXXXXIIIIIIII",
+"IIIIXXXXXXXXIIII",
+"IIIIIIIIXXXXXXXX",
+"ZZIIZZIIZZIIZZII",
+"IZZIIZZIIZZIIZZI",
+"IIZZIIZZIIZZIIZZ"
+]
+}
+],
+"detectors": [
+{
+"id": 0,
+"meas_indices": [
+0,
+1,
+2,
+3
+],
+"coords": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"id": 1,
+"meas_indices": [
+4,
+5,
+6,
+7
+],
+"coords": [
+0.0,
+0.0,
+1.0
+]
+},
+{
+"id": 2,
+"meas_indices": [
+8,
+9,
+10,
+11
+],
+"coords": [
+0.0,
+0.0,
+2.0
+]
+},
+{
+"id": 3,
+"meas_indices": [
+0,
+1,
+2,
+3,
+24,
+25,
+26,
+27,
+28,
+29,
+30,
+31
+],
+"coords": [
+1.0,
+2.0,
+0.0
+]
+},
+{
+"id": 4,
+"meas_indices": [
+4,
+5,
+6,
+7,
+28,
+29,
+30,
+31,
+32,
+33,
+34,
+35
+],
+"coords": [
+1.0,
+2.0,
+1.0
+]
+},
+{
+"id": 5,
+"meas_indices": [
+8,
+9,
+10,
+11,
+32,
+33,
+34,
+35,
+36,
+37,
+38,
+39
+],
+"coords": [
+1.0,
+2.0,
+2.0
+]
+}
+],
+"observables": [
+{
+"id": 0,
+"meas_indices": [
+24,
+25,
+26,
+27
+]
+}
+],
+"loss_policy": "erasure_decode",
+"circuit_ref": "563f4662f66c0842"
+},
+"422_r2_z_v1": {
+"schema_version": "0.1.0",
+"blocks": [
+{
+"block_id": 0,
+"code": "css_4_2_2",
+"distance": 2,
+"data_qubits": [
+0,
+1,
+2,
+3
+],
+"ancilla_qubits": [
+4,
+5,
+6,
+7,
+8
+],
+"rounds": 2,
+"stabilizers": [
+"XXXX",
+"ZZZZ"
+]
+}
+],
+"detectors": [
+{
+"id": 0,
+"meas_indices": [
+0
+],
+"coords": [
+0.0,
+2.0
+]
+},
+{
+"id": 1,
+"meas_indices": [
+1,
+2,
+3,
+4
+],
+"coords": [
+0.0,
+0.0
+]
+},
+{
+"id": 2,
+"meas_indices": [
+5
+],
+"coords": [
+0.0,
+3.0
+]
+},
+{
+"id": 3,
+"meas_indices": [
+10
+],
+"coords": [
+1.0,
+2.0
+]
+},
+{
+"id": 4,
+"meas_indices": [
+1,
+2,
+3,
+4,
+11,
+12,
+13,
+14
+],
+"coords": [
+1.0,
+0.0
+]
+},
+{
+"id": 5,
+"meas_indices": [
+15
+],
+"coords": [
+1.0,
+3.0
+]
+},
+{
+"id": 6,
+"meas_indices": [
+6,
+7,
+8,
+9,
+16,
+17,
+18,
+19
+],
+"coords": [
+1.0,
+1.0
+]
+},
+{
+"id": 7,
+"meas_indices": [
+11,
+12,
+13,
+14,
+20,
+21,
+22,
+23
+],
+"coords": [
+2.0,
+4.0
+]
+}
+],
+"observables": [
+{
+"id": 0,
+"meas_indices": [
+20,
+21
+]
+},
+{
+"id": 1,
+"meas_indices": [
+20,
+22
+]
+}
+],
+"loss_policy": "postselect",
+"circuit_ref": "9465540a2257cf77"
+},
+"422_r2_z_v0": {
+"schema_version": "0.1.0",
+"blocks": [
+{
+"block_id": 0,
+"code": "css_4_2_2",
+"distance": 2,
+"data_qubits": [
+0,
+1,
+2,
+3
+],
+"ancilla_qubits": [
+4,
+5,
+6,
+7
+],
+"rounds": 2,
+"stabilizers": [
+"XXXX",
+"ZZZZ"
+]
+}
+],
+"detectors": [
+{
+"id": 0,
+"meas_indices": [
+0,
+1,
+2,
+3
+],
+"coords": [
+0.0,
+0.0
+]
+},
+{
+"id": 1,
+"meas_indices": [
+0,
+1,
+2,
+3,
+8,
+9,
+10,
+11
+],
+"coords": [
+1.0,
+0.0
+]
+},
+{
+"id": 2,
+"meas_indices": [
+4,
+5,
+6,
+7,
+12,
+13,
+14,
+15
+],
+"coords": [
+1.0,
+1.0
+]
+},
+{
+"id": 3,
+"meas_indices": [
+8,
+9,
+10,
+11,
+16,
+17,
+18,
+19
+],
+"coords": [
+2.0,
+4.0
+]
+}
+],
+"observables": [
+{
+"id": 0,
+"meas_indices": [
+16,
+17
+]
+},
+{
+"id": 1,
+"meas_indices": [
+16,
+18
+]
+}
+],
+"loss_policy": "postselect",
+"circuit_ref": "057339f7c90d2019"
+},
+"bs_r2_z": {
+"schema_version": "0.1.0",
+"blocks": [
+{
+"block_id": 0,
+"code": "bacon_shor",
+"distance": 4,
+"data_qubits": [
+0,
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15
+],
+"ancilla_qubits": [
+16,
+17,
+18,
+19,
+20,
+21,
+22,
+23,
+24,
+25,
+26,
+27
+],
+"rounds": 2,
+"stabilizers": [
+"XXXXXXXXIIIIIIII",
+"IIIIXXXXXXXXIIII",
+"IIIIIIIIXXXXXXXX",
+"ZZIIZZIIZZIIZZII",
+"IZZIIZZIIZZIIZZI",
+"IIZZIIZZIIZZIIZZ"
+]
+}
+],
+"detectors": [
+{
+"id": 0,
+"meas_indices": [
+12,
+15,
+18,
+21
+],
+"coords": [
+0.0,
+1.0,
+0.0
+]
+},
+{
+"id": 1,
+"meas_indices": [
+13,
+16,
+19,
+22
+],
+"coords": [
+0.0,
+1.0,
+1.0
+]
+},
+{
+"id": 2,
+"meas_indices": [
+14,
+17,
+20,
+23
+],
+"coords": [
+0.0,
+1.0,
+2.0
+]
+},
+{
+"id": 3,
+"meas_indices": [
+0,
+1,
+2,
+3,
+24,
+25,
+26,
+27
+],
+"coords": [
+1.0,
+0.0,
+0.0
+]
+},
+{
+"id": 4,
+"meas_indices": [
+4,
+5,
+6,
+7,
+28,
+29,
+30,
+31
+],
+"coords": [
+1.0,
+0.0,
+1.0
+]
+},
+{
+"id": 5,
+"meas_indices": [
+8,
+9,
+10,
+11,
+32,
+33,
+34,
+35
+],
+"coords": [
+1.0,
+0.0,
+2.0
+]
+},
+{
+"id": 6,
+"meas_indices": [
+12,
+15,
+18,
+21,
+36,
+39,
+42,
+45
+],
+"coords": [
+1.0,
+1.0,
+0.0
+]
+},
+{
+"id": 7,
+"meas_indices": [
+13,
+16,
+19,
+22,
+37,
+40,
+43,
+46
+],
+"coords": [
+1.0,
+1.0,
+1.0
+]
+},
+{
+"id": 8,
+"meas_indices": [
+14,
+17,
+20,
+23,
+38,
+41,
+44,
+47
+],
+"coords": [
+1.0,
+1.0,
+2.0
+]
+},
+{
+"id": 9,
+"meas_indices": [
+36,
+39,
+42,
+45,
+48,
+49,
+52,
+53,
+56,
+57,
+60,
+61
+],
+"coords": [
+2.0,
+2.0,
+0.0
+]
+},
+{
+"id": 10,
+"meas_indices": [
+37,
+40,
+43,
+46,
+49,
+50,
+53,
+54,
+57,
+58,
+61,
+62
+],
+"coords": [
+2.0,
+2.0,
+1.0
+]
+},
+{
+"id": 11,
+"meas_indices": [
+38,
+41,
+44,
+47,
+50,
+51,
+54,
+55,
+58,
+59,
+62,
+63
+],
+"coords": [
+2.0,
+2.0,
+2.0
+]
+}
+],
+"observables": [
+{
+"id": 0,
+"meas_indices": [
+48,
+52,
+56,
+60
+]
+}
+],
+"loss_policy": "erasure_decode",
+"circuit_ref": "0515ccf3a4f2473c"
+},
+"422_r2_x_v1": {
+"schema_version": "0.1.0",
+"blocks": [
+{
+"block_id": 0,
+"code": "css_4_2_2",
+"distance": 2,
+"data_qubits": [
+0,
+1,
+2,
+3
+],
+"ancilla_qubits": [
+4,
+5,
+6,
+7,
+8
+],
+"rounds": 2,
+"stabilizers": [
+"XXXX",
+"ZZZZ"
+]
+}
+],
+"detectors": [
+{
+"id": 0,
+"meas_indices": [
+0
+],
+"coords": [
+0.0,
+2.0
+]
+},
+{
+"id": 1,
+"meas_indices": [
+5
+],
+"coords": [
+0.0,
+3.0
+]
+},
+{
+"id": 2,
+"meas_indices": [
+6,
+7,
+8,
+9
+],
+"coords": [
+0.0,
+1.0
+]
+},
+{
+"id": 3,
+"meas_indices": [
+10
+],
+"coords": [
+1.0,
+2.0
+]
+},
+{
+"id": 4,
+"meas_indices": [
+1,
+2,
+3,
+4,
+11,
+12,
+13,
+14
+],
+"coords": [
+1.0,
+0.0
+]
+},
+{
+"id": 5,
+"meas_indices": [
+15
+],
+"coords": [
+1.0,
+3.0
+]
+},
+{
+"id": 6,
+"meas_indices": [
+6,
+7,
+8,
+9,
+16,
+17,
+18,
+19
+],
+"coords": [
+1.0,
+1.0
+]
+},
+{
+"id": 7,
+"meas_indices": [
+16,
+17,
+18,
+19,
+20,
+21,
+22,
+23
+],
+"coords": [
+2.0,
+4.0
+]
+}
+],
+"observables": [
+{
+"id": 0,
+"meas_indices": [
+20,
+22
+]
+},
+{
+"id": 1,
+"meas_indices": [
+20,
+21
+]
+}
+],
+"loss_policy": "postselect",
+"circuit_ref": "d7a066dd9d87f864"
+},
+"422_r2_x_v0": {
+"schema_version": "0.1.0",
+"blocks": [
+{
+"block_id": 0,
+"code": "css_4_2_2",
+"distance": 2,
+"data_qubits": [
+0,
+1,
+2,
+3
+],
+"ancilla_qubits": [
+4,
+5,
+6,
+7
+],
+"rounds": 2,
+"stabilizers": [
+"XXXX",
+"ZZZZ"
+]
+}
+],
+"detectors": [
+{
+"id": 0,
+"meas_indices": [
+4,
+5,
+6,
+7
+],
+"coords": [
+0.0,
+1.0
+]
+},
+{
+"id": 1,
+"meas_indices": [
+0,
+1,
+2,
+3,
+8,
+9,
+10,
+11
+],
+"coords": [
+1.0,
+0.0
+]
+},
+{
+"id": 2,
+"meas_indices": [
+4,
+5,
+6,
+7,
+12,
+13,
+14,
+15
+],
+"coords": [
+1.0,
+1.0
+]
+},
+{
+"id": 3,
+"meas_indices": [
+12,
+13,
+14,
+15,
+16,
+17,
+18,
+19
+],
+"coords": [
+2.0,
+4.0
+]
+}
+],
+"observables": [
+{
+"id": 0,
+"meas_indices": [
+16,
+18
+]
+},
+{
+"id": 1,
+"meas_indices": [
+16,
+17
+]
+}
+],
+"loss_policy": "postselect",
+"circuit_ref": "8f95ef6bc42e1582"
+},
+"bs_r2_x": {
+"schema_version": "0.1.0",
+"blocks": [
+{
+"block_id": 0,
+"code": "bacon_shor",
+"distance": 4,
+"data_qubits": [
+0,
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15
+],
+"ancilla_qubits": [
+16,
+17,
+18,
+19,
+20,
+21,
+22,
+23,
+24,
+25,
+26,
+27
+],
+"rounds": 2,
+"stabilizers": [
+"XXXXXXXXIIIIIIII",
+"IIIIXXXXXXXXIIII",
+"IIIIIIIIXXXXXXXX",
+"ZZIIZZIIZZIIZZII",
+"IZZIIZZIIZZIIZZI",
+"IIZZIIZZIIZZIIZZ"
+]
+}
+],
+"detectors": [
+{
+"id": 0,
+"meas_indices": [
+0,
+1,
+2,
+3
+],
+"coords": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"id": 1,
+"meas_indices": [
+4,
+5,
+6,
+7
+],
+"coords": [
+0.0,
+0.0,
+1.0
+]
+},
+{
+"id": 2,
+"meas_indices": [
+8,
+9,
+10,
+11
+],
+"coords": [
+0.0,
+0.0,
+2.0
+]
+},
+{
+"id": 3,
+"meas_indices": [
+0,
+1,
+2,
+3,
+24,
+25,
+26,
+27
+],
+"coords": [
+1.0,
+0.0,
+0.0
+]
+},
+{
+"id": 4,
+"meas_indices": [
+4,
+5,
+6,
+7,
+28,
+29,
+30,
+31
+],
+"coords": [
+1.0,
+0.0,
+1.0
+]
+},
+{
+"id": 5,
+"meas_indices": [
+8,
+9,
+10,
+11,
+32,
+33,
+34,
+35
+],
+"coords": [
+1.0,
+0.0,
+2.0
+]
+},
+{
+"id": 6,
+"meas_indices": [
+12,
+15,
+18,
+21,
+36,
+39,
+42,
+45
+],
+"coords": [
+1.0,
+1.0,
+0.0
+]
+},
+{
+"id": 7,
+"meas_indices": [
+13,
+16,
+19,
+22,
+37,
+40,
+43,
+46
+],
+"coords": [
+1.0,
+1.0,
+1.0
+]
+},
+{
+"id": 8,
+"meas_indices": [
+14,
+17,
+20,
+23,
+38,
+41,
+44,
+47
+],
+"coords": [
+1.0,
+1.0,
+2.0
+]
+},
+{
+"id": 9,
+"meas_indices": [
+24,
+25,
+26,
+27,
+48,
+49,
+50,
+51,
+52,
+53,
+54,
+55
+],
+"coords": [
+2.0,
+2.0,
+0.0
+]
+},
+{
+"id": 10,
+"meas_indices": [
+28,
+29,
+30,
+31,
+52,
+53,
+54,
+55,
+56,
+57,
+58,
+59
+],
+"coords": [
+2.0,
+2.0,
+1.0
+]
+},
+{
+"id": 11,
+"meas_indices": [
+32,
+33,
+34,
+35,
+56,
+57,
+58,
+59,
+60,
+61,
+62,
+63
+],
+"coords": [
+2.0,
+2.0,
+2.0
+]
+}
+],
+"observables": [
+{
+"id": 0,
+"meas_indices": [
+48,
+49,
+50,
+51
+]
+}
+],
+"loss_policy": "erasure_decode",
+"circuit_ref": "6e2798a0f7ca8885"
+},
+"422_r3_z_v1": {
+"schema_version": "0.1.0",
+"blocks": [
+{
+"block_id": 0,
+"code": "css_4_2_2",
+"distance": 2,
+"data_qubits": [
+0,
+1,
+2,
+3
+],
+"ancilla_qubits": [
+4,
+5,
+6,
+7,
+8
+],
+"rounds": 3,
+"stabilizers": [
+"XXXX",
+"ZZZZ"
+]
+}
+],
+"detectors": [
+{
+"id": 0,
+"meas_indices": [
+0
+],
+"coords": [
+0.0,
+2.0
+]
+},
+{
+"id": 1,
+"meas_indices": [
+1,
+2,
+3,
+4
+],
+"coords": [
+0.0,
+0.0
+]
+},
+{
+"id": 2,
+"meas_indices": [
+5
+],
+"coords": [
+0.0,
+3.0
+]
+},
+{
+"id": 3,
+"meas_indices": [
+10
+],
+"coords": [
+1.0,
+2.0
+]
+},
+{
+"id": 4,
+"meas_indices": [
+1,
+2,
+3,
+4,
+11,
+12,
+13,
+14
+],
+"coords": [
+1.0,
+0.0
+]
+},
+{
+"id": 5,
+"meas_indices": [
+15
+],
+"coords": [
+1.0,
+3.0
+]
+},
+{
+"id": 6,
+"meas_indices": [
+6,
+7,
+8,
+9,
+16,
+17,
+18,
+19
+],
+"coords": [
+1.0,
+1.0
+]
+},
+{
+"id": 7,
+"meas_indices": [
+20
+],
+"coords": [
+2.0,
+2.0
+]
+},
+{
+"id": 8,
+"meas_indices": [
+11,
+12,
+13,
+14,
+21,
+22,
+23,
+24
+],
+"coords": [
+2.0,
+0.0
+]
+},
+{
+"id": 9,
+"meas_indices": [
+25
+],
+"coords": [
+2.0,
+3.0
+]
+},
+{
+"id": 10,
+"meas_indices": [
+16,
+17,
+18,
+19,
+26,
+27,
+28,
+29
+],
+"coords": [
+2.0,
+1.0
+]
+},
+{
+"id": 11,
+"meas_indices": [
+21,
+22,
+23,
+24,
+30,
+31,
+32,
+33
+],
+"coords": [
+3.0,
+4.0
+]
+}
+],
+"observables": [
+{
+"id": 0,
+"meas_indices": [
+30,
+31
+]
+},
+{
+"id": 1,
+"meas_indices": [
+30,
+32
+]
+}
+],
+"loss_policy": "postselect",
+"circuit_ref": "724f90fdb41fb20c"
+},
+"422_r3_z_v0": {
+"schema_version": "0.1.0",
+"blocks": [
+{
+"block_id": 0,
+"code": "css_4_2_2",
+"distance": 2,
+"data_qubits": [
+0,
+1,
+2,
+3
+],
+"ancilla_qubits": [
+4,
+5,
+6,
+7
+],
+"rounds": 3,
+"stabilizers": [
+"XXXX",
+"ZZZZ"
+]
+}
+],
+"detectors": [
+{
+"id": 0,
+"meas_indices": [
+0,
+1,
+2,
+3
+],
+"coords": [
+0.0,
+0.0
+]
+},
+{
+"id": 1,
+"meas_indices": [
+0,
+1,
+2,
+3,
+8,
+9,
+10,
+11
+],
+"coords": [
+1.0,
+0.0
+]
+},
+{
+"id": 2,
+"meas_indices": [
+4,
+5,
+6,
+7,
+12,
+13,
+14,
+15
+],
+"coords": [
+1.0,
+1.0
+]
+},
+{
+"id": 3,
+"meas_indices": [
+8,
+9,
+10,
+11,
+16,
+17,
+18,
+19
+],
+"coords": [
+2.0,
+0.0
+]
+},
+{
+"id": 4,
+"meas_indices": [
+12,
+13,
+14,
+15,
+20,
+21,
+22,
+23
+],
+"coords": [
+2.0,
+1.0
+]
+},
+{
+"id": 5,
+"meas_indices": [
+16,
+17,
+18,
+19,
+24,
+25,
+26,
+27
+],
+"coords": [
+3.0,
+4.0
+]
+}
+],
+"observables": [
+{
+"id": 0,
+"meas_indices": [
+24,
+25
+]
+},
+{
+"id": 1,
+"meas_indices": [
+24,
+26
+]
+}
+],
+"loss_policy": "postselect",
+"circuit_ref": "1ce7ff6ec68e15c6"
+},
+"bs_r3_z": {
+"schema_version": "0.1.0",
+"blocks": [
+{
+"block_id": 0,
+"code": "bacon_shor",
+"distance": 4,
+"data_qubits": [
+0,
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15
+],
+"ancilla_qubits": [
+16,
+17,
+18,
+19,
+20,
+21,
+22,
+23,
+24,
+25,
+26,
+27
+],
+"rounds": 3,
+"stabilizers": [
+"XXXXXXXXIIIIIIII",
+"IIIIXXXXXXXXIIII",
+"IIIIIIIIXXXXXXXX",
+"ZZIIZZIIZZIIZZII",
+"IZZIIZZIIZZIIZZI",
+"IIZZIIZZIIZZIIZZ"
+]
+}
+],
+"detectors": [
+{
+"id": 0,
+"meas_indices": [
+12,
+15,
+18,
+21
+],
+"coords": [
+0.0,
+1.0,
+0.0
+]
+},
+{
+"id": 1,
+"meas_indices": [
+13,
+16,
+19,
+22
+],
+"coords": [
+0.0,
+1.0,
+1.0
+]
+},
+{
+"id": 2,
+"meas_indices": [
+14,
+17,
+20,
+23
+],
+"coords": [
+0.0,
+1.0,
+2.0
+]
+},
+{
+"id": 3,
+"meas_indices": [
+0,
+1,
+2,
+3,
+24,
+25,
+26,
+27
+],
+"coords": [
+1.0,
+0.0,
+0.0
+]
+},
+{
+"id": 4,
+"meas_indices": [
+4,
+5,
+6,
+7,
+28,
+29,
+30,
+31
+],
+"coords": [
+1.0,
+0.0,
+1.0
+]
+},
+{
+"id": 5,
+"meas_indices": [
+8,
+9,
+10,
+11,
+32,
+33,
+34,
+35
+],
+"coords": [
+1.0,
+0.0,
+2.0
+]
+},
+{
+"id": 6,
+"meas_indices": [
+12,
+15,
+18,
+21,
+36,
+39,
+42,
+45
+],
+"coords": [
+1.0,
+1.0,
+0.0
+]
+},
+{
+"id": 7,
+"meas_indices": [
+13,
+16,
+19,
+22,
+37,
+40,
+43,
+46
+],
+"coords": [
+1.0,
+1.0,
+1.0
+]
+},
+{
+"id": 8,
+"meas_indices": [
+14,
+17,
+20,
+23,
+38,
+41,
+44,
+47
+],
+"coords": [
+1.0,
+1.0,
+2.0
+]
+},
+{
+"id": 9,
+"meas_indices": [
+24,
+25,
+26,
+27,
+48,
+49,
+50,
+51
+],
+"coords": [
+2.0,
+0.0,
+0.0
+]
+},
+{
+"id": 10,
+"meas_indices": [
+28,
+29,
+30,
+31,
+52,
+53,
+54,
+55
+],
+"coords": [
+2.0,
+0.0,
+1.0
+]
+},
+{
+"id": 11,
+"meas_indices": [
+32,
+33,
+34,
+35,
+56,
+57,
+58,
+59
+],
+"coords": [
+2.0,
+0.0,
+2.0
+]
+},
+{
+"id": 12,
+"meas_indices": [
+36,
+39,
+42,
+45,
+60,
+63,
+66,
+69
+],
+"coords": [
+2.0,
+1.0,
+0.0
+]
+},
+{
+"id": 13,
+"meas_indices": [
+37,
+40,
+43,
+46,
+61,
+64,
+67,
+70
+],
+"coords": [
+2.0,
+1.0,
+1.0
+]
+},
+{
+"id": 14,
+"meas_indices": [
+38,
+41,
+44,
+47,
+62,
+65,
+68,
+71
+],
+"coords": [
+2.0,
+1.0,
+2.0
+]
+},
+{
+"id": 15,
+"meas_indices": [
+60,
+63,
+66,
+69,
+72,
+73,
+76,
+77,
+80,
+81,
+84,
+85
+],
+"coords": [
+3.0,
+2.0,
+0.0
+]
+},
+{
+"id": 16,
+"meas_indices": [
+61,
+64,
+67,
+70,
+73,
+74,
+77,
+78,
+81,
+82,
+85,
+86
+],
+"coords": [
+3.0,
+2.0,
+1.0
+]
+},
+{
+"id": 17,
+"meas_indices": [
+62,
+65,
+68,
+71,
+74,
+75,
+78,
+79,
+82,
+83,
+86,
+87
+],
+"coords": [
+3.0,
+2.0,
+2.0
+]
+}
+],
+"observables": [
+{
+"id": 0,
+"meas_indices": [
+72,
+76,
+80,
+84
+]
+}
+],
+"loss_policy": "erasure_decode",
+"circuit_ref": "f843573144efcf55"
+},
+"422_r3_x_v1": {
+"schema_version": "0.1.0",
+"blocks": [
+{
+"block_id": 0,
+"code": "css_4_2_2",
+"distance": 2,
+"data_qubits": [
+0,
+1,
+2,
+3
+],
+"ancilla_qubits": [
+4,
+5,
+6,
+7,
+8
+],
+"rounds": 3,
+"stabilizers": [
+"XXXX",
+"ZZZZ"
+]
+}
+],
+"detectors": [
+{
+"id": 0,
+"meas_indices": [
+0
+],
+"coords": [
+0.0,
+2.0
+]
+},
+{
+"id": 1,
+"meas_indices": [
+5
+],
+"coords": [
+0.0,
+3.0
+]
+},
+{
+"id": 2,
+"meas_indices": [
+6,
+7,
+8,
+9
+],
+"coords": [
+0.0,
+1.0
+]
+},
+{
+"id": 3,
+"meas_indices": [
+10
+],
+"coords": [
+1.0,
+2.0
+]
+},
+{
+"id": 4,
+"meas_indices": [
+1,
+2,
+3,
+4,
+11,
+12,
+13,
+14
+],
+"coords": [
+1.0,
+0.0
+]
+},
+{
+"id": 5,
+"meas_indices": [
+15
+],
+"coords": [
+1.0,
+3.0
+]
+},
+{
+"id": 6,
+"meas_indices": [
+6,
+7,
+8,
+9,
+16,
+17,
+18,
+19
+],
+"coords": [
+1.0,
+1.0
+]
+},
+{
+"id": 7,
+"meas_indices": [
+20
+],
+"coords": [
+2.0,
+2.0
+]
+},
+{
+"id": 8,
+"meas_indices": [
+11,
+12,
+13,
+14,
+21,
+22,
+23,
+24
+],
+"coords": [
+2.0,
+0.0
+]
+},
+{
+"id": 9,
+"meas_indices": [
+25
+],
+"coords": [
+2.0,
+3.0
+]
+},
+{
+"id": 10,
+"meas_indices": [
+16,
+17,
+18,
+19,
+26,
+27,
+28,
+29
+],
+"coords": [
+2.0,
+1.0
+]
+},
+{
+"id": 11,
+"meas_indices": [
+26,
+27,
+28,
+29,
+30,
+31,
+32,
+33
+],
+"coords": [
+3.0,
+4.0
+]
+}
+],
+"observables": [
+{
+"id": 0,
+"meas_indices": [
+30,
+32
+]
+},
+{
+"id": 1,
+"meas_indices": [
+30,
+31
+]
+}
+],
+"loss_policy": "postselect",
+"circuit_ref": "bc4bfd197d0848bd"
+},
+"422_r3_x_v0": {
+"schema_version": "0.1.0",
+"blocks": [
+{
+"block_id": 0,
+"code": "css_4_2_2",
+"distance": 2,
+"data_qubits": [
+0,
+1,
+2,
+3
+],
+"ancilla_qubits": [
+4,
+5,
+6,
+7
+],
+"rounds": 3,
+"stabilizers": [
+"XXXX",
+"ZZZZ"
+]
+}
+],
+"detectors": [
+{
+"id": 0,
+"meas_indices": [
+4,
+5,
+6,
+7
+],
+"coords": [
+0.0,
+1.0
+]
+},
+{
+"id": 1,
+"meas_indices": [
+0,
+1,
+2,
+3,
+8,
+9,
+10,
+11
+],
+"coords": [
+1.0,
+0.0
+]
+},
+{
+"id": 2,
+"meas_indices": [
+4,
+5,
+6,
+7,
+12,
+13,
+14,
+15
+],
+"coords": [
+1.0,
+1.0
+]
+},
+{
+"id": 3,
+"meas_indices": [
+8,
+9,
+10,
+11,
+16,
+17,
+18,
+19
+],
+"coords": [
+2.0,
+0.0
+]
+},
+{
+"id": 4,
+"meas_indices": [
+12,
+13,
+14,
+15,
+20,
+21,
+22,
+23
+],
+"coords": [
+2.0,
+1.0
+]
+},
+{
+"id": 5,
+"meas_indices": [
+20,
+21,
+22,
+23,
+24,
+25,
+26,
+27
+],
+"coords": [
+3.0,
+4.0
+]
+}
+],
+"observables": [
+{
+"id": 0,
+"meas_indices": [
+24,
+26
+]
+},
+{
+"id": 1,
+"meas_indices": [
+24,
+25
+]
+}
+],
+"loss_policy": "postselect",
+"circuit_ref": "dc18a36dbf1861ff"
+},
+"bs_r3_x": {
+"schema_version": "0.1.0",
+"blocks": [
+{
+"block_id": 0,
+"code": "bacon_shor",
+"distance": 4,
+"data_qubits": [
+0,
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15
+],
+"ancilla_qubits": [
+16,
+17,
+18,
+19,
+20,
+21,
+22,
+23,
+24,
+25,
+26,
+27
+],
+"rounds": 3,
+"stabilizers": [
+"XXXXXXXXIIIIIIII",
+"IIIIXXXXXXXXIIII",
+"IIIIIIIIXXXXXXXX",
+"ZZIIZZIIZZIIZZII",
+"IZZIIZZIIZZIIZZI",
+"IIZZIIZZIIZZIIZZ"
+]
+}
+],
+"detectors": [
+{
+"id": 0,
+"meas_indices": [
+0,
+1,
+2,
+3
+],
+"coords": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"id": 1,
+"meas_indices": [
+4,
+5,
+6,
+7
+],
+"coords": [
+0.0,
+0.0,
+1.0
+]
+},
+{
+"id": 2,
+"meas_indices": [
+8,
+9,
+10,
+11
+],
+"coords": [
+0.0,
+0.0,
+2.0
+]
+},
+{
+"id": 3,
+"meas_indices": [
+0,
+1,
+2,
+3,
+24,
+25,
+26,
+27
+],
+"coords": [
+1.0,
+0.0,
+0.0
+]
+},
+{
+"id": 4,
+"meas_indices": [
+4,
+5,
+6,
+7,
+28,
+29,
+30,
+31
+],
+"coords": [
+1.0,
+0.0,
+1.0
+]
+},
+{
+"id": 5,
+"meas_indices": [
+8,
+9,
+10,
+11,
+32,
+33,
+34,
+35
+],
+"coords": [
+1.0,
+0.0,
+2.0
+]
+},
+{
+"id": 6,
+"meas_indices": [
+12,
+15,
+18,
+21,
+36,
+39,
+42,
+45
+],
+"coords": [
+1.0,
+1.0,
+0.0
+]
+},
+{
+"id": 7,
+"meas_indices": [
+13,
+16,
+19,
+22,
+37,
+40,
+43,
+46
+],
+"coords": [
+1.0,
+1.0,
+1.0
+]
+},
+{
+"id": 8,
+"meas_indices": [
+14,
+17,
+20,
+23,
+38,
+41,
+44,
+47
+],
+"coords": [
+1.0,
+1.0,
+2.0
+]
+},
+{
+"id": 9,
+"meas_indices": [
+24,
+25,
+26,
+27,
+48,
+49,
+50,
+51
+],
+"coords": [
+2.0,
+0.0,
+0.0
+]
+},
+{
+"id": 10,
+"meas_indices": [
+28,
+29,
+30,
+31,
+52,
+53,
+54,
+55
+],
+"coords": [
+2.0,
+0.0,
+1.0
+]
+},
+{
+"id": 11,
+"meas_indices": [
+32,
+33,
+34,
+35,
+56,
+57,
+58,
+59
+],
+"coords": [
+2.0,
+0.0,
+2.0
+]
+},
+{
+"id": 12,
+"meas_indices": [
+36,
+39,
+42,
+45,
+60,
+63,
+66,
+69
+],
+"coords": [
+2.0,
+1.0,
+0.0
+]
+},
+{
+"id": 13,
+"meas_indices": [
+37,
+40,
+43,
+46,
+61,
+64,
+67,
+70
+],
+"coords": [
+2.0,
+1.0,
+1.0
+]
+},
+{
+"id": 14,
+"meas_indices": [
+38,
+41,
+44,
+47,
+62,
+65,
+68,
+71
+],
+"coords": [
+2.0,
+1.0,
+2.0
+]
+},
+{
+"id": 15,
+"meas_indices": [
+48,
+49,
+50,
+51,
+72,
+73,
+74,
+75,
+76,
+77,
+78,
+79
+],
+"coords": [
+3.0,
+2.0,
+0.0
+]
+},
+{
+"id": 16,
+"meas_indices": [
+52,
+53,
+54,
+55,
+76,
+77,
+78,
+79,
+80,
+81,
+82,
+83
+],
+"coords": [
+3.0,
+2.0,
+1.0
+]
+},
+{
+"id": 17,
+"meas_indices": [
+56,
+57,
+58,
+59,
+80,
+81,
+82,
+83,
+84,
+85,
+86,
+87
+],
+"coords": [
+3.0,
+2.0,
+2.0
+]
+}
+],
+"observables": [
+{
+"id": 0,
+"meas_indices": [
+72,
+73,
+74,
+75
+]
+}
+],
+"loss_policy": "erasure_decode",
+"circuit_ref": "cfd3b7c233cc7aef"
+},
+"422_r4_z_v1": {
+"schema_version": "0.1.0",
+"blocks": [
+{
+"block_id": 0,
+"code": "css_4_2_2",
+"distance": 2,
+"data_qubits": [
+0,
+1,
+2,
+3
+],
+"ancilla_qubits": [
+4,
+5,
+6,
+7,
+8
+],
+"rounds": 4,
+"stabilizers": [
+"XXXX",
+"ZZZZ"
+]
+}
+],
+"detectors": [
+{
+"id": 0,
+"meas_indices": [
+0
+],
+"coords": [
+0.0,
+2.0
+]
+},
+{
+"id": 1,
+"meas_indices": [
+1,
+2,
+3,
+4
+],
+"coords": [
+0.0,
+0.0
+]
+},
+{
+"id": 2,
+"meas_indices": [
+5
+],
+"coords": [
+0.0,
+3.0
+]
+},
+{
+"id": 3,
+"meas_indices": [
+10
+],
+"coords": [
+1.0,
+2.0
+]
+},
+{
+"id": 4,
+"meas_indices": [
+1,
+2,
+3,
+4,
+11,
+12,
+13,
+14
+],
+"coords": [
+1.0,
+0.0
+]
+},
+{
+"id": 5,
+"meas_indices": [
+15
+],
+"coords": [
+1.0,
+3.0
+]
+},
+{
+"id": 6,
+"meas_indices": [
+6,
+7,
+8,
+9,
+16,
+17,
+18,
+19
+],
+"coords": [
+1.0,
+1.0
+]
+},
+{
+"id": 7,
+"meas_indices": [
+20
+],
+"coords": [
+2.0,
+2.0
+]
+},
+{
+"id": 8,
+"meas_indices": [
+11,
+12,
+13,
+14,
+21,
+22,
+23,
+24
+],
+"coords": [
+2.0,
+0.0
+]
+},
+{
+"id": 9,
+"meas_indices": [
+25
+],
+"coords": [
+2.0,
+3.0
+]
+},
+{
+"id": 10,
+"meas_indices": [
+16,
+17,
+18,
+19,
+26,
+27,
+28,
+29
+],
+"coords": [
+2.0,
+1.0
+]
+},
+{
+"id": 11,
+"meas_indices": [
+30
+],
+"coords": [
+3.0,
+2.0
+]
+},
+{
+"id": 12,
+"meas_indices": [
+21,
+22,
+23,
+24,
+31,
+32,
+33,
+34
+],
+"coords": [
+3.0,
+0.0
+]
+},
+{
+"id": 13,
+"meas_indices": [
+35
+],
+"coords": [
+3.0,
+3.0
+]
+},
+{
+"id": 14,
+"meas_indices": [
+26,
+27,
+28,
+29,
+36,
+37,
+38,
+39
+],
+"coords": [
+3.0,
+1.0
+]
+},
+{
+"id": 15,
+"meas_indices": [
+31,
+32,
+33,
+34,
+40,
+41,
+42,
+43
+],
+"coords": [
+4.0,
+4.0
+]
+}
+],
+"observables": [
+{
+"id": 0,
+"meas_indices": [
+40,
+41
+]
+},
+{
+"id": 1,
+"meas_indices": [
+40,
+42
+]
+}
+],
+"loss_policy": "postselect",
+"circuit_ref": "a4509f50b3cba143"
+},
+"422_r4_z_v0": {
+"schema_version": "0.1.0",
+"blocks": [
+{
+"block_id": 0,
+"code": "css_4_2_2",
+"distance": 2,
+"data_qubits": [
+0,
+1,
+2,
+3
+],
+"ancilla_qubits": [
+4,
+5,
+6,
+7
+],
+"rounds": 4,
+"stabilizers": [
+"XXXX",
+"ZZZZ"
+]
+}
+],
+"detectors": [
+{
+"id": 0,
+"meas_indices": [
+0,
+1,
+2,
+3
+],
+"coords": [
+0.0,
+0.0
+]
+},
+{
+"id": 1,
+"meas_indices": [
+0,
+1,
+2,
+3,
+8,
+9,
+10,
+11
+],
+"coords": [
+1.0,
+0.0
+]
+},
+{
+"id": 2,
+"meas_indices": [
+4,
+5,
+6,
+7,
+12,
+13,
+14,
+15
+],
+"coords": [
+1.0,
+1.0
+]
+},
+{
+"id": 3,
+"meas_indices": [
+8,
+9,
+10,
+11,
+16,
+17,
+18,
+19
+],
+"coords": [
+2.0,
+0.0
+]
+},
+{
+"id": 4,
+"meas_indices": [
+12,
+13,
+14,
+15,
+20,
+21,
+22,
+23
+],
+"coords": [
+2.0,
+1.0
+]
+},
+{
+"id": 5,
+"meas_indices": [
+16,
+17,
+18,
+19,
+24,
+25,
+26,
+27
+],
+"coords": [
+3.0,
+0.0
+]
+},
+{
+"id": 6,
+"meas_indices": [
+20,
+21,
+22,
+23,
+28,
+29,
+30,
+31
+],
+"coords": [
+3.0,
+1.0
+]
+},
+{
+"id": 7,
+"meas_indices": [
+24,
+25,
+26,
+27,
+32,
+33,
+34,
+35
+],
+"coords": [
+4.0,
+4.0
+]
+}
+],
+"observables": [
+{
+"id": 0,
+"meas_indices": [
+32,
+33
+]
+},
+{
+"id": 1,
+"meas_indices": [
+32,
+34
+]
+}
+],
+"loss_policy": "postselect",
+"circuit_ref": "1be7c669f5ed6962"
+},
+"bs_r4_z": {
+"schema_version": "0.1.0",
+"blocks": [
+{
+"block_id": 0,
+"code": "bacon_shor",
+"distance": 4,
+"data_qubits": [
+0,
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15
+],
+"ancilla_qubits": [
+16,
+17,
+18,
+19,
+20,
+21,
+22,
+23,
+24,
+25,
+26,
+27
+],
+"rounds": 4,
+"stabilizers": [
+"XXXXXXXXIIIIIIII",
+"IIIIXXXXXXXXIIII",
+"IIIIIIIIXXXXXXXX",
+"ZZIIZZIIZZIIZZII",
+"IZZIIZZIIZZIIZZI",
+"IIZZIIZZIIZZIIZZ"
+]
+}
+],
+"detectors": [
+{
+"id": 0,
+"meas_indices": [
+12,
+15,
+18,
+21
+],
+"coords": [
+0.0,
+1.0,
+0.0
+]
+},
+{
+"id": 1,
+"meas_indices": [
+13,
+16,
+19,
+22
+],
+"coords": [
+0.0,
+1.0,
+1.0
+]
+},
+{
+"id": 2,
+"meas_indices": [
+14,
+17,
+20,
+23
+],
+"coords": [
+0.0,
+1.0,
+2.0
+]
+},
+{
+"id": 3,
+"meas_indices": [
+0,
+1,
+2,
+3,
+24,
+25,
+26,
+27
+],
+"coords": [
+1.0,
+0.0,
+0.0
+]
+},
+{
+"id": 4,
+"meas_indices": [
+4,
+5,
+6,
+7,
+28,
+29,
+30,
+31
+],
+"coords": [
+1.0,
+0.0,
+1.0
+]
+},
+{
+"id": 5,
+"meas_indices": [
+8,
+9,
+10,
+11,
+32,
+33,
+34,
+35
+],
+"coords": [
+1.0,
+0.0,
+2.0
+]
+},
+{
+"id": 6,
+"meas_indices": [
+12,
+15,
+18,
+21,
+36,
+39,
+42,
+45
+],
+"coords": [
+1.0,
+1.0,
+0.0
+]
+},
+{
+"id": 7,
+"meas_indices": [
+13,
+16,
+19,
+22,
+37,
+40,
+43,
+46
+],
+"coords": [
+1.0,
+1.0,
+1.0
+]
+},
+{
+"id": 8,
+"meas_indices": [
+14,
+17,
+20,
+23,
+38,
+41,
+44,
+47
+],
+"coords": [
+1.0,
+1.0,
+2.0
+]
+},
+{
+"id": 9,
+"meas_indices": [
+24,
+25,
+26,
+27,
+48,
+49,
+50,
+51
+],
+"coords": [
+2.0,
+0.0,
+0.0
+]
+},
+{
+"id": 10,
+"meas_indices": [
+28,
+29,
+30,
+31,
+52,
+53,
+54,
+55
+],
+"coords": [
+2.0,
+0.0,
+1.0
+]
+},
+{
+"id": 11,
+"meas_indices": [
+32,
+33,
+34,
+35,
+56,
+57,
+58,
+59
+],
+"coords": [
+2.0,
+0.0,
+2.0
+]
+},
+{
+"id": 12,
+"meas_indices": [
+36,
+39,
+42,
+45,
+60,
+63,
+66,
+69
+],
+"coords": [
+2.0,
+1.0,
+0.0
+]
+},
+{
+"id": 13,
+"meas_indices": [
+37,
+40,
+43,
+46,
+61,
+64,
+67,
+70
+],
+"coords": [
+2.0,
+1.0,
+1.0
+]
+},
+{
+"id": 14,
+"meas_indices": [
+38,
+41,
+44,
+47,
+62,
+65,
+68,
+71
+],
+"coords": [
+2.0,
+1.0,
+2.0
+]
+},
+{
+"id": 15,
+"meas_indices": [
+48,
+49,
+50,
+51,
+72,
+73,
+74,
+75
+],
+"coords": [
+3.0,
+0.0,
+0.0
+]
+},
+{
+"id": 16,
+"meas_indices": [
+52,
+53,
+54,
+55,
+76,
+77,
+78,
+79
+],
+"coords": [
+3.0,
+0.0,
+1.0
+]
+},
+{
+"id": 17,
+"meas_indices": [
+56,
+57,
+58,
+59,
+80,
+81,
+82,
+83
+],
+"coords": [
+3.0,
+0.0,
+2.0
+]
+},
+{
+"id": 18,
+"meas_indices": [
+60,
+63,
+66,
+69,
+84,
+87,
+90,
+93
+],
+"coords": [
+3.0,
+1.0,
+0.0
+]
+},
+{
+"id": 19,
+"meas_indices": [
+61,
+64,
+67,
+70,
+85,
+88,
+91,
+94
+],
+"coords": [
+3.0,
+1.0,
+1.0
+]
+},
+{
+"id": 20,
+"meas_indices": [
+62,
+65,
+68,
+71,
+86,
+89,
+92,
+95
+],
+"coords": [
+3.0,
+1.0,
+2.0
+]
+},
+{
+"id": 21,
+"meas_indices": [
+84,
+87,
+90,
+93,
+96,
+97,
+100,
+101,
+104,
+105,
+108,
+109
+],
+"coords": [
+4.0,
+2.0,
+0.0
+]
+},
+{
+"id": 22,
+"meas_indices": [
+85,
+88,
+91,
+94,
+97,
+98,
+101,
+102,
+105,
+106,
+109,
+110
+],
+"coords": [
+4.0,
+2.0,
+1.0
+]
+},
+{
+"id": 23,
+"meas_indices": [
+86,
+89,
+92,
+95,
+98,
+99,
+102,
+103,
+106,
+107,
+110,
+111
+],
+"coords": [
+4.0,
+2.0,
+2.0
+]
+}
+],
+"observables": [
+{
+"id": 0,
+"meas_indices": [
+96,
+100,
+104,
+108
+]
+}
+],
+"loss_policy": "erasure_decode",
+"circuit_ref": "1290fd0cce37b3dd"
+},
+"422_r4_x_v1": {
+"schema_version": "0.1.0",
+"blocks": [
+{
+"block_id": 0,
+"code": "css_4_2_2",
+"distance": 2,
+"data_qubits": [
+0,
+1,
+2,
+3
+],
+"ancilla_qubits": [
+4,
+5,
+6,
+7,
+8
+],
+"rounds": 4,
+"stabilizers": [
+"XXXX",
+"ZZZZ"
+]
+}
+],
+"detectors": [
+{
+"id": 0,
+"meas_indices": [
+0
+],
+"coords": [
+0.0,
+2.0
+]
+},
+{
+"id": 1,
+"meas_indices": [
+5
+],
+"coords": [
+0.0,
+3.0
+]
+},
+{
+"id": 2,
+"meas_indices": [
+6,
+7,
+8,
+9
+],
+"coords": [
+0.0,
+1.0
+]
+},
+{
+"id": 3,
+"meas_indices": [
+10
+],
+"coords": [
+1.0,
+2.0
+]
+},
+{
+"id": 4,
+"meas_indices": [
+1,
+2,
+3,
+4,
+11,
+12,
+13,
+14
+],
+"coords": [
+1.0,
+0.0
+]
+},
+{
+"id": 5,
+"meas_indices": [
+15
+],
+"coords": [
+1.0,
+3.0
+]
+},
+{
+"id": 6,
+"meas_indices": [
+6,
+7,
+8,
+9,
+16,
+17,
+18,
+19
+],
+"coords": [
+1.0,
+1.0
+]
+},
+{
+"id": 7,
+"meas_indices": [
+20
+],
+"coords": [
+2.0,
+2.0
+]
+},
+{
+"id": 8,
+"meas_indices": [
+11,
+12,
+13,
+14,
+21,
+22,
+23,
+24
+],
+"coords": [
+2.0,
+0.0
+]
+},
+{
+"id": 9,
+"meas_indices": [
+25
+],
+"coords": [
+2.0,
+3.0
+]
+},
+{
+"id": 10,
+"meas_indices": [
+16,
+17,
+18,
+19,
+26,
+27,
+28,
+29
+],
+"coords": [
+2.0,
+1.0
+]
+},
+{
+"id": 11,
+"meas_indices": [
+30
+],
+"coords": [
+3.0,
+2.0
+]
+},
+{
+"id": 12,
+"meas_indices": [
+21,
+22,
+23,
+24,
+31,
+32,
+33,
+34
+],
+"coords": [
+3.0,
+0.0
+]
+},
+{
+"id": 13,
+"meas_indices": [
+35
+],
+"coords": [
+3.0,
+3.0
+]
+},
+{
+"id": 14,
+"meas_indices": [
+26,
+27,
+28,
+29,
+36,
+37,
+38,
+39
+],
+"coords": [
+3.0,
+1.0
+]
+},
+{
+"id": 15,
+"meas_indices": [
+36,
+37,
+38,
+39,
+40,
+41,
+42,
+43
+],
+"coords": [
+4.0,
+4.0
+]
+}
+],
+"observables": [
+{
+"id": 0,
+"meas_indices": [
+40,
+42
+]
+},
+{
+"id": 1,
+"meas_indices": [
+40,
+41
+]
+}
+],
+"loss_policy": "postselect",
+"circuit_ref": "233febd723ee0be8"
+},
+"422_r4_x_v0": {
+"schema_version": "0.1.0",
+"blocks": [
+{
+"block_id": 0,
+"code": "css_4_2_2",
+"distance": 2,
+"data_qubits": [
+0,
+1,
+2,
+3
+],
+"ancilla_qubits": [
+4,
+5,
+6,
+7
+],
+"rounds": 4,
+"stabilizers": [
+"XXXX",
+"ZZZZ"
+]
+}
+],
+"detectors": [
+{
+"id": 0,
+"meas_indices": [
+4,
+5,
+6,
+7
+],
+"coords": [
+0.0,
+1.0
+]
+},
+{
+"id": 1,
+"meas_indices": [
+0,
+1,
+2,
+3,
+8,
+9,
+10,
+11
+],
+"coords": [
+1.0,
+0.0
+]
+},
+{
+"id": 2,
+"meas_indices": [
+4,
+5,
+6,
+7,
+12,
+13,
+14,
+15
+],
+"coords": [
+1.0,
+1.0
+]
+},
+{
+"id": 3,
+"meas_indices": [
+8,
+9,
+10,
+11,
+16,
+17,
+18,
+19
+],
+"coords": [
+2.0,
+0.0
+]
+},
+{
+"id": 4,
+"meas_indices": [
+12,
+13,
+14,
+15,
+20,
+21,
+22,
+23
+],
+"coords": [
+2.0,
+1.0
+]
+},
+{
+"id": 5,
+"meas_indices": [
+16,
+17,
+18,
+19,
+24,
+25,
+26,
+27
+],
+"coords": [
+3.0,
+0.0
+]
+},
+{
+"id": 6,
+"meas_indices": [
+20,
+21,
+22,
+23,
+28,
+29,
+30,
+31
+],
+"coords": [
+3.0,
+1.0
+]
+},
+{
+"id": 7,
+"meas_indices": [
+28,
+29,
+30,
+31,
+32,
+33,
+34,
+35
+],
+"coords": [
+4.0,
+4.0
+]
+}
+],
+"observables": [
+{
+"id": 0,
+"meas_indices": [
+32,
+34
+]
+},
+{
+"id": 1,
+"meas_indices": [
+32,
+33
+]
+}
+],
+"loss_policy": "postselect",
+"circuit_ref": "1a02e09712e0f60e"
+},
+"bs_r4_x": {
+"schema_version": "0.1.0",
+"blocks": [
+{
+"block_id": 0,
+"code": "bacon_shor",
+"distance": 4,
+"data_qubits": [
+0,
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15
+],
+"ancilla_qubits": [
+16,
+17,
+18,
+19,
+20,
+21,
+22,
+23,
+24,
+25,
+26,
+27
+],
+"rounds": 4,
+"stabilizers": [
+"XXXXXXXXIIIIIIII",
+"IIIIXXXXXXXXIIII",
+"IIIIIIIIXXXXXXXX",
+"ZZIIZZIIZZIIZZII",
+"IZZIIZZIIZZIIZZI",
+"IIZZIIZZIIZZIIZZ"
+]
+}
+],
+"detectors": [
+{
+"id": 0,
+"meas_indices": [
+0,
+1,
+2,
+3
+],
+"coords": [
+0.0,
+0.0,
+0.0
+]
+},
+{
+"id": 1,
+"meas_indices": [
+4,
+5,
+6,
+7
+],
+"coords": [
+0.0,
+0.0,
+1.0
+]
+},
+{
+"id": 2,
+"meas_indices": [
+8,
+9,
+10,
+11
+],
+"coords": [
+0.0,
+0.0,
+2.0
+]
+},
+{
+"id": 3,
+"meas_indices": [
+0,
+1,
+2,
+3,
+24,
+25,
+26,
+27
+],
+"coords": [
+1.0,
+0.0,
+0.0
+]
+},
+{
+"id": 4,
+"meas_indices": [
+4,
+5,
+6,
+7,
+28,
+29,
+30,
+31
+],
+"coords": [
+1.0,
+0.0,
+1.0
+]
+},
+{
+"id": 5,
+"meas_indices": [
+8,
+9,
+10,
+11,
+32,
+33,
+34,
+35
+],
+"coords": [
+1.0,
+0.0,
+2.0
+]
+},
+{
+"id": 6,
+"meas_indices": [
+12,
+15,
+18,
+21,
+36,
+39,
+42,
+45
+],
+"coords": [
+1.0,
+1.0,
+0.0
+]
+},
+{
+"id": 7,
+"meas_indices": [
+13,
+16,
+19,
+22,
+37,
+40,
+43,
+46
+],
+"coords": [
+1.0,
+1.0,
+1.0
+]
+},
+{
+"id": 8,
+"meas_indices": [
+14,
+17,
+20,
+23,
+38,
+41,
+44,
+47
+],
+"coords": [
+1.0,
+1.0,
+2.0
+]
+},
+{
+"id": 9,
+"meas_indices": [
+24,
+25,
+26,
+27,
+48,
+49,
+50,
+51
+],
+"coords": [
+2.0,
+0.0,
+0.0
+]
+},
+{
+"id": 10,
+"meas_indices": [
+28,
+29,
+30,
+31,
+52,
+53,
+54,
+55
+],
+"coords": [
+2.0,
+0.0,
+1.0
+]
+},
+{
+"id": 11,
+"meas_indices": [
+32,
+33,
+34,
+35,
+56,
+57,
+58,
+59
+],
+"coords": [
+2.0,
+0.0,
+2.0
+]
+},
+{
+"id": 12,
+"meas_indices": [
+36,
+39,
+42,
+45,
+60,
+63,
+66,
+69
+],
+"coords": [
+2.0,
+1.0,
+0.0
+]
+},
+{
+"id": 13,
+"meas_indices": [
+37,
+40,
+43,
+46,
+61,
+64,
+67,
+70
+],
+"coords": [
+2.0,
+1.0,
+1.0
+]
+},
+{
+"id": 14,
+"meas_indices": [
+38,
+41,
+44,
+47,
+62,
+65,
+68,
+71
+],
+"coords": [
+2.0,
+1.0,
+2.0
+]
+},
+{
+"id": 15,
+"meas_indices": [
+48,
+49,
+50,
+51,
+72,
+73,
+74,
+75
+],
+"coords": [
+3.0,
+0.0,
+0.0
+]
+},
+{
+"id": 16,
+"meas_indices": [
+52,
+53,
+54,
+55,
+76,
+77,
+78,
+79
+],
+"coords": [
+3.0,
+0.0,
+1.0
+]
+},
+{
+"id": 17,
+"meas_indices": [
+56,
+57,
+58,
+59,
+80,
+81,
+82,
+83
+],
+"coords": [
+3.0,
+0.0,
+2.0
+]
+},
+{
+"id": 18,
+"meas_indices": [
+60,
+63,
+66,
+69,
+84,
+87,
+90,
+93
+],
+"coords": [
+3.0,
+1.0,
+0.0
+]
+},
+{
+"id": 19,
+"meas_indices": [
+61,
+64,
+67,
+70,
+85,
+88,
+91,
+94
+],
+"coords": [
+3.0,
+1.0,
+1.0
+]
+},
+{
+"id": 20,
+"meas_indices": [
+62,
+65,
+68,
+71,
+86,
+89,
+92,
+95
+],
+"coords": [
+3.0,
+1.0,
+2.0
+]
+},
+{
+"id": 21,
+"meas_indices": [
+72,
+73,
+74,
+75,
+96,
+97,
+98,
+99,
+100,
+101,
+102,
+103
+],
+"coords": [
+4.0,
+2.0,
+0.0
+]
+},
+{
+"id": 22,
+"meas_indices": [
+76,
+77,
+78,
+79,
+100,
+101,
+102,
+103,
+104,
+105,
+106,
+107
+],
+"coords": [
+4.0,
+2.0,
+1.0
+]
+},
+{
+"id": 23,
+"meas_indices": [
+80,
+81,
+82,
+83,
+104,
+105,
+106,
+107,
+108,
+109,
+110,
+111
+],
+"coords": [
+4.0,
+2.0,
+2.0
+]
+}
+],
+"observables": [
+{
+"id": 0,
+"meas_indices": [
+96,
+97,
+98,
+99
+]
+}
+],
+"loss_policy": "erasure_decode",
+"circuit_ref": "1593f03c877a84b0"
+}
+}

@@ -1,0 +1,17 @@
+PASS pure dephasing: pz=(1-exp(-t/T2))/2, px=py=0 max abs deviation 1.11e-16 over 41 times, T2=100.0 us
+PASS T1+T2 idle: closed form matches generic twirl max abs deviation 5.55e-17
+PASS two-qubit twirl: ZZ dephasing lands in the 15th entry (order IX..ZZ) p_ZZ=0.225594
+PASS noiseless CZ, V/Omega=2e4: process infidelity < 1e-6 1-F_pro=7.42e-09
+PASS noiseless CZ: |11> phase is pi relative to 2 theta 3.14178
+PASS CZ total error within Evered simulated range 0.38-0.47% (x2 band) 1-F_avg=0.349%  (Evered simulation 0.38-0.47%, measured 0.52%)
+budget [% avg-gate-fidelity removed by switching off]: {'scattering': 0.058, 'Rydberg T1': 0.102, 'Rydberg T2*': 0.115, 'laser intensity': 0.024, 'laser phase noise': 0.043, 'finite blockade (noise off)': 0.006}
+PASS quasi-static quadrature converged (9 vs 15 nodes) dF=2.22e-16
+PASS intensity-noise quadrature converged (5 vs 9 nodes) dF=5.55e-16
+PASS seg_superop phase-conjugation shortcut equals direct expm (both Doppler modes) max diff 1.3e-14
+PASS CalibrationRecord validates against calibration_record.json 
+PASS all probabilities in [0,1], sums <= 1, p0+2p1 <= 1 
+PASS pluggable protocol changes the record F_avg 0.99651 vs 0.97397
+PASS search reproduces Delta/Omega=0.3774, xi=3.9025 (mod sign), Omega*T_seg=4.2927 [0.37738 2.38073 4.29265]
+PASS numpy superoperator equals QuTiP liouvillian exponential (inputs in the driven levels) max abs diff 7.66e-14
+PASS Evered smooth-phase protocol (published parameters) is an exact CZ noiseless 1-F_pro=6.59e-06, T=0.2641 us
+ALL OK

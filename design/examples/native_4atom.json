@@ -1,0 +1,804 @@
+{
+ "schema_version": "1.3.0",
+ "n_atoms": 4,
+ "calibration_ref": "a744c6efe8d7c891",
+ "ops": [
+  {
+   "op_id": 0,
+   "name": "global_r",
+   "targets": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "start_us": 0.0,
+   "duration_us": 1.0,
+   "source_op": 0,
+   "zone": "E1",
+   "params": [
+    1.5707963267948966
+   ],
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      0
+     ],
+     "p": [
+      9.180588514764733e-09,
+      3.7751316055982775e-05,
+      3.775131605592726e-05
+     ],
+     "origin": "record:global_r@pi/2"
+    },
+    {
+     "kind": "pauli1",
+     "targets": [
+      1
+     ],
+     "p": [
+      9.180588514764733e-09,
+      3.7751316055982775e-05,
+      3.775131605592726e-05
+     ],
+     "origin": "record:global_r@pi/2"
+    },
+    {
+     "kind": "pauli1",
+     "targets": [
+      2
+     ],
+     "p": [
+      9.180588514764733e-09,
+      3.7751316055982775e-05,
+      3.775131605592726e-05
+     ],
+     "origin": "record:global_r@pi/2"
+    },
+    {
+     "kind": "pauli1",
+     "targets": [
+      3
+     ],
+     "p": [
+      9.180588514764733e-09,
+      3.7751316055982775e-05,
+      3.775131605592726e-05
+     ],
+     "origin": "record:global_r@pi/2"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      0
+     ],
+     "p": [
+      0.00014998875056249084
+     ],
+     "origin": "record:global_r@pi/2"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      1
+     ],
+     "p": [
+      0.00014998875056249084
+     ],
+     "origin": "record:global_r@pi/2"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      2
+     ],
+     "p": [
+      0.00014998875056249084
+     ],
+     "origin": "record:global_r@pi/2"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      3
+     ],
+     "p": [
+      0.00014998875056249084
+     ],
+     "origin": "record:global_r@pi/2"
+    }
+   ]
+  },
+  {
+   "op_id": 1,
+   "name": "rx",
+   "targets": [
+    0
+   ],
+   "start_us": 1.0,
+   "duration_us": 5.0,
+   "source_op": 1,
+   "zone": "E1",
+   "params": [
+    1.5707963267948966
+   ],
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      0
+     ],
+     "p": [
+      4.255863612135258e-08,
+      3.876782713384143e-05,
+      3.8767827133674876e-05
+     ],
+     "origin": "record:rx@pi/2"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      0
+     ],
+     "p": [
+      0.0001499887505623798
+     ],
+     "origin": "record:rx@pi/2"
+    }
+   ]
+  },
+  {
+   "op_id": 2,
+   "name": "move",
+   "targets": [
+    1
+   ],
+   "start_us": 1.0,
+   "duration_us": 200.0,
+   "source_op": 2,
+   "parallel_group": 0,
+   "params": [
+    -12.0,
+    0.0
+   ],
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      1
+     ],
+     "p": [
+      8.333319444459877e-07,
+      8.333319444459877e-07,
+      9.915666872218735e-05
+     ],
+     "origin": "record:move"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      1
+     ],
+     "p": [
+      0.001
+     ],
+     "origin": "record:move"
+    }
+   ]
+  },
+  {
+   "op_id": 3,
+   "name": "move",
+   "targets": [
+    3
+   ],
+   "start_us": 1.0,
+   "duration_us": 200.0,
+   "source_op": 3,
+   "parallel_group": 0,
+   "params": [
+    -12.0,
+    0.0
+   ],
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      3
+     ],
+     "p": [
+      8.333319444459877e-07,
+      8.333319444459877e-07,
+      9.915666872218735e-05
+     ],
+     "origin": "record:move"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      3
+     ],
+     "p": [
+      0.001
+     ],
+     "origin": "record:move"
+    }
+   ]
+  },
+  {
+   "op_id": 16,
+   "name": "idle",
+   "targets": [
+    2
+   ],
+   "start_us": 1.0,
+   "duration_us": 200.0,
+   "source_op": -1,
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      2
+     ],
+     "p": [
+      8.333319444459877e-07,
+      8.333319444459877e-07,
+      9.915666872218735e-05
+     ],
+     "origin": "idle:t2"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      2
+     ],
+     "p": [
+      1.9999800001333326e-05
+     ],
+     "origin": "idle:trap_loss"
+    }
+   ]
+  },
+  {
+   "op_id": 14,
+   "name": "idle",
+   "targets": [
+    0
+   ],
+   "start_us": 6.0,
+   "duration_us": 195.0,
+   "source_op": -1,
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      0
+     ],
+     "p": [
+      8.124986796889303e-07,
+      8.124986796889303e-07,
+      9.66779956881872e-05
+     ],
+     "origin": "idle:t2"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      0
+     ],
+     "p": [
+      1.9499809876235805e-05
+     ],
+     "origin": "idle:trap_loss"
+    }
+   ]
+  },
+  {
+   "op_id": 4,
+   "name": "cz",
+   "targets": [
+    0,
+    1
+   ],
+   "start_us": 201.0,
+   "duration_us": 0.29704263391863284,
+   "source_op": 4,
+   "zone": "E1",
+   "parallel_group": 1,
+   "noise": [
+    {
+     "kind": "pauli2",
+     "targets": [
+      0,
+      1
+     ],
+     "p": [
+      1.784620009396165e-05,
+      1.784620009396049e-05,
+      0.0005384419953101171,
+      1.7846200093966286e-05,
+      1.7564177927337446e-09,
+      1.756417789255825e-09,
+      1.790624150367669e-05,
+      1.7846200093957013e-05,
+      1.7564177880965192e-09,
+      1.756417789255825e-09,
+      1.790624150367669e-05,
+      0.0005384419953102539,
+      1.790624150367321e-05,
+      1.790624150367669e-05,
+      0.0004897964121096073
+     ],
+     "origin": "record:cz"
+    },
+    {
+     "kind": "correlated_loss",
+     "targets": [
+      0,
+      1
+     ],
+     "p": [
+      0.00015962702531741485,
+      0.00113823375047837,
+      0.0014526059160269167
+     ],
+     "origin": "record:cz"
+    }
+   ]
+  },
+  {
+   "op_id": 5,
+   "name": "cz",
+   "targets": [
+    2,
+    3
+   ],
+   "start_us": 201.0,
+   "duration_us": 0.29704263391863284,
+   "source_op": 5,
+   "zone": "E1",
+   "parallel_group": 1,
+   "noise": [
+    {
+     "kind": "pauli2",
+     "targets": [
+      2,
+      3
+     ],
+     "p": [
+      1.784620009396165e-05,
+      1.784620009396049e-05,
+      0.0005384419953101171,
+      1.7846200093966286e-05,
+      1.7564177927337446e-09,
+      1.756417789255825e-09,
+      1.790624150367669e-05,
+      1.7846200093957013e-05,
+      1.7564177880965192e-09,
+      1.756417789255825e-09,
+      1.790624150367669e-05,
+      0.0005384419953102539,
+      1.790624150367321e-05,
+      1.790624150367669e-05,
+      0.0004897964121096073
+     ],
+     "origin": "record:cz"
+    },
+    {
+     "kind": "correlated_loss",
+     "targets": [
+      2,
+      3
+     ],
+     "p": [
+      0.00015962702531741485,
+      0.00113823375047837,
+      0.0014526059160269167
+     ],
+     "origin": "record:cz"
+    }
+   ]
+  },
+  {
+   "op_id": 6,
+   "name": "move",
+   "targets": [
+    1
+   ],
+   "start_us": 201.29704263391864,
+   "duration_us": 200.0,
+   "source_op": 6,
+   "parallel_group": 2,
+   "params": [
+    12.0,
+    30.0
+   ],
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      1
+     ],
+     "p": [
+      8.333319444459877e-07,
+      8.333319444459877e-07,
+      9.915666872218735e-05
+     ],
+     "origin": "record:move"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      1
+     ],
+     "p": [
+      0.001
+     ],
+     "origin": "record:move"
+    }
+   ]
+  },
+  {
+   "op_id": 7,
+   "name": "move",
+   "targets": [
+    2
+   ],
+   "start_us": 201.29704263391864,
+   "duration_us": 200.0,
+   "source_op": 7,
+   "parallel_group": 2,
+   "params": [
+    -14.0,
+    30.0
+   ],
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      2
+     ],
+     "p": [
+      8.333319444459877e-07,
+      8.333319444459877e-07,
+      9.915666872218735e-05
+     ],
+     "origin": "record:move"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      2
+     ],
+     "p": [
+      0.001
+     ],
+     "origin": "record:move"
+    }
+   ]
+  },
+  {
+   "op_id": 9,
+   "name": "rx",
+   "targets": [
+    0,
+    3
+   ],
+   "start_us": 201.29704263391864,
+   "duration_us": 5.0,
+   "source_op": 9,
+   "zone": "E1",
+   "params": [
+    1.5707963267948966
+   ],
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      0
+     ],
+     "p": [
+      4.255863612135258e-08,
+      3.876782713384143e-05,
+      3.8767827133674876e-05
+     ],
+     "origin": "record:rx@pi/2"
+    },
+    {
+     "kind": "pauli1",
+     "targets": [
+      3
+     ],
+     "p": [
+      4.255863612135258e-08,
+      3.876782713384143e-05,
+      3.8767827133674876e-05
+     ],
+     "origin": "record:rx@pi/2"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      0
+     ],
+     "p": [
+      0.0001499887505623798
+     ],
+     "origin": "record:rx@pi/2"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      3
+     ],
+     "p": [
+      0.0001499887505623798
+     ],
+     "origin": "record:rx@pi/2"
+    }
+   ]
+  },
+  {
+   "op_id": 15,
+   "name": "idle",
+   "targets": [
+    0
+   ],
+   "start_us": 206.29704263391864,
+   "duration_us": 195.29704263391864,
+   "source_op": -1,
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      0
+     ],
+     "p": [
+      8.137363533047485e-07,
+      8.137363533047485e-07,
+      9.682525035064318e-05
+     ],
+     "origin": "idle:t2"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      0
+     ],
+     "p": [
+      1.9529513559959016e-05
+     ],
+     "origin": "idle:trap_loss"
+    }
+   ]
+  },
+  {
+   "op_id": 17,
+   "name": "idle",
+   "targets": [
+    3
+   ],
+   "start_us": 206.29704263391864,
+   "duration_us": 195.29704263391864,
+   "source_op": -1,
+   "noise": [
+    {
+     "kind": "pauli1",
+     "targets": [
+      3
+     ],
+     "p": [
+      8.137363533047485e-07,
+      8.137363533047485e-07,
+      9.682525035064318e-05
+     ],
+     "origin": "idle:t2"
+    },
+    {
+     "kind": "loss",
+     "targets": [
+      3
+     ],
+     "p": [
+      1.9529513559959016e-05
+     ],
+     "origin": "idle:trap_loss"
+    }
+   ]
+  },
+  {
+   "op_id": 8,
+   "name": "cz",
+   "targets": [
+    1,
+    2
+   ],
+   "start_us": 401.29704263391864,
+   "duration_us": 0.29704263391863284,
+   "source_op": 8,
+   "zone": "E2",
+   "noise": [
+    {
+     "kind": "pauli2",
+     "targets": [
+      1,
+      2
+     ],
+     "p": [
+      1.784620009396165e-05,
+      1.784620009396049e-05,
+      0.0005384419953101171,
+      1.7846200093966286e-05,
+      1.7564177927337446e-09,
+      1.756417789255825e-09,
+      1.790624150367669e-05,
+      1.7846200093957013e-05,
+      1.7564177880965192e-09,
+      1.756417789255825e-09,
+      1.790624150367669e-05,
+      0.0005384419953102539,
+      1.790624150367321e-05,
+      1.790624150367669e-05,
+      0.0004897964121096073
+     ],
+     "origin": "record:cz"
+    },
+    {
+     "kind": "correlated_loss",
+     "targets": [
+      1,
+      2
+     ],
+     "p": [
+      0.00015962702531741485,
+      0.00113823375047837,
+      0.0014526059160269167
+     ],
+     "origin": "record:cz"
+    }
+   ]
+  },
+  {
+   "op_id": 10,
+   "name": "measure",
+   "targets": [
+    0
+   ],
+   "start_us": 401.5940852678373,
+   "duration_us": 500.0,
+   "source_op": 10,
+   "measure_slot": 0,
+   "parallel_group": 3,
+   "noise": [
+    {
+     "kind": "loss",
+     "targets": [
+      0
+     ],
+     "p": [
+      0.001
+     ],
+     "origin": "readout"
+    },
+    {
+     "kind": "readout_flip",
+     "targets": [
+      0
+     ],
+     "p": [
+      0.00085,
+      0.00085
+     ],
+     "origin": "readout"
+    }
+   ]
+  },
+  {
+   "op_id": 11,
+   "name": "measure",
+   "targets": [
+    1
+   ],
+   "start_us": 401.5940852678373,
+   "duration_us": 500.0,
+   "source_op": 10,
+   "measure_slot": 1,
+   "parallel_group": 3,
+   "noise": [
+    {
+     "kind": "loss",
+     "targets": [
+      1
+     ],
+     "p": [
+      0.001
+     ],
+     "origin": "readout"
+    },
+    {
+     "kind": "readout_flip",
+     "targets": [
+      1
+     ],
+     "p": [
+      0.00085,
+      0.00085
+     ],
+     "origin": "readout"
+    }
+   ]
+  },
+  {
+   "op_id": 12,
+   "name": "measure",
+   "targets": [
+    2
+   ],
+   "start_us": 401.5940852678373,
+   "duration_us": 500.0,
+   "source_op": 10,
+   "measure_slot": 2,
+   "parallel_group": 3,
+   "noise": [
+    {
+     "kind": "loss",
+     "targets": [
+      2
+     ],
+     "p": [
+      0.001
+     ],
+     "origin": "readout"
+    },
+    {
+     "kind": "readout_flip",
+     "targets": [
+      2
+     ],
+     "p": [
+      0.00085,
+      0.00085
+     ],
+     "origin": "readout"
+    }
+   ]
+  },
+  {
+   "op_id": 13,
+   "name": "measure",
+   "targets": [
+    3
+   ],
+   "start_us": 401.5940852678373,
+   "duration_us": 500.0,
+   "source_op": 10,
+   "measure_slot": 3,
+   "parallel_group": 3,
+   "noise": [
+    {
+     "kind": "loss",
+     "targets": [
+      3
+     ],
+     "p": [
+      0.001
+     ],
+     "origin": "readout"
+    },
+    {
+     "kind": "readout_flip",
+     "targets": [
+      3
+     ],
+     "p": [
+      0.00085,
+      0.00085
+     ],
+     "origin": "readout"
+    }
+   ]
+  }
+ ],
+ "total_duration_us": 901.5940852678373
+}

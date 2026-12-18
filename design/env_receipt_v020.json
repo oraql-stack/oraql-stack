@@ -1,0 +1,185 @@
+{
+ "scope": "This receipt identifies the environment of this checkout when it was written: the commit, the PPVM extension's bytes and the machine. The committed results under design/ were made earlier, on the commits and builds that design/regenerate_receipt.json lists (`historical_receipt`); that receipt names their PPVM by source commit and patch digest, not by binary digest, so this file does not authenticate the binary those runs used. `identity_vs_historical` compares this identity with each historical one, field by field: `ppvm` (the build's source commit and patch digests) is what the two can share; `ppvm_binary` is new here, and `source` moves with any change to the library.",
+ "git": {
+  "commit": "8b957a3235cc45d2b6736802c9e9eadb9b0bd2b9",
+  "dirty": false
+ },
+ "pinned_ppvm_commit": "57c9b135ae94a572d53d0f3902242aad7242db0f",
+ "ppvm_binary": {
+  "file": "ppvm/_core.abi3.so",
+  "sha256": "ffaec1acc91601675e439c64950889dd42f57cb9c19eb5f2d9ed9961b8911112",
+  "size": 25573184,
+  "record_sha256": "ffaec1acc91601675e439c64950889dd42f57cb9c19eb5f2d9ed9961b8911112",
+  "matches_record": true
+ },
+ "ppvm_stamp": {
+  "commit": "57c9b135ae94a572d53d0f3902242aad7242db0f",
+  "dirty": false,
+  "cargo": "cargo 1.99.0 (5f94df478 2026-08-27) (Homebrew)",
+  "built_at": "2026-12-01T12:01:45Z",
+  "patches": [
+   {
+    "name": "0001-feat-stim-I_ERROR-leak_loss_joint-joint-leak-loss-channel.patch",
+    "sha256": "de552f1035b907827b84f1e61ccd26b4f8bc28d28ca9033b1a9cd2dd8d81bfb0"
+   }
+  ]
+ },
+ "joint_patch": {
+  "file": "docs/notes/ppvm_upstream/patches/0001-feat-stim-I_ERROR-leak_loss_joint-joint-leak-loss-channel.patch",
+  "sha256": "de552f1035b907827b84f1e61ccd26b4f8bc28d28ca9033b1a9cd2dd8d81bfb0",
+  "matches_stamp": true
+ },
+ "identity": {
+  "ppvm": {
+   "commit": "57c9b135ae94a572d53d0f3902242aad7242db0f",
+   "dirty": false,
+   "patches": [
+    {
+     "name": "0001-feat-stim-I_ERROR-leak_loss_joint-joint-leak-loss-channel.patch",
+     "sha256": "de552f1035b907827b84f1e61ccd26b4f8bc28d28ca9033b1a9cd2dd8d81bfb0"
+    }
+   ]
+  },
+  "versions": {
+   "oraql-contracts": "0.2.0",
+   "oraql-atoms": "0.2.0",
+   "oraql-native": "0.2.0",
+   "oraql-qec": "0.2.0",
+   "oraql-ppvm": "0.2.0",
+   "oraql-lab": "0.2.0",
+   "stim": "1.16.0",
+   "sinter": "1.16.0",
+   "numpy": "2.2.6",
+   "scipy": "1.18.1",
+   "bloqade-circuit": "0.15.3",
+   "pydantic": "2.14.1"
+  },
+  "pydantic_override": {
+   "pydantic": "2.14.1",
+   "required_by_bloqade_circuit": "<2.11.0,>=1.3.0"
+  },
+  "ppvm_binary": {
+   "sha256": "ffaec1acc91601675e439c64950889dd42f57cb9c19eb5f2d9ed9961b8911112",
+   "size": 25573184
+  },
+  "uv_lock": "36fa6fe25959a645",
+  "source": "cbc44734ae174cc8"
+ },
+ "identity_ref": "ccd7297d8ac2b697",
+ "identity_vs_historical": {
+  "83b819585f5bf80b": {
+   "jobs": 1,
+   "same": [
+    "ppvm",
+    "pydantic_override"
+   ],
+   "differs": [
+    "ppvm_binary",
+    "source",
+    "uv_lock",
+    "versions"
+   ]
+  },
+  "df972240a0f5174e": {
+   "jobs": 1,
+   "same": [
+    "ppvm",
+    "pydantic_override"
+   ],
+   "differs": [
+    "ppvm_binary",
+    "source",
+    "uv_lock",
+    "versions"
+   ]
+  },
+  "cc7b423b3351df06": {
+   "jobs": 78,
+   "same": [
+    "ppvm",
+    "pydantic_override",
+    "uv_lock",
+    "versions"
+   ],
+   "differs": [
+    "ppvm_binary",
+    "source"
+   ]
+  }
+ },
+ "runtime": {
+  "python": "3.12.11",
+  "implementation": "CPython",
+  "system": "Darwin",
+  "release": "27.0.0",
+  "machine": "arm64",
+  "numpy": "2.2.6",
+  "scipy": "1.18.1",
+  "blas": {
+   "blas": {
+    "name": "accelerate",
+    "found": true,
+    "version": "unknown",
+    "detection method": "system",
+    "include directory": "unknown",
+    "lib directory": "unknown",
+    "openblas configuration": "unknown",
+    "pc file directory": "unknown"
+   },
+   "lapack": {
+    "name": "accelerate",
+    "found": true,
+    "version": "unknown",
+    "detection method": "system",
+    "include directory": "unknown",
+    "lib directory": "unknown",
+    "openblas configuration": "unknown",
+    "pc file directory": "unknown"
+   }
+  },
+  "thread_env": {
+   "OMP_NUM_THREADS": null,
+   "OPENBLAS_NUM_THREADS": null,
+   "MKL_NUM_THREADS": null,
+   "VECLIB_MAXIMUM_THREADS": null,
+   "RAYON_NUM_THREADS": null
+  }
+ },
+ "historical_receipt": {
+  "file": "design/regenerate_receipt.json",
+  "sha256": "0fa50f4f852bc4f6122cd6c181bd6b3c9cd909d85c6452fb146625b73fdeb409",
+  "jobs": 80,
+  "epochs": [
+   {
+    "commit": "aeecba98aac5babd74722bb17406c17b6c7c5fce",
+    "dirty": true,
+    "jobs": 77,
+    "names": null
+   },
+   {
+    "commit": "2a86ac12333c546ffb0181179d29d16e98aaf5e3",
+    "dirty": true,
+    "jobs": 1,
+    "names": [
+     "hardware_rabi"
+    ]
+   },
+   {
+    "commit": "42f143e5252bda05df8e2a2950f4cd7d7b31ccea",
+    "dirty": false,
+    "jobs": 1,
+    "names": [
+     "memory five_qubit_flags"
+    ]
+   },
+   {
+    "commit": "db4823a9e184be39d072dba5531bcbbca920ae36",
+    "dirty": false,
+    "jobs": 1,
+    "names": [
+     "paper2_supplements timings"
+    ]
+   }
+  ]
+ }
+}

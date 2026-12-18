@@ -1,0 +1,6 @@
+rb87_evered2023 [time_optimal_two_pulse]: CZ error 0.264% without laser noise, 0.331% with sigma = 1% and 1 kHz; measured 0.520%
+  sigma (%):  0->0.307  0.5->0.313  1->0.331  1.5->0.361  2->0.403  3->0.522
+  width (kHz): 0->0.288  1->0.331  3->0.417  10->0.716  30->1.562
+cs133_radnaev2024 [sinusoid_v3p43]: CZ error 0.274% without laser noise, 0.377% with sigma = 1% and 1 kHz; measured 0.650%
+  sigma (%):  0->0.336  0.5->0.346  1->0.377  1.5->0.428  2->0.499  3->0.703
+  width (kHz): 0->0.315  1->0.377  3->0.501  10->0.932  30->2.146

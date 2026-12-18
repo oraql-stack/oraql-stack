@@ -1,0 +1,1 @@
+{"schema_version": "0.1.0", "request_ref": "fe2ce281997bf7c3", "backend": "LPS", "expectation": 0.9613005124631014, "std_error": 0.0, "truncation_report": {"n_terms": 1, "max_weight_seen": 3, "biased_low": false}, "diagnostics": []}

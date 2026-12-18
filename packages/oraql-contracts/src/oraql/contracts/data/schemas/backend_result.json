@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nadsl.local/schemas/backend_result.json",
+  "$defs": {
+    "BackendResult": {
+      "type": "object",
+      "description": "Outcome of a backend run. Produced by the backend, consumed by L4 and L5.",
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "pattern": "^0\\.[0-9]+\\.[0-9]+$"
+        },
+        "request_ref": {
+          "type": "string",
+          "description": "sha256 of the `BackendRequest`"
+        },
+        "backend": {
+          "enum": [
+            "GT",
+            "GTS",
+            "PS",
+            "LPS"
+          ]
+        },
+        "outcomes": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 2
+            }
+          },
+          "description": "shots x measurements, 0 ZERO, 1 ONE, 2 LOST"
+        },
+        "measure_labels": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          },
+          "description": "`measure_slot` of each column"
+        },
+        "expectation": {
+          "type": "number",
+          "description": "PS and LPS: overlap with |0..0>"
+        },
+        "std_error": {
+          "type": "number",
+          "minimum": 0,
+          "description": "sampled backends: standard error, PS and LPS: 0"
+        },
+        "lost_fraction": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "minimum": 0.0,
+            "maximum": 1.0
+          },
+          "description": "per measured atom"
+        },
+        "truncation_report": {
+          "$ref": "#/$defs/TruncationReport"
+        },
+        "diagnostics": {
+          "type": "array",
+          "items": {
+            "$ref": "common.json#/$defs/Diagnostic"
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "request_ref",
+        "backend",
+        "truncation_report",
+        "diagnostics"
+      ],
+      "additionalProperties": false
+    },
+    "TruncationReport": {
+      "type": "object",
+      "description": "Effect of truncation.",
+      "properties": {
+        "n_terms": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Pauli terms at the end, PS and LPS"
+        },
+        "max_weight_seen": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "biased_low": {
+          "type": "boolean",
+          "description": "true if any truncation was active, magnitudes are then underestimated"
+        }
+      },
+      "required": [
+        "biased_low"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "title": "BackendResult",
+  "$ref": "#/$defs/BackendResult"
+}

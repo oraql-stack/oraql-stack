@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nadsl.local/schemas/backend_request.json",
+  "$defs": {
+    "BackendRequest": {
+      "type": "object",
+      "description": "What the backend is asked to compute. Produced by L3 or L4 drivers, consumed by the backend.",
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "pattern": "^0\\.[0-9]+\\.[0-9]+$"
+        },
+        "native_program_ref": {
+          "type": "string",
+          "description": "sha256 of the `NativeProgram`"
+        },
+        "backend": {
+          "enum": [
+            "GT",
+            "GTS",
+            "PS",
+            "LPS"
+          ],
+          "description": "PPVM class"
+        },
+        "emit_mode": {
+          "enum": [
+            "python_api",
+            "stim_text"
+          ],
+          "description": "stim_text only if the program has no loss, rotations or feed-forward"
+        },
+        "shots": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "sampled backends only"
+        },
+        "seed": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "observable": {
+          "type": "string",
+          "description": "Pauli word for PS and LPS, for example `Z0Z1`"
+        },
+        "truncation": {
+          "$ref": "#/$defs/Truncation"
+        }
+      },
+      "required": [
+        "schema_version",
+        "native_program_ref",
+        "backend",
+        "emit_mode",
+        "truncation"
+      ],
+      "additionalProperties": false
+    },
+    "Truncation": {
+      "type": "object",
+      "description": "PPVM truncation settings.",
+      "properties": {
+        "min_abs_coeff": {
+          "type": "number",
+          "minimum": 0,
+          "description": "drop terms below this magnitude, PPVM default 1e-10"
+        },
+        "max_pauli_weight": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "PS and LPS only"
+        },
+        "max_loss_weight": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "LPS only"
+        },
+        "preserve_strings": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Pauli words never truncated, PS and LPS only"
+        }
+      },
+      "required": [
+        "min_abs_coeff"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "title": "BackendRequest",
+  "$ref": "#/$defs/BackendRequest"
+}

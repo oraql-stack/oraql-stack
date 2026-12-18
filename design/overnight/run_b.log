@@ -1,0 +1,376 @@
+B1 0 cached, 40 to run, 6 workers
+B1 [1/40 4s] B1 r=1 z v=True loss=False x1 all : acc=0.9325 pL=1.437e-04
+B1 [2/40 5s] B1 r=1 x v=True loss=False x1 all : acc=0.9338 pL=1.788e-04
+B1 [3/40 6s] B1 r=2 z v=True loss=False x1 all : acc=0.8460 pL=1.761e-04
+B1 [4/40 8s] B1 r=2 x v=True loss=False x1 all : acc=0.8468 pL=1.937e-04
+B1 [5/40 11s] B1 r=3 z v=True loss=False x1 all : acc=0.7802 pL=2.307e-04
+B1 [6/40 15s] B1 r=3 x v=True loss=False x1 all : acc=0.7805 pL=2.511e-04
+B1 [7/40 50s] B1 r=1 z v=True loss=True x1 all : acc=0.8363 pL=1.734e-04
+B1 [8/40 55s] B1 r=1 x v=True loss=True x1 all : acc=0.8352 pL=2.275e-04
+B1 [9/40 56s] B1 r=4 z v=True loss=False x1 all : acc=0.7181 pL=2.521e-04
+B1 [10/40 63s] B1 r=4 x v=True loss=False x1 all : acc=0.7197 pL=3.085e-04
+B1 [11/40 92s] B1 r=2 z v=True loss=True x1 all : acc=0.6825 pL=1.172e-04
+B1 [12/40 98s] B1 r=2 x v=True loss=True x1 all : acc=0.6807 pL=1.469e-04
+B1 [13/40 98s] B1 r=5 z v=True loss=False x1 all : acc=0.6620 pL=2.568e-04
+B1 [14/40 106s] B1 r=5 x v=True loss=False x1 all : acc=0.6631 pL=3.242e-04
+B1 [15/40 136s] B1 r=3 z v=True loss=True x1 all : acc=0.5659 pL=1.679e-04
+B1 [16/40 144s] B1 r=6 z v=True loss=False x1 all : acc=0.6096 pL=3.658e-04
+B1 [17/40 145s] B1 r=3 x v=True loss=True x1 all : acc=0.5635 pL=2.573e-04
+B1 [18/40 153s] B1 r=6 x v=True loss=False x1 all : acc=0.6095 pL=4.036e-04
+B1 [19/40 215s] B1 r=4 z v=True loss=True x1 all : acc=0.4678 pL=1.924e-04
+B1 [20/40 224s] B1 r=7 z v=True loss=False x1 all : acc=0.5617 pL=4.059e-04
+B1 [21/40 227s] B1 r=4 x v=True loss=True x1 all : acc=0.4696 pL=2.769e-04
+B1 [22/40 236s] B1 r=7 x v=True loss=False x1 all : acc=0.5625 pL=4.373e-04
+B1 [23/40 294s] B1 r=5 z v=True loss=True x1 all : acc=0.3865 pL=2.975e-04
+B1 [24/40 304s] B1 r=8 z v=True loss=False x1 all : acc=0.5167 pL=4.064e-04
+B1 [25/40 306s] B1 r=5 x v=True loss=True x1 all : acc=0.3867 pL=3.104e-04
+B1 [26/40 316s] B1 r=8 x v=True loss=False x1 all : acc=0.5183 pL=5.016e-04
+B1 [27/40 379s] B1 r=6 z v=True loss=True x1 all : acc=0.3225 pL=4.186e-04
+B1 [28/40 390s] B1 r=9 z v=True loss=False x1 all : acc=0.4782 pL=5.417e-04
+B1 [29/40 392s] B1 r=6 x v=True loss=True x1 all : acc=0.3215 pL=3.888e-04
+B1 [30/40 404s] B1 r=9 x v=True loss=False x1 all : acc=0.4777 pL=5.108e-04
+B1 [31/40 500s] B1 r=7 z v=True loss=True x1 all : acc=0.2667 pL=3.187e-04
+B1 [32/40 514s] B1 r=10 z v=True loss=False x1 all : acc=0.4386 pL=5.518e-04
+B1 [33/40 516s] B1 r=7 x v=True loss=True x1 all : acc=0.2654 pL=4.145e-04
+B1 [34/40 530s] B1 r=10 x v=True loss=False x1 all : acc=0.4405 pL=5.926e-04
+B1 [35/40 618s] B1 r=8 z v=True loss=True x1 all : acc=0.2201 pL=5.225e-04
+B1 [36/40 626s] B1 r=8 x v=True loss=True x1 all : acc=0.2188 pL=5.714e-04
+B1 [37/40 729s] B1 r=9 z v=True loss=True x1 all : acc=0.1827 pL=2.462e-04
+B1 [38/40 743s] B1 r=9 x v=True loss=True x1 all : acc=0.1845 pL=6.232e-04
+B1 [39/40 882s] B1 r=10 z v=True loss=True x1 all : acc=0.1519 pL=6.253e-04
+B1 [40/40 891s] B1 r=10 x v=True loss=True x1 all : acc=0.1509 pL=4.309e-04
+B1 done in 892 s: {"z_lossFalse": {"logical_error_per_round": 4.335997962826139e-05, "logical_error_per_round_se": 2.416490904455146e-06, "acceptance_per_round": 0.9205360622459194}, "z_lossFalse_bare": {"logical_error_per_round": -2.347507187069404e-06, "logical_error_per_round_se": 8.984390169990347e-06, "acceptance_per_round": 1.0}, "z_lossTrue": {"logical_error_per_round": 3.440196129951984e-05, "logical_error_per_round_se": 7.012598284768179e-06, "acceptance_per_round": 0.8278975083069763}, "z_lossTrue_bare": {"logical_error_per_round": 1.1747332290210194e-05, "logical_error_per_round_se": 2.02226667027769
+B5 0 cached, 16 to run, 6 workers
+B5 [1/16 20s] B5 r=1 z v=True loss=True x1 ['loss'] {'corr_loss': True}: acc=0.9009 pL=0.000e+00
+B5 [2/16 21s] B5 r=1 z v=True loss=True x1 ['loss'] : acc=0.8958 pL=0.000e+00
+B5 [3/16 39s] B5 r=2 z v=True loss=True x1 ['loss'] : acc=0.8058 pL=0.000e+00
+B5 [4/16 41s] B5 r=1 z v=True loss=True x1 all : acc=0.8359 pL=1.675e-04
+B5 [5/16 41s] B5 r=1 z v=True loss=True x1 all {'corr_loss': True}: acc=0.8403 pL=1.607e-04
+B5 [6/16 59s] B5 r=2 z v=True loss=True x1 ['loss'] {'corr_loss': True}: acc=0.8132 pL=0.000e+00
+B5 [7/16 79s] B5 r=2 z v=True loss=True x1 all : acc=0.6834 pL=1.902e-04
+B5 [8/16 97s] B5 r=2 z v=True loss=True x1 all {'corr_loss': True}: acc=0.6902 pL=1.884e-04
+B5 [9/16 98s] B5 r=3 z v=True loss=True x1 ['loss'] : acc=0.7265 pL=0.000e+00
+B5 [10/16 114s] B5 r=3 z v=True loss=True x1 ['loss'] {'corr_loss': True}: acc=0.7358 pL=0.000e+00
+B5 [11/16 151s] B5 r=3 z v=True loss=True x1 all : acc=0.5657 pL=2.475e-04
+B5 [12/16 152s] B5 r=3 z v=True loss=True x1 all {'corr_loss': True}: acc=0.5724 pL=1.572e-04
+B5 [13/16 168s] B5 r=4 z v=True loss=True x1 ['loss'] : acc=0.6533 pL=0.000e+00
+B5 [14/16 182s] B5 r=4 z v=True loss=True x1 ['loss'] {'corr_loss': True}: acc=0.6656 pL=0.000e+00
+B5 [15/16 223s] B5 r=4 z v=True loss=True x1 all : acc=0.4681 pL=2.777e-04
+B5 [16/16 238s] B5 r=4 z v=True loss=True x1 all {'corr_loss': True}: acc=0.4786 pL=2.612e-04
+B5 done in 239 s: [{"r": 1, "corr_loss": false, "loss_only": false, "acceptance": 0.835935, "acceptance_se": 0.000828093218710913, "logical_error": 0.00016747713638022094}, {"r": 1, "corr_loss": false, "loss_only": true, "acceptance": 0.89584, "acceptance_se": 0.000683047196026746, "logical_error": 0.0, "exact": 0.8960631558448572, "z": -0.32670633325969545}, {"r": 1, "corr_loss": true, "loss_only": false, "acceptance": 0.84029, "acceptance_se": 0.0008191541854254302, "logical_error": 0.00016065882016922728}, {"r": 1, "corr_loss": true, "loss_only": true, "acceptance": 0.9009, "acceptance_se": 0.000668128692693
+B7 0 cached, 8 to run, 6 workers
+B7 [1/8 39s] B7 r=1 z v=True loss=True x1 all {'erasure': True}: acc=0.8500 pL=2.823e-04
+B7 [2/8 41s] B7 r=1 x v=True loss=True x1 all {'erasure': True}: acc=0.8485 pL=3.418e-04
+B7 [3/8 75s] B7 r=2 z v=True loss=True x1 all {'erasure': True}: acc=0.6944 pL=4.176e-04
+B7 [4/8 77s] B7 r=2 x v=True loss=True x1 all {'erasure': True}: acc=0.6923 pL=2.383e-04
+B7 [5/8 112s] B7 r=3 x v=True loss=True x1 all {'erasure': True}: acc=0.5746 pL=5.221e-04
+B7 [6/8 114s] B7 r=3 z v=True loss=True x1 all {'erasure': True}: acc=0.5754 pL=3.910e-04
+B7 [7/8 182s] B7 r=4 z v=True loss=True x1 all {'erasure': True}: acc=0.4756 pL=5.047e-04
+B7 [8/8 185s] B7 r=4 x v=True loss=True x1 all {'erasure': True}: acc=0.4751 pL=4.946e-04
+B7 done in 185 s: [{"rounds": 1, "basis": "z", "acceptance_postselect": 0.83545, "acceptance_erasure": 0.850045, "logical_error_postselect": 0.00014961996528816806, "logical_error_postselect_se": 2.9921754360490747e-05, "logical_error_erasure": 0.0002823379938709127, "logical_error_erasure_se": 4.0746225868808045e-05, "erasures_recovered": 2919}, {"rounds": 1, "basis": "x", "acceptance_postselect": 0.836195, "acceptance_erasure": 0.84851, "logical_error_postselect": 0.0002152607944319208, "logical_error_postselect_se": 3.587293743002563e-05, "logical_error_erasure": 0.0003417755830809301, "logical_error_erasure
+B2 0 cached, 32 to run, 6 workers
+B2 [1/32 10s] B2 r=2 z v=True loss=False x1 all : acc=0.8464 pL=1.784e-04
+B2 [2/32 10s] B2 r=2 z v=True loss=False x1 all {'class_scale': (('cz', 2.0),)}: acc=0.8032 pL=2.353e-04
+B2 [3/32 10s] B2 r=2 z v=True loss=False x1 all {'class_scale': (('1q', 0.5),)}: acc=0.8479 pL=1.745e-04
+B2 [4/32 10s] B2 r=2 z v=True loss=False x1 all {'class_scale': (('cz', 0.5),)}: acc=0.8685 pL=1.497e-04
+B2 [5/32 10s] B2 r=2 z v=True loss=False x1 all {'class_scale': (('1q', 2.0),)}: acc=0.8428 pL=1.922e-04
+B2 [6/32 18s] B2 r=2 z v=True loss=False x1 all {'class_scale': (('move', 2.0),)}: acc=0.8310 pL=1.649e-04
+B2 [7/32 18s] B2 r=2 z v=True loss=False x1 all {'class_scale': (('idle', 2.0),)}: acc=0.8336 pL=2.459e-04
+B2 [8/32 18s] B2 r=2 z v=True loss=False x1 all {'class_scale': (('move', 0.5),)}: acc=0.8532 pL=1.688e-04
+B2 [9/32 18s] B2 r=2 z v=True loss=False x1 all {'class_scale': (('idle', 0.5),)}: acc=0.8529 pL=1.384e-04
+B2 [10/32 18s] B2 r=2 z v=True loss=False x1 all {'class_scale': (('reset', 0.5),)}: acc=0.8701 pL=1.276e-04
+B2 [11/32 24s] B2 r=2 z v=True loss=False x1 all {'class_scale': (('readout', 0.5),)}: acc=0.8544 pL=1.510e-04
+B2 [12/32 24s] B2 r=2 z v=True loss=False x1 all {'class_scale': (('readout', 2.0),)}: acc=0.8299 pL=1.880e-04
+B2 [13/32 24s] B2 r=2 z v=True loss=False x1 all {'class_scale': (('reset', 2.0),)}: acc=0.7997 pL=3.664e-04
+B2 [14/32 37s] B2 r=6 z v=True loss=False x1 all {'class_scale': (('cz', 0.5),)}: acc=0.6609 pL=2.497e-04
+B2 [15/32 37s] B2 r=6 z v=True loss=False x1 all : acc=0.6101 pL=3.803e-04
+B2 [16/32 50s] B2 r=6 z v=True loss=False x1 all {'class_scale': (('cz', 2.0),)}: acc=0.5176 pL=5.544e-04
+B2 [17/32 50s] B2 r=6 z v=True loss=False x1 all {'class_scale': (('1q', 0.5),)}: acc=0.6141 pL=3.729e-04
+B2 [18/32 62s] B2 r=6 z v=True loss=False x1 all {'class_scale': (('move', 0.5),)}: acc=0.6262 pL=3.369e-04
+B2 [19/32 62s] B2 r=6 z v=True loss=False x1 all {'class_scale': (('1q', 2.0),)}: acc=0.6024 pL=4.018e-04
+B2 [20/32 74s] B2 r=6 z v=True loss=False x1 all {'class_scale': (('move', 2.0),)}: acc=0.5780 pL=3.253e-04
+B2 [21/32 74s] B2 r=6 z v=True loss=False x1 all {'class_scale': (('idle', 0.5),)}: acc=0.6264 pL=2.714e-04
+B2 [22/32 86s] B2 r=6 z v=True loss=False x1 all {'class_scale': (('reset', 0.5),)}: acc=0.6604 pL=2.605e-04
+B2 [23/32 86s] B2 r=6 z v=True loss=False x1 all {'class_scale': (('idle', 2.0),)}: acc=0.5776 pL=5.835e-04
+B2 [24/32 98s] B2 r=6 z v=True loss=False x1 all {'class_scale': (('reset', 2.0),)}: acc=0.5213 pL=7.463e-04
+B2 [25/32 98s] B2 r=6 z v=True loss=False x1 all {'class_scale': (('readout', 0.5),)}: acc=0.6268 pL=3.303e-04
+B2 [26/32 107s] B2 r=6 z v=True loss=False x1 all {'class_scale': (('readout', 2.0),)}: acc=0.5771 pL=4.470e-04
+B2 [27/32 156s] B2 r=2 z v=True loss=True x1 all : acc=0.6816 pL=1.247e-04
+B2 [28/32 159s] B2 r=2 z v=True loss=True x1 all {'class_scale': (('loss', 2.0),)}: acc=0.5494 pL=1.001e-04
+B2 [29/32 161s] B2 r=2 z v=True loss=True x1 all {'class_scale': (('loss', 0.5),)}: acc=0.7587 pL=2.175e-04
+B2 [30/32 307s] B2 r=6 z v=True loss=True x1 all : acc=0.3219 pL=3.262e-04
+B2 [31/32 333s] B2 r=6 z v=True loss=True x1 all {'class_scale': (('loss', 0.5),)}: acc=0.4428 pL=3.049e-04
+B2 [32/32 335s] B2 r=6 z v=True loss=True x1 all {'class_scale': (('loss', 2.0),)}: acc=0.1709 pL=1.755e-04
+B2 done in 336 s: [{"rounds": 2, "cls": "cz", "factor": 0.5, "acceptance": 0.868516, "logical_error": 0.00014968060461753151, "logical_error_se": 1.3126874931864214e-05, "elasticity_rejection": 0.22395279297940907, "elasticity_logical_error": 0.25318836472200196}, {"rounds": 2, "cls": "cz", "factor": 2.0, "acceptance": 0.803206, "logical_error": 0.00023530700716877114, "logical_error_se": 1.7114052337069275e-05, "elasticity_rejection": 0.3578461906238713, "elasticity_logical_error": 0.3994686269556288}, {"rounds": 2, "cls": "1q", "factor": 0.5, "acceptance": 0.847901, "logical_error": 0.00017454867962179546, "l
+B3 0 cached, 24 to run, 6 workers
+B3 [1/24 7s] B3 r=2 z v=True loss=False x1 all {'durations': (('measure', 500.0), ('move', 200.0)), 't2_us': 100000.0}: acc=0.7029 pL=1.819e-03
+B3 [2/24 7s] B3 r=2 z v=True loss=False x1 all {'durations': (('measure', 250.0), ('move', 200.0)), 't2_us': 1000000.0}: acc=0.8478 pL=1.592e-04
+B3 [3/24 7s] B3 r=2 z v=True loss=False x1 all {'durations': (('measure', 500.0), ('move', 200.0)), 't2_us': 1000000.0}: acc=0.8456 pL=1.514e-04
+B3 [4/24 12s] B3 r=2 z v=True loss=False x1 all {'durations': (('measure', 250.0), ('move', 200.0)), 't2_us': 100000.0}: acc=0.7126 pL=1.392e-03
+B3 [5/24 12s] B3 r=2 z v=True loss=False x1 all {'durations': (('measure', 500.0), ('move', 100.0)), 't2_us': 1000000.0}: acc=0.8535 pL=1.488e-04
+B3 [6/24 15s] B3 r=2 z v=True loss=False x1 all {'durations': (('measure', 500.0), ('move', 100.0)), 't2_us': 100000.0}: acc=0.7652 pL=9.749e-04
+B3 [7/24 97s] B3 r=2 z v=True loss=True x1 all {'durations': (('measure', 250.0), ('move', 200.0)), 't2_us': 1000000.0}: acc=0.6828 pL=1.172e-04
+B3 [8/24 100s] B3 r=2 z v=True loss=True x1 all {'durations': (('measure', 500.0), ('move', 200.0)), 't2_us': 100000.0}: acc=0.5665 pL=1.845e-03
+B3 [9/24 100s] B3 r=2 z v=True loss=False x1 all {'durations': (('measure', 250.0), ('move', 100.0)), 't2_us': 1000000.0}: acc=0.8551 pL=1.333e-04
+B3 [10/24 102s] B3 r=2 z v=True loss=True x1 all {'durations': (('measure', 250.0), ('move', 200.0)), 't2_us': 100000.0}: acc=0.5752 pL=1.669e-03
+B3 [11/24 104s] B3 r=2 z v=True loss=False x1 all {'durations': (('measure', 250.0), ('move', 100.0)), 't2_us': 100000.0}: acc=0.7768 pL=6.449e-04
+B3 [12/24 104s] B3 r=2 z v=True loss=True x1 all {'durations': (('measure', 500.0), ('move', 200.0)), 't2_us': 1000000.0}: acc=0.6825 pL=2.417e-04
+B3 [13/24 105s] B3 r=2 z v=True loss=True x1 all {'durations': (('measure', 500.0), ('move', 100.0)), 't2_us': 1000000.0}: acc=0.6876 pL=1.018e-04
+B3 [14/24 108s] B3 r=2 z v=True loss=False x1 all {'durations': (('measure', 500.0), ('move', 50.0)), 't2_us': 1000000.0}: acc=0.8575 pL=1.166e-04
+B3 [15/24 108s] B3 r=2 z v=True loss=True x1 all {'durations': (('measure', 500.0), ('move', 100.0)), 't2_us': 100000.0}: acc=0.6177 pL=8.904e-04
+B3 [16/24 109s] B3 r=2 z v=True loss=False x1 all {'durations': (('measure', 500.0), ('move', 50.0)), 't2_us': 100000.0}: acc=0.7987 pL=6.173e-04
+B3 [17/24 112s] B3 r=2 z v=True loss=False x1 all {'durations': (('measure', 250.0), ('move', 50.0)), 't2_us': 1000000.0}: acc=0.8589 pL=1.246e-04
+B3 [18/24 115s] B3 r=2 z v=True loss=False x1 all {'durations': (('measure', 250.0), ('move', 50.0)), 't2_us': 100000.0}: acc=0.8105 pL=4.294e-04
+B3 [19/24 194s] B3 r=2 z v=True loss=True x1 all {'durations': (('measure', 250.0), ('move', 100.0)), 't2_us': 100000.0}: acc=0.6253 pL=5.677e-04
+B3 [20/24 195s] B3 r=2 z v=True loss=True x1 all {'durations': (('measure', 250.0), ('move', 100.0)), 't2_us': 1000000.0}: acc=0.6912 pL=1.808e-04
+B3 [21/24 197s] B3 r=2 z v=True loss=True x1 all {'durations': (('measure', 250.0), ('move', 50.0)), 't2_us': 1000000.0}: acc=0.6947 pL=1.511e-04
+B3 [22/24 198s] B3 r=2 z v=True loss=True x1 all {'durations': (('measure', 500.0), ('move', 50.0)), 't2_us': 100000.0}: acc=0.6464 pL=5.183e-04
+B3 [23/24 199s] B3 r=2 z v=True loss=True x1 all {'durations': (('measure', 500.0), ('move', 50.0)), 't2_us': 1000000.0}: acc=0.6924 pL=1.083e-04
+B3 [24/24 200s] B3 r=2 z v=True loss=True x1 all {'durations': (('measure', 250.0), ('move', 50.0)), 't2_us': 100000.0}: acc=0.6552 pL=4.350e-04
+B3 done in 200 s: [{"move_us": 200.0, "imaging_us": 500.0, "t2_us": 1000000.0, "loss": false, "duration_us": 7965.940852678374, "acceptance": 0.845597, "logical_error": 0.0001513723440362253, "logical_error_se": 1.3378538683663715e-05, "bare": 0.006702}, {"move_us": 200.0, "imaging_us": 500.0, "t2_us": 1000000.0, "loss": true, "duration_us": 7965.940852678374, "acceptance": 0.68254, "logical_error": 0.0002417440736074076, "logical_error_se": 4.2077154801045724e-05, "bare": null}, {"move_us": 200.0, "imaging_us": 500.0, "t2_us": 100000.0, "loss": false, "duration_us": 7965.940852678374, "acceptance": 0.70295, "l
+B4 screen: 96 of 144 variants keep circuit distance 2
+B4 0 cached, 192 to run, 6 workers
+B4 [1/192 2s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[0, 1]], [[0, 2], [1, 3]]], 'verify': [1, 2]}}: acc=0.8444 pL=1.954e-04
+B4 [2/192 2s] B4 r=2 z v=True loss=False x1 all : acc=0.8449 pL=1.361e-04
+B4 [3/192 2s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[0, 1]], [[0, 2], [1, 3]]], 'verify': [0, 1]}}: acc=0.8482 pL=2.299e-04
+B4 [4/192 3s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[0, 1]], [[0, 2], [1, 3]]], 'verify': [2, 3]}}: acc=0.8431 pL=1.898e-04
+B4 [5/192 3s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[0, 1]], [[0, 3], [1, 2]]], 'verify': [0, 1]}}: acc=0.8491 pL=1.943e-04
+B4 [6/192 4s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[0, 1]], [[0, 3], [1, 2]]], 'verify': [0, 2]}}: acc=0.8462 pL=1.595e-04
+B4 [7/192 44s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[0, 1]], [[0, 2], [1, 3]]], 'verify': [0, 1]}}: acc=0.6822 pL=2.932e-04
+B4 [8/192 44s] B4 r=2 z v=True loss=True x1 all : acc=0.6819 pL=1.760e-04
+B4 [9/192 44s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[0, 1]], [[0, 2], [1, 3]]], 'verify': [2, 3]}}: acc=0.6756 pL=2.220e-04
+B4 [10/192 44s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[0, 1]], [[0, 3], [1, 2]]], 'verify': [1, 3]}}: acc=0.8454 pL=1.065e-04
+B4 [11/192 45s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[0, 1]], [[0, 3], [1, 2]]], 'verify': [2, 3]}}: acc=0.8424 pL=1.484e-04
+B4 [12/192 45s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[0, 1]], [[0, 3], [1, 2]]], 'verify': [0, 1]}}: acc=0.6847 pL=2.337e-04
+B4 [13/192 45s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[0, 2]], [[0, 1], [2, 3]]], 'verify': [0, 2]}}: acc=0.8482 pL=2.771e-04
+B4 [14/192 46s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[0, 2]], [[0, 1], [2, 3]]], 'verify': [0, 3]}}: acc=0.8467 pL=2.008e-04
+B4 [15/192 46s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[0, 1]], [[0, 3], [1, 2]]], 'verify': [0, 2]}}: acc=0.6822 pL=2.052e-04
+B4 [16/192 47s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[0, 2]], [[0, 1], [2, 3]]], 'verify': [1, 2]}}: acc=0.8445 pL=1.539e-04
+B4 [17/192 47s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[0, 1]], [[0, 2], [1, 3]]], 'verify': [1, 2]}}: acc=0.6807 pL=1.763e-04
+B4 [18/192 48s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[0, 2]], [[0, 1], [2, 3]]], 'verify': [1, 3]}}: acc=0.8437 pL=1.481e-04
+B4 [19/192 83s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[0, 1]], [[0, 3], [1, 2]]], 'verify': [1, 3]}}: acc=0.6816 pL=1.320e-04
+B4 [20/192 84s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[0, 2]], [[0, 3], [2, 1]]], 'verify': [0, 1]}}: acc=0.8469 pL=1.830e-04
+B4 [21/192 84s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[0, 1]], [[0, 3], [1, 2]]], 'verify': [2, 3]}}: acc=0.6746 pL=1.334e-04
+B4 [22/192 85s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[0, 2]], [[0, 1], [2, 3]]], 'verify': [0, 2]}}: acc=0.6804 pL=2.793e-04
+B4 [23/192 85s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[0, 2]], [[0, 3], [2, 1]]], 'verify': [0, 2]}}: acc=0.8486 pL=2.062e-04
+B4 [24/192 85s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[0, 2]], [[0, 1], [2, 3]]], 'verify': [0, 3]}}: acc=0.6859 pL=1.749e-04
+B4 [25/192 85s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[0, 2]], [[0, 3], [2, 1]]], 'verify': [1, 3]}}: acc=0.8419 pL=1.544e-04
+B4 [26/192 86s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[0, 2]], [[0, 3], [2, 1]]], 'verify': [2, 3]}}: acc=0.8450 pL=1.953e-04
+B4 [27/192 86s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[0, 2]], [[0, 1], [2, 3]]], 'verify': [1, 2]}}: acc=0.6766 pL=1.330e-04
+B4 [28/192 87s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[0, 3]], [[0, 1], [3, 2]]], 'verify': [0, 2]}}: acc=0.8453 pL=1.301e-04
+B4 [29/192 89s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[0, 2]], [[0, 1], [2, 3]]], 'verify': [1, 3]}}: acc=0.6758 pL=1.480e-04
+B4 [30/192 89s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[0, 3]], [[0, 1], [3, 2]]], 'verify': [0, 3]}}: acc=0.8485 pL=2.534e-04
+B4 [31/192 122s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[0, 2]], [[0, 3], [2, 1]]], 'verify': [0, 1]}}: acc=0.6809 pL=1.469e-04
+B4 [32/192 123s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[0, 3]], [[0, 1], [3, 2]]], 'verify': [1, 2]}}: acc=0.8427 pL=1.246e-04
+B4 [33/192 123s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[0, 2]], [[0, 3], [2, 1]]], 'verify': [0, 2]}}: acc=0.6818 pL=3.080e-04
+B4 [34/192 123s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[0, 3]], [[0, 1], [3, 2]]], 'verify': [1, 3]}}: acc=0.8461 pL=1.596e-04
+B4 [35/192 123s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[0, 2]], [[0, 3], [2, 1]]], 'verify': [1, 3]}}: acc=0.6761 pL=1.775e-04
+B4 [36/192 124s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[0, 3]], [[0, 2], [3, 1]]], 'verify': [0, 1]}}: acc=0.8455 pL=1.833e-04
+B4 [37/192 124s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[0, 2]], [[0, 3], [2, 1]]], 'verify': [2, 3]}}: acc=0.6787 pL=1.768e-04
+B4 [38/192 124s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[0, 3]], [[0, 2], [3, 1]]], 'verify': [0, 3]}}: acc=0.8480 pL=1.592e-04
+B4 [39/192 125s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[0, 3]], [[0, 1], [3, 2]]], 'verify': [0, 2]}}: acc=0.6802 pL=1.470e-04
+B4 [40/192 126s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[0, 3]], [[0, 2], [3, 1]]], 'verify': [1, 2]}}: acc=0.8427 pL=1.899e-04
+B4 [41/192 129s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[0, 3]], [[0, 1], [3, 2]]], 'verify': [0, 3]}}: acc=0.6861 pL=2.332e-04
+B4 [42/192 129s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[0, 3]], [[0, 2], [3, 1]]], 'verify': [2, 3]}}: acc=0.8456 pL=8.870e-05
+B4 [43/192 161s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[0, 3]], [[0, 2], [3, 1]]], 'verify': [0, 1]}}: acc=0.6813 pL=1.908e-04
+B4 [44/192 162s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[1, 0]], [[1, 2], [0, 3]]], 'verify': [0, 1]}}: acc=0.8470 pL=2.597e-04
+B4 [45/192 162s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[0, 3]], [[0, 1], [3, 2]]], 'verify': [1, 2]}}: acc=0.6771 pL=1.477e-04
+B4 [46/192 162s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[0, 3]], [[0, 1], [3, 2]]], 'verify': [1, 3]}}: acc=0.6772 pL=8.859e-05
+B4 [47/192 162s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[0, 3]], [[0, 2], [3, 1]]], 'verify': [0, 3]}}: acc=0.6822 pL=1.319e-04
+B4 [48/192 162s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[1, 0]], [[1, 2], [0, 3]]], 'verify': [0, 2]}}: acc=0.8460 pL=1.655e-04
+B4 [49/192 163s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[1, 0]], [[1, 2], [0, 3]]], 'verify': [1, 3]}}: acc=0.8458 pL=1.478e-04
+B4 [50/192 163s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[1, 0]], [[1, 2], [0, 3]]], 'verify': [2, 3]}}: acc=0.8429 pL=1.602e-04
+B4 [51/192 165s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[0, 3]], [[0, 2], [3, 1]]], 'verify': [1, 2]}}: acc=0.6752 pL=1.185e-04
+B4 [52/192 165s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[1, 0]], [[1, 3], [0, 2]]], 'verify': [0, 1]}}: acc=0.8472 pL=2.243e-04
+B4 [53/192 169s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[0, 3]], [[0, 2], [3, 1]]], 'verify': [2, 3]}}: acc=0.6783 pL=2.211e-04
+B4 [54/192 170s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[1, 0]], [[1, 3], [0, 2]]], 'verify': [0, 3]}}: acc=0.8442 pL=1.362e-04
+B4 [55/192 199s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[1, 0]], [[1, 2], [0, 3]]], 'verify': [1, 3]}}: acc=0.6818 pL=1.467e-04
+B4 [56/192 199s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[1, 0]], [[1, 2], [0, 3]]], 'verify': [0, 1]}}: acc=0.6798 pL=1.912e-04
+B4 [57/192 200s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[1, 0]], [[1, 3], [0, 2]]], 'verify': [1, 2]}}: acc=0.8476 pL=1.121e-04
+B4 [58/192 200s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[1, 0]], [[1, 2], [0, 3]]], 'verify': [0, 2]}}: acc=0.6778 pL=1.623e-04
+B4 [59/192 200s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[1, 0]], [[1, 3], [0, 2]]], 'verify': [2, 3]}}: acc=0.8429 pL=1.602e-04
+B4 [60/192 200s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[1, 0]], [[1, 2], [0, 3]]], 'verify': [2, 3]}}: acc=0.6775 pL=1.771e-04
+B4 [61/192 201s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[1, 2]], [[1, 0], [2, 3]]], 'verify': [0, 2]}}: acc=0.8455 pL=1.774e-04
+B4 [62/192 201s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[1, 2]], [[1, 0], [2, 3]]], 'verify': [0, 3]}}: acc=0.8443 pL=1.125e-04
+B4 [63/192 203s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[1, 0]], [[1, 3], [0, 2]]], 'verify': [0, 1]}}: acc=0.6785 pL=1.621e-04
+B4 [64/192 204s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[1, 2]], [[1, 0], [2, 3]]], 'verify': [1, 2]}}: acc=0.8486 pL=2.180e-04
+B4 [65/192 209s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[1, 0]], [[1, 3], [0, 2]]], 'verify': [0, 3]}}: acc=0.6781 pL=2.065e-04
+B4 [66/192 209s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[1, 2]], [[1, 0], [2, 3]]], 'verify': [1, 3]}}: acc=0.8467 pL=1.417e-04
+B4 [67/192 236s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[1, 0]], [[1, 3], [0, 2]]], 'verify': [1, 2]}}: acc=0.6818 pL=1.027e-04
+B4 [68/192 237s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[1, 2]], [[1, 3], [2, 0]]], 'verify': [0, 1]}}: acc=0.8458 pL=1.596e-04
+B4 [69/192 237s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[1, 0]], [[1, 3], [0, 2]]], 'verify': [2, 3]}}: acc=0.6779 pL=1.328e-04
+B4 [70/192 237s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[1, 2]], [[1, 0], [2, 3]]], 'verify': [0, 2]}}: acc=0.6784 pL=2.064e-04
+B4 [71/192 238s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[1, 2]], [[1, 3], [2, 0]]], 'verify': [0, 3]}}: acc=0.8431 pL=1.245e-04
+B4 [72/192 238s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[1, 2]], [[1, 3], [2, 0]]], 'verify': [1, 2]}}: acc=0.8503 pL=2.470e-04
+B4 [73/192 239s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[1, 2]], [[1, 0], [2, 3]]], 'verify': [0, 3]}}: acc=0.6777 pL=2.066e-04
+B4 [74/192 239s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[1, 2]], [[1, 3], [2, 0]]], 'verify': [2, 3]}}: acc=0.8457 pL=1.655e-04
+B4 [75/192 241s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[1, 2]], [[1, 0], [2, 3]]], 'verify': [1, 2]}}: acc=0.6859 pL=1.895e-04
+B4 [76/192 241s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[1, 3]], [[1, 0], [3, 2]]], 'verify': [0, 2]}}: acc=0.8416 pL=1.069e-04
+B4 [77/192 247s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[1, 2]], [[1, 0], [2, 3]]], 'verify': [1, 3]}}: acc=0.6809 pL=1.909e-04
+B4 [78/192 248s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[1, 3]], [[1, 0], [3, 2]]], 'verify': [0, 3]}}: acc=0.8455 pL=1.774e-04
+B4 [79/192 274s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[1, 2]], [[1, 3], [2, 0]]], 'verify': [0, 1]}}: acc=0.6811 pL=1.762e-04
+B4 [80/192 274s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[1, 2]], [[1, 3], [2, 0]]], 'verify': [0, 3]}}: acc=0.6775 pL=1.328e-04
+B4 [81/192 275s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[1, 3]], [[1, 0], [3, 2]]], 'verify': [1, 2]}}: acc=0.8467 pL=1.653e-04
+B4 [82/192 275s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[1, 3]], [[1, 0], [3, 2]]], 'verify': [1, 3]}}: acc=0.8485 pL=2.475e-04
+B4 [83/192 275s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[1, 2]], [[1, 3], [2, 0]]], 'verify': [1, 2]}}: acc=0.6847 pL=2.045e-04
+B4 [84/192 276s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[1, 3]], [[1, 2], [3, 0]]], 'verify': [0, 1]}}: acc=0.8462 pL=2.895e-04
+B4 [85/192 276s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[1, 2]], [[1, 3], [2, 0]]], 'verify': [2, 3]}}: acc=0.6789 pL=1.326e-04
+B4 [86/192 277s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[1, 3]], [[1, 2], [3, 0]]], 'verify': [0, 2]}}: acc=0.8415 pL=8.913e-05
+B4 [87/192 278s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[1, 3]], [[1, 0], [3, 2]]], 'verify': [0, 2]}}: acc=0.6765 pL=2.069e-04
+B4 [88/192 279s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[1, 3]], [[1, 2], [3, 0]]], 'verify': [1, 3]}}: acc=0.8488 pL=2.356e-04
+B4 [89/192 286s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[1, 3]], [[1, 0], [3, 2]]], 'verify': [0, 3]}}: acc=0.6782 pL=1.327e-04
+B4 [90/192 287s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[1, 3]], [[1, 2], [3, 0]]], 'verify': [2, 3]}}: acc=0.8450 pL=1.716e-04
+B4 [91/192 311s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[1, 3]], [[1, 0], [3, 2]]], 'verify': [1, 2]}}: acc=0.6824 pL=2.052e-04
+B4 [92/192 311s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[2, 0]], [[2, 1], [0, 3]]], 'verify': [0, 1]}}: acc=0.8449 pL=2.071e-04
+B4 [93/192 312s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[1, 3]], [[1, 0], [3, 2]]], 'verify': [1, 3]}}: acc=0.6846 pL=2.629e-04
+B4 [94/192 312s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[2, 0]], [[2, 1], [0, 3]]], 'verify': [0, 2]}}: acc=0.8495 pL=2.237e-04
+B4 [95/192 313s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[1, 3]], [[1, 2], [3, 0]]], 'verify': [0, 1]}}: acc=0.6785 pL=1.916e-04
+B4 [96/192 314s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[2, 0]], [[2, 1], [0, 3]]], 'verify': [1, 3]}}: acc=0.8439 pL=1.540e-04
+B4 [97/192 315s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[1, 3]], [[1, 2], [3, 0]]], 'verify': [0, 2]}}: acc=0.6740 pL=1.039e-04
+B4 [98/192 315s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[2, 0]], [[2, 1], [0, 3]]], 'verify': [2, 3]}}: acc=0.8475 pL=1.298e-04
+B4 [99/192 316s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[1, 3]], [[1, 2], [3, 0]]], 'verify': [1, 3]}}: acc=0.6847 pL=2.045e-04
+B4 [100/192 316s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[2, 0]], [[2, 3], [0, 1]]], 'verify': [0, 2]}}: acc=0.8475 pL=2.242e-04
+B4 [101/192 326s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[1, 3]], [[1, 2], [3, 0]]], 'verify': [2, 3]}}: acc=0.6754 pL=1.777e-04
+B4 [102/192 326s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[2, 0]], [[2, 3], [0, 1]]], 'verify': [0, 3]}}: acc=0.8458 pL=1.537e-04
+B4 [103/192 349s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[2, 0]], [[2, 1], [0, 3]]], 'verify': [0, 1]}}: acc=0.6770 pL=1.625e-04
+B4 [104/192 349s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[2, 0]], [[2, 3], [0, 1]]], 'verify': [1, 2]}}: acc=0.8457 pL=1.301e-04
+B4 [105/192 350s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[2, 0]], [[2, 1], [0, 3]]], 'verify': [0, 2]}}: acc=0.6818 pL=2.053e-04
+B4 [106/192 350s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[2, 0]], [[2, 3], [0, 1]]], 'verify': [1, 3]}}: acc=0.8434 pL=1.304e-04
+B4 [107/192 351s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[2, 0]], [[2, 1], [0, 3]]], 'verify': [1, 3]}}: acc=0.6778 pL=2.508e-04
+B4 [108/192 352s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[2, 1]], [[2, 0], [1, 3]]], 'verify': [0, 1]}}: acc=0.8451 pL=1.952e-04
+B4 [109/192 352s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[2, 0]], [[2, 1], [0, 3]]], 'verify': [2, 3]}}: acc=0.6834 pL=2.048e-04
+B4 [110/192 353s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[2, 1]], [[2, 0], [1, 3]]], 'verify': [0, 3]}}: acc=0.8428 pL=1.186e-04
+B4 [111/192 354s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[2, 0]], [[2, 3], [0, 1]]], 'verify': [0, 2]}}: acc=0.6808 pL=2.791e-04
+B4 [112/192 355s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[2, 1]], [[2, 0], [1, 3]]], 'verify': [1, 2]}}: acc=0.8473 pL=2.420e-04
+B4 [113/192 366s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[2, 0]], [[2, 3], [0, 1]]], 'verify': [0, 3]}}: acc=0.6813 pL=1.761e-04
+B4 [114/192 366s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[2, 1]], [[2, 0], [1, 3]]], 'verify': [2, 3]}}: acc=0.8471 pL=1.417e-04
+B4 [115/192 386s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[2, 0]], [[2, 3], [0, 1]]], 'verify': [1, 2]}}: acc=0.6790 pL=1.325e-04
+B4 [116/192 387s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[2, 1]], [[2, 3], [1, 0]]], 'verify': [0, 2]}}: acc=0.8460 pL=2.187e-04
+B4 [117/192 388s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[2, 0]], [[2, 3], [0, 1]]], 'verify': [1, 3]}}: acc=0.6782 pL=8.847e-05
+B4 [118/192 388s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[2, 1]], [[2, 3], [1, 0]]], 'verify': [0, 3]}}: acc=0.8418 pL=1.841e-04
+B4 [119/192 390s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[2, 1]], [[2, 0], [1, 3]]], 'verify': [0, 1]}}: acc=0.6784 pL=1.621e-04
+B4 [120/192 390s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[2, 1]], [[2, 3], [1, 0]]], 'verify': [1, 2]}}: acc=0.8476 pL=2.478e-04
+B4 [121/192 390s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[2, 1]], [[2, 0], [1, 3]]], 'verify': [0, 3]}}: acc=0.6777 pL=7.378e-05
+B4 [122/192 391s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[2, 1]], [[2, 3], [1, 0]]], 'verify': [1, 3]}}: acc=0.8449 pL=1.539e-04
+B4 [123/192 392s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[2, 1]], [[2, 0], [1, 3]]], 'verify': [1, 2]}}: acc=0.6810 pL=1.322e-04
+B4 [124/192 393s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[2, 3]], [[2, 0], [3, 1]]], 'verify': [0, 1]}}: acc=0.8446 pL=1.184e-04
+B4 [125/192 405s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[2, 1]], [[2, 0], [1, 3]]], 'verify': [2, 3]}}: acc=0.6826 pL=1.611e-04
+B4 [126/192 405s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[2, 3]], [[2, 0], [3, 1]]], 'verify': [0, 3]}}: acc=0.8456 pL=1.892e-04
+B4 [127/192 425s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[2, 1]], [[2, 3], [1, 0]]], 'verify': [0, 2]}}: acc=0.6788 pL=1.621e-04
+B4 [128/192 425s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[2, 3]], [[2, 0], [3, 1]]], 'verify': [1, 2]}}: acc=0.8461 pL=1.477e-04
+B4 [129/192 426s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[2, 1]], [[2, 3], [1, 0]]], 'verify': [0, 3]}}: acc=0.6759 pL=2.071e-04
+B4 [130/192 427s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[2, 3]], [[2, 0], [3, 1]]], 'verify': [2, 3]}}: acc=0.8486 pL=1.532e-04
+B4 [131/192 428s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[2, 1]], [[2, 3], [1, 0]]], 'verify': [1, 2]}}: acc=0.6798 pL=2.648e-04
+B4 [132/192 429s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[2, 3]], [[2, 1], [3, 0]]], 'verify': [0, 1]}}: acc=0.8438 pL=2.133e-04
+B4 [133/192 429s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[2, 1]], [[2, 3], [1, 0]]], 'verify': [1, 3]}}: acc=0.6745 pL=2.224e-04
+B4 [134/192 429s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[2, 3]], [[2, 1], [3, 0]]], 'verify': [0, 2]}}: acc=0.8448 pL=1.776e-04
+B4 [135/192 431s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[2, 3]], [[2, 0], [3, 1]]], 'verify': [0, 1]}}: acc=0.6752 pL=1.925e-04
+B4 [136/192 432s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[2, 3]], [[2, 1], [3, 0]]], 'verify': [1, 3]}}: acc=0.8455 pL=1.597e-04
+B4 [137/192 445s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[2, 3]], [[2, 0], [3, 1]]], 'verify': [0, 3]}}: acc=0.6795 pL=1.766e-04
+B4 [138/192 446s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[2, 3]], [[2, 1], [3, 0]]], 'verify': [2, 3]}}: acc=0.8495 pL=2.531e-04
+B4 [139/192 463s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[2, 3]], [[2, 0], [3, 1]]], 'verify': [1, 2]}}: acc=0.6797 pL=2.648e-04
+B4 [140/192 464s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[3, 0]], [[3, 1], [0, 2]]], 'verify': [0, 1]}}: acc=0.8473 pL=2.242e-04
+B4 [141/192 464s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[2, 3]], [[2, 0], [3, 1]]], 'verify': [2, 3]}}: acc=0.6855 pL=2.042e-04
+B4 [142/192 465s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[3, 0]], [[3, 1], [0, 2]]], 'verify': [0, 3]}}: acc=0.8480 pL=2.123e-04
+B4 [143/192 467s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[2, 3]], [[2, 1], [3, 0]]], 'verify': [0, 1]}}: acc=0.6742 pL=1.483e-04
+B4 [144/192 467s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[3, 0]], [[3, 1], [0, 2]]], 'verify': [1, 2]}}: acc=0.8423 pL=1.900e-04
+B4 [145/192 468s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[2, 3]], [[2, 1], [3, 0]]], 'verify': [0, 2]}}: acc=0.6796 pL=1.177e-04
+B4 [146/192 468s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[3, 0]], [[3, 1], [0, 2]]], 'verify': [2, 3]}}: acc=0.8449 pL=1.835e-04
+B4 [147/192 470s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[2, 3]], [[2, 1], [3, 0]]], 'verify': [1, 3]}}: acc=0.6796 pL=1.177e-04
+B4 [148/192 470s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[3, 0]], [[3, 2], [0, 1]]], 'verify': [0, 2]}}: acc=0.8452 pL=1.775e-04
+B4 [149/192 485s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[2, 3]], [[2, 1], [3, 0]]], 'verify': [2, 3]}}: acc=0.6830 pL=2.196e-04
+B4 [150/192 485s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[3, 0]], [[3, 2], [0, 1]]], 'verify': [0, 3]}}: acc=0.8474 pL=2.183e-04
+B4 [151/192 502s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[3, 0]], [[3, 1], [0, 2]]], 'verify': [0, 1]}}: acc=0.6801 pL=8.822e-05
+B4 [152/192 502s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[3, 0]], [[3, 2], [0, 1]]], 'verify': [1, 2]}}: acc=0.8428 pL=1.661e-04
+B4 [153/192 503s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[3, 0]], [[3, 1], [0, 2]]], 'verify': [0, 3]}}: acc=0.6806 pL=2.204e-04
+B4 [154/192 504s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[3, 0]], [[3, 2], [0, 1]]], 'verify': [1, 3]}}: acc=0.8449 pL=2.012e-04
+B4 [155/192 505s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[3, 0]], [[3, 1], [0, 2]]], 'verify': [1, 2]}}: acc=0.6775 pL=8.856e-05
+B4 [156/192 506s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[3, 1]], [[3, 0], [1, 2]]], 'verify': [0, 1]}}: acc=0.8467 pL=1.181e-04
+B4 [157/192 506s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[3, 0]], [[3, 1], [0, 2]]], 'verify': [2, 3]}}: acc=0.6808 pL=8.814e-05
+B4 [158/192 507s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[3, 1]], [[3, 0], [1, 2]]], 'verify': [0, 2]}}: acc=0.8424 pL=1.721e-04
+B4 [159/192 509s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[3, 0]], [[3, 2], [0, 1]]], 'verify': [0, 2]}}: acc=0.6757 pL=1.924e-04
+B4 [160/192 509s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[3, 1]], [[3, 0], [1, 2]]], 'verify': [1, 3]}}: acc=0.8488 pL=2.297e-04
+B4 [161/192 525s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[3, 0]], [[3, 2], [0, 1]]], 'verify': [0, 3]}}: acc=0.6783 pL=2.506e-04
+B4 [162/192 525s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[3, 1]], [[3, 0], [1, 2]]], 'verify': [2, 3]}}: acc=0.8470 pL=1.948e-04
+B4 [163/192 540s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[3, 0]], [[3, 2], [0, 1]]], 'verify': [1, 2]}}: acc=0.6765 pL=5.912e-05
+B4 [164/192 540s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[3, 1]], [[3, 2], [1, 0]]], 'verify': [0, 2]}}: acc=0.8430 pL=1.483e-04
+B4 [165/192 542s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[3, 0]], [[3, 2], [0, 1]]], 'verify': [1, 3]}}: acc=0.6812 pL=1.615e-04
+B4 [166/192 542s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[3, 1]], [[3, 2], [1, 0]]], 'verify': [0, 3]}}: acc=0.8448 pL=2.367e-04
+B4 [167/192 544s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[3, 1]], [[3, 0], [1, 2]]], 'verify': [0, 1]}}: acc=0.6801 pL=1.323e-04
+B4 [168/192 545s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[3, 1]], [[3, 2], [1, 0]]], 'verify': [1, 2]}}: acc=0.8445 pL=1.539e-04
+B4 [169/192 545s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[3, 1]], [[3, 0], [1, 2]]], 'verify': [0, 2]}}: acc=0.6763 pL=1.183e-04
+B4 [170/192 546s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[3, 1]], [[3, 2], [1, 0]]], 'verify': [1, 3]}}: acc=0.8474 pL=2.655e-04
+B4 [171/192 548s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[3, 1]], [[3, 0], [1, 2]]], 'verify': [1, 3]}}: acc=0.6833 pL=2.927e-04
+B4 [172/192 549s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[3, 2]], [[3, 0], [2, 1]]], 'verify': [0, 1]}}: acc=0.8418 pL=1.663e-04
+B4 [173/192 565s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[3, 1]], [[3, 0], [1, 2]]], 'verify': [2, 3]}}: acc=0.6774 pL=2.214e-04
+B4 [174/192 566s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[3, 2]], [[3, 0], [2, 1]]], 'verify': [0, 2]}}: acc=0.8461 pL=1.773e-04
+B4 [175/192 578s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[3, 1]], [[3, 2], [1, 0]]], 'verify': [0, 2]}}: acc=0.6755 pL=1.184e-04
+B4 [176/192 579s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[3, 2]], [[3, 0], [2, 1]]], 'verify': [1, 3]}}: acc=0.8446 pL=1.776e-04
+B4 [177/192 581s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[3, 1]], [[3, 2], [1, 0]]], 'verify': [0, 3]}}: acc=0.6791 pL=1.325e-04
+B4 [178/192 581s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[3, 2]], [[3, 0], [2, 1]]], 'verify': [2, 3]}}: acc=0.8482 pL=2.535e-04
+B4 [179/192 583s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[3, 1]], [[3, 2], [1, 0]]], 'verify': [1, 2]}}: acc=0.6811 pL=1.321e-04
+B4 [180/192 584s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[3, 2]], [[3, 1], [2, 0]]], 'verify': [0, 1]}}: acc=0.8429 pL=1.542e-04
+B4 [181/192 584s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[3, 1]], [[3, 2], [1, 0]]], 'verify': [1, 3]}}: acc=0.6797 pL=1.618e-04
+B4 [182/192 585s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[3, 2]], [[3, 1], [2, 0]]], 'verify': [0, 3]}}: acc=0.8460 pL=1.478e-04
+B4 [183/192 587s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[3, 2]], [[3, 0], [2, 1]]], 'verify': [0, 1]}}: acc=0.6771 pL=1.625e-04
+B4 [184/192 587s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[3, 2]], [[3, 1], [2, 0]]], 'verify': [1, 2]}}: acc=0.8448 pL=1.184e-04
+B4 [185/192 606s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[3, 2]], [[3, 0], [2, 1]]], 'verify': [0, 2]}}: acc=0.6785 pL=1.179e-04
+B4 [186/192 607s] B4 r=2 z v=True loss=False x1 all {'cat': {'layers': [[[3, 2]], [[3, 1], [2, 0]]], 'verify': [2, 3]}}: acc=0.8483 pL=2.299e-04
+B4 [187/192 617s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[3, 2]], [[3, 0], [2, 1]]], 'verify': [1, 3]}}: acc=0.6775 pL=1.771e-04
+B4 [188/192 620s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[3, 2]], [[3, 0], [2, 1]]], 'verify': [2, 3]}}: acc=0.6835 pL=2.341e-04
+B4 [189/192 622s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[3, 2]], [[3, 1], [2, 0]]], 'verify': [0, 1]}}: acc=0.6773 pL=7.383e-05
+B4 [190/192 622s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[3, 2]], [[3, 1], [2, 0]]], 'verify': [0, 3]}}: acc=0.6799 pL=1.177e-04
+B4 [191/192 625s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[3, 2]], [[3, 1], [2, 0]]], 'verify': [1, 2]}}: acc=0.6776 pL=2.066e-04
+B4 [192/192 644s] B4 r=2 z v=True loss=True x1 all {'cat': {'layers': [[[3, 2]], [[3, 1], [2, 0]]], 'verify': [2, 3]}}: acc=0.6783 pL=1.769e-04
+B4 done in 644 s: {"n_variants": 144, "n_distance2": 96, "rows": [{"cat": {"layers": [[[0, 1]], [[0, 2], [1, 3]]], "verify": [0, 1]}, "loss": false, "duration_us": 7965.940852678374, "acceptance": 0.84821, "logical_error": 0.0002298958984213815, "logical_error_se": 3.6808573981816047e-05}, {"cat": {"layers": [[[0, 1]], [[0, 2], [1, 3]]], "verify": [0, 1]}, "loss": true, "duration_us": 7965.940852678374, "acceptance": 0.68223, "logical_error": 0.0002931562669480967, "logical_error_se": 6.554212493747499e-05}, {"cat": {"layers": [[[0, 1]], [[0, 2], [1, 3]]], "verify": [0, 3]}, "loss": false, "duration_us": 7965.9
+B6 0 cached, 48 to run, 6 workers
+B6 [1/48 2s] B6 r=1 z v=False loss=False x1 all : acc=0.9566 pL=3.654e-03
+B6 [2/48 2s] B6 r=1 z v=True loss=False x1 all : acc=0.9327 pL=1.501e-04
+B6 [3/48 2s] B6 r=2 z v=True loss=False x1 all : acc=0.8453 pL=1.893e-04
+B6 [4/48 2s] B6 r=2 z v=False loss=False x1 all : acc=0.8932 pL=6.371e-03
+B6 [5/48 3s] B6 r=3 z v=True loss=False x1 all : acc=0.7769 pL=1.673e-04
+B6 [6/48 3s] B6 r=3 z v=False loss=False x1 all : acc=0.8458 pL=9.500e-03
+B6 [7/48 18s] B6 r=1 z v=False loss=True x1 all : acc=0.8822 pL=3.695e-03
+B6 [8/48 19s] B6 r=4 z v=True loss=False x1 all : acc=0.7183 pL=2.506e-04
+B6 [9/48 22s] B6 r=1 z v=True loss=True x1 all : acc=0.8352 pL=1.317e-04
+B6 [10/48 23s] B6 r=4 z v=False loss=False x1 all : acc=0.7993 pL=1.242e-02
+B6 [11/48 32s] B6 r=2 z v=False loss=True x1 all : acc=0.7633 pL=6.734e-03
+B6 [12/48 32s] B6 r=1 z v=True loss=False x1 all {'profile': 'rb87_bluvstein2024', 'record': 'design/overnight/records/CalibrationRecord_rb87_bluvstein2024.json'}: acc=0.9280 pL=2.155e-04
+B6 [13/48 40s] B6 r=2 z v=True loss=True x1 all : acc=0.6836 pL=1.463e-04
+B6 [14/48 40s] B6 r=1 z v=False loss=False x1 all {'profile': 'rb87_bluvstein2024', 'record': 'design/overnight/records/CalibrationRecord_rb87_bluvstein2024.json'}: acc=0.9543 pL=4.202e-03
+B6 [15/48 47s] B6 r=3 z v=False loss=True x1 all : acc=0.6681 pL=9.983e-03
+B6 [16/48 47s] B6 r=2 z v=True loss=False x1 all {'profile': 'rb87_bluvstein2024', 'record': 'design/overnight/records/CalibrationRecord_rb87_bluvstein2024.json'}: acc=0.8356 pL=1.915e-04
+B6 [17/48 52s] B6 r=1 z v=True loss=True x1 all {'profile': 'rb87_bluvstein2024', 'record': 'design/overnight/records/CalibrationRecord_rb87_bluvstein2024.json'}: acc=0.8249 pL=1.697e-04
+B6 [18/48 53s] B6 r=2 z v=False loss=False x1 all {'profile': 'rb87_bluvstein2024', 'record': 'design/overnight/records/CalibrationRecord_rb87_bluvstein2024.json'}: acc=0.8859 pL=7.151e-03
+B6 [19/48 56s] B6 r=1 z v=False loss=True x1 all {'profile': 'rb87_bluvstein2024', 'record': 'design/overnight/records/CalibrationRecord_rb87_bluvstein2024.json'}: acc=0.8751 pL=4.080e-03
+B6 [20/48 57s] B6 r=3 z v=True loss=False x1 all {'profile': 'rb87_bluvstein2024', 'record': 'design/overnight/records/CalibrationRecord_rb87_bluvstein2024.json'}: acc=0.7660 pL=1.762e-04
+B6 [21/48 59s] B6 r=3 z v=True loss=True x1 all : acc=0.5652 pL=1.592e-04
+B6 [22/48 59s] B6 r=3 z v=False loss=False x1 all {'profile': 'rb87_bluvstein2024', 'record': 'design/overnight/records/CalibrationRecord_rb87_bluvstein2024.json'}: acc=0.8334 pL=1.032e-02
+B6 [23/48 80s] B6 r=4 z v=False loss=True x1 all : acc=0.5884 pL=1.310e-02
+B6 [24/48 81s] B6 r=4 z v=True loss=False x1 all {'profile': 'rb87_bluvstein2024', 'record': 'design/overnight/records/CalibrationRecord_rb87_bluvstein2024.json'}: acc=0.7023 pL=2.706e-04
+B6 [25/48 83s] B6 r=2 z v=False loss=True x1 all {'profile': 'rb87_bluvstein2024', 'record': 'design/overnight/records/CalibrationRecord_rb87_bluvstein2024.json'}: acc=0.7481 pL=7.111e-03
+B6 [26/48 84s] B6 r=4 z v=False loss=False x1 all {'profile': 'rb87_bluvstein2024', 'record': 'design/overnight/records/CalibrationRecord_rb87_bluvstein2024.json'}: acc=0.7864 pL=1.380e-02
+B6 [27/48 87s] B6 r=2 z v=True loss=True x1 all {'profile': 'rb87_bluvstein2024', 'record': 'design/overnight/records/CalibrationRecord_rb87_bluvstein2024.json'}: acc=0.6618 pL=1.813e-04
+B6 [28/48 87s] B6 r=1 z v=True loss=False x1 all {'profile': 'cs133_radnaev2024', 'record': 'design/overnight/records/CalibrationRecord_cs133_radnaev2024.json'}: acc=0.9010 pL=4.329e-04
+B6 [29/48 97s] B6 r=4 z v=True loss=True x1 all : acc=0.4688 pL=2.347e-04
+B6 [30/48 98s] B6 r=1 z v=False loss=False x1 all {'profile': 'cs133_radnaev2024', 'record': 'design/overnight/records/CalibrationRecord_cs133_radnaev2024.json'}: acc=0.9355 pL=6.184e-03
+B6 [31/48 103s] B6 r=3 z v=False loss=True x1 all {'profile': 'rb87_bluvstein2024', 'record': 'design/overnight/records/CalibrationRecord_rb87_bluvstein2024.json'}: acc=0.6462 pL=1.029e-02
+B6 [32/48 104s] B6 r=2 z v=True loss=False x1 all {'profile': 'cs133_radnaev2024', 'record': 'design/overnight/records/CalibrationRecord_cs133_radnaev2024.json'}: acc=0.7940 pL=4.156e-04
+B6 [33/48 107s] B6 r=1 z v=True loss=True x1 all {'profile': 'cs133_radnaev2024', 'record': 'design/overnight/records/CalibrationRecord_cs133_radnaev2024.json'}: acc=0.7418 pL=4.719e-04
+B6 [34/48 108s] B6 r=2 z v=False loss=False x1 all {'profile': 'cs133_radnaev2024', 'record': 'design/overnight/records/CalibrationRecord_cs133_radnaev2024.json'}: acc=0.8522 pL=1.159e-02
+B6 [35/48 114s] B6 r=1 z v=False loss=True x1 all {'profile': 'cs133_radnaev2024', 'record': 'design/overnight/records/CalibrationRecord_cs133_radnaev2024.json'}: acc=0.7926 pL=6.195e-03
+B6 [36/48 114s] B6 r=3 z v=True loss=True x1 all {'profile': 'rb87_bluvstein2024', 'record': 'design/overnight/records/CalibrationRecord_rb87_bluvstein2024.json'}: acc=0.5416 pL=2.216e-04
+B6 [37/48 115s] B6 r=3 z v=True loss=False x1 all {'profile': 'cs133_radnaev2024', 'record': 'design/overnight/records/CalibrationRecord_cs133_radnaev2024.json'}: acc=0.7094 pL=7.260e-04
+B6 [38/48 116s] B6 r=3 z v=False loss=False x1 all {'profile': 'cs133_radnaev2024', 'record': 'design/overnight/records/CalibrationRecord_cs133_radnaev2024.json'}: acc=0.7911 pL=1.799e-02
+B6 [39/48 138s] B6 r=2 z v=False loss=True x1 all {'profile': 'cs133_radnaev2024', 'record': 'design/overnight/records/CalibrationRecord_cs133_radnaev2024.json'}: acc=0.6392 pL=1.237e-02
+B6 [40/48 139s] B6 r=4 z v=True loss=False x1 all {'profile': 'cs133_radnaev2024', 'record': 'design/overnight/records/CalibrationRecord_cs133_radnaev2024.json'}: acc=0.6365 pL=7.305e-04
+B6 [41/48 142s] B6 r=4 z v=False loss=True x1 all {'profile': 'rb87_bluvstein2024', 'record': 'design/overnight/records/CalibrationRecord_rb87_bluvstein2024.json'}: acc=0.5628 pL=1.357e-02
+B6 [42/48 142s] B6 r=2 z v=True loss=True x1 all {'profile': 'cs133_radnaev2024', 'record': 'design/overnight/records/CalibrationRecord_cs133_radnaev2024.json'}: acc=0.5585 pL=5.550e-04
+B6 [43/48 143s] B6 r=4 z v=False loss=False x1 all {'profile': 'cs133_radnaev2024', 'record': 'design/overnight/records/CalibrationRecord_cs133_radnaev2024.json'}: acc=0.7326 pL=2.349e-02
+B6 [44/48 156s] B6 r=4 z v=True loss=True x1 all {'profile': 'rb87_bluvstein2024', 'record': 'design/overnight/records/CalibrationRecord_rb87_bluvstein2024.json'}: acc=0.4466 pL=1.567e-04
+B6 [45/48 160s] B6 r=3 z v=False loss=True x1 all {'profile': 'cs133_radnaev2024', 'record': 'design/overnight/records/CalibrationRecord_cs133_radnaev2024.json'}: acc=0.5213 pL=1.734e-02
+B6 [46/48 170s] B6 r=3 z v=True loss=True x1 all {'profile': 'cs133_radnaev2024', 'record': 'design/overnight/records/CalibrationRecord_cs133_radnaev2024.json'}: acc=0.4260 pL=7.042e-04
+B6 [47/48 196s] B6 r=4 z v=False loss=True x1 all {'profile': 'cs133_radnaev2024', 'record': 'design/overnight/records/CalibrationRecord_cs133_radnaev2024.json'}: acc=0.4280 pL=2.269e-02
+B6 [48/48 209s] B6 r=4 z v=True loss=True x1 all {'profile': 'cs133_radnaev2024', 'record': 'design/overnight/records/CalibrationRecord_cs133_radnaev2024.json'}: acc=0.3260 pL=7.669e-04
+B6 done in 209 s: {"rb87_evered2023_verifyTrue_lossFalse": {"logical_error_per_round": 2.4893528461572598e-05, "logical_error_per_round_se": 1.529493330151754e-05, "acceptance_per_round": 0.9168352739116772, "rounds_4": {"acceptance": 0.71825, "logical_error": 0.0002506091193873999, "logical_error_se": 4.176295249239288e-05}, "round_time_us": 3982.9704263391827}, "rb87_evered2023_verifyTrue_lossTrue": {"logical_error_per_round": 2.7090120622301562e-05, "logical_error_per_round_se": 2.3704477278749202e-05, "acceptance_per_round": 0.825080362672294, "rounds_4": {"acceptance": 0.46878, "logical_error": 0.000234651
+exit 0

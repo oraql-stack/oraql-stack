@@ -1,0 +1,568 @@
+{
+ "experiment": "B7",
+ "seconds": 184.81331706047058,
+ "summary": [
+  {
+   "rounds": 1,
+   "basis": "z",
+   "acceptance_postselect": 0.83545,
+   "acceptance_erasure": 0.850045,
+   "logical_error_postselect": 0.00014961996528816806,
+   "logical_error_postselect_se": 2.9921754360490747e-05,
+   "logical_error_erasure": 0.0002823379938709127,
+   "logical_error_erasure_se": 4.0746225868808045e-05,
+   "erasures_recovered": 2919
+  },
+  {
+   "rounds": 1,
+   "basis": "x",
+   "acceptance_postselect": 0.836195,
+   "acceptance_erasure": 0.84851,
+   "logical_error_postselect": 0.0002152607944319208,
+   "logical_error_postselect_se": 3.587293743002563e-05,
+   "logical_error_erasure": 0.0003417755830809301,
+   "logical_error_erasure_se": 4.486966300926116e-05,
+   "erasures_recovered": 2463
+  },
+  {
+   "rounds": 2,
+   "basis": "z",
+   "acceptance_postselect": 0.682495,
+   "acceptance_erasure": 0.694425,
+   "logical_error_postselect": 0.00015384728093246106,
+   "logical_error_postselect_se": 3.356964646621231e-05,
+   "logical_error_erasure": 0.00041761169312740754,
+   "logical_error_erasure_se": 5.482365065957607e-05,
+   "erasures_recovered": 2386
+  },
+  {
+   "rounds": 2,
+   "basis": "x",
+   "acceptance_postselect": 0.680585,
+   "acceptance_erasure": 0.692335,
+   "logical_error_postselect": 0.0001689722811992624,
+   "logical_error_postselect_se": 3.523017936700633e-05,
+   "logical_error_erasure": 0.00023832393277820708,
+   "logical_error_erasure_se": 4.148192762439418e-05,
+   "erasures_recovered": 2350
+  },
+  {
+   "rounds": 3,
+   "basis": "z",
+   "acceptance_postselect": 0.565605,
+   "acceptance_erasure": 0.575425,
+   "logical_error_postselect": 0.00017680183166697607,
+   "logical_error_postselect_se": 3.953059641100796e-05,
+   "logical_error_erasure": 0.00039101533649042015,
+   "logical_error_erasure_se": 5.827772775740252e-05,
+   "erasures_recovered": 1964
+  },
+  {
+   "rounds": 3,
+   "basis": "x",
+   "acceptance_postselect": 0.564705,
+   "acceptance_erasure": 0.574605,
+   "logical_error_postselect": 0.0003718755810555954,
+   "logical_error_postselect_se": 5.737097751703724e-05,
+   "logical_error_erasure": 0.000522097788915864,
+   "logical_error_erasure_se": 6.738493706436589e-05,
+   "erasures_recovered": 1980
+  },
+  {
+   "rounds": 4,
+   "basis": "z",
+   "acceptance_postselect": 0.46767,
+   "acceptance_erasure": 0.47557,
+   "logical_error_postselect": 0.0002672824855132893,
+   "logical_error_postselect_se": 5.3449352632521805e-05,
+   "logical_error_erasure": 0.0005046575688121622,
+   "logical_error_erasure_se": 7.282266358855599e-05,
+   "erasures_recovered": 1580
+  },
+  {
+   "rounds": 4,
+   "basis": "x",
+   "acceptance_postselect": 0.466875,
+   "acceptance_erasure": 0.47513,
+   "logical_error_postselect": 0.000321285140562249,
+   "logical_error_postselect_se": 5.8648949170261646e-05,
+   "logical_error_erasure": 0.000494601477490371,
+   "logical_error_erasure_se": 7.212719658055736e-05,
+   "erasures_recovered": 1651
+  }
+ ],
+ "rows": [
+  {
+   "experiment": "B7",
+   "rounds": 1,
+   "basis": "z",
+   "verify": true,
+   "loss": true,
+   "shots": 200000,
+   "scale": 1.0,
+   "keep": null,
+   "samplers": {
+    "ppvm_gt_api_erasure": {
+     "shots": 200000,
+     "accepted": 170009,
+     "acceptance": 0.850045,
+     "logical_errors": 48,
+     "erasures_recovered": 2919,
+     "acceptance_se": 0.0007983373283737895,
+     "rejected_lost": 17784,
+     "rejected_verify": 4652,
+     "rejected_syndrome": 7555,
+     "logical_error": 0.0002823379938709127,
+     "logical_error_se": 4.0746225868808045e-05,
+     "logical_error_per_observable": [
+      0.00021175349540318453,
+      0.00019410737078625248
+     ],
+     "seconds": 38.74309301376343
+    },
+    "ppvm_gt_api": {
+     "shots": 200000,
+     "accepted": 167090,
+     "acceptance": 0.83545,
+     "logical_errors": 25,
+     "erasures_recovered": 0,
+     "acceptance_se": 0.0008290756826128721,
+     "rejected_lost": 20857,
+     "rejected_verify": 4582,
+     "rejected_syndrome": 7471,
+     "logical_error": 0.00014961996528816806,
+     "logical_error_se": 2.9921754360490747e-05,
+     "logical_error_per_observable": [
+      9.575677778442756e-05,
+      0.00011969597223053444
+     ],
+     "seconds": 38.743093967437744
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "erasure",
+     true
+    ]
+   ],
+   "key": "90ba089ab65b7766",
+   "total_duration_us": 3982.9704263391855,
+   "noise_scale": 1.0,
+   "classes": "all"
+  },
+  {
+   "experiment": "B7",
+   "rounds": 1,
+   "basis": "x",
+   "verify": true,
+   "loss": true,
+   "shots": 200000,
+   "scale": 1.0,
+   "keep": null,
+   "samplers": {
+    "ppvm_gt_api_erasure": {
+     "shots": 200000,
+     "accepted": 169702,
+     "acceptance": 0.84851,
+     "logical_errors": 58,
+     "erasures_recovered": 2463,
+     "acceptance_se": 0.0008016881560182862,
+     "rejected_lost": 17683,
+     "rejected_verify": 4733,
+     "rejected_syndrome": 7882,
+     "logical_error": 0.0003417755830809301,
+     "logical_error_se": 4.486966300926116e-05,
+     "logical_error_per_observable": [
+      0.00024749266361032867,
+      0.00021802925127576575
+     ],
+     "seconds": 40.222898960113525
+    },
+    "ppvm_gt_api": {
+     "shots": 200000,
+     "accepted": 167239,
+     "acceptance": 0.836195,
+     "logical_errors": 36,
+     "erasures_recovered": 0,
+     "acceptance_se": 0.00082756547165466,
+     "rejected_lost": 20988,
+     "rejected_verify": 4635,
+     "rejected_syndrome": 7138,
+     "logical_error": 0.0002152607944319208,
+     "logical_error_se": 3.587293743002563e-05,
+     "logical_error_per_observable": [
+      0.000149486662799945,
+      0.000149486662799945
+     ],
+     "seconds": 40.22289991378784
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "erasure",
+     true
+    ]
+   ],
+   "key": "b38beb328e081b00",
+   "total_duration_us": 3982.9704263391855,
+   "noise_scale": 1.0,
+   "classes": "all"
+  },
+  {
+   "experiment": "B7",
+   "rounds": 2,
+   "basis": "z",
+   "verify": true,
+   "loss": true,
+   "shots": 200000,
+   "scale": 1.0,
+   "keep": null,
+   "samplers": {
+    "ppvm_gt_api_erasure": {
+     "shots": 200000,
+     "accepted": 138885,
+     "acceptance": 0.694425,
+     "logical_errors": 58,
+     "erasures_recovered": 2386,
+     "acceptance_se": 0.0010300459197895013,
+     "rejected_lost": 33857,
+     "rejected_verify": 8251,
+     "rejected_syndrome": 19007,
+     "logical_error": 0.00041761169312740754,
+     "logical_error_se": 5.482365065957607e-05,
+     "logical_error_per_observable": [
+      0.0002880080642257983,
+      0.00023040645138063865
+     ],
+     "seconds": 74.53228497505188
+    },
+    "ppvm_gt_api": {
+     "shots": 200000,
+     "accepted": 136499,
+     "acceptance": 0.682495,
+     "logical_errors": 21,
+     "erasures_recovered": 0,
+     "acceptance_se": 0.0010409024329277937,
+     "rejected_lost": 38840,
+     "rejected_verify": 7992,
+     "rejected_syndrome": 16669,
+     "logical_error": 0.00015384728093246106,
+     "logical_error_se": 3.356964646621231e-05,
+     "logical_error_per_observable": [
+      0.00012454303694532561,
+      5.128242697748701e-05
+     ],
+     "seconds": 74.5322859287262
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "erasure",
+     true
+    ]
+   ],
+   "key": "ef75eef015586f15",
+   "total_duration_us": 7965.940852678374,
+   "noise_scale": 1.0,
+   "classes": "all"
+  },
+  {
+   "experiment": "B7",
+   "rounds": 2,
+   "basis": "x",
+   "verify": true,
+   "loss": true,
+   "shots": 200000,
+   "scale": 1.0,
+   "keep": null,
+   "samplers": {
+    "ppvm_gt_api_erasure": {
+     "shots": 200000,
+     "accepted": 138467,
+     "acceptance": 0.692335,
+     "logical_errors": 33,
+     "erasures_recovered": 2350,
+     "acceptance_se": 0.0010320059296704646,
+     "rejected_lost": 34015,
+     "rejected_verify": 8306,
+     "rejected_syndrome": 19212,
+     "logical_error": 0.00023832393277820708,
+     "logical_error_se": 4.148192762439418e-05,
+     "logical_error_per_observable": [
+      0.00014443874713830732,
+      0.00016610455920905342
+     ],
+     "seconds": 76.97124290466309
+    },
+    "ppvm_gt_api": {
+     "shots": 200000,
+     "accepted": 136117,
+     "acceptance": 0.680585,
+     "logical_errors": 23,
+     "erasures_recovered": 0,
+     "acceptance_se": 0.0010425666831790665,
+     "rejected_lost": 39197,
+     "rejected_verify": 8037,
+     "rejected_syndrome": 16649,
+     "logical_error": 0.0001689722811992624,
+     "logical_error_se": 3.523017936700633e-05,
+     "logical_error_per_observable": [
+      8.815945106048473e-05,
+      0.00012489255566902003
+     ],
+     "seconds": 76.97124409675598
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "erasure",
+     true
+    ]
+   ],
+   "key": "9445b6885eab5dfa",
+   "total_duration_us": 7965.940852678374,
+   "noise_scale": 1.0,
+   "classes": "all"
+  },
+  {
+   "experiment": "B7",
+   "rounds": 3,
+   "basis": "z",
+   "verify": true,
+   "loss": true,
+   "shots": 200000,
+   "scale": 1.0,
+   "keep": null,
+   "samplers": {
+    "ppvm_gt_api_erasure": {
+     "shots": 200000,
+     "accepted": 115085,
+     "acceptance": 0.575425,
+     "logical_errors": 45,
+     "erasures_recovered": 1964,
+     "acceptance_se": 0.0011052399499090683,
+     "rejected_lost": 48621,
+     "rejected_verify": 11221,
+     "rejected_syndrome": 25073,
+     "logical_error": 0.00039101533649042015,
+     "logical_error_se": 5.827772775740252e-05,
+     "logical_error_per_observable": [
+      0.0002606768909936134,
+      0.00022591997219446495
+     ],
+     "seconds": 113.3062379360199
+    },
+    "ppvm_gt_api": {
+     "shots": 200000,
+     "accepted": 113121,
+     "acceptance": 0.565605,
+     "logical_errors": 20,
+     "erasures_recovered": 0,
+     "acceptance_se": 0.0011083681337331023,
+     "rejected_lost": 55014,
+     "rejected_verify": 10749,
+     "rejected_syndrome": 21116,
+     "logical_error": 0.00017680183166697607,
+     "logical_error_se": 3.953059641100796e-05,
+     "logical_error_per_observable": [
+      0.00014144146533358085,
+      8.840091583348803e-05
+     ],
+     "seconds": 113.30623888969421
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "erasure",
+     true
+    ]
+   ],
+   "key": "7d81ebc551fbc9e0",
+   "total_duration_us": 11948.911279017553,
+   "noise_scale": 1.0,
+   "classes": "all"
+  },
+  {
+   "experiment": "B7",
+   "rounds": 3,
+   "basis": "x",
+   "verify": true,
+   "loss": true,
+   "shots": 200000,
+   "scale": 1.0,
+   "keep": null,
+   "samplers": {
+    "ppvm_gt_api_erasure": {
+     "shots": 200000,
+     "accepted": 114921,
+     "acceptance": 0.574605,
+     "logical_errors": 60,
+     "erasures_recovered": 1980,
+     "acceptance_se": 0.001105518190657666,
+     "rejected_lost": 48448,
+     "rejected_verify": 11359,
+     "rejected_syndrome": 25272,
+     "logical_error": 0.000522097788915864,
+     "logical_error_se": 6.738493706436589e-05,
+     "logical_error_per_observable": [
+      0.000261048894457932,
+      0.00040897660131742676
+     ],
+     "seconds": 111.42589902877808
+    },
+    "ppvm_gt_api": {
+     "shots": 200000,
+     "accepted": 112941,
+     "acceptance": 0.564705,
+     "logical_errors": 42,
+     "erasures_recovered": 0,
+     "acceptance_se": 0.0011086326329650413,
+     "rejected_lost": 54979,
+     "rejected_verify": 10895,
+     "rejected_syndrome": 21185,
+     "logical_error": 0.0003718755810555954,
+     "logical_error_se": 5.737097751703724e-05,
+     "logical_error_per_observable": [
+      0.000177083610026474,
+      0.0003010421370450058
+     ],
+     "seconds": 111.42589998245239
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "erasure",
+     true
+    ]
+   ],
+   "key": "2e0df3e7764f7f23",
+   "total_duration_us": 11948.911279017553,
+   "noise_scale": 1.0,
+   "classes": "all"
+  },
+  {
+   "experiment": "B7",
+   "rounds": 4,
+   "basis": "z",
+   "verify": true,
+   "loss": true,
+   "shots": 200000,
+   "scale": 1.0,
+   "keep": null,
+   "samplers": {
+    "ppvm_gt_api_erasure": {
+     "shots": 200000,
+     "accepted": 95114,
+     "acceptance": 0.47557,
+     "logical_errors": 48,
+     "erasures_recovered": 1580,
+     "acceptance_se": 0.0011166986502633555,
+     "rejected_lost": 62080,
+     "rejected_verify": 13743,
+     "rejected_syndrome": 29063,
+     "logical_error": 0.0005046575688121622,
+     "logical_error_se": 7.282266358855599e-05,
+     "logical_error_per_observable": [
+      0.00029438358180709464,
+      0.0003259246798578548
+     ],
+     "seconds": 142.5291497707367
+    },
+    "ppvm_gt_api": {
+     "shots": 200000,
+     "accepted": 93534,
+     "acceptance": 0.46767,
+     "logical_errors": 25,
+     "erasures_recovered": 0,
+     "acceptance_se": 0.001115694337845272,
+     "rejected_lost": 69702,
+     "rejected_verify": 12963,
+     "rejected_syndrome": 23801,
+     "logical_error": 0.0002672824855132893,
+     "logical_error_se": 5.3449352632521805e-05,
+     "logical_error_per_observable": [
+      0.00016036949130797358,
+      0.00016036949130797358
+     ],
+     "seconds": 142.5291509628296
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "erasure",
+     true
+    ]
+   ],
+   "key": "929685ae1b537635",
+   "total_duration_us": 15931.881705356733,
+   "noise_scale": 1.0,
+   "classes": "all"
+  },
+  {
+   "experiment": "B7",
+   "rounds": 4,
+   "basis": "x",
+   "verify": true,
+   "loss": true,
+   "shots": 200000,
+   "scale": 1.0,
+   "keep": null,
+   "samplers": {
+    "ppvm_gt_api_erasure": {
+     "shots": 200000,
+     "accepted": 95026,
+     "acceptance": 0.47513,
+     "logical_errors": 47,
+     "erasures_recovered": 1651,
+     "acceptance_se": 0.001116650086419197,
+     "rejected_lost": 62256,
+     "rejected_verify": 13623,
+     "rejected_syndrome": 29095,
+     "logical_error": 0.000494601477490371,
+     "logical_error_se": 7.212719658055736e-05,
+     "logical_error_per_observable": [
+      0.00029465619935596573,
+      0.0003367499421211037
+     ],
+     "seconds": 144.00181674957275
+    },
+    "ppvm_gt_api": {
+     "shots": 200000,
+     "accepted": 93375,
+     "acceptance": 0.466875,
+     "logical_errors": 30,
+     "erasures_recovered": 0,
+     "acceptance_se": 0.0011155777300910054,
+     "rejected_lost": 69993,
+     "rejected_verify": 12871,
+     "rejected_syndrome": 23761,
+     "logical_error": 0.000321285140562249,
+     "logical_error_se": 5.8648949170261646e-05,
+     "logical_error_per_observable": [
+      0.0002034805890227577,
+      0.0002248995983935743
+     ],
+     "seconds": 144.00181770324707
+    }
+   },
+   "bare": false,
+   "options": [
+    [
+     "erasure",
+     true
+    ]
+   ],
+   "key": "ba96c58eb27eda0a",
+   "total_duration_us": 15931.881705356733,
+   "noise_scale": 1.0,
+   "classes": "all"
+  }
+ ]
+}

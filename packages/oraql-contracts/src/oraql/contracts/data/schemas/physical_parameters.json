@@ -1,0 +1,156 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nadsl.local/schemas/physical_parameters.json",
+  "$defs": {
+    "PhysicalParameters": {
+      "type": "object",
+      "description": "Parameters of atoms, traps, interaction and hardware. Produced by L1, consumed by L2.",
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "description": "semver of this schema",
+          "pattern": "^0\\.[0-9]+\\.[0-9]+$"
+        },
+        "profile_id": {
+          "type": "string",
+          "description": "named device profile, for example `rb87_evered2023`"
+        },
+        "species": {
+          "type": "string",
+          "description": "for example `Rb87`"
+        },
+        "sites": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Site"
+          },
+          "description": "atom array geometry"
+        },
+        "parameters": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ParameterEntry"
+          },
+          "description": "named parameters, names fixed in 02_physical.md"
+        }
+      },
+      "required": [
+        "schema_version",
+        "profile_id",
+        "species",
+        "sites",
+        "parameters"
+      ],
+      "additionalProperties": false
+    },
+    "Site": {
+      "type": "object",
+      "description": "One trap site.",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "atom or site index, unique"
+        },
+        "x": {
+          "type": "number",
+          "x-unit": "um",
+          "description": "x position"
+        },
+        "y": {
+          "type": "number",
+          "x-unit": "um",
+          "description": "y position"
+        },
+        "zone": {
+          "type": "string",
+          "description": "storage, entangling or readout zone name"
+        },
+        "trap": {
+          "enum": [
+            "slm",
+            "aod",
+            "tweezer_array"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "x",
+        "y",
+        "zone",
+        "trap"
+      ],
+      "additionalProperties": false
+    },
+    "ParameterEntry": {
+      "type": "object",
+      "description": "One physical parameter with its provenance.",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "for example `t2_us`, `c6`, `blockade_radius_um`"
+        },
+        "value": {
+          "type": "number",
+          "x-unit": "per entry `unit`",
+          "description": "value in the unit stated by `unit`"
+        },
+        "unit": {
+          "type": "string",
+          "description": "unit string, for example `us`, `um`, `MHz`, `rad/us*um^6`"
+        },
+        "source": {
+          "enum": [
+            "citation",
+            "computed",
+            "assumed",
+            "calibrated"
+          ],
+          "description": "the `assumed` flag is mandatory for unsourced values"
+        },
+        "citation": {
+          "type": "string",
+          "description": "DOI or arXiv id, required when source is citation"
+        },
+        "method": {
+          "type": "string",
+          "description": "package, version and call, required when source is computed"
+        },
+        "locator": {
+          "type": "string",
+          "description": "figure, table or page in the cited work"
+        },
+        "note": {
+          "type": "string",
+          "description": "free text: derivation, bound or reason for an assumption"
+        },
+        "uncertainty": {
+          "type": "number",
+          "minimum": 0,
+          "x-unit": "per entry `unit`",
+          "description": "1 sigma"
+        },
+        "valid_lo": {
+          "type": "number",
+          "x-unit": "per entry `unit`",
+          "description": "lowest physical value"
+        },
+        "valid_hi": {
+          "type": "number",
+          "x-unit": "per entry `unit`",
+          "description": "highest physical value"
+        }
+      },
+      "required": [
+        "name",
+        "value",
+        "unit",
+        "source"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "title": "PhysicalParameters",
+  "$ref": "#/$defs/PhysicalParameters"
+}

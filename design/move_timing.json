@@ -1,0 +1,357 @@
+{
+ "rounds": 3,
+ "level": "fast",
+ "stop": {
+  "max_shots": 400000,
+  "max_errors": 500
+ },
+ "rows": [
+  {
+   "label": "css_4_2_2 fixed",
+   "code": "css_4_2_2",
+   "options": {},
+   "move_timing": "fixed",
+   "max_accel_um_us2": null,
+   "round_time_us": 5982.970426339184,
+   "shots": 400000,
+   "errors": 74,
+   "logical_error": 0.00024285067309017636,
+   "logical_error_ci": [
+    0.00019346821897011553,
+    0.00030483407669697226
+   ]
+  },
+  {
+   "label": "css_4_2_2 distance a=0.001",
+   "code": "css_4_2_2",
+   "options": {},
+   "move_timing": "distance",
+   "max_accel_um_us2": 0.001,
+   "round_time_us": 13960.76739061578,
+   "shots": 400000,
+   "errors": 171,
+   "logical_error": 0.0006077126194546223,
+   "logical_error_ci": [
+    0.0005232169590154671,
+    0.0007058440661323412
+   ]
+  },
+  {
+   "label": "css_4_2_2 distance a=0.0022",
+   "code": "css_4_2_2",
+   "options": {},
+   "move_timing": "distance",
+   "max_accel_um_us2": 0.0022,
+   "round_time_us": 9797.759382237706,
+   "shots": 400000,
+   "errors": 133,
+   "logical_error": 0.0004533972407539348,
+   "logical_error_ci": [
+    0.0003826234619812127,
+    0.0005372549941327399
+   ]
+  },
+  {
+   "label": "css_4_2_2 distance a=0.01",
+   "code": "css_4_2_2",
+   "options": {},
+   "move_timing": "distance",
+   "max_accel_um_us2": 0.01,
+   "round_time_us": 5223.664614969103,
+   "shots": 400000,
+   "errors": 76,
+   "logical_error": 0.0002472260263946313,
+   "logical_error_ci": [
+    0.0001975454135669625,
+    0.0003093969291933683
+   ]
+  },
+  {
+   "label": "css_4_2_2 distance a=0.1",
+   "code": "css_4_2_2",
+   "options": {},
+   "move_timing": "distance",
+   "max_accel_um_us2": 0.1,
+   "round_time_us": 2460.7501227668463,
+   "shots": 400000,
+   "errors": 52,
+   "logical_error": 0.00016431309227760065,
+   "logical_error_ci": [
+    0.00012531333416164163,
+    0.00021544765959309074
+   ]
+  },
+  {
+   "label": "bacon_shor fixed",
+   "code": "bacon_shor",
+   "options": {},
+   "move_timing": "fixed",
+   "max_accel_um_us2": null,
+   "round_time_us": 5327.85483720234,
+   "shots": 307473,
+   "errors": 501,
+   "logical_error": 0.0016294113629489418,
+   "logical_error_ci": [
+    0.0014929376568538703,
+    0.0017783383025515873
+   ]
+  },
+  {
+   "label": "bacon_shor distance a=0.001",
+   "code": "bacon_shor",
+   "options": {},
+   "move_timing": "distance",
+   "max_accel_um_us2": 0.001,
+   "round_time_us": 18352.38773359831,
+   "shots": 171281,
+   "errors": 500,
+   "logical_error": 0.002919179593766968,
+   "logical_error_ci": [
+    0.0026745843168752455,
+    0.003186072064757535
+   ]
+  },
+  {
+   "label": "bacon_shor distance a=0.0022",
+   "code": "bacon_shor",
+   "options": {},
+   "move_timing": "distance",
+   "max_accel_um_us2": 0.0022,
+   "round_time_us": 12436.552418578443,
+   "shots": 198929,
+   "errors": 505,
+   "logical_error": 0.002538594171789935,
+   "logical_error_ci": [
+    0.0023268621760109565,
+    0.0027695391614743874
+   ]
+  },
+  {
+   "label": "bacon_shor distance a=0.01",
+   "code": "bacon_shor",
+   "options": {},
+   "move_timing": "distance",
+   "max_accel_um_us2": 0.01,
+   "round_time_us": 6361.884713996521,
+   "shots": 266513,
+   "errors": 500,
+   "logical_error": 0.0018760810917291088,
+   "logical_error_ci": [
+    0.0017188140342485412,
+    0.0020477081636492145
+   ]
+  },
+  {
+   "label": "bacon_shor distance a=0.1",
+   "code": "bacon_shor",
+   "options": {},
+   "move_timing": "distance",
+   "max_accel_um_us2": 0.1,
+   "round_time_us": 2783.000412406351,
+   "shots": 323857,
+   "errors": 501,
+   "logical_error": 0.0015469790679219532,
+   "logical_error_ci": [
+    0.0014174049115714816,
+    0.0016883784089150168
+   ]
+  },
+  {
+   "label": "five_qubit,flags=True fixed",
+   "code": "five_qubit",
+   "options": {
+    "flags": true
+   },
+   "move_timing": "fixed",
+   "max_accel_um_us2": null,
+   "round_time_us": 17815.59452060974,
+   "shots": 265489,
+   "errors": 500,
+   "logical_error": 0.0018833171995826568,
+   "logical_error_ci": [
+    0.0017254440590936883,
+    0.0020556055313597516
+   ]
+  },
+  {
+   "label": "five_qubit,flags=True distance a=0.001",
+   "code": "five_qubit",
+   "options": {
+    "flags": true
+   },
+   "move_timing": "distance",
+   "max_accel_um_us2": 0.001,
+   "round_time_us": 44416.00226663048,
+   "shots": 181521,
+   "errors": 503,
+   "logical_error": 0.0027710292473047196,
+   "logical_error_ci": [
+    0.002539495545451806,
+    0.003023608606569666
+   ]
+  },
+  {
+   "label": "five_qubit,flags=True distance a=0.0022",
+   "code": "five_qubit",
+   "options": {
+    "flags": true
+   },
+   "move_timing": "distance",
+   "max_accel_um_us2": 0.0022,
+   "round_time_us": 30063.287363968204,
+   "shots": 226577,
+   "errors": 505,
+   "logical_error": 0.002228822872577534,
+   "logical_error_ci": [
+    0.0020429021172003446,
+    0.0024316227051136706
+   ]
+  },
+  {
+   "label": "five_qubit,flags=True distance a=0.01",
+   "code": "five_qubit",
+   "options": {
+    "flags": true
+   },
+   "move_timing": "distance",
+   "max_accel_um_us2": 0.01,
+   "round_time_us": 15765.321601639005,
+   "shots": 377378,
+   "errors": 749,
+   "logical_error": 0.0019847473885600112,
+   "logical_error_ci": [
+    0.0018477270334976812,
+    0.0021319069457965676
+   ]
+  },
+  {
+   "label": "five_qubit,flags=True distance a=0.1",
+   "code": "five_qubit",
+   "options": {
+    "flags": true
+   },
+   "move_timing": "distance",
+   "max_accel_um_us2": 0.1,
+   "round_time_us": 7275.3363107624145,
+   "shots": 289041,
+   "errors": 500,
+   "logical_error": 0.0017298583937918842,
+   "logical_error_ci": [
+    0.0015848395048759425,
+    0.0018881219721158678
+   ]
+  },
+  {
+   "label": "five_qubit,flags=False fixed",
+   "code": "five_qubit",
+   "options": {
+    "flags": false
+   },
+   "move_timing": "fixed",
+   "max_accel_um_us2": null,
+   "round_time_us": 13165.561370758684,
+   "shots": 400000,
+   "errors": 488,
+   "logical_error": 0.00122,
+   "logical_error_ci": [
+    0.001116506261441969,
+    0.0013330742127871564
+   ]
+  },
+  {
+   "label": "five_qubit,flags=False distance a=0.001",
+   "code": "five_qubit",
+   "options": {
+    "flags": false
+   },
+   "move_timing": "distance",
+   "max_accel_um_us2": 0.001,
+   "round_time_us": 29476.914596051953,
+   "shots": 312964,
+   "errors": 507,
+   "logical_error": 0.0016199946319704502,
+   "logical_error_ci": [
+    0.0014850793966228128,
+    0.0017671448408465744
+   ]
+  },
+  {
+   "label": "five_qubit,flags=False distance a=0.0022",
+   "code": "five_qubit",
+   "options": {
+    "flags": false
+   },
+   "move_timing": "distance",
+   "max_accel_um_us2": 0.0022,
+   "round_time_us": 19953.335694865844,
+   "shots": 393809,
+   "errors": 572,
+   "logical_error": 0.0014524807711352459,
+   "logical_error_ci": [
+    0.0013382984322039154,
+    0.0015763896600799708
+   ]
+  },
+  {
+   "label": "five_qubit,flags=False distance a=0.01",
+   "code": "five_qubit",
+   "options": {
+    "flags": false
+   },
+   "move_timing": "distance",
+   "max_accel_um_us2": 0.01,
+   "round_time_us": 10961.371186996525,
+   "shots": 345361,
+   "errors": 500,
+   "logical_error": 0.0014477604593454386,
+   "logical_error_ci": [
+    0.0013263756113923238,
+    0.0015802364089552625
+   ]
+  },
+  {
+   "label": "five_qubit,flags=False distance a=0.1",
+   "code": "five_qubit",
+   "options": {
+    "flags": false
+   },
+   "move_timing": "distance",
+   "max_accel_um_us2": 0.1,
+   "round_time_us": 5676.39770883858,
+   "shots": 399921,
+   "errors": 500,
+   "logical_error": 0.001250246923767444,
+   "logical_error_ci": [
+    0.001145413158454125,
+    0.0013646624747170456
+   ]
+  }
+ ],
+ "five_qubit_flags": {
+  "fixed": {
+   "flagged": 0.0018833171995826568,
+   "unflagged": 0.00122,
+   "unflagged_over_flagged": 0.64779316
+  },
+  "0.001": {
+   "flagged": 0.0027710292473047196,
+   "unflagged": 0.0016199946319704502,
+   "unflagged_over_flagged": 0.5846183808944495
+  },
+  "0.0022": {
+   "flagged": 0.002228822872577534,
+   "unflagged": 0.0014524807711352459,
+   "unflagged_over_flagged": 0.6516806647158626
+  },
+  "0.01": {
+   "flagged": 0.0019847473885600112,
+   "unflagged": 0.0014477604593454386,
+   "unflagged_over_flagged": 0.7294431864177076
+  },
+  "0.1": {
+   "flagged": 0.0017298583937918842,
+   "unflagged": 0.001250246923767444,
+   "unflagged_over_flagged": 0.7227452421853315
+  }
+ }
+}

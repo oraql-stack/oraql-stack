@@ -1,0 +1,1494 @@
+{
+ "circuits": [
+  "GHZ-3 chain",
+  "GHZ-4 chain",
+  "GHZ-3 with a reset and reuse",
+  "ancilla-reuse X memory, 2 rounds",
+  "ancilla-reuse X memory, 4 rounds",
+  "CZ^2 on |++>",
+  "CZ^8 on |++>",
+  "CZ^32 on |++>"
+ ],
+ "coherent": {
+  "noisy": {
+   "single_atom_phase_rad": 0.0005470471258750738,
+   "conditional_phase_error_rad": 0.01908929440677376,
+   "amplitudes": [
+    1.0000000000000002,
+    0.9951207543796129,
+    0.9951207543796129,
+    0.9955924374653802
+   ]
+  },
+  "noise_off": {
+   "single_atom_phase_rad": -5.55111512655703e-17,
+   "conditional_phase_error_rad": 0.020483514454740614,
+   "amplitudes": [
+    0.9999999999999999,
+    0.9999999993818813,
+    0.9999999993818813,
+    0.9999978464830304
+   ]
+  },
+  "noise_off_process_infidelity": 7.974464957616334e-05,
+  "noise_off_epsilon_diamond_lb": 0.010242644237625057,
+  "noisy_epsilon_diamond_lb": 0.012129205785629564
+ },
+ "blocks": {
+  "circuits": {
+   "GHZ-3 chain": {
+    "twirl (sd_lone)": {
+     "largest": -0.0020181965419921425,
+     "observable": "2"
+    },
+    "exact QQ->QQ": {
+     "largest": 0.0007282039868171079,
+     "observable": "2"
+    },
+    "exact QQ->one gone": {
+     "largest": -0.002743991465523869,
+     "observable": "2"
+    },
+    "exact QQ->both gone": {
+     "largest": -0.002018223518349772,
+     "observable": "2"
+    },
+    "exact one gone->any": {
+     "largest": -0.002019985129124115,
+     "observable": "2"
+    },
+    "exact both gone->any": {
+     "largest": -0.0020181965419921425,
+     "observable": "2"
+    },
+    "exact QQ->QQ + QQ->one gone": {
+     "largest": 1.8157709145539636e-06,
+     "observable": "2"
+    },
+    "exact all QQ inputs": {
+     "largest": 1.7886397023595557e-06,
+     "observable": "2"
+    }
+   },
+   "GHZ-4 chain": {
+    "twirl (sd_lone)": {
+     "largest": -0.003022041675676359,
+     "observable": "3"
+    },
+    "exact QQ->QQ": {
+     "largest": 0.0010909995368603301,
+     "observable": "3"
+    },
+    "exact QQ->one gone": {
+     "largest": -0.004108236866099623,
+     "observable": "3"
+    },
+    "exact QQ->both gone": {
+     "largest": -0.003022109156536191,
+     "observable": "3"
+    },
+    "exact one gone->any": {
+     "largest": -0.00302528640658188,
+     "observable": "3"
+    },
+    "exact both gone->any": {
+     "largest": -0.003022041675676359,
+     "observable": "3"
+    },
+    "exact QQ->QQ + QQ->one gone": {
+     "largest": 3.3119872185786775e-06,
+     "observable": "3"
+    },
+    "exact all QQ inputs": {
+     "largest": 3.244171960359917e-06,
+     "observable": "3"
+    }
+   },
+   "GHZ-3 with a reset and reuse": {
+    "twirl (sd_lone)": {
+     "largest": -0.0046013283589220084,
+     "observable": "02"
+    },
+    "exact QQ->QQ": {
+     "largest": 0.0007656576364996935,
+     "observable": "1"
+    },
+    "exact QQ->one gone": {
+     "largest": -0.0052283620871024,
+     "observable": "02"
+    },
+    "exact QQ->both gone": {
+     "largest": -0.004601354777739857,
+     "observable": "02"
+    },
+    "exact one gone->any": {
+     "largest": -0.004604286358206207,
+     "observable": "02"
+    },
+    "exact both gone->any": {
+     "largest": -0.0046013283589220084,
+     "observable": "02"
+    },
+    "exact QQ->QQ + QQ->one gone": {
+     "largest": 2.715961679622739e-06,
+     "observable": "02"
+    },
+    "exact all QQ inputs": {
+     "largest": 2.688740065894023e-06,
+     "observable": "02"
+    }
+   },
+   "ancilla-reuse X memory, 2 rounds": {
+    "twirl (sd_lone)": {
+     "largest": 0.0023277656557200155,
+     "observable": "X1"
+    },
+    "exact QQ->QQ": {
+     "largest": 0.00017295917363957525,
+     "observable": "X1"
+    },
+    "exact QQ->one gone": {
+     "largest": 0.002151531116683314,
+     "observable": "X1"
+    },
+    "exact QQ->both gone": {
+     "largest": 0.002327765658053149,
+     "observable": "X1"
+    },
+    "exact one gone->any": {
+     "largest": 0.0023306138713021785,
+     "observable": "X1"
+    },
+    "exact both gone->any": {
+     "largest": 0.0023277656557200155,
+     "observable": "X1"
+    },
+    "exact QQ->QQ + QQ->one gone": {
+     "largest": -2.890894649443254e-06,
+     "observable": "X1"
+    },
+    "exact all QQ inputs": {
+     "largest": -2.8908847146125183e-06,
+     "observable": "X1"
+    }
+   },
+   "ancilla-reuse X memory, 4 rounds": {
+    "twirl (sd_lone)": {
+     "largest": 0.0017632099345247232,
+     "observable": "X1"
+    },
+    "exact QQ->QQ": {
+     "largest": 0.00016873449277787778,
+     "observable": "X1"
+    },
+    "exact QQ->one gone": {
+     "largest": 0.0015887691574414387,
+     "observable": "X1"
+    },
+    "exact QQ->both gone": {
+     "largest": 0.0017632099049851302,
+     "observable": "X1"
+    },
+    "exact one gone->any": {
+     "largest": 0.0017691461454689694,
+     "observable": "X1"
+    },
+    "exact both gone->any": {
+     "largest": 0.0017632099345247232,
+     "observable": "X1"
+    },
+    "exact QQ->QQ + QQ->one gone": {
+     "largest": -6.068416937732302e-06,
+     "observable": "X1"
+    },
+    "exact all QQ inputs": {
+     "largest": -6.0684235135832765e-06,
+     "observable": "X1"
+    }
+   },
+   "CZ^2 on |++>": {
+    "twirl (sd_lone)": {
+     "largest": -0.00019097357032360485,
+     "observable": "01"
+    },
+    "exact QQ->QQ": {
+     "largest": -2.4451578420903175e-06,
+     "observable": "1"
+    },
+    "exact QQ->one gone": {
+     "largest": -0.00019079843387226347,
+     "observable": "01"
+    },
+    "exact QQ->both gone": {
+     "largest": -0.00019090126924092843,
+     "observable": "01"
+    },
+    "exact one gone->any": {
+     "largest": -0.00019106883237163252,
+     "observable": "01"
+    },
+    "exact both gone->any": {
+     "largest": -0.00019097357032360485,
+     "observable": "01"
+    },
+    "exact QQ->QQ + QQ->one gone": {
+     "largest": 5.9180535683101e-07,
+     "observable": "0"
+    },
+    "exact all QQ inputs": {
+     "largest": 7.008965685617596e-07,
+     "observable": "0"
+    }
+   },
+   "CZ^8 on |++>": {
+    "twirl (sd_lone)": {
+     "largest": -0.005508482259319436,
+     "observable": "01"
+    },
+    "exact QQ->QQ": {
+     "largest": -1.791494015768169e-05,
+     "observable": "0"
+    },
+    "exact QQ->one gone": {
+     "largest": -0.005495517500555214,
+     "observable": "01"
+    },
+    "exact QQ->both gone": {
+     "largest": -0.005508199963331739,
+     "observable": "01"
+    },
+    "exact one gone->any": {
+     "largest": -0.0055088424772823386,
+     "observable": "01"
+    },
+    "exact both gone->any": {
+     "largest": -0.005508482259319436,
+     "observable": "01"
+    },
+    "exact QQ->QQ + QQ->one gone": {
+     "largest": 2.2894163651532295e-06,
+     "observable": "0"
+    },
+    "exact all QQ inputs": {
+     "largest": 2.7172370670180968e-06,
+     "observable": "1"
+    }
+   },
+   "CZ^32 on |++>": {
+    "twirl (sd_lone)": {
+     "largest": -0.08883602408498958,
+     "observable": "01"
+    },
+    "exact QQ->QQ": {
+     "largest": -0.00017282260776319003,
+     "observable": "1"
+    },
+    "exact QQ->one gone": {
+     "largest": -0.08860959015071534,
+     "observable": "01"
+    },
+    "exact QQ->both gone": {
+     "largest": -0.08883500074645301,
+     "observable": "01"
+    },
+    "exact one gone->any": {
+     "largest": -0.08883659266454269,
+     "observable": "01"
+    },
+    "exact both gone->any": {
+     "largest": -0.08883602408498958,
+     "observable": "01"
+    },
+    "exact QQ->QQ + QQ->one gone": {
+     "largest": -8.371370755599905e-06,
+     "observable": "01"
+    },
+    "exact all QQ inputs": {
+     "largest": 8.959737232139275e-06,
+     "observable": "0"
+    }
+   }
+  },
+  "logical": {
+   "|00>": {
+    "exact": 0.0016985549999999996,
+    "twirl (sd_lone)": {
+     "p_fail_any_observable": 0.001770552712192875,
+     "relative_to_exact": 0.04238762488872916
+    },
+    "exact QQ->QQ": {
+     "p_fail_any_observable": 0.0016987355475188098,
+     "relative_to_exact": 0.00010629477338697235
+    },
+    "exact QQ->one gone": {
+     "p_fail_any_observable": 0.0017704715827527794,
+     "relative_to_exact": 0.04233986108944365
+    },
+    "exact QQ->both gone": {
+     "p_fail_any_observable": 0.0017705526876679516,
+     "relative_to_exact": 0.0423876104500307
+    },
+    "exact one gone->any": {
+     "p_fail_any_observable": 0.0017704931176544842,
+     "relative_to_exact": 0.042352539455292604
+    },
+    "exact both gone->any": {
+     "p_fail_any_observable": 0.001770552712192875,
+     "relative_to_exact": 0.04238762488872916
+    },
+    "exact QQ->QQ + QQ->one gone": {
+     "p_fail_any_observable": 0.0016986228790773967,
+     "relative_to_exact": 3.9962837468987544e-05
+    },
+    "exact all QQ inputs": {
+     "p_fail_any_observable": 0.001698622851865624,
+     "relative_to_exact": 3.99468169263173e-05
+    }
+   },
+   "|11>": {
+    "exact": 0.0020886644998902642,
+    "twirl (sd_lone)": {
+     "p_fail_any_observable": 0.0022618622249570993,
+     "relative_to_exact": 0.08292271213300872
+    },
+    "exact QQ->QQ": {
+     "p_fail_any_observable": 0.002332515789878505,
+     "relative_to_exact": 0.11674986097626139
+    },
+    "exact QQ->one gone": {
+     "p_fail_any_observable": 0.002019181895514968,
+     "relative_to_exact": -0.03326652240172934
+    },
+    "exact QQ->both gone": {
+     "p_fail_any_observable": 0.002261880805029718,
+     "relative_to_exact": 0.0829316078041995
+    },
+    "exact one gone->any": {
+     "p_fail_any_observable": 0.0022613339127222987,
+     "relative_to_exact": 0.08266976953029381
+    },
+    "exact both gone->any": {
+     "p_fail_any_observable": 0.0022618622249570993,
+     "relative_to_exact": 0.08292271213300872
+    },
+    "exact QQ->QQ + QQ->one gone": {
+     "p_fail_any_observable": 0.0020889041079329086,
+     "relative_to_exact": 0.00011471830093201518
+    },
+    "exact all QQ inputs": {
+     "p_fail_any_observable": 0.002088922676293729,
+     "relative_to_exact": 0.00012360836480840298
+    }
+   }
+  }
+ },
+ "cluster_norms": {
+  "marginal_a_exact_minus_twirl": 0.010148375043075577,
+  "marginal_b_exact_minus_twirl": 0.010148375043075529,
+  "connected_exact": 0.009871755096144142,
+  "connected_twirl": 0.0023764216612407463,
+  "connected_exact_minus_twirl": 0.00978284560532961,
+  "total_exact_minus_twirl": 0.020093165136445077
+ },
+ "frame_corrected": {
+  "circuits": {
+   "GHZ-3 chain": {
+    "twirl (sd_lone)": {
+     "largest": -0.002209557520364408,
+     "observable": "2"
+    }
+   },
+   "GHZ-4 chain": {
+    "twirl (sd_lone)": {
+     "largest": -0.003308566024479715,
+     "observable": "3"
+    }
+   },
+   "GHZ-3 with a reset and reuse": {
+    "twirl (sd_lone)": {
+     "largest": -0.005172602577194043,
+     "observable": "02"
+    }
+   },
+   "ancilla-reuse X memory, 2 rounds": {
+    "twirl (sd_lone)": {
+     "largest": 0.002327238704882939,
+     "observable": "X1"
+    }
+   },
+   "ancilla-reuse X memory, 4 rounds": {
+    "twirl (sd_lone)": {
+     "largest": 0.0017627451030814978,
+     "observable": "X1"
+    }
+   },
+   "CZ^2 on |++>": {
+    "twirl (sd_lone)": {
+     "largest": 0.00021125101733721063,
+     "observable": "01"
+    }
+   },
+   "CZ^8 on |++>": {
+    "twirl (sd_lone)": {
+     "largest": 0.0008227814381394083,
+     "observable": "01"
+    }
+   },
+   "CZ^32 on |++>": {
+    "twirl (sd_lone)": {
+     "largest": 0.0029500524147167972,
+     "observable": "01"
+    }
+   }
+  },
+  "logical": {
+   "|00>": {
+    "exact": 0.001698555,
+    "twirl (sd_lone)": {
+     "p_fail_any_observable": 0.001770552712192875,
+     "relative_to_exact": 0.042387624888728936
+    }
+   },
+   "|11>": {
+    "exact": 0.0020902422972952877,
+    "twirl (sd_lone)": {
+     "p_fail_any_observable": 0.0022618622249570993,
+     "relative_to_exact": 0.08210527931804013
+    }
+   }
+  }
+ },
+ "cluster_norms_frame_corrected": {
+  "marginal_a_exact_minus_twirl": 0.0008289056654883306,
+  "marginal_b_exact_minus_twirl": 0.0008289056654883269,
+  "connected_exact": 0.004164677121079741,
+  "connected_twirl": 0.0023764216612407463,
+  "connected_exact_minus_twirl": 0.002535497722993866,
+  "total_exact_minus_twirl": 0.0015373081876139166
+ },
+ "product": {
+  "circuits": {
+   "GHZ-3 chain": {
+    "twirl (sd_lone)": {
+     "largest": -0.0020181965419921425,
+     "observable": "2"
+    },
+    "product of exact marginals": {
+     "largest": -0.002243479086568249,
+     "observable": "2"
+    },
+    "product of twirl marginals": {
+     "largest": -0.002198273458931283,
+     "observable": "2"
+    }
+   },
+   "GHZ-4 chain": {
+    "twirl (sd_lone)": {
+     "largest": -0.003022041675676359,
+     "observable": "3"
+    },
+    "product of exact marginals": {
+     "largest": -0.0034098668349656054,
+     "observable": "3"
+    },
+    "product of twirl marginals": {
+     "largest": -0.0033322044824393594,
+     "observable": "3"
+    }
+   },
+   "GHZ-3 with a reset and reuse": {
+    "twirl (sd_lone)": {
+     "largest": -0.0046013283589220084,
+     "observable": "02"
+    },
+    "product of exact marginals": {
+     "largest": -0.00544245084163171,
+     "observable": "02"
+    },
+    "product of twirl marginals": {
+     "largest": -0.005149626369984185,
+     "observable": "02"
+    }
+   },
+   "ancilla-reuse X memory, 2 rounds": {
+    "twirl (sd_lone)": {
+     "largest": 0.0023277656557200155,
+     "observable": "X1"
+    },
+    "product of exact marginals": {
+     "largest": 0.0006884004689771128,
+     "observable": "X1"
+    },
+    "product of twirl marginals": {
+     "largest": 0.002288284133294849,
+     "observable": "X1"
+    }
+   },
+   "ancilla-reuse X memory, 4 rounds": {
+    "twirl (sd_lone)": {
+     "largest": 0.0017632099345247232,
+     "observable": "X1"
+    },
+    "product of exact marginals": {
+     "largest": 0.0006856586197416803,
+     "observable": "X1"
+    },
+    "product of twirl marginals": {
+     "largest": 0.0017244693747516804,
+     "observable": "X1"
+    }
+   },
+   "CZ^2 on |++>": {
+    "twirl (sd_lone)": {
+     "largest": -0.00019097357032360485,
+     "observable": "01"
+    },
+    "product of exact marginals": {
+     "largest": 0.008017965126898119,
+     "observable": "01"
+    },
+    "product of twirl marginals": {
+     "largest": 0.004241079428877859,
+     "observable": "01"
+    }
+   },
+   "CZ^8 on |++>": {
+    "twirl (sd_lone)": {
+     "largest": -0.005508482259319436,
+     "observable": "01"
+    },
+    "product of exact marginals": {
+     "largest": 0.030993356424263596,
+     "observable": "01"
+    },
+    "product of twirl marginals": {
+     "largest": 0.011788857650255502,
+     "observable": "01"
+    }
+   },
+   "CZ^32 on |++>": {
+    "twirl (sd_lone)": {
+     "largest": -0.08883602408498958,
+     "observable": "01"
+    },
+    "product of exact marginals": {
+     "largest": 0.09974592014996475,
+     "observable": "01"
+    },
+    "product of twirl marginals": {
+     "largest": -0.0792309858315402,
+     "observable": "1"
+    }
+   }
+  },
+  "logical": {
+   "|00>": {
+    "exact": 0.0016985549999999996,
+    "twirl (sd_lone)": {
+     "p_fail_any_observable": 0.001770552712192875,
+     "relative_to_exact": 0.04238762488872916
+    },
+    "product of exact marginals": {
+     "p_fail_any_observable": 0.0016986169774366516,
+     "relative_to_exact": 3.648833075886593e-05
+    },
+    "product of twirl marginals": {
+     "p_fail_any_observable": 0.0018418901766063798,
+     "relative_to_exact": 0.08438653832603604
+    }
+   },
+   "|11>": {
+    "exact": 0.0020886644998902642,
+    "twirl (sd_lone)": {
+     "p_fail_any_observable": 0.0022618622249570993,
+     "relative_to_exact": 0.08292271213300872
+    },
+    "product of exact marginals": {
+     "p_fail_any_observable": 0.0026468912657521227,
+     "relative_to_exact": 0.2672649273692289
+    },
+    "product of twirl marginals": {
+     "p_fail_any_observable": 0.0024176675920164156,
+     "relative_to_exact": 0.1575184009415762
+    }
+   }
+  }
+ },
+ "sources": {
+  "all sources": {
+   "circuits": {
+    "GHZ-3 chain": {
+     "sd_lone": {
+      "largest": -0.0020181965419921425,
+      "observable": "2"
+     }
+    },
+    "GHZ-4 chain": {
+     "sd_lone": {
+      "largest": -0.003022041675676359,
+      "observable": "3"
+     }
+    },
+    "GHZ-3 with a reset and reuse": {
+     "sd_lone": {
+      "largest": -0.0046013283589220084,
+      "observable": "02"
+     }
+    },
+    "ancilla-reuse X memory, 2 rounds": {
+     "sd_lone": {
+      "largest": 0.0023277656557200155,
+      "observable": "X1"
+     }
+    },
+    "ancilla-reuse X memory, 4 rounds": {
+     "sd_lone": {
+      "largest": 0.0017632099345247232,
+      "observable": "X1"
+     }
+    },
+    "CZ^2 on |++>": {
+     "sd_lone": {
+      "largest": -0.00019097357032360485,
+      "observable": "01"
+     }
+    },
+    "CZ^8 on |++>": {
+     "sd_lone": {
+      "largest": -0.005508482259319436,
+      "observable": "01"
+     }
+    },
+    "CZ^32 on |++>": {
+     "sd_lone": {
+      "largest": -0.08883602408498958,
+      "observable": "01"
+     }
+    }
+   },
+   "logical": {
+    "|00>": {
+     "exact": 0.0016985549999999996,
+     "sd_lone": {
+      "p_fail_any_observable": 0.001770552712192875,
+      "relative_to_exact": 0.04238762488872916
+     }
+    },
+    "|11>": {
+     "exact": 0.0020886644998902642,
+     "sd_lone": {
+      "p_fail_any_observable": 0.0022618622249570993,
+      "relative_to_exact": 0.08292271213300872
+     }
+    }
+   },
+   "diamond": {
+    "exact": 0.012129205785629564,
+    "sd_lone": 0.005026996206689323
+   }
+  },
+  "without scattering": {
+   "circuits": {
+    "GHZ-3 chain": {
+     "sd_lone": {
+      "largest": -0.002366723535091947,
+      "observable": "2"
+     }
+    },
+    "GHZ-4 chain": {
+     "sd_lone": {
+      "largest": -0.0035448316523688087,
+      "observable": "3"
+     }
+    },
+    "GHZ-3 with a reset and reuse": {
+     "sd_lone": {
+      "largest": -0.0048773732331995855,
+      "observable": "02"
+     }
+    },
+    "ancilla-reuse X memory, 2 rounds": {
+     "sd_lone": {
+      "largest": 0.0025494644829821,
+      "observable": "X1"
+     }
+    },
+    "ancilla-reuse X memory, 4 rounds": {
+     "sd_lone": {
+      "largest": 0.0023275439380273655,
+      "observable": "X1"
+     }
+    },
+    "CZ^2 on |++>": {
+     "sd_lone": {
+      "largest": -0.00020071129925902653,
+      "observable": "01"
+     }
+    },
+    "CZ^8 on |++>": {
+     "sd_lone": {
+      "largest": -0.0055684412879785095,
+      "observable": "01"
+     }
+    },
+    "CZ^32 on |++>": {
+     "sd_lone": {
+      "largest": -0.09052330521092211,
+      "observable": "01"
+     }
+    }
+   },
+   "logical": {
+    "|00>": {
+     "exact": 0.0016985550000000005,
+     "sd_lone": {
+      "p_fail_any_observable": 0.001726375672183107,
+      "relative_to_exact": 0.016379023454116348
+     }
+    },
+    "|11>": {
+     "exact": 0.0018669574754378788,
+     "sd_lone": {
+      "p_fail_any_observable": 0.0019506830749236638,
+      "relative_to_exact": 0.04484601314561165
+     }
+    }
+   },
+   "diamond": {
+    "exact": 0.011605398763269638,
+    "sd_lone": 0.003913748674617757
+   }
+  },
+  "without Rydberg T1": {
+   "circuits": {
+    "GHZ-3 chain": {
+     "sd_lone": {
+      "largest": -0.0022445968290211124,
+      "observable": "2"
+     }
+    },
+    "GHZ-4 chain": {
+     "sd_lone": {
+      "largest": -0.0033616089001335435,
+      "observable": "3"
+     }
+    },
+    "GHZ-3 with a reset and reuse": {
+     "sd_lone": {
+      "largest": -0.004681209426350277,
+      "observable": "02"
+     }
+    },
+    "ancilla-reuse X memory, 2 rounds": {
+     "sd_lone": {
+      "largest": 0.0023709985328239647,
+      "observable": "X1"
+     }
+    },
+    "ancilla-reuse X memory, 4 rounds": {
+     "sd_lone": {
+      "largest": 0.002021802983629417,
+      "observable": "X1"
+     }
+    },
+    "CZ^2 on |++>": {
+     "sd_lone": {
+      "largest": -0.00020012551040871074,
+      "observable": "01"
+     }
+    },
+    "CZ^8 on |++>": {
+     "sd_lone": {
+      "largest": -0.005530332105996294,
+      "observable": "01"
+     }
+    },
+    "CZ^32 on |++>": {
+     "sd_lone": {
+      "largest": -0.08860157563814886,
+      "observable": "01"
+     }
+    }
+   },
+   "logical": {
+    "|00>": {
+     "exact": 0.0016985550000000002,
+     "sd_lone": {
+      "p_fail_any_observable": 0.0017427015717003894,
+      "relative_to_exact": 0.025990663652568857
+     }
+    },
+    "|11>": {
+     "exact": 0.001919611126962792,
+     "sd_lone": {
+      "p_fail_any_observable": 0.0020090558810053416,
+      "relative_to_exact": 0.04659524670711268
+     }
+    }
+   },
+   "diamond": {
+    "exact": 0.011335223097579214,
+    "sd_lone": 0.0033162251721110575
+   }
+  },
+  "without Rydberg T2*": {
+   "circuits": {
+    "GHZ-3 chain": {
+     "sd_lone": {
+      "largest": 0.000478170704962178,
+      "observable": "2"
+     }
+    },
+    "GHZ-4 chain": {
+     "sd_lone": {
+      "largest": 0.0007162218221738528,
+      "observable": "3"
+     }
+    },
+    "GHZ-3 with a reset and reuse": {
+     "sd_lone": {
+      "largest": -0.0006683571103121011,
+      "observable": "012"
+     }
+    },
+    "ancilla-reuse X memory, 2 rounds": {
+     "sd_lone": {
+      "largest": 0.0005673043184842852,
+      "observable": "X0X2"
+     }
+    },
+    "ancilla-reuse X memory, 4 rounds": {
+     "sd_lone": {
+      "largest": 0.0011302915957341897,
+      "observable": "X0X2"
+     }
+    },
+    "CZ^2 on |++>": {
+     "sd_lone": {
+      "largest": -0.00019205792047982673,
+      "observable": "01"
+     }
+    },
+    "CZ^8 on |++>": {
+     "sd_lone": {
+      "largest": -0.005406642785393934,
+      "observable": "01"
+     }
+    },
+    "CZ^32 on |++>": {
+     "sd_lone": {
+      "largest": -0.09128315246436525,
+      "observable": "01"
+     }
+    }
+   },
+   "logical": {
+    "|00>": {
+     "exact": 0.0016985550000000002,
+     "sd_lone": {
+      "p_fail_any_observable": 0.0017702995193472533,
+      "relative_to_exact": 0.04223856121659475
+     }
+    },
+    "|11>": {
+     "exact": 0.0020876618075217446,
+     "sd_lone": {
+      "p_fail_any_observable": 0.0022589692600927967,
+      "relative_to_exact": 0.08205708987626226
+     }
+    }
+   },
+   "diamond": {
+    "exact": 0.011769587659757892,
+    "sd_lone": 0.004301525443504272
+   }
+  },
+  "without laser intensity": {
+   "circuits": {
+    "GHZ-3 chain": {
+     "sd_lone": {
+      "largest": -0.001854900950947087,
+      "observable": "2"
+     }
+    },
+    "GHZ-4 chain": {
+     "sd_lone": {
+      "largest": -0.0027775928822995895,
+      "observable": "3"
+     }
+    },
+    "GHZ-3 with a reset and reuse": {
+     "sd_lone": {
+      "largest": -0.004261745110863971,
+      "observable": "02"
+     }
+    },
+    "ancilla-reuse X memory, 2 rounds": {
+     "sd_lone": {
+      "largest": 0.0021742349199044275,
+      "observable": "X1"
+     }
+    },
+    "ancilla-reuse X memory, 4 rounds": {
+     "sd_lone": {
+      "largest": 0.0016095354115805982,
+      "observable": "X1"
+     }
+    },
+    "CZ^2 on |++>": {
+     "sd_lone": {
+      "largest": -0.00021295401624776833,
+      "observable": "01"
+     }
+    },
+    "CZ^8 on |++>": {
+     "sd_lone": {
+      "largest": -0.005924928769428628,
+      "observable": "01"
+     }
+    },
+    "CZ^32 on |++>": {
+     "sd_lone": {
+      "largest": -0.0951202113995695,
+      "observable": "01"
+     }
+    }
+   },
+   "logical": {
+    "|00>": {
+     "exact": 0.0016985549999999998,
+     "sd_lone": {
+      "p_fail_any_observable": 0.0017705387260192446,
+      "relative_to_exact": 0.04237939072873398
+     }
+    },
+    "|11>": {
+     "exact": 0.002088397159988664,
+     "sd_lone": {
+      "p_fail_any_observable": 0.002261605983172308,
+      "relative_to_exact": 0.08293864141463625
+     }
+    }
+   },
+   "diamond": {
+    "exact": 0.012330446719528532,
+    "sd_lone": 0.004609926507730674
+   }
+  },
+  "without laser phase noise": {
+   "circuits": {
+    "GHZ-3 chain": {
+     "sd_lone": {
+      "largest": -0.0018916784504630006,
+      "observable": "2"
+     }
+    },
+    "GHZ-4 chain": {
+     "sd_lone": {
+      "largest": -0.002833011127401849,
+      "observable": "3"
+     }
+    },
+    "GHZ-3 with a reset and reuse": {
+     "sd_lone": {
+      "largest": -0.004349786499791123,
+      "observable": "02"
+     }
+    },
+    "ancilla-reuse X memory, 2 rounds": {
+     "sd_lone": {
+      "largest": 0.0022068881255135064,
+      "observable": "X1"
+     }
+    },
+    "ancilla-reuse X memory, 4 rounds": {
+     "sd_lone": {
+      "largest": 0.0016420881621965755,
+      "observable": "X1"
+     }
+    },
+    "CZ^2 on |++>": {
+     "sd_lone": {
+      "largest": -0.0001992359235497565,
+      "observable": "01"
+     }
+    },
+    "CZ^8 on |++>": {
+     "sd_lone": {
+      "largest": -0.005545901099087369,
+      "observable": "01"
+     }
+    },
+    "CZ^32 on |++>": {
+     "sd_lone": {
+      "largest": -0.08937686413649715,
+      "observable": "01"
+     }
+    }
+   },
+   "logical": {
+    "|00>": {
+     "exact": 0.0016985549999999998,
+     "sd_lone": {
+      "p_fail_any_observable": 0.0017705093320606801,
+      "relative_to_exact": 0.04236208545539033
+     }
+    },
+    "|11>": {
+     "exact": 0.0020882545530148478,
+     "sd_lone": {
+      "p_fail_any_observable": 0.002260959433144488,
+      "relative_to_exact": 0.08270298268010645
+     }
+    }
+   },
+   "diamond": {
+    "exact": 0.011799961730072691,
+    "sd_lone": 0.004394735136233561
+   }
+  },
+  "only scattering": {
+   "circuits": {
+    "GHZ-3 chain": {
+     "sd_lone": {
+      "largest": 0.000538432241806454,
+      "observable": "2"
+     }
+    },
+    "GHZ-4 chain": {
+     "sd_lone": {
+      "largest": 0.0008070537030329171,
+      "observable": "3"
+     }
+    },
+    "GHZ-3 with a reset and reuse": {
+     "sd_lone": {
+      "largest": 0.0008399636224011339,
+      "observable": "02"
+     }
+    },
+    "ancilla-reuse X memory, 2 rounds": {
+     "sd_lone": {
+      "largest": -0.00038986595584422634,
+      "observable": "X1"
+     }
+    },
+    "ancilla-reuse X memory, 4 rounds": {
+     "sd_lone": {
+      "largest": -0.000736251478066885,
+      "observable": "X1"
+     }
+    },
+    "CZ^2 on |++>": {
+     "sd_lone": {
+      "largest": -0.0002096379343787813,
+      "observable": "1"
+     }
+    },
+    "CZ^8 on |++>": {
+     "sd_lone": {
+      "largest": -0.005806801730611322,
+      "observable": "0"
+     }
+    },
+    "CZ^32 on |++>": {
+     "sd_lone": {
+      "largest": -0.09813446111934254,
+      "observable": "01"
+     }
+    }
+   },
+   "logical": {
+    "|00>": {
+     "exact": 0.0016985549999999994,
+     "sd_lone": {
+      "p_fail_any_observable": 0.0017425107326579903,
+      "relative_to_exact": 0.025878309891637974
+     }
+    },
+    "|11>": {
+     "exact": 0.0019186755467027153,
+     "sd_lone": {
+      "p_fail_any_observable": 0.002007636556328046,
+      "relative_to_exact": 0.046365843239213556
+     }
+    }
+   },
+   "diamond": {
+    "exact": 0.010750026022603226,
+    "sd_lone": 0.0014995937697846117
+   }
+  },
+  "only Rydberg T1": {
+   "circuits": {
+    "GHZ-3 chain": {
+     "sd_lone": {
+      "largest": 0.0004173281712418137,
+      "observable": "2"
+     }
+    },
+    "GHZ-4 chain": {
+     "sd_lone": {
+      "largest": 0.0006255928700278745,
+      "observable": "3"
+     }
+    },
+    "GHZ-3 with a reset and reuse": {
+     "sd_lone": {
+      "largest": 0.0006685409730947342,
+      "observable": "02"
+     }
+    },
+    "ancilla-reuse X memory, 2 rounds": {
+     "sd_lone": {
+      "largest": -0.00023486068160449847,
+      "observable": "X1"
+     }
+    },
+    "ancilla-reuse X memory, 4 rounds": {
+     "sd_lone": {
+      "largest": -0.00045316235868730903,
+      "observable": "X1"
+     }
+    },
+    "CZ^2 on |++>": {
+     "sd_lone": {
+      "largest": -0.00020961442108180517,
+      "observable": "0"
+     }
+    },
+    "CZ^8 on |++>": {
+     "sd_lone": {
+      "largest": -0.0058372071171656215,
+      "observable": "01"
+     }
+    },
+    "CZ^32 on |++>": {
+     "sd_lone": {
+      "largest": -0.10011136455399672,
+      "observable": "01"
+     }
+    }
+   },
+   "logical": {
+    "|00>": {
+     "exact": 0.0016985549999999998,
+     "sd_lone": {
+      "p_fail_any_observable": 0.0017262558408364986,
+      "relative_to_exact": 0.01630847446005501
+     }
+    },
+    "|11>": {
+     "exact": 0.0018662173656592844,
+     "sd_lone": {
+      "p_fail_any_observable": 0.0019465781658729044,
+      "relative_to_exact": 0.04306079328826229
+     }
+    }
+   },
+   "diamond": {
+    "exact": 0.011102012988317412,
+    "sd_lone": 0.0018391799742711705
+   }
+  },
+  "only Rydberg T2*": {
+   "circuits": {
+    "GHZ-3 chain": {
+     "sd_lone": {
+      "largest": -0.002286859801035967,
+      "observable": "2"
+     }
+    },
+    "GHZ-4 chain": {
+     "sd_lone": {
+      "largest": -0.0034265176647454067,
+      "observable": "3"
+     }
+    },
+    "GHZ-3 with a reset and reuse": {
+     "sd_lone": {
+      "largest": -0.004321440870753141,
+      "observable": "02"
+     }
+    },
+    "ancilla-reuse X memory, 2 rounds": {
+     "sd_lone": {
+      "largest": 0.002269896350777456,
+      "observable": "X1"
+     }
+    },
+    "ancilla-reuse X memory, 4 rounds": {
+     "sd_lone": {
+      "largest": 0.0022659033468672707,
+      "observable": "X1"
+     }
+    },
+    "CZ^2 on |++>": {
+     "sd_lone": {
+      "largest": -0.00021573747964409584,
+      "observable": "01"
+     }
+    },
+    "CZ^8 on |++>": {
+     "sd_lone": {
+      "largest": -0.005945405623196787,
+      "observable": "01"
+     }
+    },
+    "CZ^32 on |++>": {
+     "sd_lone": {
+      "largest": -0.09882491962694773,
+      "observable": "0"
+     }
+    }
+   },
+   "logical": {
+    "|00>": {
+     "exact": 0.0016985549999999998,
+     "sd_lone": {
+      "p_fail_any_observable": 0.0016985550000000833,
+      "relative_to_exact": 4.907185768843192e-14
+     }
+    },
+    "|11>": {
+     "exact": 0.0016986254976816763,
+     "sd_lone": {
+      "p_fail_any_observable": 0.0016986255030878145,
+      "relative_to_exact": 3.1826545843216536e-09
+     }
+    }
+   },
+   "diamond": {
+    "exact": 0.010839105066138695,
+    "sd_lone": 0.0013065244302247663
+   }
+  },
+  "only laser intensity": {
+   "circuits": {
+    "GHZ-3 chain": {
+     "sd_lone": {
+      "largest": 4.545158234141745e-05,
+      "observable": "2"
+     }
+    },
+    "GHZ-4 chain": {
+     "sd_lone": {
+      "largest": 6.815601057044837e-05,
+      "observable": "3"
+     }
+    },
+    "GHZ-3 with a reset and reuse": {
+     "sd_lone": {
+      "largest": 0.0002805232478519256,
+      "observable": "02"
+     }
+    },
+    "ancilla-reuse X memory, 2 rounds": {
+     "sd_lone": {
+      "largest": -4.530543550251842e-05,
+      "observable": "X1"
+     }
+    },
+    "ancilla-reuse X memory, 4 rounds": {
+     "sd_lone": {
+      "largest": -4.529234837191698e-05,
+      "observable": "X1"
+     }
+    },
+    "CZ^2 on |++>": {
+     "sd_lone": {
+      "largest": -0.00019499584972637596,
+      "observable": "01"
+     }
+    },
+    "CZ^8 on |++>": {
+     "sd_lone": {
+      "largest": -0.0054457550433034685,
+      "observable": "01"
+     }
+    },
+    "CZ^32 on |++>": {
+     "sd_lone": {
+      "largest": -0.09321007618638188,
+      "observable": "01"
+     }
+    }
+   },
+   "logical": {
+    "|00>": {
+     "exact": 0.0016985549999999998,
+     "sd_lone": {
+      "p_fail_any_observable": 0.0016985549999999994,
+      "relative_to_exact": -2.220446049250313e-16
+     }
+    },
+    "|11>": {
+     "exact": 0.0016986259901255972,
+     "sd_lone": {
+      "p_fail_any_observable": 0.0016986259396985861,
+      "relative_to_exact": -2.968694190474963e-08
+     }
+    }
+   },
+   "diamond": {
+    "exact": 0.010015274607297543,
+    "sd_lone": 0.00047510770110705826
+   }
+  },
+  "only laser phase noise": {
+   "circuits": {
+    "GHZ-3 chain": {
+     "sd_lone": {
+      "largest": 8.310945067604807e-05,
+      "observable": "2"
+     }
+    },
+    "GHZ-4 chain": {
+     "sd_lone": {
+      "largest": 0.0001246375435160485,
+      "observable": "3"
+     }
+    },
+    "GHZ-3 with a reset and reuse": {
+     "sd_lone": {
+      "largest": 0.0003726719403745649,
+      "observable": "02"
+     }
+    },
+    "ancilla-reuse X memory, 2 rounds": {
+     "sd_lone": {
+      "largest": -8.296380417094351e-05,
+      "observable": "X1"
+     }
+    },
+    "ancilla-reuse X memory, 4 rounds": {
+     "sd_lone": {
+      "largest": -8.335168331685683e-05,
+      "observable": "X1"
+     }
+    },
+    "CZ^2 on |++>": {
+     "sd_lone": {
+      "largest": -0.00020896757049426729,
+      "observable": "0"
+     }
+    },
+    "CZ^8 on |++>": {
+     "sd_lone": {
+      "largest": -0.005828116392681104,
+      "observable": "0"
+     }
+    },
+    "CZ^32 on |++>": {
+     "sd_lone": {
+      "largest": -0.09934588024429514,
+      "observable": "01"
+     }
+    }
+   },
+   "logical": {
+    "|00>": {
+     "exact": 0.0016985549999999994,
+     "sd_lone": {
+      "p_fail_any_observable": 0.0016985550000001113,
+      "relative_to_exact": 6.59472476627343e-14
+     }
+    },
+    "|11>": {
+     "exact": 0.0016986260318174096,
+     "sd_lone": {
+      "p_fail_any_observable": 0.0016986259130313223,
+      "relative_to_exact": -6.993068812910508e-08
+     }
+    }
+   },
+   "diamond": {
+    "exact": 0.010547563272316554,
+    "sd_lone": 0.0006945218437550213
+   }
+  }
+ },
+ "white_instead_of_quasi_static": {
+  "circuits": {
+   "GHZ-3 chain": {
+    "sd_lone": {
+     "largest": -0.0003878761921278784,
+     "observable": "02"
+    }
+   },
+   "GHZ-4 chain": {
+    "sd_lone": {
+     "largest": -0.0006071609806886924,
+     "observable": "03"
+    }
+   },
+   "GHZ-3 with a reset and reuse": {
+    "sd_lone": {
+     "largest": -0.0009980371838002105,
+     "observable": "02"
+    }
+   },
+   "ancilla-reuse X memory, 2 rounds": {
+    "sd_lone": {
+     "largest": 0.0005669385962636664,
+     "observable": "X0X2"
+    }
+   },
+   "ancilla-reuse X memory, 4 rounds": {
+    "sd_lone": {
+     "largest": 0.0011279901113645519,
+     "observable": "X0X2"
+    }
+   },
+   "CZ^2 on |++>": {
+    "sd_lone": {
+     "largest": -0.00018989169885730295,
+     "observable": "0"
+    }
+   },
+   "CZ^8 on |++>": {
+    "sd_lone": {
+     "largest": -0.00524981394308488,
+     "observable": "01"
+    }
+   },
+   "CZ^32 on |++>": {
+    "sd_lone": {
+     "largest": -0.08708087145043397,
+     "observable": "01"
+    }
+   }
+  },
+  "logical": {
+   "|00>": {
+    "exact": 0.0016985549999999998,
+    "sd_lone": {
+     "p_fail_any_observable": 0.0017705275993747278,
+     "relative_to_exact": 0.042372840075669105
+    }
+   },
+   "|11>": {
+    "exact": 0.0020898183539897566,
+    "sd_lone": {
+     "p_fail_any_observable": 0.0022632737717914503,
+     "relative_to_exact": 0.08300023658541567
+    }
+   }
+  },
+  "gate_time_us": 0.29704263391863284,
+  "extra_white_rate_per_us": 0.03300473710207032,
+  "diamond": {
+   "exact": 0.013791534592803651,
+   "sd_lone": 0.007377297002922956
+  }
+ },
+ "dephasing_mixing": {
+  "phase_slope_b_given_a0": 0.15812156104011432,
+  "phase_slope_b_given_a1": -0.019161172734483145,
+  "detuning_sigma_rad_per_us": 0.47140452079103173,
+  "coherence_b_given_a0": 0.9972258076404625,
+  "coherence_b_given_a1": 0.9999592063275777,
+  "ptm_IX_from_ZX_predicted": -0.0012618136988022388,
+  "ptm_IX_from_ZX_exact": -0.001063807703365116
+ }
+}

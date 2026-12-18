@@ -1,0 +1,10 @@
+PASS h = ry(pi/2) after rz(pi)  [rz first]
+PASS x = rx(pi)
+PASS y = ry(pi)
+PASS z = rz(pi)
+PASS s = rz(pi/2)
+PASS t = rz(pi/4)
+PASS cx = h(t) cz h(t)
+PASS swap = cx cx_rev cx
+PASS rzz(th) = cx rz(th)_t cx
+PASS cy = sdg(t) cx s(t)

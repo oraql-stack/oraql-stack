@@ -1,0 +1,41 @@
+{
+ "shots": 10000000,
+ "ours": {
+  "shots": 10000000,
+  "accepted": 8347835,
+  "acceptance": 0.8347835,
+  "logical_errors": 1654,
+  "acceptance_se": 0.00011743934950762882,
+  "logical_error": 0.00019813520511605703,
+  "logical_error_se": 4.871367198308898e-06,
+  "rejected_lost": 0,
+  "rejected_verify": 512299,
+  "rejected_syndrome": 1139866,
+  "erasures_recovered": 0
+ },
+ "sinter": {
+  "postselect": {
+   "shots": 10000000,
+   "accepted": 8346326,
+   "acceptance": 0.8346326,
+   "acceptance_se": 0.00011748234889430838,
+   "logical_errors": 1798,
+   "logical_error": 0.00021542412793365608,
+   "logical_error_se": 5.079871377163789e-06
+  },
+  "matching": {
+   "shots": 10000000,
+   "accepted": 10000000,
+   "acceptance": 1.0,
+   "acceptance_se": 0.0,
+   "logical_errors": 398992,
+   "logical_error": 0.0398992,
+   "logical_error_se": 6.189285406196745e-05
+  }
+ },
+ "z": {
+  "acceptance": 0.9084083098286758,
+  "logical_error": -2.4564644642622353
+ },
+ "passed": true
+}

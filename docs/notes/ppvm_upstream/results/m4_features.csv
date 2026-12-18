@@ -1,0 +1,8 @@
+feature,case,observable,route,spec,value,sigma,z
+per-readout Bernoulli bias,"leak p=0.0045, same atom read twice",<s1 s2>,native leakage (pinned bit),0.996,1.0,0.0,inf
+per-readout Bernoulli bias,"leak p=0.0045, same atom read twice",<s1 s2>,shadow flags (post-processing),0.996,0.9960524,3.9697904302780535e-05,1.3199689233036482
+per-readout Bernoulli bias,"leak p=0.3, same atom read twice",<s1 s2>,native leakage (pinned bit),0.7333333333333333,1.0,0.0,inf
+per-readout Bernoulli bias,"leak p=0.3, same atom read twice",<s1 s2>,shadow flags (post-processing),0.7333333333333333,0.733398,0.0003040156134219073,0.21270837355635946
+loss overwrites leak (covered),"leaked atom, then loss p=0.3",P(LOST),native leakage (pinned bit),0.3,0.3001016,0.00020495886010883941,0.4957092362149277
+p2 branch for a leaked partner,"partner leaked, correlated_loss(0,0.5,1) a b",P(b LOST),native correlated_loss,1.0,0.499916,0.00022360681695512275,-2236.4434448363236
+p2 branch for a leaked partner,"partner lost (control), same channel",P(b LOST),native correlated_loss,1.0,1.0,0.0,0.0

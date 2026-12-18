@@ -1,0 +1,862 @@
+{
+ "entry": "cz_measured_scaling",
+ "quick": false,
+ "factor": {
+  "profile": "rb87_evered2023",
+  "basis": "(1 - F_measured) / (1 - F_avg_leak)",
+  "model_one_minus_F_avg_leak": 0.0037982227096122756,
+  "model_one_minus_F_avg": 0.0033110098250943576,
+  "measured_one_minus_F": 0.005199999999999982,
+  "factor": 1.369061373584068,
+  "factor_trace_preserving": 1.570517840384781,
+  "entry": "cz_fidelity_measured",
+  "citation": "arXiv:2304.05420",
+  "locator": "p.3, Fig. 2"
+ },
+ "class_scale": {
+  "cz": 1.369061373584068
+ },
+ "budgets": {
+  "css_4_2_2_r1": {
+   "engine": "exact",
+   "point": {
+    "experiment": "A",
+    "rounds": 1,
+    "basis": "z",
+    "verify": true,
+    "loss": false,
+    "shots": 200000,
+    "scale": 1.0,
+    "keep": null,
+    "samplers": [
+     "ppvm"
+    ],
+    "bare": false,
+    "options": [
+     [
+      "class_scale",
+      [
+       [
+        "cz",
+        1.369061373584068
+       ]
+      ]
+     ]
+    ]
+   },
+   "key": "f2b2622323e5787f",
+   "program_ref": "443fa4ad2f178e55",
+   "groups": {
+    "cz_pauli": [
+     "record:cz",
+     "record:cz+heating",
+     "spectator:cz"
+    ],
+    "1q_and_echo": [
+     "record:rx*",
+     "record:ry*",
+     "record:rz*",
+     "record:r@*",
+     "record:r",
+     "record:global_r*",
+     "echo:*"
+    ],
+    "idle_move_dephasing": [
+     "idle:*",
+     "move:*",
+     "record:move",
+     "detuning:static"
+    ],
+    "detuning_heat": [
+     "detuning:heat"
+    ],
+    "readout_reset": [
+     "readout",
+     "imaging",
+     "record:reset"
+    ]
+   },
+   "channels": {
+    "cz_pauli": 18,
+    "1q_and_echo": 104,
+    "idle_move_dephasing": 156,
+    "detuning_heat": 13,
+    "readout_reset": 30
+   },
+   "estimands": {
+    "removal_effect": "1 - p_fail_any_observable(without group) / p_fail_any_observable(full)",
+    "delta_p_fail_any_observable": "p_fail_any_observable(full) - p_fail_any_observable(without group)",
+    "delta_acceptance": "acceptance(without group) - acceptance(full)"
+   },
+   "full": {
+    "p_fail_any_observable": 0.0004002637385012269,
+    "p_fail_per_observable": [
+     0.0002776298494293037,
+     0.00024663901329692974
+    ],
+    "acceptance": 0.9022515351129168
+   },
+   "removed": {
+    "cz_pauli": {
+     "p_fail_any_observable": 0.0002280284868130752,
+     "p_fail_per_observable": [
+      0.00015608070589991457,
+      0.0001445335957250948
+     ],
+     "acceptance": 0.9301140736520084,
+     "removal_effect": 0.4303044096202179,
+     "delta_p_fail_any_observable": 0.0001722352516881517,
+     "delta_acceptance": 0.027862538539091597,
+     "share_of_sum": 0.26377753883395716
+    },
+    "1q_and_echo": {
+     "p_fail_any_observable": 0.00033979975369782925,
+     "p_fail_per_observable": [
+      0.00023600822674074912,
+      0.00020812855683166552
+     ],
+     "acceptance": 0.9088562145056487,
+     "removal_effect": 0.15106036092553088,
+     "delta_p_fail_any_observable": 6.046398480339765e-05,
+     "delta_acceptance": 0.006604679392731905,
+     "share_of_sum": 0.09260032974208597
+    },
+    "idle_move_dephasing": {
+     "p_fail_any_observable": 0.0001692914136642053,
+     "p_fail_per_observable": [
+      0.00012285147614948572,
+      9.395778579044248e-05
+     ],
+     "acceptance": 0.924461237104384,
+     "removal_effect": 0.577050336115605,
+     "delta_p_fail_any_observable": 0.0002309723248370216,
+     "delta_acceptance": 0.022209701991467212,
+     "share_of_sum": 0.353733110888228
+    },
+    "detuning_heat": {
+     "p_fail_any_observable": 0.0003997521952567335,
+     "p_fail_per_observable": [
+      0.0002772854773045288,
+      0.0002462932159781216
+     ],
+     "acceptance": 0.9040895761749738,
+     "removal_effect": 0.0012780154565309454,
+     "delta_p_fail_any_observable": 5.115432444934118e-07,
+     "delta_acceptance": 0.0018380410620569831,
+     "share_of_sum": 0.0007834262540163607
+    },
+    "readout_reset": {
+     "p_fail_any_observable": 0.0002114903690336018,
+     "p_fail_per_observable": [
+      0.00014352475055371699,
+      0.00013664997486118123
+     ],
+     "acceptance": 0.9372514014848184,
+     "removal_effect": 0.47162246116643036,
+     "delta_p_fail_any_observable": 0.0001887733694676251,
+     "delta_acceptance": 0.03499986637190167,
+     "share_of_sum": 0.2891055942817125
+    }
+   },
+   "sum_of_removal_effects": 1.631315583284315
+  },
+  "css_4_2_2_r2": {
+   "engine": "exact",
+   "point": {
+    "experiment": "A",
+    "rounds": 2,
+    "basis": "z",
+    "verify": true,
+    "loss": false,
+    "shots": 200000,
+    "scale": 1.0,
+    "keep": null,
+    "samplers": [
+     "ppvm"
+    ],
+    "bare": false,
+    "options": [
+     [
+      "class_scale",
+      [
+       [
+        "cz",
+        1.369061373584068
+       ]
+      ]
+     ]
+    ]
+   },
+   "key": "f26e3f91918f8801",
+   "program_ref": "a0d8f2b3ce1ae521",
+   "groups": {
+    "cz_pauli": [
+     "record:cz",
+     "record:cz+heating",
+     "spectator:cz"
+    ],
+    "1q_and_echo": [
+     "record:rx*",
+     "record:ry*",
+     "record:rz*",
+     "record:r@*",
+     "record:r",
+     "record:global_r*",
+     "echo:*"
+    ],
+    "idle_move_dephasing": [
+     "idle:*",
+     "move:*",
+     "record:move",
+     "detuning:static"
+    ],
+    "detuning_heat": [
+     "detuning:heat"
+    ],
+    "readout_reset": [
+     "readout",
+     "imaging",
+     "record:reset"
+    ]
+   },
+   "channels": {
+    "cz_pauli": 36,
+    "1q_and_echo": 208,
+    "idle_move_dephasing": 310,
+    "detuning_heat": 27,
+    "readout_reset": 52
+   },
+   "estimands": {
+    "removal_effect": "1 - p_fail_any_observable(without group) / p_fail_any_observable(full)",
+    "delta_p_fail_any_observable": "p_fail_any_observable(full) - p_fail_any_observable(without group)",
+    "delta_acceptance": "acceptance(without group) - acceptance(full)"
+   },
+   "full": {
+    "p_fail_any_observable": 0.0005267622037264812,
+    "p_fail_per_observable": [
+     0.0003660924959817418,
+     0.00032231683358986696
+    ],
+    "acceptance": 0.7660916085636859
+   },
+   "removed": {
+    "cz_pauli": {
+     "p_fail_any_observable": 0.0003357603317460141,
+     "p_fail_per_observable": [
+      0.00023131620547808563,
+      0.00020906837530022438
+     ],
+     "acceptance": 0.8283166692054345,
+     "removal_effect": 0.3625960075139405,
+     "delta_p_fail_any_observable": 0.00019100187198046705,
+     "delta_acceptance": 0.0622250606417486,
+     "share_of_sum": 0.22736310304692722
+    },
+    "1q_and_echo": {
+     "p_fail_any_observable": 0.00045306754693130697,
+     "p_fail_per_observable": [
+      0.0003153457389700257,
+      0.0002760174206448479
+     ],
+     "acceptance": 0.7801625420236817,
+     "removal_effect": 0.13990118553274145,
+     "delta_p_fail_any_observable": 7.36946567951742e-05,
+     "delta_acceptance": 0.014070933459995882,
+     "share_of_sum": 0.08772398758815639
+    },
+    "idle_move_dephasing": {
+     "p_fail_any_observable": 0.00017546130945518662,
+     "p_fail_per_observable": [
+      0.00013046036345969398,
+      9.071317971884978e-05
+     ],
+     "acceptance": 0.8315674559604801,
+     "removal_effect": 0.6669060380302189,
+     "delta_p_fail_any_observable": 0.0003513008942712945,
+     "delta_acceptance": 0.06547584739679424,
+     "share_of_sum": 0.41817842200442046
+    },
+    "detuning_heat": {
+     "p_fail_any_observable": 0.0005244196509708785,
+     "p_fail_per_observable": [
+      0.0003644962446331302,
+      0.00032080984461619764
+     ],
+     "acceptance": 0.7728262994949212,
+     "removal_effect": 0.004447078281301753,
+     "delta_p_fail_any_observable": 2.3425527556026953e-06,
+     "delta_acceptance": 0.006734690931235354,
+     "share_of_sum": 0.002788507034210765
+    },
+    "readout_reset": {
+     "p_fail_any_observable": 0.0003050280011736834,
+     "p_fail_per_observable": [
+      0.00020603825517567846,
+      0.00019861697141029922
+     ],
+     "acceptance": 0.8268420527426099,
+     "removal_effect": 0.42093795071890205,
+     "delta_p_fail_any_observable": 0.0002217342025527978,
+     "delta_acceptance": 0.06075044417892406,
+     "share_of_sum": 0.2639459803262852
+    }
+   },
+   "sum_of_removal_effects": 1.5947882600771046
+  },
+  "five_qubit_r3_unflagged": {
+   "engine": "sampled",
+   "point": {
+    "experiment": "A",
+    "rounds": 3,
+    "basis": "z",
+    "verify": true,
+    "loss": false,
+    "shots": 300000,
+    "scale": 1.0,
+    "keep": null,
+    "samplers": [
+     "stim"
+    ],
+    "bare": false,
+    "options": [
+     [
+      "class_scale",
+      [
+       [
+        "cz",
+        1.369061373584068
+       ]
+      ]
+     ],
+     [
+      "code",
+      "five_qubit"
+     ],
+     [
+      "flags",
+      false
+     ]
+    ]
+   },
+   "key": "06dc5cbdec652cc7",
+   "program_ref": "db77367bcd99b4d2",
+   "groups": {
+    "cz_pauli": [
+     "record:cz",
+     "record:cz+heating",
+     "spectator:cz"
+    ],
+    "1q_and_echo": [
+     "record:rx*",
+     "record:ry*",
+     "record:rz*",
+     "record:r@*",
+     "record:r",
+     "record:global_r*",
+     "echo:*"
+    ],
+    "idle_move_dephasing": [
+     "idle:*",
+     "move:*",
+     "record:move",
+     "detuning:static"
+    ],
+    "detuning_heat": [
+     "detuning:heat"
+    ],
+    "readout_reset": [
+     "readout",
+     "imaging",
+     "record:reset"
+    ]
+   },
+   "channels": {
+    "cz_pauli": 73,
+    "1q_and_echo": 354,
+    "idle_move_dephasing": 636,
+    "detuning_heat": 43,
+    "readout_reset": 49
+   },
+   "estimands": {
+    "removal_effect": "1 - p_fail_any_observable(without group) / p_fail_any_observable(full)",
+    "delta_p_fail_any_observable": "p_fail_any_observable(full) - p_fail_any_observable(without group)",
+    "delta_acceptance": "acceptance(without group) - acceptance(full)"
+   },
+   "sampler": "stim",
+   "prior": "arm",
+   "shots": 300000,
+   "salt": "ablation",
+   "full": {
+    "p_fail_any_observable": 0.0035166666666666666,
+    "p_fail_any_observable_se": 0.00010807885089538767,
+    "p_fail_per_observable": [
+     0.0035166666666666666
+    ],
+    "p_fail_per_observable_se": [
+     0.00010807885089538767
+    ],
+    "acceptance": 1.0,
+    "acceptance_se": 0.0,
+    "failures": 1055,
+    "accepted": 300000
+   },
+   "removed": {
+    "cz_pauli": {
+     "p_fail_any_observable": 0.0008966666666666667,
+     "p_fail_any_observable_se": 5.4646306425178815e-05,
+     "p_fail_per_observable": [
+      0.0008966666666666667
+     ],
+     "p_fail_per_observable_se": [
+      5.4646306425178815e-05
+     ],
+     "acceptance": 1.0,
+     "acceptance_se": 0.0,
+     "failures": 269,
+     "accepted": 300000,
+     "removal_effect": 0.7450236966824644,
+     "removal_effect_se": 0.017376242924554242,
+     "delta_p_fail_any_observable": 0.00262,
+     "delta_p_fail_any_observable_se": 0.0001209198571361101,
+     "delta_acceptance": 0.0,
+     "delta_acceptance_se": 0.0,
+     "share_of_sum": 0.4486301369863014,
+     "share_of_sum_se": 0.02771039453564888
+    },
+    "1q_and_echo": {
+     "p_fail_any_observable": 0.0027166666666666667,
+     "p_fail_any_observable_se": 9.503149337410243e-05,
+     "p_fail_per_observable": [
+      0.0027166666666666667
+     ],
+     "p_fail_per_observable_se": [
+      9.503149337410243e-05
+     ],
+     "acceptance": 1.0,
+     "acceptance_se": 0.0,
+     "failures": 815,
+     "accepted": 300000,
+     "removal_effect": 0.2274881516587678,
+     "removal_effect_se": 0.03594931976622342,
+     "delta_p_fail_any_observable": 0.0007999999999999999,
+     "delta_p_fail_any_observable_se": 0.000143829150423818,
+     "delta_acceptance": 0.0,
+     "delta_acceptance_se": 0.0,
+     "share_of_sum": 0.13698630136986303,
+     "share_of_sum_se": 0.015700699262755743
+    },
+    "idle_move_dephasing": {
+     "p_fail_any_observable": 0.0023566666666666666,
+     "p_fail_any_observable_se": 8.85272204081442e-05,
+     "p_fail_per_observable": [
+      0.0023566666666666666
+     ],
+     "p_fail_per_observable_se": [
+      8.85272204081442e-05
+     ],
+     "acceptance": 1.0,
+     "acceptance_se": 0.0,
+     "failures": 707,
+     "accepted": 300000,
+     "removal_effect": 0.32985781990521323,
+     "removal_effect_se": 0.032515766566777314,
+     "delta_p_fail_any_observable": 0.00116,
+     "delta_p_fail_any_observable_se": 0.00013966635529031482,
+     "delta_acceptance": 0.0,
+     "delta_acceptance_se": 0.0,
+     "share_of_sum": 0.19863013698630136,
+     "share_of_sum_se": 0.013545543651061616
+    },
+    "detuning_heat": {
+     "p_fail_any_observable": 0.0035066666666666666,
+     "p_fail_any_observable_se": 0.00010792561641387145,
+     "p_fail_per_observable": [
+      0.0035066666666666666
+     ],
+     "p_fail_per_observable_se": [
+      0.00010792561641387145
+     ],
+     "acceptance": 1.0,
+     "acceptance_se": 0.0,
+     "failures": 1052,
+     "accepted": 300000,
+     "removal_effect": 0.0028436018957346265,
+     "removal_effect_se": 0.04326125601559906,
+     "delta_p_fail_any_observable": 1.0000000000000026e-05,
+     "delta_p_fail_any_observable_se": 0.00015235218458691346,
+     "delta_acceptance": 0.0,
+     "delta_acceptance_se": 0.0,
+     "share_of_sum": 0.0017123287671233056,
+     "share_of_sum_se": 0.025953612882663173
+    },
+    "readout_reset": {
+     "p_fail_any_observable": 0.002266666666666667,
+     "p_fail_any_observable_se": 8.682427516433498e-05,
+     "p_fail_per_observable": [
+      0.002266666666666667
+     ],
+     "p_fail_per_observable_se": [
+      8.682427516433498e-05
+     ],
+     "acceptance": 1.0,
+     "acceptance_se": 0.0,
+     "failures": 680,
+     "accepted": 300000,
+     "removal_effect": 0.35545023696682454,
+     "removal_effect_se": 0.03164273304877524,
+     "delta_p_fail_any_observable": 0.0012499999999999998,
+     "delta_p_fail_any_observable_se": 0.00013858559375947815,
+     "delta_acceptance": 0.0,
+     "delta_acceptance_se": 0.0,
+     "share_of_sum": 0.21404109589041093,
+     "share_of_sum_se": 0.013457563589369812
+    }
+   },
+   "removal_effect_covariance": {
+    "groups": [
+     "cz_pauli",
+     "1q_and_echo",
+     "idle_move_dephasing",
+     "detuning_heat",
+     "readout_reset"
+    ],
+    "matrix": [
+     [
+      0.00030193381817312387,
+      0.00018550251312888377,
+      0.00015946944825157266,
+      0.00024074006274034087,
+      0.00015425159393826955
+     ],
+     [
+      0.00018550251312888377,
+      0.001292353591654173,
+      0.0004951996673425007,
+      0.0007293133020737411,
+      0.00046936417749385035
+     ],
+     [
+      0.00015946944825157266,
+      0.0004951996673425007,
+      0.0010572750754251632,
+      0.0006270920699969862,
+      0.00040587957366825525
+     ],
+     [
+      0.00024074006274034087,
+      0.0007293133020737411,
+      0.0006270920699969862,
+      0.0018715362720472383,
+      0.000604008153069227
+     ],
+     [
+      0.00015425159393826955,
+      0.00046936417749385035,
+      0.00040587957366825525,
+      0.000604008153069227,
+      0.0010012625547960623
+     ]
+    ]
+   },
+   "sum_of_removal_effects": 1.6606635071090046,
+   "sum_of_removal_effects_se": 0.11690167849737199
+  },
+  "five_qubit_r3_flagged": {
+   "engine": "sampled",
+   "point": {
+    "experiment": "A",
+    "rounds": 3,
+    "basis": "z",
+    "verify": true,
+    "loss": false,
+    "shots": 300000,
+    "scale": 1.0,
+    "keep": null,
+    "samplers": [
+     "stim"
+    ],
+    "bare": false,
+    "options": [
+     [
+      "class_scale",
+      [
+       [
+        "cz",
+        1.369061373584068
+       ]
+      ]
+     ],
+     [
+      "code",
+      "five_qubit"
+     ],
+     [
+      "flags",
+      true
+     ]
+    ]
+   },
+   "key": "46cb6212f39c7c3c",
+   "program_ref": "0a317471c42b84db",
+   "groups": {
+    "cz_pauli": [
+     "record:cz",
+     "record:cz+heating",
+     "spectator:cz"
+    ],
+    "1q_and_echo": [
+     "record:rx*",
+     "record:ry*",
+     "record:rz*",
+     "record:r@*",
+     "record:r",
+     "record:global_r*",
+     "echo:*"
+    ],
+    "idle_move_dephasing": [
+     "idle:*",
+     "move:*",
+     "record:move",
+     "detuning:static"
+    ],
+    "detuning_heat": [
+     "detuning:heat"
+    ],
+    "readout_reset": [
+     "readout",
+     "imaging",
+     "record:reset"
+    ]
+   },
+   "channels": {
+    "cz_pauli": 107,
+    "1q_and_echo": 568,
+    "idle_move_dephasing": 1029,
+    "detuning_heat": 93,
+    "readout_reset": 84
+   },
+   "estimands": {
+    "removal_effect": "1 - p_fail_any_observable(without group) / p_fail_any_observable(full)",
+    "delta_p_fail_any_observable": "p_fail_any_observable(full) - p_fail_any_observable(without group)",
+    "delta_acceptance": "acceptance(without group) - acceptance(full)"
+   },
+   "sampler": "stim",
+   "prior": "arm",
+   "shots": 300000,
+   "salt": "ablation",
+   "full": {
+    "p_fail_any_observable": 0.004876666666666666,
+    "p_fail_any_observable_se": 0.0001271862278344297,
+    "p_fail_per_observable": [
+     0.004876666666666666
+    ],
+    "p_fail_per_observable_se": [
+     0.0001271862278344297
+    ],
+    "acceptance": 1.0,
+    "acceptance_se": 0.0,
+    "failures": 1463,
+    "accepted": 300000
+   },
+   "removed": {
+    "cz_pauli": {
+     "p_fail_any_observable": 0.0013933333333333332,
+     "p_fail_any_observable_se": 6.810278001041759e-05,
+     "p_fail_per_observable": [
+      0.0013933333333333332
+     ],
+     "p_fail_per_observable_se": [
+      6.810278001041759e-05
+     ],
+     "acceptance": 1.0,
+     "acceptance_se": 0.0,
+     "failures": 418,
+     "accepted": 300000,
+     "removal_effect": 0.7142857142857143,
+     "removal_effect_se": 0.015795268988889725,
+     "delta_p_fail_any_observable": 0.003483333333333333,
+     "delta_p_fail_any_observable_se": 0.00014396628210775923,
+     "delta_acceptance": 0.0,
+     "delta_acceptance_se": 0.0,
+     "share_of_sum": 0.47327898550724645,
+     "share_of_sum_se": 0.028182577844654298
+    },
+    "1q_and_echo": {
+     "p_fail_any_observable": 0.0037833333333333334,
+     "p_fail_any_observable_se": 0.0001120867563640352,
+     "p_fail_per_observable": [
+      0.0037833333333333334
+     ],
+     "p_fail_per_observable_se": [
+      0.0001120867563640352
+     ],
+     "acceptance": 1.0,
+     "acceptance_se": 0.0,
+     "failures": 1135,
+     "accepted": 300000,
+     "removal_effect": 0.22419685577580306,
+     "removal_effect_se": 0.030568464352358906,
+     "delta_p_fail_any_observable": 0.0010933333333333329,
+     "delta_p_fail_any_observable_se": 0.00016923520709465152,
+     "delta_acceptance": 0.0,
+     "delta_acceptance_se": 0.0,
+     "share_of_sum": 0.14855072463768113,
+     "share_of_sum_se": 0.014343066212204792
+    },
+    "idle_move_dephasing": {
+     "p_fail_any_observable": 0.0031466666666666665,
+     "p_fail_any_observable_se": 0.00010225418673538119,
+     "p_fail_per_observable": [
+      0.0031466666666666665
+     ],
+     "p_fail_per_observable_se": [
+      0.00010225418673538119
+     ],
+     "acceptance": 1.0,
+     "acceptance_se": 0.0,
+     "failures": 944,
+     "accepted": 300000,
+     "removal_effect": 0.3547505126452495,
+     "removal_effect_se": 0.026870329414495457,
+     "delta_p_fail_any_observable": 0.0017299999999999998,
+     "delta_p_fail_any_observable_se": 0.00016309881498196917,
+     "delta_acceptance": 0.0,
+     "delta_acceptance_se": 0.0,
+     "share_of_sum": 0.235054347826087,
+     "share_of_sum_se": 0.012954753470045158
+    },
+    "detuning_heat": {
+     "p_fail_any_observable": 0.005063333333333334,
+     "p_fail_any_observable_se": 0.0001295854001712748,
+     "p_fail_per_observable": [
+      0.005063333333333334
+     ],
+     "p_fail_per_observable_se": [
+      0.0001295854001712748
+     ],
+     "acceptance": 1.0,
+     "acceptance_se": 0.0,
+     "failures": 1519,
+     "accepted": 300000,
+     "removal_effect": -0.03827751196172269,
+     "removal_effect_se": 0.03789299888664255,
+     "delta_p_fail_any_observable": -0.00018666666666666745,
+     "delta_p_fail_any_observable_se": 0.0001813529221444988,
+     "delta_acceptance": 0.0,
+     "delta_acceptance_se": 0.0,
+     "share_of_sum": -0.025362318840579847,
+     "share_of_sum_se": 0.026529471394387306
+    },
+    "readout_reset": {
+     "p_fail_any_observable": 0.0036366666666666665,
+     "p_fail_any_observable_se": 0.00010990076433462181,
+     "p_fail_per_observable": [
+      0.0036366666666666665
+     ],
+     "p_fail_per_observable_se": [
+      0.00010990076433462181
+     ],
+     "acceptance": 1.0,
+     "acceptance_se": 0.0,
+     "failures": 1091,
+     "accepted": 300000,
+     "removal_effect": 0.254272043745728,
+     "removal_effect_se": 0.02973667585284524,
+     "delta_p_fail_any_observable": 0.0012399999999999998,
+     "delta_p_fail_any_observable_se": 0.00016791357494227646,
+     "delta_acceptance": 0.0,
+     "delta_acceptance_se": 0.0,
+     "share_of_sum": 0.16847826086956527,
+     "share_of_sum_se": 0.013604684426666742
+    }
+   },
+   "removal_effect_covariance": {
+    "groups": [
+     "cz_pauli",
+     "1q_and_echo",
+     "idle_move_dephasing",
+     "detuning_heat",
+     "readout_reset"
+    ],
+    "matrix": [
+     [
+      0.00024949052243138965,
+      0.0001489345132292344,
+      0.0001248052992297977,
+      0.00020025935086351911,
+      0.00014341229333593195
+     ],
+     [
+      0.0001489345132292344,
+      0.0009344310128614067,
+      0.0003397793925189336,
+      0.0005450145534771387,
+      0.00038906389572697413
+     ],
+     [
+      0.0001248052992297977,
+      0.0003397793925189336,
+      0.0007220146028434896,
+      0.0004573089147519085,
+      0.0003276692779819177
+     ],
+     [
+      0.00020025935086351911,
+      0.0005450145534771387,
+      0.0004573089147519085,
+      0.0014358793646230836,
+      0.0005238607340385408
+     ],
+     [
+      0.00014341229333593195,
+      0.00038906389572697413,
+      0.0003276692779819177,
+      0.0005238607340385408,
+      0.000884269890777198
+     ]
+    ]
+   },
+   "sum_of_removal_effects": 1.5092276144907721,
+   "sum_of_removal_effects_se": 0.10308395531722866
+  }
+ },
+ "note": "class_scale multiplies the probabilities of every channel of class cz (the CZ's Pauli channel and a zone spectator's; departures are class loss and stay): the unmodelled part of the measured CZ error taken as Pauli error. Compare with error_budget.json, the same points at factor 1",
+ "provenance": {
+  "oraql_version": "0.2.0",
+  "schema_versions": {
+   "physical_parameters.json": "0.9.0",
+   "calibration_update.json": "0.1.0",
+   "calibration_record.json": "0.8.0",
+   "native_program.json": "1.3.0",
+   "circuit_lowering.json": "0.1.0",
+   "logical_lowering.json": "0.1.0",
+   "backend_request.json": "0.1.0",
+   "backend_result.json": "0.1.0",
+   "gate_response.json": "0.1.0",
+   "result_document.json": "0.2.0",
+   "program_document.json": "0.2.0"
+  },
+  "record": {
+   "calibration_ref": "a744c6efe8d7c891",
+   "physical_ref": "3531aa60eebb7ace",
+   "cz_protocol": "time_optimal_two_pulse",
+   "generated_at": "2026-12-04T12:00:00Z"
+  },
+  "options": {
+   "class_scale": {
+    "cz": 1.369061373584068
+   }
+  },
+  "seeds": "Point.seed(salt): sha256(Point.key() + salt), 60 bits (oraql.testing.sweep); the program is not hashed into it; every arm of a budget uses salt 'ablation'",
+  "ppvm": {
+   "commit": "57c9b135ae94a572d53d0f3902242aad7242db0f",
+   "dirty": false,
+   "patches": [
+    {
+     "name": "0001-feat-stim-I_ERROR-leak_loss_joint-joint-leak-loss-channel.patch",
+     "sha256": "de552f1035b907827b84f1e61ccd26b4f8bc28d28ca9033b1a9cd2dd8d81bfb0"
+    }
+   ]
+  }
+ }
+}

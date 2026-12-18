@@ -1,0 +1,123 @@
+{
+ "nodes": [
+  "L5 Logical / QEC",
+  "L4 Circuit",
+  "L3 Native gates and movement",
+  "L2 Pulse and calibration",
+  "L1 Physical hardware and array",
+  "B PPVM backend",
+  "PhysicalParameters",
+  "CalibrationUpdate",
+  "CalibrationRecord",
+  "NativeProgram",
+  "CircuitLowering",
+  "LogicalLowering",
+  "ProgramDocument",
+  "BackendRequest",
+  "BackendResult",
+  "ARC, Pulser Register",
+  "QCalEval, Qibocal",
+  "bloqade-circuit noise (GeminiNoiseModelABC)",
+  "Stim, OpenQASM 3, Bloqade squin text",
+  "QMAP, bloqade-lanes schedules",
+  "Stim DEM, PyMatching"
+ ],
+ "edges": [
+  [
+   "L1",
+   "PhysicalParameters"
+  ],
+  [
+   "PhysicalParameters",
+   "L2"
+  ],
+  [
+   "L1",
+   "CalibrationUpdate"
+  ],
+  [
+   "CalibrationUpdate",
+   "L2"
+  ],
+  [
+   "L2",
+   "CalibrationRecord"
+  ],
+  [
+   "CalibrationRecord",
+   "L3"
+  ],
+  [
+   "L4",
+   "CircuitLowering"
+  ],
+  [
+   "CircuitLowering",
+   "L3"
+  ],
+  [
+   "L4",
+   "ProgramDocument"
+  ],
+  [
+   "ProgramDocument",
+   "L3"
+  ],
+  [
+   "L5",
+   "LogicalLowering"
+  ],
+  [
+   "LogicalLowering",
+   "L4"
+  ],
+  [
+   "L3",
+   "NativeProgram"
+  ],
+  [
+   "NativeProgram",
+   "BackendRequest"
+  ],
+  [
+   "BackendRequest",
+   "B"
+  ],
+  [
+   "B",
+   "BackendResult"
+  ],
+  [
+   "BackendResult",
+   "L4"
+  ],
+  [
+   "BackendResult",
+   "L5"
+  ],
+  [
+   "PhysicalParameters",
+   "ARC, Pulser Register"
+  ],
+  [
+   "CalibrationUpdate",
+   "QCalEval, Qibocal"
+  ],
+  [
+   "CalibrationRecord",
+   "bloqade-circuit noise\n(GeminiNoiseModelABC)"
+  ],
+  [
+   "ProgramDocument",
+   "Stim, OpenQASM 3,\nBloqade squin text"
+  ],
+  [
+   "NativeProgram",
+   "QMAP, bloqade-lanes\nschedules"
+  ],
+  [
+   "LogicalLowering",
+   "Stim DEM, PyMatching"
+  ]
+ ]
+}

@@ -1,0 +1,200 @@
+{
+ "tolerance": 1e-10,
+ "identities": {
+  "M2_lemma_single_CZ_and_3qubit_states": {
+   "max_dev": 0.0,
+   "cases": "n=2,3, every ordered wire pair (a,b), m=0,1, 40 random partner states each, plus all 8 basis states of 3 qubits"
+  },
+  "M2_lemma_interleaved_Clifford_sequences_3qubit": {
+   "max_dev": 1.3322676295501878e-15,
+   "cases": "a frozen in |m>, 240 random 8-step sequences, up to global phase; gates on a restricted to diagonal ones"
+  },
+  "M2_lemma_after_X_on_dark_atom_uses_current_m": {
+   "max_dev": 0.0,
+   "cases": "3 qubits, m=0,1, 30 random states"
+  },
+  "collapse_with_discarded_outcome_equals_Z_error_prob_1/2": {
+   "max_dev": 0.0,
+   "cases": "3-qubit random mixed states, each wire"
+  },
+  "dark_atom_control_|0>_needs_no_correction": {
+   "max_dev": 0.0,
+   "cases": "3-qubit random mixed states, all ordered pairs"
+  },
+  "skip_CZ_equals_CZ_then_Z_b^m_for_frozen_|m>": {
+   "max_dev": 0.0,
+   "cases": "3-qubit random mixed states, all 6 ordered pairs, partner marginal after leak"
+  },
+  "M1_per_history_map_and_M2_encoding_vs_density_matrix_reference": {
+   "max_dev": 3.3306690738754696e-15,
+   "cases": "GHZ3, GHZ4, reset3 at scale 1 and 30, all Z-products, full parameters (joint cells, Pauli, alone, Raman leak, readout)",
+   "per_case": {
+    "M1_history_parked|ghz3|scale1": 1.7763568394002505e-15,
+    "M2_frozen_correct_Zm_skipH|ghz3|scale1": 1.6653345369377348e-15,
+    "M2_frozen_skip_CZ|ghz3|scale1": 1.6653345369377348e-15,
+    "M1_history_parked|ghz4|scale1": 2.55351295663786e-15,
+    "M2_frozen_correct_Zm_skipH|ghz4|scale1": 3.3306690738754696e-15,
+    "M2_frozen_skip_CZ|ghz4|scale1": 3.3306690738754696e-15,
+    "M1_history_parked|reset3|scale1": 3.219646771412954e-15,
+    "M2_frozen_correct_Zm_skipH|reset3|scale1": 2.9976021664879227e-15,
+    "M2_frozen_skip_CZ|reset3|scale1": 2.9976021664879227e-15,
+    "M1_history_parked|ghz3|scale30": 2.220446049250313e-16,
+    "M2_frozen_correct_Zm_skipH|ghz3|scale30": 7.771561172376096e-16,
+    "M2_frozen_skip_CZ|ghz3|scale30": 7.771561172376096e-16,
+    "M1_history_parked|ghz4|scale30": 7.771561172376096e-16,
+    "M2_frozen_correct_Zm_skipH|ghz4|scale30": 8.881784197001252e-16,
+    "M2_frozen_skip_CZ|ghz4|scale30": 8.881784197001252e-16,
+    "M1_history_parked|reset3|scale30": 8.881784197001252e-16,
+    "M2_frozen_correct_Zm_skipH|reset3|scale30": 4.440892098500626e-16,
+    "M2_frozen_skip_CZ|reset3|scale30": 4.440892098500626e-16
+   }
+  },
+  "two_atom_closed_form_vs_density_matrix": {
+   "max_dev": 1.1102230246251565e-15,
+   "cases": "H H CZ CZ H H with leak of atom 0 after each CZ"
+  },
+  "coset_test_sanity_p=0_and_control_are_inside_the_class": {
+   "max_dev": 3.925231146709438e-17,
+   "cases": "residual must vanish at p=0 for R1-R3, at p=1 for R1, and for the Pauli control at all p"
+  }
+ },
+ "negative_controls": {
+  "a_in_|+>_instead_of_Z_eigenstate": 1.3801737896555757,
+  "H_on_a_between_collapse_and_CZ": 1.4031527247043425,
+  "correction_none_when_m=1": 1.9831676343164957,
+  "correction_Z^(1-m)": 1.9600207676829342,
+  "frozen_|m>_no_correction_(partner marginal)": 0.2536393307171281,
+  "frozen_|m>_correction_Z^(1-m)_(partner marginal)": 0.3443878163123031,
+  "program_level_variants_vs_density_matrix": {
+   "M2_frozen_no_correction|ghz3|scale1": 0.0017031635214609792,
+   "M2_frozen_wrong_correction|ghz3|scale1": 0.0034063270429219574,
+   "M2_frozen_correct_Zm_but_H_applied_on_dark|ghz3|scale1": 0.0014052436671092628,
+   "naive_shared_collapse_in_all_shots|ghz3|scale1": 0.9884047675748328,
+   "M2_frozen_no_correction|ghz4|scale1": 0.0032516904789405754,
+   "M2_frozen_wrong_correction|ghz4|scale1": 0.006503380957881258,
+   "M2_frozen_correct_Zm_but_H_applied_on_dark|ghz4|scale1": 0.002805716742555277,
+   "naive_shared_collapse_in_all_shots|ghz4|scale1": 0.9884044492177689,
+   "M2_frozen_no_correction|reset3|scale1": 0.0028779242442668876,
+   "M2_frozen_wrong_correction|reset3|scale1": 0.00551467430266149,
+   "M2_frozen_correct_Zm_but_H_applied_on_dark|reset3|scale1": 0.0017354966420454576,
+   "naive_shared_collapse_in_all_shots|reset3|scale1": 0.9851956830821926,
+   "M2_frozen_no_correction|ghz3|scale30": 0.04662358229397508,
+   "M2_frozen_wrong_correction|ghz3|scale30": 0.09324716458795021,
+   "M2_frozen_correct_Zm_but_H_applied_on_dark|ghz3|scale30": 0.03873748548449942,
+   "naive_shared_collapse_in_all_shots|ghz3|scale30": 0.824786284069383,
+   "M2_frozen_no_correction|ghz4|scale30": 0.08727860755901351,
+   "M2_frozen_wrong_correction|ghz4|scale30": 0.17455721511802683,
+   "M2_frozen_correct_Zm_but_H_applied_on_dark|ghz4|scale30": 0.0758194888577063,
+   "naive_shared_collapse_in_all_shots|ghz4|scale30": 0.8247862840693826,
+   "M2_frozen_no_correction|reset3|scale30": 0.06626911583383717,
+   "M2_frozen_wrong_correction|reset3|scale30": 0.12649286971972268,
+   "M2_frozen_correct_Zm_but_H_applied_on_dark|reset3|scale30": 0.039149422933842014,
+   "naive_shared_collapse_in_all_shots|reset3|scale30": 0.7566861455093078
+  }
+ },
+ "notes": {
+  "two_atom_counterexample": {
+   "p": 0.05,
+   "dm": {
+    "Zb": 0.9499999999999988,
+    "Za": 0.8699999999999989,
+    "ZaZb": 0.8866666666666655
+   },
+   "closed_form": {
+    "Zb": 0.95,
+    "Za": 0.87
+   },
+   "max_dev_closed_vs_dm": 1.1102230246251565e-15,
+   "naive_shared_collapse": {
+    "Zb": 0.0,
+    "Za": -0.03249999999999998
+   },
+   "M2_conditional_encoding": {
+    "Zb": 0.9499999999999993,
+    "Za": 0.8699999999999993
+   }
+  },
+  "coset_min_residual_over_interior_p": {
+   "R1_collapsed_in_place": 0.0050000000000000044,
+   "R2_parked_in_0": 0.0050000000000000044,
+   "R3_deferred_with_flag": 0.008660254037844381
+  },
+  "channel_image_of_Xb": {
+   "p": 0.3,
+   "coeff_Xb": 0.7,
+   "coeff_ZaXb": 0.30000000000000004
+  }
+ },
+ "coset_test": {
+  "description": "Frobenius distance of the target state from the span of stabilizer-code projectors (min over all isotropic Pauli groups). 0 = a Pauli-translate mixture of one stabilizer state, the only form a Stim-class circuit can output from a stabilizer input.",
+  "n_groups_2q": 31,
+  "n_groups_3q": 514,
+  "rows": [
+   {
+    "p": 0.0,
+    "R1_collapsed_in_place": 0.0,
+    "R2_parked_in_0": 0.0,
+    "R3_deferred_with_flag": 0.0,
+    "control_Z_error": 0.0
+   },
+   {
+    "p": 0.01,
+    "R1_collapsed_in_place": 0.0050000000000000044,
+    "R2_parked_in_0": 0.0050000000000000044,
+    "R3_deferred_with_flag": 0.008660254037844381,
+    "control_Z_error": 0.0
+   },
+   {
+    "p": 0.05,
+    "R1_collapsed_in_place": 0.024999999999999967,
+    "R2_parked_in_0": 0.025000000000000022,
+    "R3_deferred_with_flag": 0.04330127018922192,
+    "control_Z_error": 0.0
+   },
+   {
+    "p": 0.1,
+    "R1_collapsed_in_place": 0.04999999999999999,
+    "R2_parked_in_0": 0.05000000000000002,
+    "R3_deferred_with_flag": 0.08660254037844384,
+    "control_Z_error": 0.0
+   },
+   {
+    "p": 0.3,
+    "R1_collapsed_in_place": 0.14999999999999994,
+    "R2_parked_in_0": 0.15,
+    "R3_deferred_with_flag": 0.2598076211353315,
+    "control_Z_error": 0.0
+   },
+   {
+    "p": 0.5,
+    "R1_collapsed_in_place": 0.2499999999999999,
+    "R2_parked_in_0": 0.25,
+    "R3_deferred_with_flag": 0.43301270189221913,
+    "control_Z_error": 0.0
+   },
+   {
+    "p": 0.7,
+    "R1_collapsed_in_place": 0.2121320343559642,
+    "R2_parked_in_0": 0.2121320343559642,
+    "R3_deferred_with_flag": 0.2598076211353315,
+    "control_Z_error": 3.925231146709438e-17
+   },
+   {
+    "p": 0.9,
+    "R1_collapsed_in_place": 0.07071067811865471,
+    "R2_parked_in_0": 0.07071067811865471,
+    "R3_deferred_with_flag": 0.08660254037844381,
+    "control_Z_error": 3.925231146709438e-17
+   },
+   {
+    "p": 1.0,
+    "R1_collapsed_in_place": 0.0,
+    "R2_parked_in_0": 0.0,
+    "R3_deferred_with_flag": 0.0,
+    "control_Z_error": 0.0
+   }
+  ]
+ },
+ "max_deviation_all_identities": 3.3306690738754696e-15,
+ "all_identities_below_tolerance": true
+}

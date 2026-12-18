@@ -1,0 +1,177 @@
+{
+ "entry": "duty_cycle",
+ "quick": false,
+ "cases": {
+  "css_4_2_2_verified": {
+   "n_atoms": 9,
+   "total_ops": 299,
+   "total_duration_us": 12303.138733139042,
+   "total_atom_us": 110728.24859825138,
+   "marginal_round_duration_us": 12977.537665461527,
+   "echo_crossover_us": 479.8918890989942,
+   "echo_rx_pulses": 56,
+   "cpmg2_sequences": 28,
+   "echoed_idle_ops": 86,
+   "echoed_move_ops": 46,
+   "categories": {
+    "cz": {
+     "atom_us": 10.69353482107078,
+     "per_atom_us": 1.1881705356745311,
+     "share": 9.657458648939249e-05,
+     "op_count": 18
+    },
+    "1q_raman": {
+     "atom_us": 190.0,
+     "per_atom_us": 21.11111111111111,
+     "share": 0.001715912627584001,
+     "op_count": 48
+    },
+    "echo_rx": {
+     "atom_us": 560.0,
+     "per_atom_us": 62.22222222222222,
+     "share": 0.0050574266918265295,
+     "op_count": 56
+    },
+    "move": {
+     "atom_us": 17458.741669698502,
+     "per_atom_us": 1939.8601855220559,
+     "share": 0.15767197522506657,
+     "op_count": 54
+    },
+    "idle": {
+     "atom_us": 84808.81339373183,
+     "per_atom_us": 9423.201488192426,
+     "share": 0.765918493856419,
+     "op_count": 95
+    },
+    "measure": {
+     "atom_us": 7000.0,
+     "per_atom_us": 777.7777777777778,
+     "share": 0.06321783364783162,
+     "op_count": 14
+    },
+    "reset": {
+     "atom_us": 700.0,
+     "per_atom_us": 77.77777777777777,
+     "share": 0.006321783364783162,
+     "op_count": 14
+    }
+   }
+  },
+  "five_qubit_unflagged": {
+   "n_atoms": 6,
+   "total_ops": 408,
+   "total_duration_us": 26693.74212940018,
+   "total_atom_us": 160162.45277640107,
+   "marginal_round_duration_us": 25986.937372071658,
+   "echo_crossover_us": 479.8918890989942,
+   "echo_rx_pulses": 100,
+   "cpmg2_sequences": 50,
+   "echoed_idle_ops": 139,
+   "echoed_move_ops": 91,
+   "categories": {
+    "cz": {
+     "atom_us": 15.4462169637689,
+     "per_atom_us": 2.5743694939614836,
+     "share": 9.644093666155944e-05,
+     "op_count": 26
+    },
+    "1q_raman": {
+     "atom_us": 140.0,
+     "per_atom_us": 23.333333333333332,
+     "share": 0.0008741124874969954,
+     "op_count": 28
+    },
+    "echo_rx": {
+     "atom_us": 1000.0,
+     "per_atom_us": 166.66666666666666,
+     "share": 0.006243660624978538,
+     "op_count": 100
+    },
+    "move": {
+     "atom_us": 26798.011906420048,
+     "per_atom_us": 4466.335317736674,
+     "share": 0.1673176917678209,
+     "op_count": 92
+    },
+    "idle": {
+     "atom_us": 126158.99465301726,
+     "per_atom_us": 21026.49910883621,
+     "share": 0.7876939474019219,
+     "op_count": 140
+    },
+    "measure": {
+     "atom_us": 5500.0,
+     "per_atom_us": 916.6666666666666,
+     "share": 0.034340133437381966,
+     "op_count": 11
+    },
+    "reset": {
+     "atom_us": 550.0,
+     "per_atom_us": 91.66666666666667,
+     "share": 0.0034340133437381964,
+     "op_count": 11
+    }
+   }
+  },
+  "five_qubit_flagged": {
+   "n_atoms": 7,
+   "total_ops": 655,
+   "total_duration_us": 40193.64215478961,
+   "total_atom_us": 281355.4950835273,
+   "marginal_round_duration_us": 39938.23975547095,
+   "echo_crossover_us": 479.8918890989942,
+   "echo_rx_pulses": 152,
+   "cpmg2_sequences": 76,
+   "echoed_idle_ops": 233,
+   "echoed_move_ops": 143,
+   "categories": {
+    "cz": {
+     "atom_us": 22.57524017781608,
+     "per_atom_us": 3.225034311116583,
+     "share": 8.023742408554724e-05,
+     "op_count": 38
+    },
+    "1q_raman": {
+     "atom_us": 260.0,
+     "per_atom_us": 37.142857142857146,
+     "share": 0.0009240978212379062,
+     "op_count": 52
+    },
+    "echo_rx": {
+     "atom_us": 1520.0,
+     "per_atom_us": 217.14285714285714,
+     "share": 0.005402418031852375,
+     "op_count": 152
+    },
+    "move": {
+     "atom_us": 42202.30954580571,
+     "per_atom_us": 6028.901363686529,
+     "share": 0.14999639347110286,
+     "op_count": 144
+    },
+    "idle": {
+     "atom_us": 228000.6102975438,
+     "per_atom_us": 32571.515756791974,
+     "share": 0.8103648739110506,
+     "op_count": 235
+    },
+    "measure": {
+     "atom_us": 8500.0,
+     "per_atom_us": 1214.2857142857142,
+     "share": 0.03021089030970078,
+     "op_count": 17
+    },
+    "reset": {
+     "atom_us": 850.0,
+     "per_atom_us": 121.42857142857143,
+     "share": 0.003021089030970078,
+     "op_count": 17
+    }
+   }
+  }
+ },
+ "rounds": 1,
+ "basis": "z",
+ "note": "atom-us: an op's duration times its targets; share of n_atoms x total duration"
+}
