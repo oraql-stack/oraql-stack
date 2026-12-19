@@ -119,15 +119,23 @@ def test_check_circuits_reproduces_the_committed_check(server):
     assert differences(doc, stored, exact=True) == []
 
 
+def wait(server, job_id, limit=7200):
+    """Poll a job until it leaves `running`. `limit` guards against a hung job, not against a slow runner: the pulse race
+    takes about 3 minutes on a laptop and about 10 on the CI runners, but one public runner of 2026-12 was 8 times slower
+    over the whole shard and went past the former limits of 300 s and 1800 s."""
+    t0 = time.time()
+    while (st := ok(call(server, "experiment_status", {"job_id": job_id})))["state"] == "running":
+        assert time.time() - t0 < limit
+        time.sleep(1)
+    return st
+
+
 def test_job_lifecycle_at_the_fast_level(server):
     exp = {"base": {"code": "css_4_2_2"}, "axes": {"rounds": [1, 2]}, "decoders": ["postselect", "postselect_erasure"],
            "level": "fast", "max_shots": 4000}
     job = ok(call(server, "start_experiment", {"experiment": exp}))
     assert job["tasks"] == 2
-    t0 = time.time()
-    while (st := ok(call(server, "experiment_status", {"job_id": job["job_id"]})))["state"] == "running":
-        assert time.time() - t0 < 300
-        time.sleep(1)
+    st = wait(server, job["job_id"])
     assert st["state"] == "done", st
     res = ok(call(server, "experiment_results", {"job_id": job["job_id"]}))
     assert len(res["rows"]) == 4 and {r["decoder"] for r in res["rows"]} == {"postselect", "postselect_erasure"}
@@ -318,10 +326,7 @@ def test_data_tools_through_mcp(server, tmp_path):
 def test_error_budget_job_through_mcp(server):
     job = ok(call(server, "error_budget", {"config": {"code": "css_4_2_2"}, "max_shots": 40000, "target_rse": 0.0}))
     assert job["tasks"] == 7
-    t0 = time.time()
-    while ok(call(server, "experiment_status", {"job_id": job["job_id"]}))["state"] == "running":
-        assert time.time() - t0 < 600
-        time.sleep(1)
+    wait(server, job["job_id"])
     rep = ok(call(server, "budget_report", {"job_id": job["job_id"]}))
     (b,) = rep["budget"]
     assert {c["cls"] for c in b["classes"]} == {"cz", "1q", "move", "idle", "reset", "readout"}
@@ -330,16 +335,6 @@ def test_error_budget_job_through_mcp(server):
     # 2.6 points, without idle noise 2.0, without CZ noise 2.0 (idle and CZ tie), the rest <= 0.9
     ranked = sorted(gain, key=gain.get)
     assert ranked[-1] == "reset" and set(ranked[-3:]) == {"reset", "idle", "cz"}
-
-
-def wait(server, job_id, limit=1800):
-    """Poll a job until it leaves `running`. `limit` guards against a hung job, not against a slow runner: the pulse race
-    takes about 3 minutes on a laptop and about 10 on the CI runners, where 600 s failed three runs of 2026-11."""
-    t0 = time.time()
-    while (st := ok(call(server, "experiment_status", {"job_id": job_id})))["state"] == "running":
-        assert time.time() - t0 < limit
-        time.sleep(1)
-    return st
 
 
 def test_pulse_designer_tools_through_mcp(server):
