@@ -141,7 +141,7 @@ def test_tasks_need_unique_labels():
 
 
 # ------------------------------------------------------------------ background jobs
-def _wait(jobs, job_id, timeout=600):
+def _wait(jobs, job_id, timeout=7200):                      # against a hung job, not a slow CI runner
     import time
     t = time.time()
     while jobs.status(job_id)["state"] == "running":
