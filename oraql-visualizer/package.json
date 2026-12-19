@@ -19,7 +19,7 @@
     "@types/tabulator-tables": "~6.3.6",
     "@types/three": "^0.186.0",
     "typescript": "^7.0.2",
-    "vite": "^8.3.4",
+    "vite": "^8.3.7",
     "vite-plugin-singlefile": "^2.3.4",
     "vitest": "^5.0.5"
   },
